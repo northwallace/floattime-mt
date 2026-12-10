@@ -1,0 +1,342 @@
+{
+  "id": "little-kanawha-river-wv",
+  "name": "Little Kanawha River — Burnsville Lake Tailwaters to Little Kanwaha River - Corning Park",
+  "gauge": "03155000",
+  "gaugeName": "LITTLE KANAWHA RIVER AT PALESTINE, WV (USGS 03155000)",
+  "lat": 38.84461,
+  "lon": -80.63072,
+  "refFlowCfs": null,
+  "refSpeedMph": null,
+  "blurb": "Little Kanawha River: official WVDNR public accesses below Burnsville to Parkersburg. Official public access sites listed by the West Virginia Division of Natural Resources or, in the New River Gorge and Gauley River units, river accesses published by the National Park Service.",
+  "state": "WV",
+  "timezone": "America/New_York",
+  "timing": {
+    "mode": "unavailable",
+    "note": "A reviewed speed and flow calibration is still needed for a live float estimate."
+  },
+  "sections": [
+    {
+      "id": "burnsville-lake-tailwaters-to-little-kanawha-river-gilmer-braxton-county-line",
+      "putIn": "Burnsville Lake Tailwaters",
+      "takeOut": "Little Kanawha River - Gilmer/Braxton County Line",
+      "miles": 8.6,
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "Put-in Burnsville Lake Tailwaters: exact agency access pin. Take-out Little Kanawha River - Gilmer/Braxton County Line: approximate facility area. West Virginia: there is no official statewide roster of public rivers. W. Va. Code §5A-11-1 vests the State's interest in rivers, streams and their beds in the Division of Natural Resources for the use and enjoyment of the citizens, but does not list which streams that covers, and the banks are often private. Launch and land only at public accesses and do not cross private land. Do not boat over dams or falls; scout and carry around them. Check current WVDNR, National Park Service and U.S. Army Corps of Engineers rules and release schedules, including life-jacket requirements, before you go. Mileage: preliminary, measured along USGS river geometry (no agency mileage for this pair).",
+      "putInAccessId": "acc-77b01071738a51bfbc5b",
+      "takeOutAccessId": "acc-1924f00279af5c1aabd0"
+    },
+    {
+      "id": "county-line-to-glenville",
+      "putIn": "Little Kanawha River - Gilmer/Braxton County Line",
+      "takeOut": "Little Kanawha River- Glenville",
+      "putInAccessId": "acc-1924f00279af5c1aabd0",
+      "takeOutAccessId": "acc-2ce49592a3e65019b228",
+      "difficulty": "Not rated (no agency rating found)",
+      "miles": 6.5,
+      "routeReview": "The dotted line follows the reviewed Little Kanawha channel from the County Line slide to the Glenville slide.",
+      "notes": "Use the designated WVDNR slides at both ends.",
+      "notices": [
+        {
+          "title": "Little Kanawha River - Gilmer/Braxton County Line put-in",
+          "text": "Use the designated WVDNR boat slide and parking area on the Gilmer–Braxton county line. The marker shows the approximate facility area.",
+          "sourceName": "WVDNR Public Fishing Access Sites",
+          "sourceUrl": "https://services9.arcgis.com/SQbkdxLkuQJuLGtx/arcgis/rest/services/West_Virginia_Public_Fishing_Access_Sites/FeatureServer/28/query?where=OBJECTID%3D208&outFields=*&outSR=4326&f=json",
+          "checkedOn": "2026-12-04"
+        },
+        {
+          "title": "Little Kanawha River- Glenville take-out and shuttle",
+          "text": "Take out at the designated WVDNR slide beside the riverside pull-off. Stage the shuttle there before driving to the County Line put-in.",
+          "sourceName": "WVDNR Public Fishing Access Sites",
+          "sourceUrl": "https://services9.arcgis.com/SQbkdxLkuQJuLGtx/arcgis/rest/services/West_Virginia_Public_Fishing_Access_Sites/FeatureServer/28/query?where=OBJECTID%3D201&outFields=*&outSR=4326&f=json",
+          "checkedOn": "2026-12-04"
+        },
+        {
+          "title": "Published trip distance",
+          "text": "The WVU trip guide lists 7.2 miles to the Glenville take-out, which the guide labels Sand Fork. The mapped channel measures about 6.5 miles between the water points beside the two WVDNR slides.",
+          "sourceName": "WVU DIY Outdoors",
+          "sourceUrl": "https://diyoutdoors.wvu.edu/canoeing/little-kanawha-river-burnsville-parkersburg",
+          "checkedOn": "2026-12-04"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "streamId": "Little Kanawha River",
+        "miles": 6.5,
+        "sourceName": "Float ETA · Reviewed Little Kanawha River imagery",
+        "sourceUrl": "https://services9.arcgis.com/SQbkdxLkuQJuLGtx/arcgis/rest/services/West_Virginia_Public_Fishing_Access_Sites/FeatureServer/28/query?where=OBJECTID%3D201&outFields=*&outSR=4326&f=json",
+        "checkedOn": "2026-12-04",
+        "note": "Measured along the reviewed river channel between water points beside the two approximate access areas.",
+        "putIn": {
+          "name": "Little Kanawha River - Gilmer/Braxton County Line",
+          "lat": 38.888709,
+          "lon": -80.720662,
+          "sourceLocation": "Documented paddling facility area"
+        },
+        "takeOut": {
+          "name": "Little Kanawha River- Glenville",
+          "lat": 38.921724,
+          "lon": -80.766457,
+          "sourceLocation": "Documented paddling facility area"
+        },
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "sectionRouteSha256": "483b9c6aaf5e6880f9ce0c5c5f1b736e0f8f20acbea8efa221c772b6d9343497",
+          "measuredMiles": 6.475953968040017,
+          "reviewNote": "Reviewed in 2020 and 2022 aerial imagery, with separate facility and river-course points."
+        }
+      }
+    },
+    {
+      "id": "little-kanawha-river-gilmer-braxton-county-line-to-little-kanawha-river-stouts-mill",
+      "putIn": "Little Kanawha River - Gilmer/Braxton County Line",
+      "takeOut": "Little Kanawha River - Stouts Mill",
+      "miles": 2.4,
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "Put-in Little Kanawha River - Gilmer/Braxton County Line: approximate facility area. Take-out Little Kanawha River - Stouts Mill: approximate area only. Public ownership not stated in the agency record. West Virginia: there is no official statewide roster of public rivers. W. Va. Code §5A-11-1 vests the State's interest in rivers, streams and their beds in the Division of Natural Resources for the use and enjoyment of the citizens, but does not list which streams that covers, and the banks are often private. Launch and land only at public accesses and do not cross private land. Do not boat over dams or falls; scout and carry around them. Check current WVDNR, National Park Service and U.S. Army Corps of Engineers rules and release schedules, including life-jacket requirements, before you go. Mileage: preliminary, measured along USGS river geometry (no agency mileage for this pair).",
+      "accessReview": "Confirm public permission and the shoreline approach at the named launch or landing.",
+      "putInAccessId": "acc-1924f00279af5c1aabd0",
+      "takeOutAccessId": "acc-4152bbff7ea05210b6c2"
+    },
+    {
+      "id": "little-kanawha-river-stouts-mill-to-little-kanawha-river-glenville",
+      "putIn": "Little Kanawha River - Stouts Mill",
+      "takeOut": "Little Kanawha River- Glenville",
+      "miles": 3.9,
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "Put-in Little Kanawha River - Stouts Mill: approximate area only. Public ownership not stated in the agency record. Take-out Little Kanawha River- Glenville: approximate facility area. West Virginia: there is no official statewide roster of public rivers. W. Va. Code §5A-11-1 vests the State's interest in rivers, streams and their beds in the Division of Natural Resources for the use and enjoyment of the citizens, but does not list which streams that covers, and the banks are often private. Launch and land only at public accesses and do not cross private land. Do not boat over dams or falls; scout and carry around them. Check current WVDNR, National Park Service and U.S. Army Corps of Engineers rules and release schedules, including life-jacket requirements, before you go. Mileage: preliminary, measured along USGS river geometry (no agency mileage for this pair).",
+      "accessReview": "Confirm public permission and the shoreline approach at the named launch or landing.",
+      "putInAccessId": "acc-4152bbff7ea05210b6c2",
+      "takeOutAccessId": "acc-2ce49592a3e65019b228"
+    },
+    {
+      "id": "little-kanawha-river-glenville-to-little-kanawha-river-leading-creek",
+      "putIn": "Little Kanawha River- Glenville",
+      "takeOut": "Little Kanawha River - Leading Creek",
+      "miles": 8.2,
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "Use the designated boat slides. Confirm current passage at the Glenville Truss Bridge before planning this float.",
+      "putInAccessId": "acc-2ce49592a3e65019b228",
+      "takeOutAccessId": "acc-e92552d425a051cea2a5",
+      "routeReview": "The dotted line follows the reviewed Little Kanawha channel. The overview leaves a gap at the Glenville Truss Bridge replacement area.",
+      "notices": [
+        {
+          "title": "Little Kanawha River- Glenville put-in",
+          "text": "Use the signed WVDNR boat slide beside the riverside pull-off. The map marks the approximate facility area.",
+          "sourceName": "WVDNR Public Fishing Access Sites",
+          "sourceUrl": "https://services9.arcgis.com/SQbkdxLkuQJuLGtx/arcgis/rest/services/West_Virginia_Public_Fishing_Access_Sites/FeatureServer/28/query?where=OBJECTID%3D201&outFields=*&outSR=4326&f=json",
+          "checkedOn": "2026-12-04"
+        },
+        {
+          "title": "Little Kanawha River - Leading Creek take-out and shuttle",
+          "text": "Take out at the signed WVDNR boat slide near the Leading Creek confluence, off US 33/119. Scout the wooded bank and use the designated approach.",
+          "sourceName": "WVDNR Public Fishing Access Sites",
+          "sourceUrl": "https://services9.arcgis.com/SQbkdxLkuQJuLGtx/arcgis/rest/services/West_Virginia_Public_Fishing_Access_Sites/FeatureServer/28/query?where=OBJECTID%3D202&outFields=*&outSR=4326&f=json",
+          "checkedOn": "2026-12-04"
+        },
+        {
+          "title": "WVDNR float guide mileage",
+          "text": "The District 6 guide lists 8.3 miles between the two boat slides. The full channel trace measures about 8.2 miles.",
+          "sourceName": "WVDNR District 6 fishing guide",
+          "sourceUrl": "https://wvdnr.gov/wp-content/uploads/2024/02/Pub_D6_FishingGuide_DNR_WILD_digital_rspreads.pdf#page=3",
+          "checkedOn": "2026-12-04"
+        },
+        {
+          "title": "Check the Glenville Truss crossing before launching",
+          "text": "WVDOH lists a bridge replacement project at US 33/119 in Glenville. Current river passage is unconfirmed. The dotted line leaves a gap around the crossing. Check with WVDOH or the local water trail before setting out.",
+          "sourceName": "West Virginia Department of Transportation · 2027–2032 STIP",
+          "sourceUrl": "https://webapps.transportation.wv.gov/TWS/Programming/STIP2027/AppendixAFederalProjectListingbyProgram2027-2032.pdf#page=5",
+          "checkedOn": "2026-12-04"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "streamId": "Little Kanawha River",
+        "miles": 8.2,
+        "sourceName": "Float ETA · Reviewed Little Kanawha River imagery",
+        "sourceUrl": "https://services9.arcgis.com/SQbkdxLkuQJuLGtx/arcgis/rest/services/West_Virginia_Public_Fishing_Access_Sites/FeatureServer/28/query?where=OBJECTID%3D202&outFields=*&outSR=4326&f=json",
+        "checkedOn": "2026-12-04",
+        "note": "Measured along the reviewed river channel between water points beside the two approximate access areas.",
+        "putIn": {
+          "name": "Little Kanawha River- Glenville",
+          "lat": 38.921724,
+          "lon": -80.766457,
+          "sourceLocation": "Documented paddling facility area"
+        },
+        "takeOut": {
+          "name": "Little Kanawha River - Leading Creek",
+          "lat": 38.947114,
+          "lon": -80.876495,
+          "sourceLocation": "Documented paddling facility area"
+        },
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "sectionRouteSha256": "19b9e7abc75a32e62d9b162b15affa5ddac8766bd7baa773e1d4544e201113a1",
+          "measuredMiles": 8.158010669755217,
+          "reviewNote": "Reviewed in 2020 and 2022 aerial imagery, with separate facility and river-course points."
+        }
+      }
+    },
+    {
+      "id": "little-kanawha-river-leading-creek-to-little-kanawha-river-grantsville",
+      "putIn": "Little Kanawha River - Leading Creek",
+      "takeOut": "Little Kanawha River - Grantsville",
+      "miles": 20.0,
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "Put-in Little Kanawha River - Leading Creek: approximate facility area. Take-out Little Kanawha River - Grantsville: exact agency access pin. West Virginia: there is no official statewide roster of public rivers. W. Va. Code §5A-11-1 vests the State's interest in rivers, streams and their beds in the Division of Natural Resources for the use and enjoyment of the citizens, but does not list which streams that covers, and the banks are often private. Launch and land only at public accesses and do not cross private land. Do not boat over dams or falls; scout and carry around them. Check current WVDNR, National Park Service and U.S. Army Corps of Engineers rules and release schedules, including life-jacket requirements, before you go. Mileage: preliminary, measured along USGS river geometry (no agency mileage for this pair).",
+      "putInAccessId": "acc-e92552d425a051cea2a5",
+      "takeOutAccessId": "acc-df0cbb83043b5b4bbe03"
+    },
+    {
+      "id": "little-kanawha-river-grantsville-to-cabot-station",
+      "putIn": "Little Kanawha River - Grantsville",
+      "takeOut": "Cabot Station",
+      "miles": 5.8,
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "Put-in Little Kanawha River - Grantsville: exact agency access pin. Take-out Cabot Station: exact agency access pin. Public ownership not stated in the agency record. West Virginia: there is no official statewide roster of public rivers. W. Va. Code §5A-11-1 vests the State's interest in rivers, streams and their beds in the Division of Natural Resources for the use and enjoyment of the citizens, but does not list which streams that covers, and the banks are often private. Launch and land only at public accesses and do not cross private land. Do not boat over dams or falls; scout and carry around them. Check current WVDNR, National Park Service and U.S. Army Corps of Engineers rules and release schedules, including life-jacket requirements, before you go. Mileage: preliminary, measured along USGS river geometry (no agency mileage for this pair).",
+      "accessReview": "Confirm public permission and the shoreline approach at the named launch or landing.",
+      "putInAccessId": "acc-df0cbb83043b5b4bbe03",
+      "takeOutAccessId": "acc-9f9d348832d253ed88a3"
+    },
+    {
+      "id": "cabot-station-to-little-kanawha-river-creston",
+      "putIn": "Cabot Station",
+      "takeOut": "Little Kanawha River - Creston",
+      "miles": 26.7,
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "Put-in Cabot Station: exact agency access pin. Public ownership not stated in the agency record. Take-out Little Kanawha River - Creston: approximate facility area. West Virginia: there is no official statewide roster of public rivers. W. Va. Code §5A-11-1 vests the State's interest in rivers, streams and their beds in the Division of Natural Resources for the use and enjoyment of the citizens, but does not list which streams that covers, and the banks are often private. Launch and land only at public accesses and do not cross private land. Do not boat over dams or falls; scout and carry around them. Check current WVDNR, National Park Service and U.S. Army Corps of Engineers rules and release schedules, including life-jacket requirements, before you go. Mileage: preliminary, measured along USGS river geometry (no agency mileage for this pair).",
+      "accessReview": "Confirm public permission and the shoreline approach at the named launch or landing.",
+      "putInAccessId": "acc-9f9d348832d253ed88a3",
+      "takeOutAccessId": "acc-c9a369ea107e5919908f"
+    },
+    {
+      "id": "little-kanawha-river-creston-to-little-kanawha-river-sanoma-bridge",
+      "putIn": "Little Kanawha River - Creston",
+      "takeOut": "Little Kanawha River - Sanoma Bridge",
+      "miles": 4.6,
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "Use the designated access areas. Scout the Sanoma Bridge carry-out from land before launching.",
+      "putInAccessId": "acc-c9a369ea107e5919908f",
+      "takeOutAccessId": "acc-39c4f554024458c4a823",
+      "routeReview": "The dotted line follows the reviewed Little Kanawha channel and stops upstream of exposed rock near the Sanoma Bridge carry-out.",
+      "notices": [
+        {
+          "title": "Little Kanawha River - Creston put-in",
+          "text": "Use the designated carry-in slide near the Creston crossing. WVDNR lists a small pull-off. The pin marks the approximate facility area.",
+          "sourceName": "WVDNR Public Fishing Access Sites",
+          "sourceUrl": "https://services9.arcgis.com/SQbkdxLkuQJuLGtx/arcgis/rest/services/West_Virginia_Public_Fishing_Access_Sites/FeatureServer/28/query?where=OBJECTID%3D206&outFields=*&outSR=4326&f=json",
+          "checkedOn": "2026-12-04"
+        },
+        {
+          "title": "Little Kanawha River - Sanoma Bridge take-out and shuttle",
+          "text": "Scout the primitive take-out from land while setting the shuttle. The pin marks the approximate facility near Sanoma Bridge. The old photos show exposed rock close to the landing. Confirm the signed carry-out and current conditions before launching.",
+          "sourceName": "WVDNR Public Fishing Access Sites",
+          "sourceUrl": "https://services9.arcgis.com/SQbkdxLkuQJuLGtx/arcgis/rest/services/West_Virginia_Public_Fishing_Access_Sites/FeatureServer/28/query?where=OBJECTID%3D205&outFields=*&outSR=4326&f=json",
+          "checkedOn": "2026-12-04"
+        },
+        {
+          "title": "Published trip distance",
+          "text": "The WVDNR District 6 guide lists 4.7 miles from the Creston slide to the primitive Sanoma Bridge take-out. The mapped channel measures about 4.6 miles.",
+          "sourceName": "WVDNR District 6 fishing guide",
+          "sourceUrl": "https://wvdnr.gov/wp-content/uploads/2024/02/Pub_D6_FishingGuide_DNR_WILD_digital_rspreads.pdf#page=3",
+          "checkedOn": "2026-12-04"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "streamId": "Little Kanawha River",
+        "miles": 4.6,
+        "sourceName": "Float ETA · Reviewed Little Kanawha River imagery",
+        "sourceUrl": "https://services9.arcgis.com/SQbkdxLkuQJuLGtx/arcgis/rest/services/West_Virginia_Public_Fishing_Access_Sites/FeatureServer/28/query?where=OBJECTID%3D205&outFields=*&outSR=4326&f=json",
+        "checkedOn": "2026-12-04",
+        "note": "Measured along the reviewed river channel between water points beside the two approximate access areas.",
+        "putIn": {
+          "name": "Little Kanawha River - Creston",
+          "lat": 38.94815,
+          "lon": -81.27057,
+          "sourceLocation": "Documented paddling facility area"
+        },
+        "takeOut": {
+          "name": "Little Kanawha River - Sanoma Bridge",
+          "lat": 38.964936,
+          "lon": -81.325438,
+          "sourceLocation": "Documented paddling facility area"
+        },
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "sectionRouteSha256": "d5f93437dccc3edbbb8efe40a91497db73da0c07a9c2c4d6a98071aef5addc67",
+          "measuredMiles": 4.635848794390816,
+          "reviewNote": "Reviewed in 2020 and 2022 aerial imagery, with separate facility and river-course points."
+        }
+      }
+    },
+    {
+      "id": "little-kanawha-river-sanoma-bridge-to-little-kanawha-river-lock-4",
+      "putIn": "Little Kanawha River - Sanoma Bridge",
+      "takeOut": "Little Kanawha River - Lock #4",
+      "miles": 13.7,
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "Put-in Little Kanawha River - Sanoma Bridge: approximate facility area. Take-out Little Kanawha River - Lock #4: exact agency access pin. West Virginia: there is no official statewide roster of public rivers. W. Va. Code §5A-11-1 vests the State's interest in rivers, streams and their beds in the Division of Natural Resources for the use and enjoyment of the citizens, but does not list which streams that covers, and the banks are often private. Launch and land only at public accesses and do not cross private land. Do not boat over dams or falls; scout and carry around them. Check current WVDNR, National Park Service and U.S. Army Corps of Engineers rules and release schedules, including life-jacket requirements, before you go. Mileage: preliminary, measured along USGS river geometry (no agency mileage for this pair).",
+      "putInAccessId": "acc-39c4f554024458c4a823",
+      "takeOutAccessId": "acc-c3baa3d2247b5b3494d3"
+    },
+    {
+      "id": "little-kanawha-river-lock-4-to-little-kanawha-river-sportsman-park",
+      "putIn": "Little Kanawha River - Lock #4",
+      "takeOut": "Little Kanawha River - Sportsman Park",
+      "miles": 4.1,
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "Put-in Little Kanawha River - Lock #4: exact agency access pin. Take-out Little Kanawha River - Sportsman Park: exact agency access pin. West Virginia: there is no official statewide roster of public rivers. W. Va. Code §5A-11-1 vests the State's interest in rivers, streams and their beds in the Division of Natural Resources for the use and enjoyment of the citizens, but does not list which streams that covers, and the banks are often private. Launch and land only at public accesses and do not cross private land. Do not boat over dams or falls; scout and carry around them. Check current WVDNR, National Park Service and U.S. Army Corps of Engineers rules and release schedules, including life-jacket requirements, before you go. Mileage: preliminary, measured along USGS river geometry (no agency mileage for this pair).",
+      "putInAccessId": "acc-c3baa3d2247b5b3494d3",
+      "takeOutAccessId": "acc-d207fd2756a5500a91e2"
+    },
+    {
+      "id": "little-kanawha-river-sportsman-park-to-little-kanawha-river-wells-lock-left-bank",
+      "putIn": "Little Kanawha River - Sportsman Park",
+      "takeOut": "Little Kanawha River - Wells Lock (Left Bank)",
+      "miles": 1.4,
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "Put-in Little Kanawha River - Sportsman Park: exact agency access pin. Take-out Little Kanawha River - Wells Lock (Left Bank): exact agency access pin. West Virginia: there is no official statewide roster of public rivers. W. Va. Code §5A-11-1 vests the State's interest in rivers, streams and their beds in the Division of Natural Resources for the use and enjoyment of the citizens, but does not list which streams that covers, and the banks are often private. Launch and land only at public accesses and do not cross private land. Do not boat over dams or falls; scout and carry around them. Check current WVDNR, National Park Service and U.S. Army Corps of Engineers rules and release schedules, including life-jacket requirements, before you go. Mileage: preliminary, measured along USGS river geometry (no agency mileage for this pair).",
+      "putInAccessId": "acc-d207fd2756a5500a91e2",
+      "takeOutAccessId": "acc-1a82dd9cb2ed557493d7"
+    },
+    {
+      "id": "little-kanawha-river-wells-lock-left-bank-to-little-kanawha-river-spring-valley",
+      "putIn": "Little Kanawha River - Wells Lock (Left Bank)",
+      "takeOut": "Little Kanawha River - Spring Valley",
+      "miles": 7.6,
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "Put-in Little Kanawha River - Wells Lock (Left Bank): exact agency access pin. Take-out Little Kanawha River - Spring Valley: exact agency access pin. West Virginia: there is no official statewide roster of public rivers. W. Va. Code §5A-11-1 vests the State's interest in rivers, streams and their beds in the Division of Natural Resources for the use and enjoyment of the citizens, but does not list which streams that covers, and the banks are often private. Launch and land only at public accesses and do not cross private land. Do not boat over dams or falls; scout and carry around them. Check current WVDNR, National Park Service and U.S. Army Corps of Engineers rules and release schedules, including life-jacket requirements, before you go. Mileage: preliminary, measured along USGS river geometry (no agency mileage for this pair).",
+      "putInAccessId": "acc-1a82dd9cb2ed557493d7",
+      "takeOutAccessId": "acc-f4cce70e24ff5c008580"
+    },
+    {
+      "id": "little-kanawha-river-spring-valley-to-little-kanawha-river-leachtown",
+      "putIn": "Little Kanawha River - Spring Valley",
+      "takeOut": "Little Kanawha River - Leachtown",
+      "miles": 3.1,
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "Put-in Little Kanawha River - Spring Valley: exact agency access pin. Take-out Little Kanawha River - Leachtown: exact agency access pin. West Virginia: there is no official statewide roster of public rivers. W. Va. Code §5A-11-1 vests the State's interest in rivers, streams and their beds in the Division of Natural Resources for the use and enjoyment of the citizens, but does not list which streams that covers, and the banks are often private. Launch and land only at public accesses and do not cross private land. Do not boat over dams or falls; scout and carry around them. Check current WVDNR, National Park Service and U.S. Army Corps of Engineers rules and release schedules, including life-jacket requirements, before you go. Mileage: preliminary, measured along USGS river geometry (no agency mileage for this pair).",
+      "putInAccessId": "acc-f4cce70e24ff5c008580",
+      "takeOutAccessId": "acc-688ee59b937c56788324"
+    },
+    {
+      "id": "little-kanawha-river-leachtown-to-little-kanwaha-river-corning-park",
+      "putIn": "Little Kanawha River - Leachtown",
+      "takeOut": "Little Kanwaha River - Corning Park",
+      "miles": 13.0,
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "Put-in Little Kanawha River - Leachtown: exact agency access pin. Take-out Little Kanwaha River - Corning Park: approximate area only. West Virginia: there is no official statewide roster of public rivers. W. Va. Code §5A-11-1 vests the State's interest in rivers, streams and their beds in the Division of Natural Resources for the use and enjoyment of the citizens, but does not list which streams that covers, and the banks are often private. Launch and land only at public accesses and do not cross private land. Do not boat over dams or falls; scout and carry around them. Check current WVDNR, National Park Service and U.S. Army Corps of Engineers rules and release schedules, including life-jacket requirements, before you go. Mileage: preliminary, measured along USGS river geometry (no agency mileage for this pair).",
+      "putInAccessId": "acc-688ee59b937c56788324",
+      "takeOutAccessId": "acc-0e8d6bf1a42a5867bae5"
+    }
+  ],
+  "overviewHazardAreas": [
+    {
+      "name": "Glenville Truss Bridge replacement area",
+      "lon": -80.838529,
+      "lat": 38.93269,
+      "radiusMeters": 130,
+      "sourceUrl": "https://webapps.transportation.wv.gov/TWS/Programming/STIP2027/AppendixAFederalProjectListingbyProgram2027-2032.pdf#page=5"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "muscatatuck-river-in",
+  "name": "Muscatatuck River — Sages Ferry to Milport",
+  "gauge": "03366500",
+  "gaugeName": "MUSCATATUCK RIVER NEAR DEPUTY, IN (USGS 03366500)",
+  "lat": 38.75489,
+  "lon": -85.93489,
+  "refFlowCfs": null,
+  "refSpeedMph": null,
+  "blurb": "Muscatatuck River: Indiana. Public access sites listed by the Indiana DNR Division of Fish & Wildlife (state, county, city and park-department sites).",
+  "state": "IN",
+  "timezone": "America/Indiana/Indianapolis",
+  "timing": {
+    "mode": "unavailable",
+    "note": "A reviewed speed and flow calibration is still needed for a live float estimate."
+  },
+  "sections": [
+    {
+      "id": "sages-ferry-to-low-water-bridge",
+      "putIn": "Sages Ferry",
+      "takeOut": "Low Water Bridge",
+      "miles": 12.2,
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "Put-in Sages Ferry: exact agency access pin. Take-out Low Water Bridge: exact agency access pin. Indiana: every watercraft must carry a USCG-approved wearable life jacket of the proper size for each person on board. This section lies on the NRC Navigable Waterways Roster. DNR access locations are approximate. Never paddle over a low-head dam; portage around all dams. Mileage: Indiana DNR Fish & Wildlife river-mile markers (Muscatatuck River mile 21.1 to 8.9).",
+      "putInAccessId": "acc-e103c57b82d45e22bc89",
+      "takeOutAccessId": "acc-b77e84c18a84513997fd"
+    },
+    {
+      "id": "low-water-bridge-to-milport",
+      "putIn": "Low Water Bridge",
+      "takeOut": "Milport",
+      "miles": 4.9,
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "Put-in Low Water Bridge: exact agency access pin. Take-out Milport: exact agency access pin. Indiana: every watercraft must carry a USCG-approved wearable life jacket of the proper size for each person on board. This section lies on the NRC Navigable Waterways Roster. DNR access locations are approximate. Never paddle over a low-head dam; portage around all dams. Mileage: Indiana DNR Fish & Wildlife river-mile markers (Muscatatuck River mile 8.9 to 4).",
+      "putInAccessId": "acc-b77e84c18a84513997fd",
+      "takeOutAccessId": "acc-24dfe0f7624a5b928536"
+    }
+  ],
+  "gaugeRelationship": "same-river-reference",
+  "gaugeContext": {
+    "status": "context-only",
+    "note": "same-river USGS station upstream of the accessed reach (MUSCATATUCK RIVER NEAR DEPUTY, IN); no current discharge — live estimates hidden",
+    "sourceName": "USGS Water Data and state research gauge review",
+    "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-03366500/",
+    "checkedOn": "2026-12-03"
+  }
+}

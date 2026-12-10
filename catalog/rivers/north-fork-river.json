@@ -53,6 +53,51 @@
       "notes": "Put-in Blair Bridge Access: exact agency access pin. Take-out Patrick Bridge Access: exact agency access pin. Missouri law: no glass beverage containers on canoes, kayaks or tubes; keep food and drink in a sealed non-glass cooler; carry a closable trash bag affixed to the boat; children under 7 wear life jackets. Banks and gravel bars beside private land may be private — use public accesses. Mileage: preliminary, measured along USGS river geometry (no agency mileage found).",
       "putInAccessId": "acc-f99dc969bd335a7bafc1",
       "takeOutAccessId": "acc-e755394cb3465334bee2"
+    },
+    {
+      "id": "hebron-to-blair-bridge",
+      "putIn": "Hebron Access",
+      "putInAccessId": "acc-7cb7ca4609f351fa918b",
+      "takeOut": "Blair Bridge Access",
+      "takeOutAccessId": "acc-f99dc969bd335a7bafc1",
+      "difficulty": "Not rated (no agency rating found)",
+      "miles": 21.7,
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "sourceName": "Float ETA · two reviewed North Fork River courses",
+        "sourceUrl": "https://www.fs.usda.gov/r09/marktwain/recreation/north-fork-recreation-area",
+        "checkedOn": "2026-11-28",
+        "streamId": "North Fork River",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "components": [
+            {
+              "sectionId": "hebron-access-to-north-fork-recreation-area",
+              "sha256": "dcc8a3c1bcce947b75c57e758733c62d3c82b0f3fb9149ea8793057f8d2a12f0"
+            },
+            {
+              "sectionId": "north-fork-recreation-area-to-blair-bridge-access",
+              "sha256": "7349b4103b25f0c5e6e47436e592a9a0fbd753a50c53fb28e81bd2c0ead212ba"
+            }
+          ],
+          "measuredMiles": 21.666012471644187,
+          "reviewNote": "Both courses meet at the same river station by Hammond Camp."
+        },
+        "note": "Mileage follows the two joined channels.",
+        "putIn": {
+          "name": "Hebron Access",
+          "lat": 36.850421,
+          "lon": -92.186208,
+          "sourceLocation": "Hebron Access"
+        },
+        "takeOut": {
+          "name": "Blair Bridge Access",
+          "lat": 36.654094,
+          "lon": -92.229615,
+          "sourceLocation": "Blair Bridge Access"
+        }
+      },
+      "notes": "For a shorter trip, take out at Hammond Camp. The longer float continues to the Missouri Department of Conservation ramp at Blair Bridge. Arrange a shuttle and check river conditions before committing to the full distance."
     }
   ]
 }

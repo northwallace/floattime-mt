@@ -24,7 +24,17 @@
       "notes": "Put-in Thomasville River Access: exact agency access pin. Take-out Cane Bluff River Access: exact agency access pin. Mark Twain NF forest order, Eleven Point Wild and Scenic River zone: motorboats over 25 horsepower prohibited. USFS (Thomasville River Access): \"This section of river can usually be floated March through June. Missouri law: no glass beverage containers on canoes, kayaks or tubes; keep food and drink in a sealed non-glass cooler; carry a closable trash bag affixed to the boat; children under 7 wear life jackets. Banks and gravel bars beside private land may be private — use public accesses. Mileage: USFS Mark Twain NF site description.",
       "putInAccessId": "acc-6980c8eb429b55f89aeb",
       "takeOutAccessId": "acc-e3ce5dc52346597aa27c",
-      "routeReview": "The Forest Service guide identifies old bridge remnants about 3.8 miles below Thomasville that may require a carry. Current passage needs review before showing a continuous dotted river path."
+      "routeReview": "The Forest Service guide identifies old bridge remnants about 3.8 miles below Thomasville that may require a carry. Current passage needs review before showing a continuous dotted river path.",
+      "accessReview": "The Forest Service currently lists Thomasville River Access closed due to flood damage. Do not plan to launch here until the agency confirms reopening and usable access. This closure is separate from the unresolved old bridge-remnant passage farther downstream.",
+      "notices": [
+        {
+          "title": "Thomasville access closed due to flood damage",
+          "text": "The Forest Service currently lists Thomasville River Access closed due to flood damage. Confirm reopening and usable launch access before planning this section. The historical trip description and January–December season do not establish current availability.",
+          "sourceUrl": "https://www.fs.usda.gov/r09/marktwain/recreation/thomasville-river-access",
+          "sourceName": "USDA Forest Service — Thomasville River Access",
+          "checkedOn": "2026-11-19"
+        }
+      ]
     },
     {
       "id": "cane-bluff-river-access-to-greer-crossing",
@@ -32,7 +42,7 @@
       "takeOut": "Greer Crossing (USFS)",
       "miles": 7.3,
       "difficulty": "Not rated (no agency rating found)",
-      "notes": "Put-in Cane Bluff River Access: exact agency access pin. Take-out Greer Crossing: approximate area only. Mark Twain NF forest order, Eleven Point Wild and Scenic River zone: motorboats over 25 horsepower prohibited. USFS (Thomasville River Access): \"This section of river can usually be floated March through June. Missouri law: no glass beverage containers on canoes, kayaks or tubes; keep food and drink in a sealed non-glass cooler; carry a closable trash bag affixed to the boat; children under 7 wear life jackets. Banks and gravel bars beside private land may be private — use public accesses. Mileage: USFS Mark Twain NF site description.",
+      "notes": "Put-in Cane Bluff River Access: exact agency access pin. Take-out Greer Crossing: approximate area only. Mark Twain NF forest order, Eleven Point Wild and Scenic River zone: motorboats over 25 horsepower prohibited. The Forest Service lists March through June as the usual float season for the upper river. Check current depth and weather. Greer Crossing is a signed day-use boat launch near Highway 19. Its map pin marks the general recreation area. Missouri law: no glass beverage containers on canoes, kayaks or tubes; keep food and drink in a sealed non-glass cooler; carry a closable trash bag affixed to the boat; children under 7 wear life jackets. Banks and gravel bars beside private land may be private — use public accesses. Mileage: USFS Mark Twain NF site description.",
       "putInAccessId": "acc-e3ce5dc52346597aa27c",
       "takeOutAccessId": "acc-ddf4601d26f05a7e89bd"
     },
@@ -85,6 +95,60 @@
       "notes": "Put-in Highway 142 River Access: approximate area only. Take-out Myrtle Access: exact agency access pin. Mark Twain NF forest order, Eleven Point Wild and Scenic River zone: motorboats over 25 horsepower prohibited. Missouri law: no glass beverage containers on canoes, kayaks or tubes; keep food and drink in a sealed non-glass cooler; carry a closable trash bag affixed to the boat; children under 7 wear life jackets. Banks and gravel bars beside private land may be private — use public accesses. Mileage: preliminary, measured along USGS river geometry (no agency mileage found).",
       "putInAccessId": "acc-50327b0b1293535da99d",
       "takeOutAccessId": "acc-f70748f24a27592181dd"
+    },
+    {
+      "id": "cane-bluff-river-access-to-turner-mill-south-river-access",
+      "putIn": "Cane Bluff River Access (USFS)",
+      "takeOut": "Turner Mill South River Access (USFS)",
+      "miles": 11.8,
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "The dotted line follows the Eleven Point River and joins two reviewed stretches at Greer Crossing. The Forest Service lists March through June as the usual float season for the upper river. Greer Crossing is an earlier take-out at the signed day-use ramp near Highway 19. Check current river conditions before launching. Shading marks a documented public bank. Check National Forest rules before landing.",
+      "putInAccessId": "acc-e3ce5dc52346597aa27c",
+      "takeOutAccessId": "acc-ca1bc2458fb753de8897",
+      "notices": [
+        {
+          "title": "Greer Crossing take-out option",
+          "text": "Greer Crossing is an earlier take-out at the signed day-use ramp near Highway 19. Check current river conditions before launching.",
+          "sourceName": "USDA Forest Service",
+          "sourceUrl": "https://www.fs.usda.gov/r09/marktwain/recreation/greer-crossing-recreation-area",
+          "checkedOn": "2026-12-03"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "sourceName": "Float ETA · reviewed Eleven Point River courses",
+        "sourceUrl": "https://www.fs.usda.gov/r09/marktwain/recreation/greer-crossing-recreation-area",
+        "checkedOn": "2026-12-03",
+        "streamId": "Eleven Point River",
+        "note": "Planning distance along imagery-reviewed courses between verified boat ramps.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "measuredMiles": 11.770678646138913,
+          "reviewNote": "The component floats meet at the same mapped water points.",
+          "components": [
+            {
+              "sectionId": "cane-bluff-river-access-to-greer-crossing",
+              "sha256": "6f8073ed1e6cd072ae85c9fa2f83008ffe4ba95262eec6470fcdd3be9e7937c9"
+            },
+            {
+              "sectionId": "greer-crossing-to-turner-mill-south-river-access",
+              "sha256": "6aa9434f5883b3714bd225d9475a1ff69e8e9b807ff697d1f18715a0a019ffe2"
+            }
+          ]
+        },
+        "putIn": {
+          "name": "Cane Bluff River Access (USFS)",
+          "lat": 36.796246,
+          "lon": -91.405675,
+          "sourceLocation": "Cane Bluff River Access (USFS)"
+        },
+        "takeOut": {
+          "name": "Turner Mill South River Access (USFS)",
+          "lat": 36.76456,
+          "lon": -91.26653,
+          "sourceLocation": "Turner Mill South River Access (USFS)"
+        }
+      }
     }
   ]
 }

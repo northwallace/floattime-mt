@@ -1,0 +1,662 @@
+{
+  "id": "lynches-river-sc",
+  "name": "Lynches River — Highway 15 to Persimmon Bluff Landing",
+  "gauge": "02132000",
+  "gaugeName": "LYNCHES RIVER AT EFFINGHAM, SC (USGS 02132000)",
+  "lat": 34.24985,
+  "lon": -80.21277,
+  "refFlowCfs": null,
+  "refSpeedMph": null,
+  "blurb": "Lynches River: official SCDNR launches from Highway 15 and Lee State Park through Lynches River County Park (Florence County) to Persimmon Bluff. Official public water access sites listed by the South Carolina Department of Natural Resources or, in Congaree National Park, canoe accesses published by the National Park Service.",
+  "state": "SC",
+  "timezone": "America/New_York",
+  "timing": {
+    "mode": "unavailable",
+    "note": "A reviewed speed and flow calibration is still needed for a live float estimate."
+  },
+  "sections": [
+    {
+      "id": "highway-15-to-lee-state-park-3",
+      "putIn": "Highway 15",
+      "takeOut": "Lee State Park #3",
+      "miles": 5.2,
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "Use the signed public boat ramp beside the US 15 bridge near Bishopville. Follow Lee State Park Road into the park and check with staff about Loop Road and carry-in site #3 before your float. The road can close when flooded. SCDNR estimates about 6 road miles for the shuttle to the park. Scout for fallen trees and changing channel conditions.",
+      "putInAccessId": "acc-8381b5d02cc4559e872d",
+      "takeOutAccessId": "acc-cbeddc450d38591d8c75",
+      "notices": [
+        {
+          "title": "Public ownership near the river",
+          "text": "Shaded areas show documented Lee State Park land near the river. Use designated access and follow park hours and posted rules.",
+          "sourceName": "South Carolina State Parks",
+          "sourceUrl": "https://southcarolinaparks.com/lee",
+          "checkedOn": "2026-12-04"
+        }
+      ],
+      "guideTimes": [
+        {
+          "min": 2,
+          "max": 4,
+          "unit": "hours",
+          "conditions": "SCDNR’s approximate time to the Lee State Park carry-in area at normal water levels.",
+          "sourceName": "SCDNR Lynches Scenic River Water Trail Guide",
+          "sourceUrl": "https://www.dnr.sc.gov/assets/maps/LynchesRiverGuideLowRes.pdf#page=10",
+          "checkedOn": "2026-12-04"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "sourceName": "Float ETA aerial course review",
+        "sourceUrl": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox",
+        "checkedOn": "2026-12-04",
+        "streamId": "Lynches River",
+        "note": "Planning distance along the aerially reviewed main-river line.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "sectionRouteSha256": "e633306b768236729f75b43750fef77c5d866fb3e2d8169c0896a00b7f3971a1",
+          "measuredMiles": 5.2459871698557565,
+          "reviewNote": "Measure the dot path between the two approximate water stations."
+        },
+        "putIn": {
+          "name": "Highway 15",
+          "sourceLocation": "US Highway 15 Landing near Bishopville",
+          "lat": 34.249851,
+          "lon": -80.212767
+        },
+        "takeOut": {
+          "name": "Lee State Park #3",
+          "sourceLocation": "Lee State Park carry-in site #3",
+          "lat": 34.197907,
+          "lon": -80.206972
+        }
+      }
+    },
+    {
+      "id": "lee-state-park-3-to-highway-401",
+      "putIn": "Lee State Park #3",
+      "takeOut": "Highway 401",
+      "miles": 10.0,
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "Follow Lee State Park Road into the park and check with staff about Loop Road and carry-in site #3 before your float. The road can close when flooded. Use the signed public landing on the southwest approach to the US 401 bridge near Elliott. Dirt parking is limited. Arrange the shuttle before launching. Scout for fallen trees and changing channel conditions.",
+      "putInAccessId": "acc-cbeddc450d38591d8c75",
+      "takeOutAccessId": "acc-14219927284a5391a71d",
+      "notices": [
+        {
+          "title": "Public ownership near the river",
+          "text": "Shaded areas show documented Lee State Park land near the river. Use designated access and follow park hours and posted rules.",
+          "sourceName": "South Carolina State Parks",
+          "sourceUrl": "https://southcarolinaparks.com/lee",
+          "checkedOn": "2026-12-04"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "sourceName": "Float ETA aerial course review",
+        "sourceUrl": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox",
+        "checkedOn": "2026-12-04",
+        "streamId": "Lynches River",
+        "note": "Planning distance along the aerially reviewed main-river line.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "sectionRouteSha256": "1bedd4a893b9a64af6f7c63dc950c2f6289a2504cd0872c614ff09864ddb5936",
+          "measuredMiles": 10.004484909033803,
+          "reviewNote": "Measure the dot path between the two approximate water stations."
+        },
+        "putIn": {
+          "name": "Lee State Park #3",
+          "sourceLocation": "Lee State Park carry-in site #3",
+          "lat": 34.197907,
+          "lon": -80.206972
+        },
+        "takeOut": {
+          "name": "Highway 401",
+          "sourceLocation": "US Highway 401 Landing near Elliott",
+          "lat": 34.128668,
+          "lon": -80.131705
+        }
+      }
+    },
+    {
+      "id": "highway-401-to-highway-76",
+      "putIn": "Highway 401",
+      "takeOut": "Highway 76 Landing (Lynches River)",
+      "putInAccessId": "acc-14219927284a5391a71d",
+      "takeOutAccessId": "acc-7d4e251f282354139d54",
+      "miles": 10.0,
+      "difficulty": "Moderate (SC Trails)",
+      "notes": "Use the signed public landing on the southwest approach to the US 401 bridge near Elliott. Dirt parking is limited. The take-out area is between the railway trestle and the US 76 bridge near Lynchburg. Check the landing and the river level before launching. SCDNR estimates 9 road miles for the shuttle.",
+      "guideTimes": [
+        {
+          "min": 6,
+          "max": 6,
+          "unit": "hours",
+          "conditions": "SCDNR’s approximate paddling time at normal water levels.",
+          "sourceName": "SCDNR Lynches Scenic River Water Trail Guide",
+          "sourceUrl": "https://www.dnr.sc.gov/assets/maps/LynchesRiverGuideLowRes.pdf#page=10",
+          "checkedOn": "2026-12-04"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "published-trip-length",
+        "sourceName": "SCDNR Lynches Scenic River Water Trail Guide",
+        "sourceUrl": "https://www.dnr.sc.gov/assets/maps/LynchesRiverGuideLowRes.pdf#page=10",
+        "checkedOn": "2026-12-04",
+        "streamId": "Lynches River",
+        "miles": 10.0,
+        "note": "SCDNR publishes 10 miles for this named pair. The SC Trails downloadable line measures about 10 miles.",
+        "putIn": {
+          "name": "Highway 401",
+          "sourceLocation": "Highway 401 Landing"
+        },
+        "takeOut": {
+          "name": "Highway 76 Landing (Lynches River)",
+          "sourceLocation": "Highway 76 Landing"
+        }
+      }
+    },
+    {
+      "id": "highway-76-to-mcallister-mill-road",
+      "miles": 27.4,
+      "putIn": "Highway 76 Landing (Lynches River)",
+      "takeOut": "McAllister Mill Road Carry-In",
+      "putInAccessId": "acc-7d4e251f282354139d54",
+      "takeOutAccessId": "acc-08038b0fe6d451e1bd7b",
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "Use the documented US 76 landing area between the trestle and the highway bridge near Lynchburg. SCDNR lists a paddle-craft carry-in by the McAllister Mill Road bridge. The marker covers the approach area. Check posted access and the bank path before launching. This is a long stretch with limited established access. Check river levels and fallen trees, and plan the shuttle, daylight and any overnight stops in advance.",
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "sourceName": "Float ETA aerial course review",
+        "sourceUrl": "https://rfa.sc.gov/resources/mapping/statewide-aerial-imagery",
+        "checkedOn": "2026-12-04",
+        "streamId": "Lynches River",
+        "note": "Planning miles measured between the approximate river stations.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "sectionRouteSha256": "f95d4c6082a418ad1d8b68a2113672833e765aa06b216a3e61e2a431379699e5",
+          "measuredMiles": 27.434931600533464,
+          "reviewNote": "Measured along the main channel reviewed against summer, winter and infrared imagery."
+        },
+        "putIn": {
+          "name": "Highway 76 Landing (Lynches River)",
+          "sourceLocation": "Highway 76 Landing (Lynches River)",
+          "lat": 34.07687255156601,
+          "lon": -80.0451824545836
+        },
+        "takeOut": {
+          "name": "McAllister Mill Road Carry-In",
+          "sourceLocation": "McAllister Mill Road Carry-In",
+          "lat": 34.00145034226901,
+          "lon": -79.8106824397578
+        }
+      }
+    },
+    {
+      "id": "highway-76-to-lynches-river-county-park",
+      "miles": 31.0,
+      "putIn": "Highway 76 Landing (Lynches River)",
+      "takeOut": "Lynches River County Park Access",
+      "putInAccessId": "acc-7d4e251f282354139d54",
+      "takeOutAccessId": "acc-0d505f7ef9cb530c9fe7",
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "Use the documented US 76 landing area between the trestle and the highway bridge near Lynchburg. Enter on County Park Road and follow signs to canoe-launch parking. Use the county’s designated paddle launch. This is a long stretch with limited established access. Check river levels and fallen trees, and plan the shuttle, daylight and any overnight stops in advance. McAllister Mill Road and Syrup Mill Road are intermediate access areas.",
+      "notices": [
+        {
+          "title": "Public ownership near the canoe launch",
+          "text": "Shading marks documented Florence County land near the canoe launch. Use designated access and follow park hours and signs.",
+          "sourceName": "Florence County Parks and Recreation",
+          "sourceUrl": "https://www.lynchesriverpark.com/",
+          "checkedOn": "2026-12-04"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "published-guide-miles",
+        "sourceName": "SCDNR Lynches Scenic River",
+        "sourceUrl": "https://www.dnr.sc.gov/water/river/scenic/lynches.html",
+        "checkedOn": "2026-12-04",
+        "streamId": "Lynches River",
+        "note": "Planning distance from the state guide river-mile marks.",
+        "measureDirection": "decreases-downstream",
+        "putIn": {
+          "name": "Highway 76 Landing (Lynches River)",
+          "sourceLocation": "Highway 76 Landing (Lynches River)",
+          "riverMile": 86
+        },
+        "takeOut": {
+          "name": "Lynches River County Park Access",
+          "sourceLocation": "Lynches River County Park Canoe Launch",
+          "riverMile": 55
+        }
+      }
+    },
+    {
+      "id": "highway-401-to-lynches-river-county-park-access",
+      "miles": 41.0,
+      "putIn": "Highway 401",
+      "takeOut": "Lynches River County Park Access",
+      "putInAccessId": "acc-14219927284a5391a71d",
+      "takeOutAccessId": "acc-0d505f7ef9cb530c9fe7",
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "Use the signed public landing on the southwest approach to the US 401 bridge near Elliott. Dirt parking is limited. Enter on County Park Road and follow signs to canoe-launch parking. Use the county’s designated paddle launch. This is a long stretch with limited established access. Check river levels and fallen trees, and plan the shuttle, daylight and any overnight stops in advance. US 76, McAllister Mill Road and Syrup Mill Road are intermediate access areas.",
+      "notices": [
+        {
+          "title": "Public ownership near the canoe launch",
+          "text": "Shading marks documented Florence County land near the canoe launch. Use designated access and follow park hours and signs.",
+          "sourceName": "Florence County Parks and Recreation",
+          "sourceUrl": "https://www.lynchesriverpark.com/",
+          "checkedOn": "2026-12-04"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "published-guide-miles",
+        "sourceName": "SCDNR Lynches Scenic River",
+        "sourceUrl": "https://www.dnr.sc.gov/water/river/scenic/lynches.html",
+        "checkedOn": "2026-12-04",
+        "streamId": "Lynches River",
+        "note": "Planning distance from the state guide river-mile marks.",
+        "measureDirection": "decreases-downstream",
+        "putIn": {
+          "name": "Highway 401",
+          "sourceLocation": "Highway 401",
+          "riverMile": 96
+        },
+        "takeOut": {
+          "name": "Lynches River County Park Access",
+          "sourceLocation": "Lynches River County Park Canoe Launch",
+          "riverMile": 55
+        }
+      }
+    },
+    {
+      "id": "mcallister-mill-road-to-syrup-mill-road",
+      "miles": 3.3,
+      "putIn": "McAllister Mill Road Carry-In",
+      "takeOut": "Syrup Mill Road Landing",
+      "putInAccessId": "acc-08038b0fe6d451e1bd7b",
+      "takeOutAccessId": "acc-ffa0f9951c3f5a198ad9",
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "SCDNR lists a paddle-craft carry-in by the McAllister Mill Road bridge. The marker covers the approach area. Check posted access and the bank path before launching. Florence County lists Buster Lynch Landing at the end of Syrup Mill Road. Check the condition of the dirt approach and confirm the usable bank before relying on it.",
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "sourceName": "Float ETA aerial course review",
+        "sourceUrl": "https://rfa.sc.gov/resources/mapping/statewide-aerial-imagery",
+        "checkedOn": "2026-12-04",
+        "streamId": "Lynches River",
+        "note": "Planning distance along the imagery-reviewed river line.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "sectionRouteSha256": "3cc4ee5f8c7620c64ad2c4d4ee107a6857c018fad1057bd51d8e2a1612693121",
+          "measuredMiles": 3.342596091783176,
+          "reviewNote": "Measured between approximate main-channel stations."
+        },
+        "putIn": {
+          "name": "McAllister Mill Road Carry-In",
+          "sourceLocation": "McAllister Mill Road Carry-In",
+          "lat": 34.00145034226901,
+          "lon": -79.8106824397578
+        },
+        "takeOut": {
+          "name": "Syrup Mill Road Landing",
+          "sourceLocation": "Syrup Mill Road Landing",
+          "lat": 34.02435316699238,
+          "lon": -79.79004216785998
+        }
+      }
+    },
+    {
+      "id": "syrup-mill-road-to-lynches-river-county-park",
+      "miles": 1.1,
+      "putIn": "Syrup Mill Road Landing",
+      "takeOut": "Lynches River County Park Access",
+      "putInAccessId": "acc-ffa0f9951c3f5a198ad9",
+      "takeOutAccessId": "acc-0d505f7ef9cb530c9fe7",
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "Florence County lists Buster Lynch Landing at the end of Syrup Mill Road. Check the condition of the dirt approach and confirm the usable bank before relying on it. Enter on County Park Road and follow signs to canoe-launch parking. Use the county’s designated paddle launch.",
+      "notices": [
+        {
+          "title": "Public ownership near the canoe launch",
+          "text": "Shading shows documented Florence County ownership near the park. Use the designated canoe launch and follow park hours and posted rules.",
+          "sourceName": "Florence County Parks and Recreation",
+          "sourceUrl": "https://www.lynchesriverpark.com/",
+          "checkedOn": "2026-12-04"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "sourceName": "Float ETA aerial course review",
+        "sourceUrl": "https://rfa.sc.gov/resources/mapping/statewide-aerial-imagery",
+        "checkedOn": "2026-12-04",
+        "streamId": "Lynches River",
+        "note": "Planning distance along the imagery-reviewed river line.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "sectionRouteSha256": "efd82b61f8db80eaeb6ef2bd4f8584fa1bdb0755b90fa9af60399965486b945f",
+          "measuredMiles": 1.0820879747258152,
+          "reviewNote": "Measured between approximate main-channel stations."
+        },
+        "putIn": {
+          "name": "Syrup Mill Road Landing",
+          "sourceLocation": "Syrup Mill Road Landing",
+          "lat": 34.02435316699238,
+          "lon": -79.79004216785998
+        },
+        "takeOut": {
+          "name": "Lynches River County Park Access",
+          "sourceLocation": "Lynches River County Park Access",
+          "lat": 34.034079,
+          "lon": -79.790606
+        }
+      }
+    },
+    {
+      "id": "mcallister-mill-road-to-lynches-river-county-park",
+      "miles": 5.0,
+      "putIn": "McAllister Mill Road Carry-In",
+      "takeOut": "Lynches River County Park Access",
+      "putInAccessId": "acc-08038b0fe6d451e1bd7b",
+      "takeOutAccessId": "acc-0d505f7ef9cb530c9fe7",
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "SCDNR lists a paddle-craft carry-in by the McAllister Mill Road bridge. The marker covers the approach area. Check posted access and the bank path before launching. Enter on County Park Road and follow signs to canoe-launch parking. Use the county’s designated paddle launch. Shading shows documented Florence County ownership near the park. Use the designated canoe launch and follow park hours and posted rules. The state guide lists 5 planning miles. The dotted overview measures about 4.4 miles and passes Syrup Mill Road Landing.",
+      "notices": [
+        {
+          "title": "Public ownership near the canoe launch",
+          "text": "Shading shows documented Florence County ownership near the park. Use the designated canoe launch and follow park hours and posted rules.",
+          "sourceName": "Florence County Parks and Recreation",
+          "sourceUrl": "https://www.lynchesriverpark.com/",
+          "checkedOn": "2026-12-04"
+        }
+      ],
+      "guideTimes": [
+        {
+          "min": 2,
+          "max": 2,
+          "unit": "hours",
+          "conditions": "SCDNR’s approximate paddling time at normal water levels.",
+          "sourceName": "SCDNR Lynches Scenic River Water Trail Guide",
+          "sourceUrl": "https://www.dnr.sc.gov/assets/maps/LynchesRiverGuideLowRes.pdf#page=11",
+          "checkedOn": "2026-12-04"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "published-trip-length",
+        "sourceName": "SCDNR Lynches Scenic River Water Trail Guide",
+        "sourceUrl": "https://www.dnr.sc.gov/assets/maps/LynchesRiverGuideLowRes.pdf#page=11",
+        "checkedOn": "2026-12-04",
+        "streamId": "Lynches River",
+        "miles": 5.0,
+        "note": "SCDNR publishes the planning distance for these two named sites.",
+        "putIn": {
+          "name": "McAllister Mill Road Carry-In",
+          "sourceLocation": "Highway 55 Throw-In"
+        },
+        "takeOut": {
+          "name": "Lynches River County Park Access",
+          "sourceLocation": "Lynches River County Park Canoe Launch"
+        }
+      }
+    },
+    {
+      "id": "lynches-river-county-park-access-to-highway-52",
+      "putIn": "Lynches River County Park Access",
+      "takeOut": "Highway 52 (SCDNR-82)",
+      "miles": 5.0,
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "Enter on County Park Road and follow signs to canoe-launch parking. Use the county’s designated paddle launch. Use the signed public access on the southwest side of the US 52 crossing near Effingham. Scout for fallen trees and changing channel conditions.",
+      "putInAccessId": "acc-0d505f7ef9cb530c9fe7",
+      "takeOutAccessId": "acc-62f84673094c58378550",
+      "notices": [
+        {
+          "title": "Lynches River County Park land",
+          "text": "Shading shows documented Florence County land near the park launch. Use designated access and follow park rules.",
+          "sourceName": "Florence County Parks and Recreation",
+          "sourceUrl": "https://www.lynchesriverpark.com/",
+          "checkedOn": "2026-12-04"
+        }
+      ],
+      "guideTimes": [
+        {
+          "min": 2,
+          "max": 2,
+          "unit": "hours",
+          "conditions": "SCDNR’s approximate paddling time at normal water levels.",
+          "sourceName": "SCDNR Lynches Scenic River Water Trail Guide",
+          "sourceUrl": "https://www.dnr.sc.gov/assets/maps/LynchesRiverGuideLowRes.pdf#page=12",
+          "checkedOn": "2026-12-04"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "published-guide-miles",
+        "sourceName": "SCDNR Lynches Scenic River",
+        "sourceUrl": "https://www.dnr.sc.gov/water/river/scenic/lynches.html",
+        "checkedOn": "2026-12-04",
+        "streamId": "Lynches River",
+        "note": "Planning mileage comes from the state’s two named river-mile marks.",
+        "measureDirection": "decreases-downstream",
+        "putIn": {
+          "name": "Lynches River County Park Access",
+          "riverMile": 55,
+          "sourceLocation": "Lynches River County Park Canoe Launch"
+        },
+        "takeOut": {
+          "name": "Highway 52 (SCDNR-82)",
+          "riverMile": 50,
+          "sourceLocation": "US Highway 52 Landing near Effingham"
+        }
+      }
+    },
+    {
+      "id": "highway-52-to-jefford-s-landing",
+      "putIn": "Highway 52 (SCDNR-82)",
+      "takeOut": "Jefford's Landing",
+      "miles": 3.7,
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "Use the signed public access on the southwest side of the US 52 crossing near Effingham. Follow Jeffords Road off Old Georgetown Road to the gravel access by the oxbow. Scout for fallen trees and changing channel conditions.",
+      "putInAccessId": "acc-62f84673094c58378550",
+      "takeOutAccessId": "acc-99739ae6d85f5ee5afad",
+      "notices": [
+        {
+          "title": "Jeffords Landing oxbow approach",
+          "text": "Jeffords Landing sits on an oxbow. South Carolina DNR describes access at normal to higher water. The dotted line stops or starts at the western main-river junction. Check the oxbow before relying on the landing. The dotted line covers about 3.5 main-river miles. The trip figure includes an estimated 0.2 mile along the separate oxbow approach.",
+          "sourceName": "SCDNR Lynches Scenic River Water Trail Guide",
+          "sourceUrl": "https://www.dnr.sc.gov/assets/maps/LynchesRiverGuideLowRes.pdf#page=12",
+          "checkedOn": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "jefford-s-landing-to-indigo-landing",
+      "putIn": "Jefford's Landing",
+      "takeOut": "Indigo Landing",
+      "miles": 7.8,
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "Follow Jeffords Road off Old Georgetown Road to the gravel access by the oxbow. Follow Indigo Landing Road off Friendfield Road to the public take-out area. Parking is limited. Scout for fallen trees and changing channel conditions.",
+      "putInAccessId": "acc-99739ae6d85f5ee5afad",
+      "takeOutAccessId": "acc-140162984fbd5fc194d9",
+      "notices": [
+        {
+          "title": "Jeffords Landing oxbow approach",
+          "text": "Jeffords Landing sits on an oxbow. South Carolina DNR describes access at normal to higher water. The dotted line stops or starts at the western main-river junction. Check the oxbow before relying on the landing. The dotted line covers about 7.6 main-river miles. The trip figure includes an estimated 0.2 mile along the separate oxbow approach.",
+          "sourceName": "SCDNR Lynches Scenic River Water Trail Guide",
+          "sourceUrl": "https://www.dnr.sc.gov/assets/maps/LynchesRiverGuideLowRes.pdf#page=12",
+          "checkedOn": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "indigo-landing-to-wicklow-landing",
+      "putIn": "Indigo Landing",
+      "takeOut": "Wicklow Landing",
+      "miles": 5.0,
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "Follow Indigo Landing Road off Friendfield Road to the public take-out area. Parking is limited. Turn from Friendfield Road onto Wicklow Road and follow it to the landing upstream of US 378. Parking is limited. Scout for fallen trees and changing channel conditions.",
+      "putInAccessId": "acc-140162984fbd5fc194d9",
+      "takeOutAccessId": "acc-ea289912126e5d0596b2",
+      "notices": [],
+      "guideTimes": [
+        {
+          "min": 2,
+          "max": 2,
+          "unit": "hours",
+          "conditions": "SCDNR’s approximate paddling time at normal water levels.",
+          "sourceName": "SCDNR Lynches Scenic River Water Trail Guide",
+          "sourceUrl": "https://www.dnr.sc.gov/assets/maps/LynchesRiverGuideLowRes.pdf#page=13",
+          "checkedOn": "2026-12-04"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "published-guide-miles",
+        "sourceName": "SCDNR Lynches Scenic River",
+        "sourceUrl": "https://www.dnr.sc.gov/water/river/scenic/lynches.html",
+        "checkedOn": "2026-12-04",
+        "streamId": "Lynches River",
+        "note": "Planning mileage comes from the state’s two named river-mile marks.",
+        "measureDirection": "decreases-downstream",
+        "putIn": {
+          "name": "Indigo Landing",
+          "riverMile": 39,
+          "sourceLocation": "Indigo Landing"
+        },
+        "takeOut": {
+          "name": "Wicklow Landing",
+          "riverMile": 34,
+          "sourceLocation": "Landing above US Highway 378 at Wicklow Road"
+        }
+      }
+    },
+    {
+      "id": "wicklow-landing-to-half-moon",
+      "putIn": "Wicklow Landing",
+      "takeOut": "Half Moon",
+      "miles": 14.0,
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "Follow Wicklow Road from Friendfield Road to the dirt landing upstream of US 378. Parking is limited. From US 378 near Hannah, follow Half Moon Road to the one-lane public boat ramp just beyond the bridge. Paved parking is limited. SCDNR’s approximate shuttle is 11 road miles, about 15 minutes. Scout for fallen trees and changing channel conditions.",
+      "putInAccessId": "acc-ea289912126e5d0596b2",
+      "takeOutAccessId": "acc-ce4d44c2203359909c9f",
+      "notices": [
+        {
+          "title": "Public ownership near the river",
+          "text": "Shaded areas show documented state, county or city ownership near the river. Use designated public landings and follow posted site rules.",
+          "sourceName": "SCDNR public lands regulations",
+          "sourceUrl": "https://www2.dnr.sc.gov/ManagedLands/Home/Regulations",
+          "checkedOn": "2026-12-04"
+        }
+      ],
+      "guideTimes": [
+        {
+          "min": 8,
+          "max": 8,
+          "unit": "hours",
+          "conditions": "SCDNR’s approximate paddling time at normal water levels.",
+          "sourceName": "SCDNR Lynches Scenic River Water Trail Guide",
+          "sourceUrl": "https://www.dnr.sc.gov/assets/maps/LynchesRiverGuideLowRes.pdf#page=13",
+          "checkedOn": "2026-12-04"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "published-guide-miles",
+        "sourceName": "SCDNR Lynches Scenic River",
+        "sourceUrl": "https://www.dnr.sc.gov/water/river/scenic/lynches.html",
+        "checkedOn": "2026-12-04",
+        "streamId": "Lynches River",
+        "note": "Planning mileage comes from the state’s two named river-mile marks.",
+        "measureDirection": "decreases-downstream",
+        "putIn": {
+          "name": "Wicklow Landing",
+          "riverMile": 34,
+          "sourceLocation": "Landing above US Highway 378 at Wicklow Road"
+        },
+        "takeOut": {
+          "name": "Half Moon",
+          "riverMile": 20,
+          "sourceLocation": "Half Moon Road Landing"
+        }
+      }
+    },
+    {
+      "id": "half-moon-to-odell-venters",
+      "putIn": "Half Moon",
+      "takeOut": "Odell Venters",
+      "miles": 12.0,
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "From US 378 near Hannah, follow Half Moon Road to the one-lane public boat ramp just beyond the bridge. Paved parking is limited. Use the signed landing on the Johnsonville side of the SC 41/51 bridge. The city facility has two ramp lanes, paved parking and a picnic shelter. SCDNR’s approximate shuttle is 9 road miles, about 15 minutes. Scout for fallen trees and changing channel conditions.",
+      "putInAccessId": "acc-ce4d44c2203359909c9f",
+      "takeOutAccessId": "acc-fdaa84ca1cc25cca88c7",
+      "notices": [
+        {
+          "title": "Public ownership near the river",
+          "text": "Shaded areas show documented state, county or city ownership near the river. Use designated public landings and follow posted site rules.",
+          "sourceName": "SCDNR public lands regulations",
+          "sourceUrl": "https://www2.dnr.sc.gov/ManagedLands/Home/Regulations",
+          "checkedOn": "2026-12-04"
+        }
+      ],
+      "guideTimes": [
+        {
+          "min": 6,
+          "max": 7,
+          "unit": "hours",
+          "conditions": "SCDNR’s approximate paddling time at normal water levels.",
+          "sourceName": "SCDNR Lynches Scenic River Water Trail Guide",
+          "sourceUrl": "https://www.dnr.sc.gov/assets/maps/LynchesRiverGuideLowRes.pdf#page=13",
+          "checkedOn": "2026-12-04"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "published-guide-miles",
+        "sourceName": "SCDNR Lynches Scenic River",
+        "sourceUrl": "https://www.dnr.sc.gov/water/river/scenic/lynches.html",
+        "checkedOn": "2026-12-04",
+        "streamId": "Lynches River",
+        "note": "Planning mileage comes from the state’s two named river-mile marks.",
+        "measureDirection": "decreases-downstream",
+        "putIn": {
+          "name": "Half Moon",
+          "riverMile": 20,
+          "sourceLocation": "Half Moon Road Landing"
+        },
+        "takeOut": {
+          "name": "Odell Venters",
+          "riverMile": 8,
+          "sourceLocation": "SC Highway 41/51, Venters Landing near Johnsonville"
+        }
+      }
+    },
+    {
+      "id": "odell-venters-to-persimmon-bluff-landing",
+      "putIn": "Odell Venters",
+      "takeOut": "Persimmon Bluff Landing",
+      "miles": 4.0,
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "Follow North Persimmon Bluff Road to the designated paddle landing at the end of the road. SCDNR estimates 4 road miles for the shuttle. The lower river splits into several channels downstream of the landing.",
+      "putInAccessId": "acc-fdaa84ca1cc25cca88c7",
+      "takeOutAccessId": "acc-5f6335c4405b59f0af88",
+      "guideTimes": [
+        {
+          "min": 1,
+          "max": 2,
+          "unit": "hours",
+          "conditions": "SCDNR’s approximate paddling time at normal water levels.",
+          "sourceName": "SCDNR Lynches Scenic River Water Trail Guide",
+          "sourceUrl": "https://www.dnr.sc.gov/assets/maps/LynchesRiverGuideLowRes.pdf#page=14",
+          "checkedOn": "2026-12-04"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "published-trip-length",
+        "sourceName": "SCDNR Lynches Scenic River Water Trail Guide",
+        "sourceUrl": "https://www.dnr.sc.gov/assets/maps/LynchesRiverGuideLowRes.pdf#page=14",
+        "checkedOn": "2026-12-04",
+        "streamId": "Lynches River",
+        "miles": 4.0,
+        "note": "SCDNR publishes a trip distance for this pair.",
+        "putIn": {
+          "name": "Odell Venters",
+          "sourceLocation": "Highway 41/51 Venters Landing"
+        },
+        "takeOut": {
+          "name": "Persimmon Bluff Landing",
+          "sourceLocation": "North Persimmon Bluff Road Landing"
+        }
+      }
+    }
+  ]
+}

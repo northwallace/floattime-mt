@@ -99,8 +99,29 @@ def validate_osm_review(record,root):
 
 def validate_osm_course(record, raw, root=None):
     require(record.get('scope')=='river-course-overview','OSM courses are display-only river overviews')
-    require(not any(record.get('features',{}).get(k) for k in ('landOverlay','distanceEstimate','remainingTime')),'OSM course cannot enable land or timing features')
+    flags = record.get('features', {})
+    require(not flags.get('distanceEstimate') and not flags.get('remainingTime'),
+            'OSM course cannot enable timing or distance estimates')
+    if flags.get('landOverlay'):
+        # The route catalog independently validates parcel sources, review imagery
+        # and the geometry hash. The river way establishes no access rights.
+        require(record.get('status') == 'reviewed' and
+                record.get('landEvidence', {}).get('kind') == 'riverfront-areas',
+                'OSM course needs separately reviewed riverfront ownership')
     require(record.get('license')==LICENSE,'OSM attribution and ODbL license metadata required')
+    if record['source'].get('kind') == 'osm-native-full-way-bundle-v1':
+        try:
+            from tools.osm_way_bundle import bundle_chain
+        except ModuleNotFoundError:
+            from osm_way_bundle import bundle_chain
+        direction=record['direction'];require(valid_direction(direction),'Invalid OSM river-way direction record')
+        chain=bundle_chain(raw,direction['parts'],root,record['source']['url'])
+        clip={label:nearest_position(chain,record[side]) for label,side in [('start','putIn'),('end','takeOut')]}
+        require(direction['clip']==clip,'OSM source trim no longer matches access-area snapshots')
+        require(record.get('geometry')==trim_chain(chain,clip),'Displayed OSM course differs from original source nodes or trim')
+        if record.get('status')=='reviewed':validate_osm_review(record,root)
+        return
+    require('kind' not in record['source'], 'Unknown OSM source format')
     url=urlsplit(record['source']['url']);query=parse_qs(url.query)
     require(url.scheme=='https' and url.netloc=='api.openstreetmap.org' and url.path=='/api/0.6/map' and set(query)=={'bbox'},'OSM course needs its original native API map source')
     try:bounds=[float(v) for v in query['bbox'][0].split(',')]

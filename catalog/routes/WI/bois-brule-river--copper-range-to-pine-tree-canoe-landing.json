@@ -1,0 +1,249 @@
+{
+  "version": 1,
+  "state": "WI",
+  "riverId": "bois-brule-river",
+  "sectionId": "copper-range-to-pine-tree-canoe-landing",
+  "status": "reviewed",
+  "scope": "river-course-overview",
+  "source": {
+    "kind": "reviewed-section-interval",
+    "name": "Float ETA · reviewed Bois Brule River interval",
+    "url": "https://dnr.wisconsin.gov/topic/StateForests/bruleriver/recreation/camping",
+    "streamId": "Bois Brule River",
+    "checkedOn": "2026-12-03",
+    "evidenceFile": "research/bois-brule-copper-range-intake-20261203/copper-range-to-pine-tree-canoe-landing/parent-course.json",
+    "sha256": "b9899b00dd133a8d6a309cd0c919285788ca4d5567d624f7e4ef4c155bc54199"
+  },
+  "direction": {
+    "method": "reviewed-section-interval",
+    "clip": {
+      "start": {
+        "segment": 476,
+        "fraction": 0.1008898906963704
+      },
+      "end": {
+        "segment": 506,
+        "fraction": 0.9908803972409586
+      }
+    }
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        -91.58381070972132,
+        46.61051315672421
+      ],
+      [
+        -91.58347959733568,
+        46.610651139982295
+      ],
+      [
+        -91.58337799752947,
+        46.61085807339305
+      ],
+      [
+        -91.58342766429122,
+        46.611142873231124
+      ],
+      [
+        -91.58346619734077,
+        46.611188473288976
+      ],
+      [
+        -91.58355639705812,
+        46.61129527355635
+      ],
+      [
+        -91.58378626451264,
+        46.611508939934374
+      ],
+      [
+        -91.58385039781652,
+        46.61171934034012
+      ],
+      [
+        -91.58364219739836,
+        46.611967673310225
+      ],
+      [
+        -91.58315246493893,
+        46.612219939986666
+      ],
+      [
+        -91.58275059827947,
+        46.612356873846544
+      ],
+      [
+        -91.58242226406614,
+        46.6124641399864
+      ],
+      [
+        -91.58209239818697,
+        46.6125143399237
+      ],
+      [
+        -91.5816364643481,
+        46.612503540422324
+      ],
+      [
+        -91.58142459708864,
+        46.61262634039628
+      ],
+      [
+        -91.58139946403402,
+        46.61290074036082
+      ],
+      [
+        -91.58145426374927,
+        46.61307694100132
+      ],
+      [
+        -91.58169066367529,
+        46.61322787419334
+      ],
+      [
+        -91.58224106446087,
+        46.6133515402455
+      ],
+      [
+        -91.58257879781648,
+        46.6135695406709
+      ],
+      [
+        -91.5832454647329,
+        46.613988474158695
+      ],
+      [
+        -91.58354886463358,
+        46.61416694059423
+      ],
+      [
+        -91.58372846493832,
+        46.61435854065846
+      ],
+      [
+        -91.58384919808098,
+        46.6145224736573
+      ],
+      [
+        -91.58378139897636,
+        46.6147517408696
+      ],
+      [
+        -91.58352326437925,
+        46.614995073909625
+      ],
+      [
+        -91.58319786447139,
+        46.615199474133426
+      ],
+      [
+        -91.58296919883347,
+        46.61531107380408
+      ],
+      [
+        -91.58273146494302,
+        46.61539994040142
+      ],
+      [
+        -91.58244979763236,
+        46.61539814069968
+      ],
+      [
+        -91.58203879820726,
+        46.61551234087476
+      ],
+      [
+        -91.58185026832663,
+        46.615616824837375
+      ]
+    ]
+  },
+  "putIn": {
+    "name": "Copper Range Campground Canoe Launch",
+    "lat": 46.610322566347605,
+    "lon": -91.58364240614712
+  },
+  "takeOut": {
+    "name": "Pine Tree Canoe Landing",
+    "lat": 46.61549260863742,
+    "lon": -91.58170436271293
+  },
+  "catalogMiles": 0.6,
+  "features": {
+    "display": true,
+    "landOverlay": true,
+    "distanceEstimate": false,
+    "remainingTime": false
+  },
+  "landEvidence": {
+    "kind": "riverfront-areas",
+    "file": "research/bois-brule-copper-range-intake-20261203/copper-range-to-pine-tree-canoe-landing/riverfront.geojson",
+    "sha256": "ad60385318f63853042bd691c7cd502b73d3ddc86e6f68c4c01d7f2808c6307d",
+    "routeSha256": "7cdb38fb9e47df1d746413df8c562ff382b811e67f8eaf11776fe0b91d0788b0",
+    "sourceName": "Wisconsin DNR · Managed Lands",
+    "url": "https://dnrmaps.wi.gov/arcgis/rest/services/LF_DML/LF_AGOL_STAGING_WTM_Ext/MapServer/1",
+    "corridorMeters": 105,
+    "checkedOn": "2026-12-03",
+    "inputs": [
+      {
+        "file": "research/bois-brule-copper-range-intake-20261203/public-ownership.geojson",
+        "sha256": "3b67d58b43d425ab942d2ad22a8acdd9acffa5b79ffebaae34721e9e4bce7465"
+      },
+      {
+        "file": "research/bois-brule-copper-range-intake-20261203/intake-review.json",
+        "sha256": "97addcdfeb793ca47ed40dd20798aaaece4ba84ac206f5ad00b42cc8bfddc323"
+      },
+      {
+        "file": "research/bois-brule-copper-range-intake-20261203/campground-access-map.jpg",
+        "sha256": "92b5a6cda0e7303fa8bba7df47138231825037153ab8f2047b1676a6dfafa3b0"
+      }
+    ],
+    "reviewFile": "research/bois-brule-copper-range-intake-20261203/copper-range-to-pine-tree-canoe-landing/riverfront-review.json",
+    "reviewSha256": "9b8531c85131ac979ab15bce81c714810575a551531ae77d9441b98d4c28d2d1"
+  },
+  "review": {
+    "fullCourse": {
+      "file": "research/bois-brule-copper-range-intake-20261203/copper-range-to-pine-tree-canoe-landing/course-review.json",
+      "sha256": "8b7b5527b3fc212a37965a0320b62dea8be6e4111334587e975c9d984b509555"
+    },
+    "checkedOn": "2026-12-03",
+    "reviewer": "Float ETA agency and imagery review",
+    "note": "Use the signed campground carry-in upstream of Park Road Bridge. The dotted map measures the river course between the marked access areas. Shading shows documented Brule River State Forest banks. Land only at designated canoe landings."
+  },
+  "note": "Use the signed campground carry-in upstream of Park Road Bridge. The dotted map measures the river course between the marked access areas. Shading shows documented Brule River State Forest banks. Land only at designated canoe landings.",
+  "checks": {
+    "metrics": {
+      "routeMiles": 0.5534,
+      "endpointOffsetsMeters": [
+        24.8,
+        17.7
+      ],
+      "mileageDifferencePercent": 7.77,
+      "maxSegmentMeters": 69.0,
+      "vertices": 32
+    },
+    "issues": [
+      "mileage-difference-over-5-percent"
+    ]
+  },
+  "overviewReview": {
+    "signature": "21a4fe290ddbbb5c51eded20a42777f7d8404fd3b2f7d2900c81eed65438cd4a",
+    "routeReview": null,
+    "note": "Use the signed campground carry-in upstream of Park Road Bridge. The dotted map measures the river course between the marked access areas. Shading shows documented Brule River State Forest banks. Land only at designated canoe landings.",
+    "acceptedIssues": {
+      "mileage-difference-over-5-percent": "The reviewed 0.553-mile channel interval rounds to 0.6 mile at the catalog’s one-decimal precision."
+    },
+    "connections": {
+      "putIn": {
+        "status": "not-mapped",
+        "note": "Use the signed public approach to the designated landing."
+      },
+      "takeOut": {
+        "status": "not-mapped",
+        "note": "Use the signed public approach to the designated landing."
+      }
+    }
+  }
+}

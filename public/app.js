@@ -24,8 +24,13 @@ function coordinateSourceLabel(url) {
     ? "Location · © OpenStreetMap contributors" : "Location source";
 }
 
+function sectionLabel(section) {
+  return section.outAndBack ? `${section.putIn} to ${section.outAndBack.name} and back` : `${section.putIn} → ${section.takeOut}`;
+}
+
 function approximateAccessHelp(river, section) {
-  const links = ["putIn", "takeOut"].filter(end => section[end + "Access"]?.status === "access-verified")
+  const sides = section.outAndBack ? ["putIn"] : ["putIn", "takeOut"];
+  const links = sides.filter(end => section[end + "Access"]?.status === "access-verified")
     .map(end => `<a class="section-correction" href="${esc(accessSuggestionUrl(river, section, end))}">Help pinpoint the ${end === "putIn" ? "put-in" : "take-out"}</a>`);
   return links.length ? `<p class="approximate-access-help">Know the exact landing? ${links.join(" · ")}. Suggestions are reviewed before pins change.</p>` : "";
 }
@@ -128,9 +133,21 @@ function closeLandMap({restoreFocus = false} = {}) {
   if (restoreFocus) trigger?.focus({preventScroll:true});
 }
 
-function parcelPopup(properties = {}) {
+function parcelPopup(properties = {}, riverfront = false) {
   const popup = document.createElement("div");
   const title = document.createElement("strong");
+  if (riverfront) {
+    title.textContent = properties.name;
+    const rules = document.createElement("a");
+    rules.href = properties.rulesUrl;
+    rules.target = "_blank";
+    rules.rel = "noopener";
+    rules.textContent = "Check area rules";
+    const row = document.createElement("p");
+    row.appendChild(rules);
+    popup.append(title, row);
+    return popup;
+  }
   title.textContent = `Montana trust tract ${properties.TractID || ""}`.trim();
   popup.appendChild(title);
   const rows = [
@@ -166,6 +183,10 @@ function prepareSectionRoute(data, river, section, experiment = false) {
   if (!experiment && (data.status !== "reviewed" || data.features?.display !== true)) throw new Error("Route is not reviewed for display");
   for (const [saved, current, name] of [[data.putIn, section.putInCoords, section.putIn], [data.takeOut, section.takeOutCoords, section.takeOut]]) {
     if (saved?.lat !== current.lat || saved?.lon !== current.lon || (!experiment && saved.name !== name)) throw new Error("Route endpoints need review");
+  }
+  if (data.outAndBack || section.outAndBack) {
+    const turn = section.outAndBack;
+    if (!turn || !data.outAndBack || ["name", "lat", "lon"].some(key => turn[key] !== data.outAndBack[key])) throw Error("Water turnaround needs review");
   }
   return FloatRoute.prepare(data, {displayOnly:true});
 }
@@ -265,8 +286,9 @@ async function showLandMap(section) {
   attachLandMap(card);
   const takeOutBank = riverBankLabel(section.takeOutAccess);
   $("landMapAccuracy").textContent = section.distanceReview ? "Planning distance under review" : section.mapPrecision === "approximate" ? "Approximate access locations" : "Verified access facilities";
-  $("landMapRoute").textContent = `${section.putIn} → ${section.takeOut}${takeOutBank ? ` · Take-out: ${takeOutBank.toLowerCase()}` : ""}`;
+  $("landMapRoute").textContent = sectionLabel(section) + (takeOutBank ? ` · Take-out: ${takeOutBank.toLowerCase()}` : "");
   $("landMapPanel").querySelector("h3").textContent = isMontana ? "River access and Montana state land" : "River access map";
+  $("riverfrontLandLegend").hidden = true;
   $("landMapLandLegend").hidden = !isMontana;
   $("landMapLandNote").hidden = !isMontana;
   $("landMapLandNote").textContent = "Trust-land boundaries and access details are approximate. State ownership does not guarantee unrestricted access. Verify signs, closures, and current license requirements before leaving the river.";
@@ -343,16 +365,15 @@ async function showLandMap(section) {
         : "Your location could not be determined. GPS can be unreliable in canyons or without a clear sky view.";
     });
     map.addControl(new maplibregl.AttributionControl({compact:true}), "bottom-right");
-    for (const [point, access, label, className] of [
-      [section.putInCoords, section.putInAccess, section.putIn, "put-in"],
-      [takeOutPoint, section.takeOutAccess, section.takeOut, "take-out"],
-    ]) {
+    const accessMarkers = [[section.putInCoords, section.putInAccess, section.putIn, "put-in"]];
+    if (!section.outAndBack) accessMarkers.push([takeOutPoint, section.takeOutAccess, section.takeOut, "take-out"]);
+    for (const [point, access, label, className] of accessMarkers) {
       const marker = document.createElement("button");
       marker.type = "button"; marker.className = `access-marker ${className}`;
       const reportedTakeout = fieldTest && className === "take-out";
       const approximate = access.status === "access-verified" && !reportedTakeout;
       if (approximate) marker.className += " approximate-access";
-      const markerName = className === "put-in" ? "Put-in" : "Take-out";
+      const markerName = section.outAndBack ? "Put-in and return" : className === "put-in" ? "Put-in" : "Take-out";
       const markerLabel = document.createElement("span");
       markerLabel.className = "access-marker-label";
       markerLabel.textContent = markerName;
@@ -425,6 +446,16 @@ async function showLandMap(section) {
       });
       new maplibregl.Marker({element:marker, anchor:"bottom"}).setLngLat([point.lon, point.lat]).setPopup(accessPopup).addTo(map);
     }
+    if (route && pilot.outAndBack) {
+      const turn = pilot.outAndBack;
+      const marker = document.createElement("button");
+      marker.type = "button";
+      marker.className = "water-turnaround";
+      marker.textContent = "Turnaround";
+      marker.setAttribute("aria-label", `Turnaround on the water: ${turn.name}`);
+      const popup = new maplibregl.Popup({offset:18}).setText(`${turn.name}. Turn around on the water and return to the same access.`);
+      new maplibregl.Marker({element:marker}).setLngLat([turn.lon, turn.lat]).setPopup(popup).addTo(map);
+    }
     let labelsUnavailable = false;
     await new Promise((resolve, reject) => {
       function onError(event) {
@@ -446,33 +477,60 @@ async function showLandMap(section) {
     if (generation !== state.mapGeneration) return;
     // Only reviewed river corridors identify land near the float. An endpoint
     // bounding box includes unrelated inland properties, especially on long trips.
-    const landUnavailable = !isMontana || !pilot?.land;
+    const riverfront = pilot?.landKind === "riverfront-areas";
+    const landUnavailable = !pilot?.land || (!isMontana && !riverfront);
+    $("riverfrontLandLegend").hidden = landUnavailable || !riverfront;
+    const publicParcels = riverfront && pilot.land.features.every(({properties}) => properties.parcelId);
+    if (riverfront) {
+      $("landMapTitle").textContent = publicParcels ? "River access and public shoreline" : "River access and riverfront sites";
+      $("riverfrontRules").open = false;
+      const ruleGroups = new Map();
+      for (const {properties} of pilot.land.features) {
+        const label = properties.rulesGroup || properties.name;
+        const url = properties.rulesUrl;
+        ruleGroups.set(JSON.stringify([url, label]), {label, url});
+      }
+      const links = Array.from(ruleGroups.values(), ({label, url}) => {
+        const item = document.createElement("li"), link = document.createElement("a");
+        link.href = url;
+        link.target = "_blank";
+        link.rel = "noopener";
+        link.textContent = label;
+        item.appendChild(link);
+        return item;
+      });
+      $("riverfrontRulesList").replaceChildren(...links);
+    }
     const parcels = {type:"FeatureCollection", features:pilot?.land?.features || []};
-    $("landMapLandLegend").hidden = landUnavailable;
+    $("landMapLandLegend").hidden = landUnavailable || riverfront;
     $("landMapLandNote").hidden = landUnavailable;
     if (landUnavailable) $("landMapPanel").querySelector("h3").textContent = "River access map";
     if (!landUnavailable) {
       map.addSource("mt-trust-land", {type:"geojson", data:parcels});
-      const accessColors = ["match", ["get","mapAccess"], "public","#3f8d60", "special","#d7a93b", "no","#b95d4b", "#7a857d"];
+      const accessColors = riverfront ? "#c7ac65" : ["match", ["get","mapAccess"], "public","#3f8d60", "special","#d7a93b", "no","#b95d4b", "#7a857d"];
       map.addLayer({id:"mt-trust-land-fill", type:"fill", source:"mt-trust-land", paint:{"fill-color":accessColors,"fill-opacity":.3}});
       map.addLayer({id:"mt-trust-land-line", type:"line", source:"mt-trust-land", paint:{"line-color":accessColors,"line-width":2}});
       map.on("click", "mt-trust-land-fill", event => {
         const feature = event.features?.[0];
         if (!feature) return;
-        new maplibregl.Popup().setLngLat(event.lngLat).setDOMContent(parcelPopup(feature.properties)).addTo(map);
+        new maplibregl.Popup().setLngLat(event.lngLat).setDOMContent(parcelPopup(feature.properties, riverfront)).addTo(map);
       });
       map.on("mouseenter", "mt-trust-land-fill", () => { map.getCanvas().style.cursor = "pointer"; });
       map.on("mouseleave", "mt-trust-land-fill", () => { map.getCanvas().style.cursor = ""; });
     }
     if (pilot) {
-      map.addSource("pilot-river", {type:"geojson", data:{type:"Feature", properties:{}, geometry:pilot.geometry}});
+      map.addSource("pilot-river", {type:"geojson", data:{type:"Feature", properties:{}, geometry:pilot.displayGeometry || pilot.geometry}});
       map.addLayer({id:"pilot-river-line",type:"line",source:"pilot-river",paint:{"line-color":"#7de4ff","line-width":3,"line-dasharray":[3,2]}});
-      if (pilot.land) $("landMapLandNote").textContent = pilot.landNote + " State ownership does not guarantee unrestricted access. Check current DNRC rules and signs.";
+      if (pilot.land) $("landMapLandNote").textContent = riverfront ? pilot.landNote : pilot.landNote + " State ownership does not guarantee unrestricted access. Check current DNRC rules and signs.";
       const evidence = $("landMapRouteEvidence"); evidence.hidden = false; evidence.replaceChildren();
       const description = document.createElement("span");
       const overview = pilot.scope === "river-course-overview";
+      const gaps = pilot.overview?.hazardGaps;
+      const courseSummary = gaps?.length
+        ? `Dotted path interrupted near ${gaps.join(", ")}. ${pilot.routeMiles.toFixed(1)} mi along the full river course`
+        : pilot.outAndBack ? `${pilot.routeMiles.toFixed(1)} mi round trip along the dotted corridor` : `${pilot.routeMiles.toFixed(1)} mi shown`;
       description.textContent = overview
-        ? `River-course overview: ${pilot.routeMiles.toFixed(1)} mi shown; ${pilot.overview.planningDistanceReview ? "planning distance under review" : `planning distance ${section.miles} mi`}. ${pilot.overview.note} `
+        ? `River-course overview: ${courseSummary}; ${pilot.overview.planningDistanceReview ? "planning distance under review" : `planning distance ${section.miles} mi`}. ${pilot.overview.note} `
         : `Approximate mapped river path: ${pilot.routeMiles.toFixed(1)} mi. Planning distance remains ${section.miles} mi. Dashed line is an agency centerline, not a recommended navigation channel. ` + (fieldTest ? "The Pilot take-out marks the user-confirmed destination; the Area put-in marks approximate access. " : "");
       evidence.appendChild(description);
       const source = document.createElement("a"); source.href = pilot.sourceUrl; source.target = "_blank"; source.rel = "noopener"; source.textContent = `River-line source · checked ${pilot.checkedOn}`; evidence.appendChild(source);
@@ -491,7 +549,12 @@ async function showLandMap(section) {
     const verified = fieldTest ? "Pilot takeout: user-confirmed Greycliff ramp, checked against imagery. The Area put-in marks approximate access. " : (section.mapPrecision === "approximate"
       ? "Markers labelled Area show approximate facility locations, not confirmed landings. " : "") +
       `Access sources checked: put-in ${section.putInAccess.verifiedOn}; take-out ${section.takeOutAccess.verifiedOn}. `;
-    status.textContent = (labelsUnavailable ? "Map labels are unavailable; satellite imagery and access markers remain usable. " : "") + verified + (!isMontana
+    const siteCount = riverfront ? new Set(parcels.features.map(({properties}) => properties.siteId ?? properties.sourceId)).size : 0;
+    status.textContent = (labelsUnavailable ? "Map labels are unavailable; satellite imagery and access markers remain usable. " : "") + verified + (riverfront
+      ? (publicParcels
+        ? `Dotted river course with selected banks on ${siteCount} public parcel${siteCount === 1 ? "" : "s"}. Source: ${pilot.landSourceName}.`
+        : `Dotted river course and ${siteCount} riverfront site${siteCount === 1 ? "" : "s"}. Source: ${pilot.landSourceName}.`)
+      : !isMontana
       ? (pilot ? "Approximate river line shown dashed; channels and conditions may differ." : "Open each marker for access directions and sources.")
       : landUnavailable
       ? "Land shading is not shown until a reviewed river corridor is available. Access markers remain visible."
@@ -647,7 +710,16 @@ function reportMatches(r, river) { return r.riverId ? r.riverId === river.id : r
 function distanceEvidenceHtml(section) {
   const e = section.distanceEvidence;
   if (!e) return "";
-  const distance = e.method === "mapped-course-length" ? `Measured from published map: approximately ${esc(section.miles)} mi` : e.method === "published-trip-length" ? `Published trip length: ${esc(e.miles)} mi` : `River mile ${esc(e.putIn.riverMile)} to ${esc(e.takeOut.riverMile)}`;
+  let distance;
+  if (e.method === "reviewed-course-length") {
+    distance = `Approximately ${esc(section.miles)} mi along the reviewed river channel`;
+  } else if (e.method === "mapped-course-length") {
+    distance = `Measured from published map: approximately ${esc(section.miles)} mi`;
+  } else if (e.method === "published-trip-length") {
+    distance = `Published trip length: ${esc(e.miles)} mi`;
+  } else {
+    distance = `River mile ${esc(e.putIn.riverMile)} to ${esc(e.takeOut.riverMile)}`;
+  }
   return `<details class="distance-source"><summary>How this distance was checked</summary><p>${esc(e.note)}</p><a href="${esc(e.sourceUrl)}" target="_blank" rel="noopener">${esc(e.sourceName)}</a><p>${distance} · checked ${esc(e.checkedOn)}</p></details>`;
 }
 function noticeHtml(notice, id = "") {
@@ -657,7 +729,7 @@ function sharedNoticesHtml(groups, sections) {
   if (!groups.length) return "";
   return '<h3>Before you float</h3><div class="river-advisory-grid">' + groups.map(group => {
     const links = sections.filter(section => group.sectionIds.includes(section.id))
-      .map(section => `<li><a href="#section-${esc(section.id)}">${esc(section.putIn)} → ${esc(section.takeOut)}</a></li>`).join("");
+      .map(section => `<li><a href="#section-${esc(section.id)}">${esc(sectionLabel(section))}</a></li>`).join("");
     return `<div>${noticeHtml(group.notice, group.id)}<details class="advisory-stretches"><summary>Applies to ${group.sectionIds.length} stretches</summary><ul>${links}</ul></details></div>`;
   }).join("") + '</div>';
 }
@@ -690,6 +762,8 @@ function renderSections(river, gauge, sunset) {
       timing = `<div class="section-notice"><strong>Access and route under review</strong><p>${esc(sec.accessReview)}</p><p>No trip estimate is offered for this stretch until the access issue is resolved.</p></div>`;
     } else if (sec.distanceReview) {
       timing = `<div class="section-notice"><strong>Planning distance under review</strong><p>${esc(sec.distanceReview)}</p></div>`;
+    } else if (sec.outAndBack) {
+      timing = '<p class="fc-launch tight"><span class="estimate-unavailable">Live estimate unavailable</span> Use the published out-and-back planning range.</p>';
     } else if (restricted) {
       timing = '<p class="fc-launch tight">Class III+ whitewater: no tube or recreational paddleboard estimate. Check local guidance and choose an appropriate craft.</p>';
     } else if (!P.supportsLiveTiming(river)) {
@@ -733,7 +807,8 @@ function renderSections(river, gauge, sunset) {
     const correctionUrl = '/feedback.html?' + new URLSearchParams({type:'correction',riverId:river.id,sectionId:sec.id});
     const accessUrl = accessSuggestionUrl(river, sec);
     const correction = `<div class="section-community-actions"><a class="section-correction" href="${esc(accessUrl)}">${sec.mapReleased ? "Suggest another access" : "Help locate this access"}</a> <a class="section-correction" href="${esc(correctionUrl)}">Suggest a correction <span class="sr-only">for ${esc(sec.putIn)} to ${esc(sec.takeOut)}</span></a></div>`;
-    card.innerHTML = `<div class="fc-route">${esc(sec.putIn)}<span class="arrow">→</span>${esc(sec.takeOut)}</div><div class="fc-meta"><span>${sec.distanceReview ? "Distance under review" : `${sec.distanceEvidence ? "≈ " : ""}${sec.miles} mi${sec.accessReview ? " · unverified" : ""}`}</span><span class="diff">${sec.accessReview ? "Route under review" : esc(sec.difficulty)}</span></div><div class="fc-time"${(sec.accessReview || sec.distanceReview || !P.supportsLiveTiming(river) || restricted) ? ' hidden' : ''}><span class="fc-time-label">${estimate?.multiDay ? "Total estimated time on water" : state.fishing ? "Estimated time (fishing)" : "Estimated float time"}</span>${duration}</div><div class="fc-speed">${detail}</div>${notices}${timing}${guides}${guideNote}${hazards}<div class="fc-notes">${esc(sec.notes)}</div>${distanceEvidenceHtml(sec)}${mapPending}${mapButton}${correction}`;
+    const itinerary = sec.outAndBack ? esc(sectionLabel(sec)) : `${esc(sec.putIn)}<span class="arrow">→</span>${esc(sec.takeOut)}`;
+    card.innerHTML = `<div class="fc-route">${itinerary}</div><div class="fc-meta"><span>${sec.distanceReview ? "Distance under review" : `${sec.distanceEvidence ? "≈ " : ""}${sec.miles} mi${sec.accessReview ? " · unverified" : ""}`}</span><span class="diff">${sec.accessReview ? "Route under review" : esc(sec.difficulty)}</span></div><div class="fc-time"${(sec.accessReview || sec.distanceReview || sec.outAndBack || !P.supportsLiveTiming(river) || restricted) ? ' hidden' : ''}><span class="fc-time-label">${estimate?.multiDay ? "Total estimated time on water" : state.fishing ? "Estimated time (fishing)" : "Estimated float time"}</span>${duration}</div><div class="fc-speed">${detail}</div>${notices}${timing}${guides}${guideNote}${hazards}<div class="fc-notes">${esc(sec.notes)}</div>${distanceEvidenceHtml(sec)}${mapPending}${mapButton}${correction}`;
     const accessHelp = approximateAccessHelp(river, sec);
     if (accessHelp) card.innerHTML += accessHelp;
     container.appendChild(card);

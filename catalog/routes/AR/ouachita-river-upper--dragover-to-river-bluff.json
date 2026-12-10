@@ -1,0 +1,312 @@
+{
+  "version": 1,
+  "state": "AR",
+  "riverId": "ouachita-river-upper",
+  "sectionId": "dragover-to-river-bluff",
+  "status": "reviewed",
+  "scope": "river-course-overview",
+  "source": {
+    "name": "OpenStreetMap original river ways",
+    "url": "https://api.openstreetmap.org/api/0.6/map?bbox=-93.6662600,34.6055060,-93.5907100,34.6763750",
+    "checkedOn": "2026-11-18",
+    "streamId": "Ouachita River — McGuire Boating Access to River Bluff",
+    "evidenceFile": "research/ouachita-native-courses-20261118/sources/reach-7.xml",
+    "sha256": "3ce95f0959663a3c2d1c7f2f4b5c430fda207c7b18459b9b44497cde003f949b"
+  },
+  "license": {
+    "name": "ODbL 1.0",
+    "url": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "attribution": "© OpenStreetMap contributors",
+    "attributionUrl": "https://www.openstreetmap.org/copyright"
+  },
+  "putIn": {
+    "name": "Dragover (USFS)",
+    "lat": 34.641375,
+    "lon": -93.63126
+  },
+  "takeOut": {
+    "name": "River Bluff (USFS)",
+    "lat": 34.640506,
+    "lon": -93.62571
+  },
+  "catalogMiles": 3.3,
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        -93.63152599088359,
+        34.641033048140685
+      ],
+      [
+        -93.6305039,
+        34.6404949
+      ],
+      [
+        -93.6301606,
+        34.6396828
+      ],
+      [
+        -93.6302035,
+        34.6383058
+      ],
+      [
+        -93.6305469,
+        34.6377055
+      ],
+      [
+        -93.6308367,
+        34.6374052
+      ],
+      [
+        -93.6310399,
+        34.6366967
+      ],
+      [
+        -93.6313997,
+        34.6357827
+      ],
+      [
+        -93.631533,
+        34.6353625
+      ],
+      [
+        -93.6320489,
+        34.6350676
+      ],
+      [
+        -93.6342805,
+        34.6348454
+      ],
+      [
+        -93.6359971,
+        34.6349514
+      ],
+      [
+        -93.6371129,
+        34.6350926
+      ],
+      [
+        -93.6377137,
+        34.6349867
+      ],
+      [
+        -93.639602,
+        34.6332918
+      ],
+      [
+        -93.6408465,
+        34.6323031
+      ],
+      [
+        -93.6415332,
+        34.6316321
+      ],
+      [
+        -93.6420053,
+        34.6308553
+      ],
+      [
+        -93.6419623,
+        34.6298312
+      ],
+      [
+        -93.6419623,
+        34.629125
+      ],
+      [
+        -93.6406749,
+        34.6279949
+      ],
+      [
+        -93.6394303,
+        34.6271827
+      ],
+      [
+        -93.6381429,
+        34.6268296
+      ],
+      [
+        -93.63604,
+        34.6260527
+      ],
+      [
+        -93.634538,
+        34.6256996
+      ],
+      [
+        -93.6333793,
+        34.6250286
+      ],
+      [
+        -93.6324351,
+        34.6250286
+      ],
+      [
+        -93.6302035,
+        34.6257349
+      ],
+      [
+        -93.6278003,
+        34.6267237
+      ],
+      [
+        -93.6257403,
+        34.6276418
+      ],
+      [
+        -93.6248391,
+        34.6289131
+      ],
+      [
+        -93.6241525,
+        34.6310318
+      ],
+      [
+        -93.6247533,
+        34.6327268
+      ],
+      [
+        -93.6253112,
+        34.6348454
+      ],
+      [
+        -93.6253112,
+        34.6361519
+      ],
+      [
+        -93.6258262,
+        34.6366816
+      ],
+      [
+        -93.6266416,
+        34.6389413
+      ],
+      [
+        -93.6268561,
+        34.6398594
+      ],
+      [
+        -93.62654521427827,
+        34.64071211684755
+      ]
+    ]
+  },
+  "direction": {
+    "method": "osm-original-river-way-order",
+    "parts": [
+      {
+        "wayId": "23841639",
+        "wayVersion": 9,
+        "fromNodeIndex": 373,
+        "toNodeIndex": 411
+      }
+    ],
+    "clip": {
+      "start": {
+        "segment": 0,
+        "fraction": 0.04735680530612387
+      },
+      "end": {
+        "segment": 37,
+        "fraction": 0.6037788342088917
+      }
+    }
+  },
+  "features": {
+    "display": true,
+    "landOverlay": false,
+    "distanceEstimate": false,
+    "remainingTime": false
+  },
+  "note": "Approximate Ouachita River course from original OpenStreetMap nodes. Banks, islands and gravel bars are generalized; this is not a navigable-channel or hazard guide. Access markers retain their existing precision; shoreline and carry connections are not mapped. Planning distance and timing are unchanged.",
+  "checks": {
+    "metrics": {
+      "routeMiles": 3.3021,
+      "endpointOffsetsMeters": [
+        45.1,
+        79.8
+      ],
+      "mileageDifferencePercent": 0.06,
+      "maxSegmentMeters": 262.1,
+      "vertices": 39
+    },
+    "issues": []
+  },
+  "osmReview": {
+    "fullCourse": {
+      "file": "research/ouachita-native-courses-20261118/dragover-to-river-bluff-candidate/full-course-review.json",
+      "sha256": "2e01e72371f65ad9e864aa7ae285d69b4ea9c9fbb41f04a107814f6c7f20adf4"
+    },
+    "parts": [
+      {
+        "part": {
+          "wayId": "23841639",
+          "wayVersion": 9,
+          "fromNodeIndex": 373,
+          "toNodeIndex": 411
+        },
+        "reason": "Complete original Ouachita River course and both endpoint contexts inspected; retained source nodes and agency-area precision, without exact shoreline or carrying connections.",
+        "imageryEvidence": [
+          {
+            "file": "research/ouachita-native-courses-20261118/imagery/dragover-to-river-bluff-course-1.jpg",
+            "sha256": "e51e3c58e1657c9ed21a946d10396773bf79c89742185633c8264044306a4361"
+          },
+          {
+            "file": "research/ouachita-native-courses-20261118/imagery/dragover-to-river-bluff-course-2.jpg",
+            "sha256": "93a4bcf67be03863c74d887d49af064288f1632bab42562039095ae2006d6bc9"
+          },
+          {
+            "file": "research/ouachita-native-courses-20261118/imagery/dragover-to-river-bluff-course-3.jpg",
+            "sha256": "5a733f694b9e435b786c263a385c24d1e86016b18fbb43c46ecbca3dbfcbb854"
+          },
+          {
+            "file": "research/ouachita-native-courses-20261118/imagery/dragover-to-river-bluff-course-4.jpg",
+            "sha256": "c24333920231f3f790e68c59c276c29b4ab78f0360ebab65f00db93eb0577962"
+          },
+          {
+            "file": "research/ouachita-native-courses-20261118/imagery/dragover-to-river-bluff-course-5.jpg",
+            "sha256": "cfb020b1e93f93e64093171a41da2b5be60314d0e0defd43aa312b5563571e4f"
+          },
+          {
+            "file": "research/ouachita-native-courses-20261118/imagery/dragover-to-river-bluff-course-6.jpg",
+            "sha256": "c25b7e6dfdd848bc3f568533b9588f00996e5509389eab6f400a1c692c030a47"
+          },
+          {
+            "file": "research/ouachita-native-courses-20261118/imagery/dragover-to-river-bluff-course-7.jpg",
+            "sha256": "a472233e1ce7bd097b26cead937c61235f1ffc0432fb25f704ad817cc96d921c"
+          },
+          {
+            "file": "research/ouachita-native-courses-20261118/imagery/dragover-to-river-bluff-putIn.jpg",
+            "sha256": "b26355ee506d85092a77a1dc1d415b4e0e3fb90a491ed4a66d90e7b2b8352ed4"
+          },
+          {
+            "file": "research/ouachita-native-courses-20261118/imagery/dragover-to-river-bluff-takeOut.jpg",
+            "sha256": "6303edc2302c493b665888f4165f1dcbb08d3a27c876bfe3fd523f8d31ac0097"
+          }
+        ]
+      }
+    ]
+  },
+  "review": {
+    "checkedOn": "2026-11-18",
+    "reviewer": "Float ETA original-source/full imagery and current AGFC/USFS facility review",
+    "evidenceFile": "research/ouachita-native-courses-20261118/decisions.json",
+    "note": "Entire source course and both access contexts inspected. Approximate display overview only; existing access-area precision retained."
+  },
+  "overviewReview": {
+    "signature": "0c6d1d8fc12a861746c45047c6fa380a3f1676699c113f40eb34108361e06b2d",
+    "acceptedIssues": {},
+    "routeReview": null,
+    "note": "Approximate Ouachita River course from original OpenStreetMap nodes. Banks, islands and gravel bars are generalized; this is not a navigable-channel or hazard guide. Access markers retain their existing precision; shoreline and carry connections are not mapped. Planning distance and timing are unchanged.",
+    "connections": {
+      "putIn": {
+        "status": "not-mapped",
+        "note": "Existing agency marker retained; no exact shoreline, parking, driving or carrying connector is mapped."
+      },
+      "takeOut": {
+        "status": "not-mapped",
+        "note": "Existing agency marker retained; no exact shoreline, parking, driving or carrying connector is mapped."
+      }
+    }
+  }
+}

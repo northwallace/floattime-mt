@@ -1,0 +1,203 @@
+{
+  "version": 1,
+  "state": "PA",
+  "riverId": "north-branch-susquehanna-river-pa",
+  "sectionId": "canal-park-to-hunlock-township",
+  "status": "reviewed",
+  "scope": "river-course-overview",
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        -76.01742267020165,
+        41.21933082671168
+      ],
+      [
+        -76.018840805,
+        41.219764098999995
+      ],
+      [
+        -76.02043190366666,
+        41.220016366639705
+      ],
+      [
+        -76.02202300233333,
+        41.22026863330637
+      ],
+      [
+        -76.02361410099999,
+        41.220520899000014
+      ],
+      [
+        -76.02490670200001,
+        41.220214397
+      ],
+      [
+        -76.026197327,
+        41.21953988397227
+      ],
+      [
+        -76.02748795199999,
+        41.21886536398812
+      ],
+      [
+        -76.028778577,
+        41.218190837047594
+      ],
+      [
+        -76.030069202,
+        41.21751630315071
+      ],
+      [
+        -76.031359827,
+        41.21684176229747
+      ],
+      [
+        -76.03265045200001,
+        41.21616721448792
+      ],
+      [
+        -76.033941077,
+        41.21549265972212
+      ],
+      [
+        -76.035231702,
+        41.214818098000016
+      ],
+      [
+        -76.036100604,
+        41.21418859800001
+      ],
+      [
+        -76.03739847824998,
+        41.21356310647108
+      ],
+      [
+        -76.0386963525,
+        41.21293760896146
+      ],
+      [
+        -76.03999422675001,
+        41.21231210547108
+      ],
+      [
+        -76.041292101,
+        41.211686596
+      ],
+      [
+        -76.041657296219,
+        41.211433752649334
+      ]
+    ]
+  },
+  "catalogMiles": 1.5,
+  "putIn": {
+    "name": "Canal Park Municipal Access",
+    "lat": 41.220739,
+    "lon": -76.016668
+  },
+  "takeOut": {
+    "name": "Hunlock Township Gardens Access",
+    "lat": 41.212057,
+    "lon": -76.042414
+  },
+  "source": {
+    "kind": "imagery-traced-river-course-v1",
+    "name": "Float ETA · North Branch Susquehanna 2022 NAIP imagery",
+    "url": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox",
+    "streamId": "North Branch Susquehanna River",
+    "checkedOn": "2026-12-03",
+    "evidenceFile": "research/north-branch-susquehanna-pa-20261203/hanover-to-shickshinny/canal-park-to-hunlock-township/dated/source.json",
+    "sha256": "7c6210b1787fa27959b32c9a9d73fb7d26c8f5c8a78782f143f7e0ca6fb4c259"
+  },
+  "direction": {
+    "method": "reviewed-imagery-pixel-order",
+    "providerId": "usda-naip-stac-v1",
+    "fragmentIds": [
+      "fragment-1",
+      "fragment-2"
+    ],
+    "orientation": "interpreted-downstream"
+  },
+  "features": {
+    "display": true,
+    "landOverlay": true,
+    "distanceEstimate": false,
+    "remainingTime": false
+  },
+  "note": "The dotted line follows the river visible in 2022 aerial imagery. Use the designated launches. Shading shows selected public land. Check the site rules before landing. USDA NAIP, distributed by Microsoft Planetary Computer.",
+  "landEvidence": {
+    "kind": "riverfront-areas",
+    "sourceName": "Pennsylvania Fish and Boat Commission and North Branch Water Trail · selected public launch grounds",
+    "url": "https://mapservices.pasda.psu.edu/server/rest/services/pasda/PAFishBoat/MapServer/0",
+    "corridorMeters": 200,
+    "checkedOn": "2026-12-03",
+    "routeSha256": "46c625456a2f23738e6dd0a0e903814d56323bf79751146765eec61e1cfbe77a",
+    "inputs": [
+      {
+        "file": "research/north-branch-susquehanna-pa-20261203/hanover-to-shickshinny/pfbc-access-202611.json",
+        "sha256": "7d2a9d73b76b57bdd8e2a1ad0799240000f614a6a146f8467a3ab60c3648d4f2"
+      },
+      {
+        "file": "research/north-branch-susquehanna-pa-20261203/hanover-to-shickshinny/pfbc-access-source.json",
+        "sha256": "c1eb65d891e4f2eebdd92a7b12ebf3a90807b3b4276c436fd913d836da0c8b3a"
+      },
+      {
+        "file": "research/north-branch-susquehanna-pa-20261203/hanover-to-shickshinny/local-catalog/manager-and-mileage.json",
+        "sha256": "4d3157a0b02169e55d39ff44a7c4d0034ee135f8348d805acf8640e7027aef4d"
+      }
+    ],
+    "file": "research/north-branch-susquehanna-pa-20261203/hanover-to-shickshinny/canal-park-to-hunlock-township/riverfront.geojson",
+    "sha256": "8841d78d01e1d27f5df658f595eff2a3606372e95c3f97eb17e7c3ed9cfb5bae",
+    "reviewFile": "research/north-branch-susquehanna-pa-20261203/hanover-to-shickshinny/canal-park-to-hunlock-township/bank-review.json",
+    "reviewSha256": "8c6f732e844b074e7b1b77333021dcb31a4ad0f6cbeb58f1c9d4f4c34ef07344"
+  },
+  "review": {
+    "fullCourse": {
+      "file": "research/north-branch-susquehanna-pa-20261203/hanover-to-shickshinny/canal-park-to-hunlock-township/course-review.json",
+      "sha256": "001db7c23ba218585038c77212e967d7a968c774b26e75e69923c69ce657f7b0"
+    },
+    "checkedOn": "2026-12-03",
+    "reviewer": "Float ETA · North Branch imagery and access review",
+    "note": "The dotted line follows the river visible in 2022 aerial imagery. Use the designated launches. Shading shows selected public land. Check the site rules before landing. USDA NAIP, distributed by Microsoft Planetary Computer."
+  },
+  "imageryTraceReview": {
+    "fullCourse": {
+      "file": "research/north-branch-susquehanna-pa-20261203/hanover-to-shickshinny/canal-park-to-hunlock-township/course-review.json",
+      "sha256": "001db7c23ba218585038c77212e967d7a968c774b26e75e69923c69ce657f7b0"
+    }
+  },
+  "checks": {
+    "metrics": {
+      "routeMiles": 1.4659,
+      "endpointOffsetsMeters": [
+        168.8,
+        93.9
+      ],
+      "mileageDifferencePercent": 2.27,
+      "maxSegmentMeters": 136.0,
+      "vertices": 20
+    },
+    "issues": [
+      "endpoint-offset-over-100m"
+    ]
+  },
+  "overviewReview": {
+    "signature": "6b005e0d87d1ad5db04e3952c2b65d4b10f419141989bc563b30ae409fdda599",
+    "routeReview": null,
+    "acceptedIssues": {
+      "endpoint-offset-over-100m": "The route shows the reviewed main channel. Approximate riverbank access areas are on a wide channel or beside a gravel bar, and no exact connection is drawn."
+    },
+    "note": "The dotted line follows the river visible in 2022 aerial imagery. Use the designated launches. Shading shows selected public land. Check the site rules before landing. USDA NAIP, distributed by Microsoft Planetary Computer.",
+    "connections": {
+      "putIn": {
+        "status": "not-mapped",
+        "note": "Use the signed approach to the named boating facility."
+      },
+      "takeOut": {
+        "status": "not-mapped",
+        "note": "Use the signed approach to the named boating facility."
+      }
+    }
+  }
+}

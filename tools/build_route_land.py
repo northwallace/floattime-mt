@@ -93,7 +93,12 @@ def run(state,refresh=False):
     paths=[];catalog=build()
     for file in manifest['routes']:
         path=ROOT/'catalog/routes'/file;record=json.loads(path.read_text());validate(record,catalog,ROOT)
-        if record['status']=='reviewed' and record['features']['display']:paths.append(path)
+        # This builder assigns the configured trust-land access classes. A
+        # riverfront site review has different evidence and permission semantics.
+        if (record['status']=='reviewed' and record['features']['display']
+                and record.get('scope') != 'river-course-overview'
+                and record.get('landEvidence', {}).get('kind') != 'riverfront-areas'):
+            paths.append(path)
     def work(path):
         try:return make_overlay(path,config,refresh)
         except Exception as exc:return path.stem+': not updated: '+type(exc).__name__+': '+str(exc)

@@ -1,0 +1,222 @@
+{
+  "version": 1,
+  "state": "TX",
+  "riverId": "colorado-river-tx",
+  "sectionId": "loop-230-bridge-to-vernon-l-richards-riverbend-park",
+  "scope": "river-course-overview",
+  "status": "reviewed",
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        -97.16174268142099,
+        30.012823137202727
+      ],
+      [
+        -97.16111967307863,
+        30.012972990239888
+      ],
+      [
+        -97.16044474737446,
+        30.013107857779733
+      ],
+      [
+        -97.15980443324482,
+        30.01330266612468
+      ],
+      [
+        -97.15914681332791,
+        30.013482488872697
+      ],
+      [
+        -97.15843727604914,
+        30.013632340913684
+      ],
+      [
+        -97.15769312719581,
+        30.013722252029623
+      ],
+      [
+        -97.15693167255516,
+        30.013767207556995
+      ],
+      [
+        -97.15618752370183,
+        30.0138421333907
+      ],
+      [
+        -97.15542606906118,
+        30.013917059167817
+      ],
+      [
+        -97.154630002846,
+        30.013991984888317
+      ],
+      [
+        -97.1538166308435,
+        30.014111865923404
+      ],
+      [
+        -97.15305517620287,
+        30.01421676171022
+      ],
+      [
+        -97.15229372156222,
+        30.014351627558877
+      ],
+      [
+        -97.1515495727089,
+        30.014546433460904
+      ],
+      [
+        -97.15080542385557,
+        30.014741238980324
+      ],
+      [
+        -97.1500785807895,
+        30.01492105912021
+      ],
+      [
+        -97.14936904351073,
+        30.015115863903777
+      ],
+      [
+        -97.14865950623197,
+        30.015325653242808
+      ],
+      [
+        -97.14798458052778,
+        30.01550547232311
+      ],
+      [
+        -97.14737887797271,
+        30.015700275958775
+      ],
+      [
+        -97.14677317541766,
+        30.015865109505505
+      ],
+      [
+        -97.14621939022449,
+        30.016149821350034
+      ],
+      [
+        -97.14576943975501,
+        30.016539425707492
+      ],
+      [
+        -97.14531948928555,
+        30.016929028534395
+      ],
+      [
+        -97.14493876196525,
+        30.017348599097815
+      ],
+      [
+        -97.14450611728307,
+        30.01772321417226
+      ],
+      [
+        -97.14422922468648,
+        30.01793299799583
+      ]
+    ]
+  },
+  "catalogMiles": 1.1,
+  "note": "The dotted line follows the Texas Colorado River from Loop 230 Bridge to Vernon L. Richards Riverbend Park. USDA NAIP, distributed by Microsoft Planetary Computer.",
+  "source": {
+    "kind": "imagery-traced-river-course-v1",
+    "name": "Float ETA · Texas Colorado River USDA NAIP aerial imagery",
+    "url": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox",
+    "streamId": "Colorado River (Texas)",
+    "checkedOn": "2026-12-05",
+    "evidenceFile": "research/colorado-smithville-tx-intake-20261205/loop-230-bridge-to-vernon-l-richards-riverbend-park/source-2024.json",
+    "sha256": "5b303606f866a47005ea82937b03a7f2a1c003f90775b422f0313cce0a6c78f2"
+  },
+  "direction": {
+    "method": "reviewed-imagery-pixel-order",
+    "providerId": "usda-naip-stac-v1",
+    "fragmentIds": [
+      "fragment-1"
+    ],
+    "orientation": "interpreted-downstream"
+  },
+  "features": {
+    "display": true,
+    "landOverlay": true,
+    "distanceEstimate": false,
+    "remainingTime": false
+  },
+  "landEvidence": {
+    "file": "research/colorado-smithville-tx-intake-20261205/loop-230-bridge-to-vernon-l-richards-riverbend-park/riverfront.geojson",
+    "sha256": "d05fb944d7e161236c467979ae4bbdc5f78312a9c894585a0e08af2913535019",
+    "kind": "riverfront-areas",
+    "sourceName": "Bastrop County parcel GIS · Smithville and Lower Colorado River Authority banks",
+    "url": "https://services3.arcgis.com/wdTkTU0MdZbNBEZy/ArcGIS/rest/services/ParcelARI/FeatureServer/0",
+    "checkedOn": "2026-12-05",
+    "corridorMeters": 125,
+    "routeSha256": "c04e39bab96820cc45db034d74d2d57df4d6db4ca1cfe2f829c5c58d35d0a32f",
+    "inputs": [
+      {
+        "file": "research/colorado-smithville-tx-intake-20261205/smithville-government-parcels.geojson",
+        "sha256": "6c9e0c57d01e88be42da247babda7ae0270179382c2cf8950a78af9b6a3ff747"
+      }
+    ],
+    "reviewFile": "research/colorado-smithville-tx-intake-20261205/loop-230-bridge-to-vernon-l-richards-riverbend-park/bank-review.json",
+    "reviewSha256": "1a948e7860c41882807cca8b4075c43ea699b55e0bbfb08c35e61a053ee7e38c"
+  },
+  "review": {
+    "fullCourse": {
+      "file": "research/colorado-smithville-tx-intake-20261205/loop-230-bridge-to-vernon-l-richards-riverbend-park/course-review.json",
+      "sha256": "94671eb50bcb5b9cddffb95b75c525e890e78dd19bfcb963a60a81508b01bb01"
+    },
+    "checkedOn": "2026-12-05",
+    "reviewer": "Float ETA imagery and access review",
+    "note": "The dotted line follows the Texas Colorado River from Loop 230 Bridge to Vernon L. Richards Riverbend Park. USDA NAIP, distributed by Microsoft Planetary Computer."
+  },
+  "imageryTraceReview": {
+    "fullCourse": {
+      "file": "research/colorado-smithville-tx-intake-20261205/loop-230-bridge-to-vernon-l-richards-riverbend-park/course-review.json",
+      "sha256": "94671eb50bcb5b9cddffb95b75c525e890e78dd19bfcb963a60a81508b01bb01"
+    }
+  },
+  "putIn": {
+    "name": "Loop 230 Bridge",
+    "lon": -97.1617253756337,
+    "lat": 30.013032931391336
+  },
+  "takeOut": {
+    "name": "Vernon L. Richards Riverbend Park",
+    "lon": -97.14426383626105,
+    "lat": 30.018082843312385
+  },
+  "checks": {
+    "metrics": {
+      "routeMiles": 1.1335,
+      "endpointOffsetsMeters": [
+        23.4,
+        17.0
+      ],
+      "mileageDifferencePercent": 3.05,
+      "maxSegmentMeters": 79.4,
+      "vertices": 28
+    },
+    "issues": []
+  },
+  "overviewReview": {
+    "signature": "6aec0caf4a54aadde18b0806c85d3fce8feb68f24ac5b7b454365a81418b95fe",
+    "routeReview": "The dotted line follows the Texas Colorado River from Loop 230 Bridge to Vernon L. Richards Riverbend Park.",
+    "note": "The dotted line follows the Texas Colorado River from Loop 230 Bridge to Vernon L. Richards Riverbend Park. USDA NAIP, distributed by Microsoft Planetary Computer.",
+    "acceptedIssues": {},
+    "connections": {
+      "putIn": {
+        "status": "not-mapped",
+        "note": "The course uses an in-channel water point beside the facility. Use the designated access."
+      },
+      "takeOut": {
+        "status": "not-mapped",
+        "note": "The course uses an in-channel water point beside the facility. Use the designated access."
+      }
+    }
+  }
+}

@@ -19,11 +19,60 @@
       "id": "highway-17-boating-access-to-rock-island-rr-boating-access",
       "putIn": "Highway 17 Boating Access",
       "takeOut": "Rock Island RR Boating Access",
-      "miles": 7.3,
+      "miles": 7.2,
       "difficulty": "Not rated (no agency rating found)",
-      "notes": "Put-in Highway 17 Boating Access: exact agency access pin. Take-out Rock Island RR Boating Access: approximate area only. AGFC Bayou DeView Water Trail (Dagmar WMA): \"Boating hours are limited during waterfowl seasons.\" Check the current Arkansas Hunting Guidebook. Arkansas law: no glass containers in canoes, kayaks or tubes; keep food and drink in sealed containers, carry a closable trash bag affixed to the boat and use floating drink holders; children 12 and under wear life jackets. Banks and gravel bars beside private land may be private — use public accesses. Mileage: preliminary, measured along USGS river geometry (no agency mileage found).",
+      "notes": "Put-in Highway 17 Boating Access: exact agency access pin. Take-out Rock Island RR Boating Access: approximate area only. AGFC Bayou DeView Water Trail (Dagmar WMA): \"Boating hours are limited during waterfowl seasons.\" Check the current Arkansas Hunting Guidebook. Arkansas law: no glass containers in canoes, kayaks or tubes; keep food and drink in sealed containers, carry a closable trash bag affixed to the boat and use floating drink holders; children 12 and under wear life jackets. Banks and gravel bars beside private land may be private — use public accesses. Planning distance from the Arkansas Natural Heritage Commission. Highway 17 is the Benson Creek access south of the bridge.",
       "putInAccessId": "acc-31320a099b9d56b6be56",
-      "takeOutAccessId": "acc-29f55351e5005fd4b175"
+      "takeOutAccessId": "acc-29f55351e5005fd4b175",
+      "distanceEvidence": {
+        "method": "published-trip-length",
+        "miles": 7.2,
+        "sourceName": "Arkansas Natural Heritage Commission · Benson Creek Natural Area",
+        "sourceUrl": "https://www.arkansasheritage.com/arkansas-natural-heritage/naturalareas/find-a-natural-area/benson-creek-natural-area",
+        "checkedOn": "2026-12-04",
+        "streamId": "Bayou De View Water Trail",
+        "note": "Arkansas Natural Heritage lists 7.2 miles from Benson Creek to Rock Island Road. The separate AGFC GIS trace measures 7.7 miles. Its water stations and seasonal channel can differ from the guide distance.",
+        "putIn": {
+          "name": "Highway 17 Boating Access",
+          "sourceLocation": "Benson Creek Natural Area trail and Highway 17 access directions"
+        },
+        "takeOut": {
+          "name": "Rock Island RR Boating Access",
+          "sourceLocation": "Rock Island Road Access in the Benson Creek Natural Area trail distances"
+        },
+        "downstreamOrder": {
+          "kind": "explicit-downstream-site-sequence",
+          "putIn": "Highway 17 Boating Access",
+          "takeOut": "Rock Island RR Boating Access",
+          "sourceLocation": "Benson Creek Natural Area trail distances and the AGFC trail description stating that the bayou flows south."
+        },
+        "evidenceFile": "research/bayou-highway17-rock-island-20261204/benson-natural-area.html",
+        "evidenceSha256": "994ddd1158bd3b751abb7cfd97a8a13341d08b40160a547b79e662919f3d567a"
+      },
+      "routeReview": "Seasonal agency-mapped corridor through flooded timber. The exact usable channel can vary with water level. The approximate Rock Island access is separate from the dotted route.",
+      "notices": [
+        {
+          "title": "Seasonal trail and water level",
+          "text": "The agency route crosses wooded wetlands. Follow posted trail markers and consult the agency map and current conditions. AGFC gives a planning gauge level of around 14 feet and says the Dagmar Road gate closes at 17 feet.",
+          "sourceName": "Arkansas Game and Fish Commission · Bayou DeView Water Trail",
+          "sourceUrl": "https://www.agfc.com/things-to-do/water-trails/bayou-deview-water-trail/",
+          "checkedOn": "2026-12-04"
+        },
+        {
+          "title": "Dagmar boating restrictions",
+          "text": "Boating closures and hours vary during waterfowl season. Check the current Dagmar WMA dates before planning this trip.",
+          "sourceName": "Arkansas Game and Fish Commission · Sheffield Nelson Dagmar WMA",
+          "sourceUrl": "https://www.agfc.com/wma/sheffield-nelson-dagmar-wma/",
+          "checkedOn": "2026-12-04"
+        },
+        {
+          "title": "Cache River refuge rules",
+          "text": "Check U.S. Fish and Wildlife Service access and permit rules for refuge use along this corridor.",
+          "sourceName": "U.S. Fish and Wildlife Service · Cache River National Wildlife Refuge",
+          "sourceUrl": "https://www.fws.gov/locations/cache-river-national-wildlife-refuge/laws-and-regulations",
+          "checkedOn": "2026-12-04"
+        }
+      ]
     },
     {
       "id": "rock-island-rr-boating-access-to-apple-lake-boat-access",
@@ -33,7 +82,43 @@
       "difficulty": "Not rated (no agency rating found)",
       "notes": "Put-in Rock Island RR Boating Access: approximate area only. Take-out Apple Lake Boat Access: approximate area only. AGFC Bayou DeView Water Trail (Dagmar WMA): \"Boating hours are limited during waterfowl seasons.\" Check the current Arkansas Hunting Guidebook. Arkansas law: no glass containers in canoes, kayaks or tubes; keep food and drink in sealed containers, carry a closable trash bag affixed to the boat and use floating drink holders; children 12 and under wear life jackets. Banks and gravel bars beside private land may be private — use public accesses. Mileage: AGFC water-trail distance table.",
       "putInAccessId": "acc-29f55351e5005fd4b175",
-      "takeOutAccessId": "acc-97a06d7122da5a17a91f"
+      "takeOutAccessId": "acc-97a06d7122da5a17a91f",
+      "distanceEvidence": {
+        "method": "published-trip-length",
+        "miles": 1.5,
+        "sourceName": "Arkansas Game and Fish Commission — Bayou DeView Water Trail",
+        "sourceUrl": "https://www.agfc.com/things-to-do/water-trails/bayou-deview-water-trail/",
+        "sourceLocation": "Water Trail Distances table and statement Bayou DeView flows south; official Trail Map places Rock Island north of Apple Lake, north of Bank of Brinkley.",
+        "checkedOn": "2026-11-20",
+        "streamId": "Bayou DeView Water Trail",
+        "note": "AGFC publishes a whole-trip length and north-to-south site order, not separate endpoint river-mile readings. Existing planning mileage retained.",
+        "putIn": {
+          "name": "Rock Island RR Boating Access",
+          "sourceLocation": "AGFC Water Trail Distances: upstream named access in the matching trip row."
+        },
+        "takeOut": {
+          "name": "Apple Lake Boat Access",
+          "sourceLocation": "AGFC Water Trail Distances: downstream named access in the matching trip row."
+        },
+        "downstreamOrder": {
+          "kind": "explicit-downstream-site-sequence",
+          "sourceLocation": "AGFC Bayou DeView Water Trail page, Water Trail Distances, and linked official trail map.",
+          "putIn": "Rock Island RR Boating Access",
+          "takeOut": "Apple Lake Boat Access"
+        },
+        "evidenceFile": "research/arkansas-water-trail-source-20261120/bayou-deview-page.html",
+        "evidenceSha256": "6e4261c6256e6f8ad3ea6a8c504626f3f9564c2fb23bce14609305f5840c8825"
+      },
+      "routeReview": "Approximate AGFC-mapped seasonal water-trail corridor, partly hidden beneath forest canopy. Water levels can change the usable route; this is not a navigation track. Access markers are unchanged and exact shoreline connections are not mapped.",
+      "notices": [
+        {
+          "title": "Seasonal water-trail conditions",
+          "text": "AGFC describes a swamp trail whose channel can be difficult to distinguish. Its guidance calls for a stage of roughly 14 feet to paddle and says the Dagmar Road gate closes at 17 feet; those levels do not guarantee a clear or safe route. Follow posted trail markers, check current road and hunting-season boating restrictions, and carry independent navigation tools. The dotted line is the agency-mapped corridor, not live guidance.",
+          "sourceName": "Arkansas Game and Fish Commission — Bayou DeView Water Trail",
+          "sourceUrl": "https://www.agfc.com/things-to-do/water-trails/bayou-deview-water-trail/",
+          "checkedOn": "2026-11-20"
+        }
+      ]
     },
     {
       "id": "apple-lake-boat-access-to-bank-of-brinkley-boating-access",
@@ -43,7 +128,43 @@
       "difficulty": "Not rated (no agency rating found)",
       "notes": "Put-in Apple Lake Boat Access: approximate area only. Take-out Bank of Brinkley Boating Access: exact agency access pin. AGFC Bayou DeView Water Trail (Dagmar WMA): \"Boating hours are limited during waterfowl seasons.\" Check the current Arkansas Hunting Guidebook. Arkansas law: no glass containers in canoes, kayaks or tubes; keep food and drink in sealed containers, carry a closable trash bag affixed to the boat and use floating drink holders; children 12 and under wear life jackets. Banks and gravel bars beside private land may be private — use public accesses. Mileage: AGFC water-trail distance table.",
       "putInAccessId": "acc-97a06d7122da5a17a91f",
-      "takeOutAccessId": "acc-e559f6c25dd85454bd6b"
+      "takeOutAccessId": "acc-e559f6c25dd85454bd6b",
+      "distanceEvidence": {
+        "method": "published-trip-length",
+        "miles": 4.3,
+        "sourceName": "Arkansas Game and Fish Commission — Bayou DeView Water Trail",
+        "sourceUrl": "https://www.agfc.com/things-to-do/water-trails/bayou-deview-water-trail/",
+        "sourceLocation": "Water Trail Distances table and statement Bayou DeView flows south; official Trail Map places Rock Island north of Apple Lake, north of Bank of Brinkley.",
+        "checkedOn": "2026-11-20",
+        "streamId": "Bayou DeView Water Trail",
+        "note": "AGFC publishes a whole-trip length and north-to-south site order, not separate endpoint river-mile readings. Existing planning mileage retained.",
+        "putIn": {
+          "name": "Apple Lake Boat Access",
+          "sourceLocation": "AGFC Water Trail Distances: upstream named access in the matching trip row."
+        },
+        "takeOut": {
+          "name": "Bank of Brinkley Boating Access",
+          "sourceLocation": "AGFC Water Trail Distances: downstream named access in the matching trip row."
+        },
+        "downstreamOrder": {
+          "kind": "explicit-downstream-site-sequence",
+          "sourceLocation": "AGFC Bayou DeView Water Trail page, Water Trail Distances, and linked official trail map.",
+          "putIn": "Apple Lake Boat Access",
+          "takeOut": "Bank of Brinkley Boating Access"
+        },
+        "evidenceFile": "research/arkansas-water-trail-source-20261120/bayou-deview-page.html",
+        "evidenceSha256": "6e4261c6256e6f8ad3ea6a8c504626f3f9564c2fb23bce14609305f5840c8825"
+      },
+      "routeReview": "Approximate AGFC-mapped seasonal water-trail corridor, partly hidden beneath forest canopy. Water levels can change the usable route; this is not a navigation track. Access markers are unchanged and exact shoreline connections are not mapped.",
+      "notices": [
+        {
+          "title": "Seasonal water-trail conditions",
+          "text": "AGFC describes a swamp trail whose channel can be difficult to distinguish. Its guidance calls for a stage of roughly 14 feet to paddle and says the Dagmar Road gate closes at 17 feet; those levels do not guarantee a clear or safe route. Follow posted trail markers, check current road and hunting-season boating restrictions, and carry independent navigation tools. The dotted line is the agency-mapped corridor, not live guidance.",
+          "sourceName": "Arkansas Game and Fish Commission — Bayou DeView Water Trail",
+          "sourceUrl": "https://www.agfc.com/things-to-do/water-trails/bayou-deview-water-trail/",
+          "checkedOn": "2026-11-20"
+        }
+      ]
     }
   ],
   "gaugeContext": {

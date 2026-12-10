@@ -592,7 +592,7 @@
   },
   "features": {
     "display": true,
-    "landOverlay": false,
+    "landOverlay": true,
     "distanceEstimate": false,
     "remainingTime": false
   },
@@ -611,9 +611,39 @@
     "issues": []
   },
   "review": {
-    "checkedOn": "2026-10-30",
+    "checkedOn": "2026-12-04",
     "reviewer": "Float ETA desktop agency and river-network review",
-    "note": "Individually reviewed agency landing pins and imagery; unique downstream USGS NHD High Resolution chain; endpoint offsets within 100 m and catalog mileage within 5%. Screened against all 4,141 on-landscape WDNR dam records; none within 150 m of these paths. Existing agency hazard and access notices remain. This is a planning centerline, not a navigation recommendation.",
-    "evidenceFile": "research/WI/local-review-20261030-pass2/manifest.json"
+    "note": "The 2020 leaf-off and 2022 summer aerials support the existing source line and both access approaches. The dotted line begins downstream of the Access 2 road crossing.",
+    "evidenceFile": "research/WI/local-review-20261030-pass2/manifest.json",
+    "fullCourse": {
+      "file": "research/brule-border-native-20261118/dec4-florence-to-brule-bridge/access-2-upstream-intake/local-review/upstream-aerial-review.json",
+      "sha256": "426e7299253584ff0faff122392041d024e750dd58a38a921f9394dcec13d5d9"
+    }
+  },
+  "landEvidence": {
+    "kind": "riverfront-areas",
+    "sourceName": "USGS PAD-US 4.1 · Forest Service fee ownership",
+    "url": "https://edits.nationalmap.gov/arcgis/rest/services/PAD-US/PAD_US_4_1/MapServer/0",
+    "checkedOn": "2026-12-04",
+    "corridorMeters": 105,
+    "routeSha256": "ef56b73b0272cd5facbdde96ea322d935dc5ec83cf8701edbf5b027dc1990102",
+    "inputs": [
+      {
+        "file": "research/brule-border-native-20261118/dec4-florence-to-brule-bridge/access-2-upstream-intake/ownership-fee.geojson",
+        "sha256": "dd1857e140e95444d31d00daba0c035e76399ee579165b1ad1075e631db5dc8a"
+      },
+      {
+        "file": "research/brule-border-native-20261118/dec4-florence-to-brule-bridge/access-2-upstream-intake/access-2-wdnr.json",
+        "sha256": "eba16a2d209976a6f700f38020764fa49181c5afd309b7e6cb21b99a9255801f"
+      },
+      {
+        "file": "research/brule-border-native-20261118/dec4-florence-to-brule-bridge/access-2-upstream-intake/leaf-0/native.jpg",
+        "sha256": "2b4064788733e15d7a6fb0a1936cbc8aa1ed051326b22dfd6ea7bdf65c0864f8"
+      }
+    ],
+    "file": "research/brule-border-native-20261118/dec4-florence-to-brule-bridge/access-2-upstream-intake/local-review/source-riverfront.geojson",
+    "sha256": "9e125d046cf1653577e8cb67e8dcc20a22b2db85c7c44c2500262716f5f37b2a",
+    "reviewFile": "research/brule-border-native-20261118/dec4-florence-to-brule-bridge/access-2-upstream-intake/local-review/source-riverfront-review.json",
+    "reviewSha256": "156ff0b470e8ea1b6e4e79bd88f29e6976207dc92de8190afdea91db23115846"
   }
 }

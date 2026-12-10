@@ -1,0 +1,190 @@
+{
+  "version": 1,
+  "state": "IA",
+  "riverId": "maquoketa-river",
+  "sectionId": "tirrill-park-access-to-manchester-whitewater-upstream",
+  "status": "reviewed",
+  "scope": "river-course-overview",
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        -91.46277455767178,
+        42.487679414411176
+      ],
+      [
+        -91.46280189756925,
+        42.48741732846122
+      ],
+      [
+        -91.46280189756925,
+        42.487033144453314
+      ],
+      [
+        -91.46289958100591,
+        42.48662494635963
+      ],
+      [
+        -91.46309494787924,
+        42.48624075748533
+      ],
+      [
+        -91.46342055933479,
+        42.48580854218144
+      ],
+      [
+        -91.46361592620813,
+        42.485376323891394
+      ],
+      [
+        -91.46384385422702,
+        42.484992127348846
+      ],
+      [
+        -91.46397409880923,
+        42.48453589089006
+      ],
+      [
+        -91.46400665995479,
+        42.48410366380735
+      ],
+      [
+        -91.46387641537255,
+        42.483671433738465
+      ],
+      [
+        -91.46355080391702,
+        42.48326321370926
+      ],
+      [
+        -91.46302982558814,
+        42.48304709614488
+      ],
+      [
+        -91.46237860267702,
+        42.48292703050875
+      ],
+      [
+        -91.46172737976592,
+        42.48285499101645
+      ],
+      [
+        -91.46107615685482,
+        42.48283097783393
+      ],
+      [
+        -91.46058773967148,
+        42.48285499101645
+      ],
+      [
+        -91.4602356976933,
+        42.482909119264114
+      ]
+    ]
+  },
+  "catalogMiles": 0.5,
+  "putIn": {
+    "name": "Tirrill Park River Access",
+    "lat": 42.48766616565242,
+    "lon": -91.46264430195764
+  },
+  "takeOut": {
+    "name": "Manchester Whitewater Park Upstream Access",
+    "lat": 42.48303830439111,
+    "lon": -91.46023569769537
+  },
+  "source": {
+    "kind": "imagery-traced-river-course-v1",
+    "name": "Float ETA · reviewed Maquoketa River aerials",
+    "url": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox",
+    "streamId": "Maquoketa River",
+    "checkedOn": "2026-12-04",
+    "evidenceFile": "research/maquoketa-quaker-manchester-intake-20261204/tirrill-park-access-to-manchester-whitewater-upstream-local/source.json",
+    "sha256": "a579b2ff21115584289f502ea3009f977c8f312b3b4ad186373bbc0d9b87f3a1"
+  },
+  "direction": {
+    "method": "reviewed-imagery-pixel-order",
+    "providerId": "usda-naip-stac-v1",
+    "fragmentIds": [
+      "city-window-7"
+    ],
+    "orientation": "interpreted-downstream"
+  },
+  "features": {
+    "display": true,
+    "landOverlay": true,
+    "distanceEstimate": false,
+    "remainingTime": false
+  },
+  "landEvidence": {
+    "kind": "riverfront-areas",
+    "sourceName": "City of Manchester and Delaware County Conservation · public access grounds",
+    "url": "https://www.manchester-ia.org/vimages/shared/vnews/stories/61042d72db3d2/Manchester%20Parks%20Plan_REVISED%20FINAL%202024.pdf#page=37",
+    "checkedOn": "2026-12-04",
+    "corridorMeters": 105,
+    "routeSha256": "0779ac344ac97a2316b8b53e176f247e1c0a59f88e3bc150151e31a4937ba8cd",
+    "inputs": [
+      {
+        "file": "research/maquoketa-quaker-manchester-intake-20261204/agency-accesses.json",
+        "sha256": "42659fe33afc8828a9c3b013f2d52417205af20d51a01117d0fafbbdec08a77a"
+      },
+      {
+        "file": "research/maquoketa-quaker-manchester-intake-20261204/manchester-parks-plan-37.jpg",
+        "sha256": "6c12e09af17e10e60f70dd20b30500108f6be754f8f0e6fe3580b69873222d1d"
+      },
+      {
+        "file": "research/maquoketa-quaker-manchester-intake-20261204/manchester-parks-plan-38.jpg",
+        "sha256": "d7e4bbef289d6c7c92158567c5e8320c3b97fee941ce00d1852cc7da2ab65c30"
+      }
+    ],
+    "file": "research/maquoketa-quaker-manchester-intake-20261204/tirrill-park-access-to-manchester-whitewater-upstream-local/riverfront.geojson",
+    "sha256": "1bc72839091b214a80f7f90f9ddeae8a71a348b09b0ddd30caaaa8af210db7e8",
+    "reviewFile": "research/maquoketa-quaker-manchester-intake-20261204/tirrill-park-access-to-manchester-whitewater-upstream-local/riverfront-review.json",
+    "reviewSha256": "b69f80c00d08ee6e4d18567b252565289a4b6e267ba6368f290007074613e81a"
+  },
+  "note": "The dotted line follows the Maquoketa River upstream of the constructed whitewater drops. Municipal access pins identify approximate approaches. Shading shows selected dry public grounds. Use designated landings and follow posted rules. USDA NAIP, distributed by Microsoft Planetary Computer.",
+  "review": {
+    "fullCourse": {
+      "file": "research/maquoketa-quaker-manchester-intake-20261204/tirrill-park-access-to-manchester-whitewater-upstream-local/course-review.json",
+      "sha256": "e08772c836acee1d5ff2d81053cff8eb60d7662a2345bd056a5d685b1cc2fb04"
+    },
+    "checkedOn": "2026-12-04",
+    "reviewer": "Float ETA imagery and agency review",
+    "note": "The dotted line follows the Maquoketa River upstream of the constructed whitewater drops. Municipal access pins identify approximate approaches. Shading shows selected dry public grounds. Use designated landings and follow posted rules. USDA NAIP, distributed by Microsoft Planetary Computer."
+  },
+  "imageryTraceReview": {
+    "fullCourse": {
+      "file": "research/maquoketa-quaker-manchester-intake-20261204/tirrill-park-access-to-manchester-whitewater-upstream-local/course-review.json",
+      "sha256": "e08772c836acee1d5ff2d81053cff8eb60d7662a2345bd056a5d685b1cc2fb04"
+    }
+  },
+  "checks": {
+    "metrics": {
+      "routeMiles": 0.4965,
+      "endpointOffsetsMeters": [
+        10.8,
+        14.4
+      ],
+      "mileageDifferencePercent": 0.71,
+      "maxSegmentMeters": 55.0,
+      "vertices": 18
+    },
+    "issues": []
+  },
+  "overviewReview": {
+    "signature": "4cba13170759266f1d14638027e5c83a81e73dedf3904ba3622205614e752d1d",
+    "routeReview": null,
+    "acceptedIssues": {},
+    "note": "The dotted line follows the Maquoketa River upstream of the constructed whitewater drops. Municipal access pins identify approximate approaches. Shading shows selected dry public grounds. Use designated landings and follow posted rules. USDA NAIP, distributed by Microsoft Planetary Computer.",
+    "connections": {
+      "putIn": {
+        "status": "not-mapped",
+        "note": "Use the designated public approach."
+      },
+      "takeOut": {
+        "status": "not-mapped",
+        "note": "Use the designated public approach."
+      }
+    }
+  }
+}

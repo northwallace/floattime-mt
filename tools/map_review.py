@@ -3,7 +3,7 @@ import hashlib, json
 
 
 def fingerprint(river, section, put_in, take_out):
-    fields=('id','putIn','takeOut','putInAccessId','takeOutAccessId','miles','difficulty','accessReview','distanceReview','routeReview','notices','notes','distanceEvidence')
+    fields=('id','putIn','takeOut','putInAccessId','takeOutAccessId','miles','difficulty','accessReview','distanceReview','routeReview','notices','notes','distanceEvidence','outAndBack')
     payload={'riverId':river['id'],'state':river['state'],'section':{k:section[k] for k in fields if k in section},'putIn':put_in,'takeOut':take_out}
     return hashlib.sha256(json.dumps(payload,sort_keys=True,separators=(',',':'),ensure_ascii=False).encode()).hexdigest()
 

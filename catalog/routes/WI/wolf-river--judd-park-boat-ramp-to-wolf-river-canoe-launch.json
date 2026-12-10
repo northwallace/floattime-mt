@@ -1,0 +1,335 @@
+{
+  "version": 1,
+  "state": "WI",
+  "riverId": "wolf-river",
+  "sectionId": "judd-park-boat-ramp-to-wolf-river-canoe-launch",
+  "status": "reviewed",
+  "scope": "river-course-overview",
+  "source": {
+    "name": "OpenStreetMap original river ways",
+    "url": "https://api.openstreetmap.org/api/0.6/map?bbox=-88.65,44.690,-88.55,44.778",
+    "checkedOn": "2026-11-18",
+    "streamId": "Wolf River",
+    "evidenceFile": "research/wolf-shawano-downstream-osm-courses-20261118/sources/wolf.osm",
+    "sha256": "d12b7d35080f5158b9216720bdad23f37cb95c525eba8ab12294f81d859790c1"
+  },
+  "license": {
+    "name": "ODbL 1.0",
+    "url": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "attribution": "© OpenStreetMap contributors",
+    "attributionUrl": "https://www.openstreetmap.org/copyright"
+  },
+  "putIn": {
+    "name": "Judd Park Boat Ramp",
+    "lat": 44.770694817852004,
+    "lon": -88.62056908122565
+  },
+  "takeOut": {
+    "name": "Wolf River Canoe Launch",
+    "lat": 44.758176925401806,
+    "lon": -88.61121142683707
+  },
+  "catalogMiles": 1.3,
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        -88.62124364331379,
+        44.77070159277238
+      ],
+      [
+        -88.62125,
+        44.7703826
+      ],
+      [
+        -88.6205848,
+        44.7694533
+      ],
+      [
+        -88.6191579,
+        44.7680442
+      ],
+      [
+        -88.6181307,
+        44.7675368
+      ],
+      [
+        -88.6177731,
+        44.7673602
+      ],
+      [
+        -88.6166903,
+        44.7668254
+      ],
+      [
+        -88.6142012,
+        44.766376
+      ],
+      [
+        -88.6121091,
+        44.7661932
+      ],
+      [
+        -88.6106928,
+        44.76566
+      ],
+      [
+        -88.6100384,
+        44.7647764
+      ],
+      [
+        -88.6101779,
+        44.7639232
+      ],
+      [
+        -88.6109933,
+        44.7625444
+      ],
+      [
+        -88.6120106,
+        44.7617915
+      ],
+      [
+        -88.613021,
+        44.7610437
+      ],
+      [
+        -88.613654,
+        44.7604952
+      ],
+      [
+        -88.6138471,
+        44.7597562
+      ],
+      [
+        -88.6135682,
+        44.7592077
+      ],
+      [
+        -88.612624,
+        44.7588801
+      ],
+      [
+        -88.6116799,
+        44.7586744
+      ],
+      [
+        -88.61104506879036,
+        44.758332819425554
+      ]
+    ]
+  },
+  "direction": {
+    "method": "osm-original-river-way-order",
+    "parts": [
+      {
+        "wayId": "274122280",
+        "wayVersion": 6,
+        "fromNodeIndex": 0,
+        "toNodeIndex": 10
+      },
+      {
+        "wayId": "274122281",
+        "wayVersion": 6,
+        "fromNodeIndex": 0,
+        "toNodeIndex": 9
+      },
+      {
+        "wayId": "274122277",
+        "wayVersion": 4,
+        "fromNodeIndex": 0,
+        "toNodeIndex": 9
+      },
+      {
+        "wayId": "274127469",
+        "wayVersion": 7,
+        "fromNodeIndex": 0,
+        "toNodeIndex": 185
+      }
+    ],
+    "clip": {
+      "start": {
+        "segment": 6,
+        "fraction": 0.7029585879626746
+      },
+      "end": {
+        "segment": 25,
+        "fraction": 0.36752805513808273
+      }
+    }
+  },
+  "features": {
+    "display": true,
+    "landOverlay": false,
+    "distanceEstimate": false,
+    "remainingTime": false
+  },
+  "note": "Approximate original OpenStreetMap river-course overview. Generalized bends can cross short bank margins, and river conditions can differ from the imagery. Existing Area markers identify agency-listed facilities rather than exact shoreline landings. Shoreline connections, carries, usable depth and navigable passages are not mapped. Planning distance remains separate from river-line length.",
+  "checks": {
+    "metrics": {
+      "routeMiles": 1.3251,
+      "endpointOffsetsMeters": [
+        53.3,
+        21.7
+      ],
+      "mileageDifferencePercent": 1.93,
+      "maxSegmentMeters": 202.8,
+      "vertices": 21
+    },
+    "issues": []
+  },
+  "osmReview": {
+    "fullCourse": {
+      "file": "research/wolf-shawano-downstream-osm-courses-20261118/judd-park-boat-ramp-to-wolf-river-canoe-launch-candidate/full-course-review.json",
+      "sha256": "0032c3f6f1beab1c12c333d2d507ce9e7a934f45d3db48fac3060f4037a0376c"
+    },
+    "parts": [
+      {
+        "part": {
+          "wayId": "274122280",
+          "wayVersion": 6,
+          "fromNodeIndex": 0,
+          "toNodeIndex": 10
+        },
+        "reason": "Source-bound original Wolf River node order and shared-node joins retained. Full imagery review covers the trimmed course, without inventing shoreline connectors. No fabricated bank connections or routes across wooded meander interiors.",
+        "imageryEvidence": [
+          {
+            "file": "research/wolf-shawano-downstream-osm-courses-20261118/imagery/judd-park-boat-ramp-to-wolf-river-canoe-launch-course-1.jpg",
+            "sha256": "f2562862cca2e8e9e1713beae753c0098e9f71bd263b22283036158bf9b8cf26"
+          },
+          {
+            "file": "research/wolf-shawano-downstream-osm-courses-20261118/imagery/judd-park-boat-ramp-to-wolf-river-canoe-launch-course-2.jpg",
+            "sha256": "ee79b20275e2efe9256146859916b11156f7bd6e731bbcf45630c03ff5de6044"
+          },
+          {
+            "file": "research/wolf-shawano-downstream-osm-courses-20261118/imagery/judd-park-boat-ramp-to-wolf-river-canoe-launch-course-3.jpg",
+            "sha256": "592aeab5e1b01e66cfb18ddd5b450ac3117160756af3038e636b2a46d3713397"
+          },
+          {
+            "file": "research/wolf-shawano-downstream-osm-courses-20261118/imagery/judd-park-boat-ramp-to-wolf-river-canoe-launch-putIn.jpg",
+            "sha256": "368873f0a23c7f60c0cbaf533496b0bd76c8c2e1dfeb06aecd73530b2196aaeb"
+          },
+          {
+            "file": "research/wolf-shawano-downstream-osm-courses-20261118/imagery/judd-park-boat-ramp-to-wolf-river-canoe-launch-takeOut.jpg",
+            "sha256": "99c35f8369959b41cc1eda8515e74babcbf1db66de4ca2a71af37b0a62ba3562"
+          }
+        ]
+      },
+      {
+        "part": {
+          "wayId": "274122281",
+          "wayVersion": 6,
+          "fromNodeIndex": 0,
+          "toNodeIndex": 9
+        },
+        "reason": "Source-bound original Wolf River node order and shared-node joins retained. Full imagery review covers the trimmed course, without inventing shoreline connectors. No fabricated bank connections or routes across wooded meander interiors.",
+        "imageryEvidence": [
+          {
+            "file": "research/wolf-shawano-downstream-osm-courses-20261118/imagery/judd-park-boat-ramp-to-wolf-river-canoe-launch-course-1.jpg",
+            "sha256": "f2562862cca2e8e9e1713beae753c0098e9f71bd263b22283036158bf9b8cf26"
+          },
+          {
+            "file": "research/wolf-shawano-downstream-osm-courses-20261118/imagery/judd-park-boat-ramp-to-wolf-river-canoe-launch-course-2.jpg",
+            "sha256": "ee79b20275e2efe9256146859916b11156f7bd6e731bbcf45630c03ff5de6044"
+          },
+          {
+            "file": "research/wolf-shawano-downstream-osm-courses-20261118/imagery/judd-park-boat-ramp-to-wolf-river-canoe-launch-course-3.jpg",
+            "sha256": "592aeab5e1b01e66cfb18ddd5b450ac3117160756af3038e636b2a46d3713397"
+          },
+          {
+            "file": "research/wolf-shawano-downstream-osm-courses-20261118/imagery/judd-park-boat-ramp-to-wolf-river-canoe-launch-putIn.jpg",
+            "sha256": "368873f0a23c7f60c0cbaf533496b0bd76c8c2e1dfeb06aecd73530b2196aaeb"
+          },
+          {
+            "file": "research/wolf-shawano-downstream-osm-courses-20261118/imagery/judd-park-boat-ramp-to-wolf-river-canoe-launch-takeOut.jpg",
+            "sha256": "99c35f8369959b41cc1eda8515e74babcbf1db66de4ca2a71af37b0a62ba3562"
+          }
+        ]
+      },
+      {
+        "part": {
+          "wayId": "274122277",
+          "wayVersion": 4,
+          "fromNodeIndex": 0,
+          "toNodeIndex": 9
+        },
+        "reason": "Source-bound original Wolf River node order and shared-node joins retained. Full imagery review covers the trimmed course, without inventing shoreline connectors. No fabricated bank connections or routes across wooded meander interiors.",
+        "imageryEvidence": [
+          {
+            "file": "research/wolf-shawano-downstream-osm-courses-20261118/imagery/judd-park-boat-ramp-to-wolf-river-canoe-launch-course-1.jpg",
+            "sha256": "f2562862cca2e8e9e1713beae753c0098e9f71bd263b22283036158bf9b8cf26"
+          },
+          {
+            "file": "research/wolf-shawano-downstream-osm-courses-20261118/imagery/judd-park-boat-ramp-to-wolf-river-canoe-launch-course-2.jpg",
+            "sha256": "ee79b20275e2efe9256146859916b11156f7bd6e731bbcf45630c03ff5de6044"
+          },
+          {
+            "file": "research/wolf-shawano-downstream-osm-courses-20261118/imagery/judd-park-boat-ramp-to-wolf-river-canoe-launch-course-3.jpg",
+            "sha256": "592aeab5e1b01e66cfb18ddd5b450ac3117160756af3038e636b2a46d3713397"
+          },
+          {
+            "file": "research/wolf-shawano-downstream-osm-courses-20261118/imagery/judd-park-boat-ramp-to-wolf-river-canoe-launch-putIn.jpg",
+            "sha256": "368873f0a23c7f60c0cbaf533496b0bd76c8c2e1dfeb06aecd73530b2196aaeb"
+          },
+          {
+            "file": "research/wolf-shawano-downstream-osm-courses-20261118/imagery/judd-park-boat-ramp-to-wolf-river-canoe-launch-takeOut.jpg",
+            "sha256": "99c35f8369959b41cc1eda8515e74babcbf1db66de4ca2a71af37b0a62ba3562"
+          }
+        ]
+      },
+      {
+        "part": {
+          "wayId": "274127469",
+          "wayVersion": 7,
+          "fromNodeIndex": 0,
+          "toNodeIndex": 185
+        },
+        "reason": "Source-bound original Wolf River node order and shared-node joins retained. Full imagery review covers the trimmed course, without inventing shoreline connectors. No fabricated bank connections or routes across wooded meander interiors.",
+        "imageryEvidence": [
+          {
+            "file": "research/wolf-shawano-downstream-osm-courses-20261118/imagery/judd-park-boat-ramp-to-wolf-river-canoe-launch-course-1.jpg",
+            "sha256": "f2562862cca2e8e9e1713beae753c0098e9f71bd263b22283036158bf9b8cf26"
+          },
+          {
+            "file": "research/wolf-shawano-downstream-osm-courses-20261118/imagery/judd-park-boat-ramp-to-wolf-river-canoe-launch-course-2.jpg",
+            "sha256": "ee79b20275e2efe9256146859916b11156f7bd6e731bbcf45630c03ff5de6044"
+          },
+          {
+            "file": "research/wolf-shawano-downstream-osm-courses-20261118/imagery/judd-park-boat-ramp-to-wolf-river-canoe-launch-course-3.jpg",
+            "sha256": "592aeab5e1b01e66cfb18ddd5b450ac3117160756af3038e636b2a46d3713397"
+          },
+          {
+            "file": "research/wolf-shawano-downstream-osm-courses-20261118/imagery/judd-park-boat-ramp-to-wolf-river-canoe-launch-putIn.jpg",
+            "sha256": "368873f0a23c7f60c0cbaf533496b0bd76c8c2e1dfeb06aecd73530b2196aaeb"
+          },
+          {
+            "file": "research/wolf-shawano-downstream-osm-courses-20261118/imagery/judd-park-boat-ramp-to-wolf-river-canoe-launch-takeOut.jpg",
+            "sha256": "99c35f8369959b41cc1eda8515e74babcbf1db66de4ca2a71af37b0a62ba3562"
+          }
+        ]
+      }
+    ]
+  },
+  "review": {
+    "checkedOn": "2026-11-18",
+    "reviewer": "Float ETA original river nodes, complete course imagery, DNR facility-source review",
+    "evidenceFile": "research/wolf-shawano-downstream-osm-courses-20261118/decisions.json",
+    "note": "The full trimmed course and both endpoints inspected. Public facilities and exact source geometry remain independent; no field test or access promotion claimed."
+  },
+  "overviewReview": {
+    "signature": "f0134f235b826225fa13026489be8f000d13983cc7359dd82b3cbb4df9c14033",
+    "acceptedIssues": {},
+    "routeReview": null,
+    "note": "Approximate original OpenStreetMap river-course overview. Generalized bends can cross short bank margins, and river conditions can differ from the imagery. Existing Area markers identify agency-listed facilities rather than exact shoreline landings. Shoreline connections, carries, usable depth and navigable passages are not mapped. Planning distance remains separate from river-line length.",
+    "connections": {
+      "putIn": {
+        "status": "not-mapped",
+        "note": "Existing approximate agency facility coordinate retained; no exact shore, walking or driving connection drawn."
+      },
+      "takeOut": {
+        "status": "not-mapped",
+        "note": "Existing approximate agency facility coordinate retained; no exact shore, walking or driving connection drawn."
+      }
+    }
+  }
+}

@@ -1247,11 +1247,11 @@
   },
   "features": {
     "display": true,
-    "landOverlay": false,
+    "landOverlay": true,
     "distanceEstimate": false,
     "remainingTime": false
   },
-  "note": "Approximate mapped river centerline, not a recommended navigation channel. Channels, hazards and conditions change. Does not enable GPS time remaining or replace planning mileage.",
+  "note": "Approximate mapped river centerline, not a recommended navigation channel. Channels, hazards and conditions change. Does not enable GPS time remaining or replace planning mileage. Shading identifies selected National Park Service riverbank. Confirm park rules before landing.",
   "checks": {
     "metrics": {
       "routeMiles": 9.1252,
@@ -1270,5 +1270,51 @@
     "reviewer": "Float ETA desktop agency, imagery and downstream-network review",
     "note": "NPS identifies the Current as a protected free-flowing river. Reviewed landing records and imagery support this corridor. Geometry, endpoint and mileage checks pass. This review does not enable GPS ETA, adopt new calculator distances, or establish current floatability.",
     "evidenceFile": "research/map-path-review-20261031/manifest.json"
+  },
+  "landEvidence": {
+    "kind": "riverfront-areas",
+    "file": "research/current-akers-two-rivers-20261124/course-review/akers-to-pulltite/riverfront.geojson",
+    "sha256": "92dc0912bf15e5ece7e580772a4a6aed795c5d951f56e58d64dce68db9a69f7f",
+    "url": "https://services1.arcgis.com/fBc8EJBxQRMcHlei/arcgis/rest/services/NPS_Land_Resources_Division_Boundary_and_Tract_Data_Service/FeatureServer/1",
+    "sourceName": "National Park Service Land Resources Division",
+    "corridorMeters": 130,
+    "checkedOn": "2026-11-24",
+    "routeSha256": "905a743a1a728600323a5d3d5a4e0ba4f0764599a28706d6f8f4b03f42299c18",
+    "inputs": [
+      {
+        "file": "research/current-akers-two-rivers-20261124/candidate/federal-fee-tracts.geojson",
+        "sha256": "e1ce202c6276681274520bdf28e337d5bc28ca7151e3806ab610fad6466fd58f"
+      },
+      {
+        "file": "research/current-akers-two-rivers-20261124/park-ownership-sources.json",
+        "sha256": "9bd9e1b6c55e9072727781b4e3b5c8e24dcf5bc6f81ff4e2a721b005c5cfffb1"
+      },
+      {
+        "file": "research/current-akers-two-rivers-20261124/nps-tract-schema.json",
+        "sha256": "b59cc75c150196fd5dc89d6e4e5984677e7bf813fcf0ab80085dc58bdba7d817"
+      },
+      {
+        "file": "research/current-akers-two-rivers-20261124/shoreline-candidates/digitized-candidates.json",
+        "sha256": "c6f0e67ba7baf397398b13f4ffb70db9410eeee0eb8ca03cf0d60933fc71fc77"
+      },
+      {
+        "file": "research/current-akers-two-rivers-20261124/shoreline-candidates/sites.json",
+        "sha256": "7e26b07f2d7a87eb3939f2d57c9a00eb65b4e4437477084f48cace6c3c369c23"
+      },
+      {
+        "file": "research/lower-current-corridor-20261124/current-compendium.html",
+        "sha256": "fc5deb0429749946580cdca6b211bc57ae39fbe1e08179971a6976a8185b7f00"
+      },
+      {
+        "file": "research/current-akers-two-rivers-20261124/shoreline-candidates/akers--ozark-nsr.jpg",
+        "sha256": "f47885a2b6153e8708dea553fbdf3627c4d06e9430fc4e3c73e8d38ebc7ae831"
+      },
+      {
+        "file": "research/current-akers-two-rivers-20261124/shoreline-candidates/round-spring--ozark-nsr.jpg",
+        "sha256": "54d9dcfae7952a4559ce0144408d298f21bef88d7e34be1f8a0aee6fc806bc80"
+      }
+    ],
+    "reviewFile": "research/current-akers-two-rivers-20261124/course-review/akers-to-pulltite/bank-review.json",
+    "reviewSha256": "a75c528fc283691b996a4ac534fd1f99f273f3f9d67f8e894ba75eeb05827618"
   }
 }

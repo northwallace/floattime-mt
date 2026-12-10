@@ -1,0 +1,203 @@
+{
+  "version": 1,
+  "state": "PA",
+  "riverId": "north-branch-susquehanna-river-pa",
+  "sectionId": "bloomsburg-to-bloomsburg-town-park",
+  "status": "reviewed",
+  "scope": "river-course-overview",
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        -76.43197396168962,
+        40.99549207162276
+      ],
+      [
+        -76.4330379232013,
+        40.994874348060165
+      ],
+      [
+        -76.43387265028191,
+        40.99460610677154
+      ],
+      [
+        -76.4347073773625,
+        40.994337864391454
+      ],
+      [
+        -76.43588042181649,
+        40.99398951566894
+      ],
+      [
+        -76.43645732892502,
+        40.99382985522265
+      ],
+      [
+        -76.43764960361595,
+        40.99346698913389
+      ],
+      [
+        -76.43822651072448,
+        40.993278297978435
+      ],
+      [
+        -76.43908225626879,
+        40.992944458457345
+      ],
+      [
+        -76.43993800181309,
+        40.99261061724573
+      ],
+      [
+        -76.4404764484477,
+        40.99239289380567
+      ],
+      [
+        -76.44097643460843,
+        40.99217516964661
+      ],
+      [
+        -76.44204114384813,
+        40.99161247327489
+      ],
+      [
+        -76.44310585308783,
+        40.99104977210069
+      ],
+      [
+        -76.44392642870626,
+        40.99070037710983
+      ],
+      [
+        -76.44478908512562,
+        40.99035098026744
+      ],
+      [
+        -76.44565174154498,
+        40.98998569977069
+      ],
+      [
+        -76.4468378982205,
+        40.989477106301045
+      ],
+      [
+        -76.44802405489602,
+        40.98896850890833
+      ],
+      [
+        -76.44921021157154,
+        40.988459907592585
+      ]
+    ]
+  },
+  "catalogMiles": 1.0,
+  "putIn": {
+    "name": "PFBC Bloomsburg Access",
+    "lat": 40.996868,
+    "lon": -76.433197
+  },
+  "takeOut": {
+    "name": "Bloomsburg Town Park Municipal Access",
+    "lat": 40.98987,
+    "lon": -76.450253
+  },
+  "source": {
+    "kind": "imagery-traced-river-course-v1",
+    "name": "Float ETA · North Branch Susquehanna 2022 NAIP imagery",
+    "url": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox",
+    "streamId": "North Branch Susquehanna River",
+    "checkedOn": "2026-12-03",
+    "evidenceFile": "research/north-branch-susquehanna-pa-20261203/columbia-park-to-bloomsburg/bloomsburg-to-bloomsburg-town-park/dated/source.json",
+    "sha256": "fa59a37d5e0a92d58c502f5586ad327a6c8b99b5bb402aeff7a5a832e77971b6"
+  },
+  "direction": {
+    "method": "reviewed-imagery-pixel-order",
+    "providerId": "usda-naip-stac-v1",
+    "fragmentIds": [
+      "fragment-1",
+      "fragment-2"
+    ],
+    "orientation": "interpreted-downstream"
+  },
+  "features": {
+    "display": true,
+    "landOverlay": true,
+    "distanceEstimate": false,
+    "remainingTime": false
+  },
+  "note": "The dotted line follows the river visible in 2022 aerial imagery. Use the designated launches. Shading shows selected public land. Check the site rules before landing. USDA NAIP, distributed by Microsoft Planetary Computer.",
+  "landEvidence": {
+    "kind": "riverfront-areas",
+    "sourceName": "Pennsylvania Fish and Boat Commission and North Branch Water Trail · selected public launch grounds",
+    "url": "https://fbweb.pa.gov/arcgis/rest/services/PFBC_Map_Services/Watertrails/MapServer/1",
+    "corridorMeters": 280,
+    "checkedOn": "2026-12-03",
+    "routeSha256": "624955c9f765d2e54a631ca09d3d314bd8b1880c6a4303d9aee36c3272de1f2b",
+    "inputs": [
+      {
+        "file": "research/north-branch-susquehanna-pa-20261203/columbia-park-to-bloomsburg/pfbc-water-trail.json",
+        "sha256": "2cb14892b606a691ed860b7fe35e0d6125445318739d1f2cf4fba3faeacdbd3f"
+      },
+      {
+        "file": "research/north-branch-susquehanna-pa-20261203/columbia-park-to-bloomsburg/pfbc-facilities.json",
+        "sha256": "71f089a1c49eeddd75aba55451b27ddabd6fd2f0939fe80ec5ed73be97c90e68"
+      },
+      {
+        "file": "research/north-branch-susquehanna-pa-20261203/columbia-park-to-bloomsburg/local-catalog/manager-and-mileage.json",
+        "sha256": "e5e1c53541dbdb82eec47726653523bd74384dca02c801ae9fa97740083dcc00"
+      }
+    ],
+    "file": "research/north-branch-susquehanna-pa-20261203/columbia-park-to-bloomsburg/bloomsburg-to-bloomsburg-town-park/riverfront.geojson",
+    "sha256": "e65ae2d055b1fe9ecf6793cf2c4ca9d6b66901a709d2aa71a887980cb0c5c209",
+    "reviewFile": "research/north-branch-susquehanna-pa-20261203/columbia-park-to-bloomsburg/bloomsburg-to-bloomsburg-town-park/bank-review.json",
+    "reviewSha256": "8a82014fd5bd5f8e35ef8c1f06782e709e2cef746123e5736fe9d1d8ca773d8d"
+  },
+  "review": {
+    "fullCourse": {
+      "file": "research/north-branch-susquehanna-pa-20261203/columbia-park-to-bloomsburg/bloomsburg-to-bloomsburg-town-park/course-review.json",
+      "sha256": "f37a1e562dcc5a6f0c0e03695bc3323d6412d622bc86380431362f38b42c525b"
+    },
+    "checkedOn": "2026-12-03",
+    "reviewer": "Float ETA · North Branch imagery and access review",
+    "note": "The dotted line follows the river visible in 2022 aerial imagery. Use the designated launches. Shading shows selected public land. Check the site rules before landing. USDA NAIP, distributed by Microsoft Planetary Computer."
+  },
+  "imageryTraceReview": {
+    "fullCourse": {
+      "file": "research/north-branch-susquehanna-pa-20261203/columbia-park-to-bloomsburg/bloomsburg-to-bloomsburg-town-park/course-review.json",
+      "sha256": "f37a1e562dcc5a6f0c0e03695bc3323d6412d622bc86380431362f38b42c525b"
+    }
+  },
+  "checks": {
+    "metrics": {
+      "routeMiles": 1.0255,
+      "endpointOffsetsMeters": [
+        184.2,
+        179.6
+      ],
+      "mileageDifferencePercent": 2.55,
+      "maxSegmentMeters": 114.5,
+      "vertices": 20
+    },
+    "issues": [
+      "endpoint-offset-over-100m"
+    ]
+  },
+  "overviewReview": {
+    "signature": "d560f434b9fc7877218de4a1bb95ded6be890753ad6745c572218dab0502fe75",
+    "routeReview": null,
+    "acceptedIssues": {
+      "endpoint-offset-over-100m": "The route shows the reviewed main channel. Approximate riverbank access areas are on a wide channel or beside a gravel bar, and no exact connection is drawn."
+    },
+    "note": "The dotted line follows the river visible in 2022 aerial imagery. Use the designated launches. Shading shows selected public land. Check the site rules before landing. USDA NAIP, distributed by Microsoft Planetary Computer.",
+    "connections": {
+      "putIn": {
+        "status": "not-mapped",
+        "note": "Use the signed approach to the named boating facility."
+      },
+      "takeOut": {
+        "status": "not-mapped",
+        "note": "Use the signed approach to the named boating facility."
+      }
+    }
+  }
+}

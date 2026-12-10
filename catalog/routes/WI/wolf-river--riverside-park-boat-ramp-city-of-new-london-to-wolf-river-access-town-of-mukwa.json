@@ -1,0 +1,220 @@
+{
+  "version": 1,
+  "state": "WI",
+  "riverId": "wolf-river",
+  "sectionId": "riverside-park-boat-ramp-city-of-new-london-to-wolf-river-access-town-of-mukwa",
+  "status": "reviewed",
+  "scope": "river-course-overview",
+  "source": {
+    "name": "OpenStreetMap original river ways",
+    "url": "https://api.openstreetmap.org/api/0.6/map?bbox=-88.82,44.36,-88.74,44.415",
+    "checkedOn": "2026-11-18",
+    "streamId": "Wolf River",
+    "evidenceFile": "research/wolf-new-london-osm-courses-20261118/sources/osm.xml",
+    "sha256": "6d641eedba618ce94218534c903a108b9157414c3c02272144df4a84ed0468c9"
+  },
+  "license": {
+    "name": "ODbL 1.0",
+    "url": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "attribution": "© OpenStreetMap contributors",
+    "attributionUrl": "https://www.openstreetmap.org/copyright"
+  },
+  "putIn": {
+    "name": "Riverside Park Boat Ramp — City of New London",
+    "lat": 44.390655323219434,
+    "lon": -88.75494071677127
+  },
+  "takeOut": {
+    "name": "Wolf River Access — Town of Mukwa",
+    "lat": 44.39902106112877,
+    "lon": -88.77281371640446
+  },
+  "catalogMiles": 1.3,
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        -88.75503744272191,
+        44.39108431675778
+      ],
+      [
+        -88.7551809,
+        44.3910678
+      ],
+      [
+        -88.7565097,
+        44.3908323
+      ],
+      [
+        -88.7575728,
+        44.3906196
+      ],
+      [
+        -88.758317,
+        44.3903993
+      ],
+      [
+        -88.7612724,
+        44.3893205
+      ],
+      [
+        -88.7620166,
+        44.389123
+      ],
+      [
+        -88.7626863,
+        44.3890546
+      ],
+      [
+        -88.7633561,
+        44.3890698
+      ],
+      [
+        -88.7639939,
+        44.3891686
+      ],
+      [
+        -88.7644936,
+        44.3893281
+      ],
+      [
+        -88.7651527,
+        44.3897383
+      ],
+      [
+        -88.765663,
+        44.3901866
+      ],
+      [
+        -88.7661945,
+        44.3908323
+      ],
+      [
+        -88.7670769,
+        44.3923288
+      ],
+      [
+        -88.7674915,
+        44.3929517
+      ],
+      [
+        -88.767938,
+        44.3934531
+      ],
+      [
+        -88.7689958,
+        44.3945502
+      ],
+      [
+        -88.7707871,
+        44.396408
+      ],
+      [
+        -88.7724668,
+        44.3991197
+      ]
+    ]
+  },
+  "direction": {
+    "method": "osm-original-river-way-order",
+    "parts": [
+      {
+        "wayId": "277390215",
+        "wayVersion": 7,
+        "fromNodeIndex": 0,
+        "toNodeIndex": 272
+      }
+    ],
+    "clip": {
+      "start": {
+        "segment": 31,
+        "fraction": 0.9834019115948919
+      },
+      "end": {
+        "segment": 49,
+        "fraction": 1.0
+      }
+    }
+  },
+  "features": {
+    "display": true,
+    "landOverlay": false,
+    "distanceEstimate": false,
+    "remainingTime": false
+  },
+  "note": "Approximate original OpenStreetMap river-course overview. Generalized bends can cross short bank margins, and river conditions can differ from the imagery. Existing Area markers identify agency-listed facilities rather than exact shoreline landings. Shoreline connections, carries, usable depth and navigable passages are not mapped. Planning distance remains separate from river-line length.",
+  "checks": {
+    "metrics": {
+      "routeMiles": 1.2864,
+      "endpointOffsetsMeters": [
+        48.3,
+        29.7
+      ],
+      "mileageDifferencePercent": 1.05,
+      "maxSegmentMeters": 329.7,
+      "vertices": 20
+    },
+    "issues": []
+  },
+  "osmReview": {
+    "fullCourse": {
+      "file": "research/wolf-new-london-osm-courses-20261118/riverside-park-boat-ramp-city-of-new-london-to-wolf-river-access-town-of-mukwa-candidate/full-course-review.json",
+      "sha256": "52a411285de0709cc444d846db38ea05171649bea4be4b9bf387cf0e47cf545f"
+    },
+    "parts": [
+      {
+        "part": {
+          "wayId": "277390215",
+          "wayVersion": 7,
+          "fromNodeIndex": 0,
+          "toNodeIndex": 272
+        },
+        "reason": "Source-bound original Wolf River node order and shared-node joins retained. Full imagery review covers the trimmed course, without inventing shoreline connectors. No fabricated bank connections or routes across wooded meander interiors.",
+        "imageryEvidence": [
+          {
+            "file": "research/wolf-new-london-osm-courses-20261118/imagery/riverside-park-boat-ramp-city-of-new-london-to-wolf-river-access-town-of-mukwa-course-1.jpg",
+            "sha256": "b1c3e31564e0d07b838389174c4ab156b908ddbd81f005fa74b9444a5c483da4"
+          },
+          {
+            "file": "research/wolf-new-london-osm-courses-20261118/imagery/riverside-park-boat-ramp-city-of-new-london-to-wolf-river-access-town-of-mukwa-course-2.jpg",
+            "sha256": "28e1bb79ae5fe3edb49304b49375bad3c5b1e10bb9d5f003badfb4b2ca9567f1"
+          },
+          {
+            "file": "research/wolf-new-london-osm-courses-20261118/imagery/riverside-park-boat-ramp-city-of-new-london-to-wolf-river-access-town-of-mukwa-course-3.jpg",
+            "sha256": "ae8ac9d50dfd21f813e4f5ba7eed323acb6cbecb0652db31f8083590626bbb56"
+          },
+          {
+            "file": "research/wolf-new-london-osm-courses-20261118/imagery/riverside-park-boat-ramp-city-of-new-london-to-wolf-river-access-town-of-mukwa-putIn.jpg",
+            "sha256": "65e3da7301b2cc72ac841326f7d4739acd3190689f4b1bf12482bb9e15c67e51"
+          },
+          {
+            "file": "research/wolf-new-london-osm-courses-20261118/imagery/riverside-park-boat-ramp-city-of-new-london-to-wolf-river-access-town-of-mukwa-takeOut.jpg",
+            "sha256": "475ef107ab5cab414e697f6e51813f51654224ac8b91c076ce3410d2587225ab"
+          }
+        ]
+      }
+    ]
+  },
+  "review": {
+    "checkedOn": "2026-11-18",
+    "reviewer": "Float ETA original river nodes, complete course imagery, DNR facility-source review",
+    "evidenceFile": "research/wolf-new-london-osm-courses-20261118/decisions.json",
+    "note": "The full trimmed course and both endpoints inspected. Public facilities and exact source geometry remain independent; no field test or access promotion claimed."
+  },
+  "overviewReview": {
+    "signature": "330f7eaefa84393fdbcfe2f77b17e4f51a63a268613a46b2cc60abe23dfcc37b",
+    "acceptedIssues": {},
+    "routeReview": null,
+    "note": "Approximate original OpenStreetMap river-course overview. Generalized bends can cross short bank margins, and river conditions can differ from the imagery. Existing Area markers identify agency-listed facilities rather than exact shoreline landings. Shoreline connections, carries, usable depth and navigable passages are not mapped. Planning distance remains separate from river-line length.",
+    "connections": {
+      "putIn": {
+        "status": "not-mapped",
+        "note": "Existing approximate agency facility coordinate retained; no exact shore, walking or driving connection drawn."
+      },
+      "takeOut": {
+        "status": "not-mapped",
+        "note": "Existing approximate agency facility coordinate retained; no exact shore, walking or driving connection drawn."
+      }
+    }
+  }
+}

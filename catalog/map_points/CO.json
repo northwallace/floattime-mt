@@ -41,6 +41,10 @@
     "arkansas-river-salida": {
       "status": "verified",
       "note": "Audited 2026-10-26. Every endpoint is an exact managing-agency facility point within 150 m of the USGS NHDPlus centreline."
+    },
+    "roaring-fork-river": {
+      "status": "pending",
+      "note": "State and city records document the two wildlife area ramps and two park shore facilities. The exact shore entries remain approximate."
     }
   },
   "points": {
@@ -477,10 +481,10 @@
       "lon": -108.38051,
       "accessType": "Boat launch",
       "operator": "BLM (ramp managed by CPW)",
-      "sourceName": "CPW AdminData facilities (FeatureServer/0), feature 5192",
-      "sourceUrl": "https://services5.arcgis.com/ttNGmDvKQA7oeDQ3/ArcGIS/rest/services/CPWAdminData/FeatureServer/0/query?where=FID%3D5192&outFields=*&outSR=4326&f=json",
+      "sourceName": "CPW AdminData boating facility — stable GlobalID 6F26A7C6-47B3-45D7-8F94-972E229CBBEB",
+      "sourceUrl": "https://services5.arcgis.com/ttNGmDvKQA7oeDQ3/ArcGIS/rest/services/CPWAdminData/FeatureServer/0/query?where=GlobalID%3D%27%7B6F26A7C6-47B3-45D7-8F94-972E229CBBEB%7D%27&outFields=%2A&outSR=4326&f=json",
       "verifiedOn": "2026-10-26",
-      "note": "CPW AdminData facilities (FeatureServer/0), feature 5192 is the managing agency's own boating-facility point, 48 m from the USGS NHDPlus centreline. Access: BLM-owned site managed by CPW (CPW GIS feature comment); boating access documented by CPW Yampa River State Park (West Cross Mountain is a river access site, 9 miles above Deerlodge Park). (CPW Yampa River State Park river sections, https://cpw.state.co.us/state-parks/yampa-river-state-park/yampa-river-state-park-river-sections). Imagery check 2026-10-26 (Esri World Imagery + USGS NHDPlus HR): Location passes: pin at the end of the dirt access road at the water's edge (HR polygon offset 28 m). Facility conflict: no built ramp visible; CPW park page says 'Boat Ramp: None' and NPS-managed, CPW GIS says BLM ramp managed by CPW. Published as 'Boat launch' (not ramp).",
+      "note": "Current CPW AdminData stable-GlobalID query identifies West Cross Mountain (BLM) at the retained coordinates (source checked 2026-11-21). The former FID=5192 query now returns an unrelated Mueller State Park cabin and is not coordinate evidence for this access. Access: BLM-owned site managed by CPW (CPW GIS feature comment); boating access documented by CPW Yampa River State Park (West Cross Mountain is a river access site, 9 miles above Deerlodge Park). (CPW Yampa River State Park river sections, https://cpw.state.co.us/state-parks/yampa-river-state-park/yampa-river-state-park-river-sections). Imagery check 2026-10-26 (Esri World Imagery + USGS NHDPlus HR): Location passes: pin at the end of the dirt access road at the water's edge (HR polygon offset 28 m). Facility conflict: no built ramp visible; CPW park page says 'Boat Ramp: None' and NPS-managed, CPW GIS says BLM ramp managed by CPW. Published as 'Boat launch' (not ramp).",
       "id": "acc-ac660e25aef15c85bf3e",
       "aliases": []
     },
@@ -508,16 +512,16 @@
       "areaCenter": {
         "lat": 40.48921,
         "lon": -107.30953,
-        "feature": "CPW AdminData facilities (FeatureServer/0), feature 4923 (recsite)"
+        "feature": "CPW public facility inventory — Headquarters area, identified by park/name and FAC_TYPE=3010; approximate access marker retained."
       },
       "directions": "Yampa River State Park headquarters on US 40 west of Hayden; boating access at the headquarters river site.",
       "sourceName": "CPW Yampa River State Park river sections",
       "sourceUrl": "https://cpw.state.co.us/state-parks/yampa-river-state-park/yampa-river-state-park-river-sections",
-      "coordinateSourceUrl": "https://services5.arcgis.com/ttNGmDvKQA7oeDQ3/ArcGIS/rest/services/CPWAdminData/FeatureServer/0/query?where=FID%3D4923&outFields=*&outSR=4326&f=json",
+      "coordinateSourceUrl": "https://services5.arcgis.com/ttNGmDvKQA7oeDQ3/ArcGIS/rest/services/CPWAdminData/FeatureServer/0/query?where=PROPNAME%3D%27Yampa+River+State+Park%27+AND+FAC_NAME%3D%27Headquarters%27+AND+FAC_TYPE%3D3010&outFields=%2A&outSR=4326&f=json",
       "verifiedOn": "2026-10-26",
       "accessType": "River access (area)",
       "operator": "CPW Yampa River State Park",
-      "note": "Boating access is documented by CPW Yampa River State Park river sections: CPW headquarters site with boating access; vehicle pass required. The coordinate is the agency's recsite feature, not the launch itself; approximate.",
+      "note": "Boating access is documented by CPW Yampa River State Park river sections; a vehicle pass is required. The retained approximate headquarters access area matches the current CPW facility inventory. Locate the signed, usable river launch on site; an exact shoreline entry is not established. Source citation checked 2026-11-19; the original access status, coordinates and review date are retained.",
       "id": "acc-754a8c82a1285508a8ec",
       "aliases": []
     },
@@ -551,6 +555,132 @@
       "note": "CPW AdminData facilities (FeatureServer/0), feature 2493 is the managing agency's own boating-facility point, 5 m from the USGS NHDPlus centreline. Access: CPW river site; 'undeveloped boat ramp'; vehicle pass required. (CPW Yampa River State Park river sections, https://cpw.state.co.us/state-parks/yampa-river-state-park/yampa-river-state-park-river-sections).",
       "id": "acc-0d7ddf6dda5d502f99ce",
       "aliases": []
+    },
+    "Bob Terrell SWA (Carbondale Boat Ramp)": {
+      "id": "acc-11600209f4b75dcfb007",
+      "aliases": [],
+      "areaCenter": {
+        "lat": 39.4148497,
+        "lon": -107.2222153,
+        "feature": "Boat ramp area"
+      },
+      "status": "access-verified",
+      "accessType": "Public boat ramp",
+      "operator": "Colorado Parks and Wildlife",
+      "sourceName": "Colorado Parks and Wildlife",
+      "sourceUrl": "https://cpw.state.co.us/state-wildlife-areas/bob-terrell-swa",
+      "coordinateSourceUrl": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox/-11936142.4137,4781113.4996,-11935702.4137,4781427.7854/1400x1000.png?collection=naip&item=co_m_3910739_sw_13_030_20230907_20240104&assets=image&asset_bidx=image%7C1%2C2%2C3&coord_crs=EPSG%3A3857&dst_crs=EPSG%3A3857&return_mask=true",
+      "verifiedOn": "2026-11-28",
+      "directions": "Use the CPW boat ramp at Bob Terrell State Wildlife Area in Carbondale. The neighboring Gianinetti fishing easement has separate rules.",
+      "note": "The operator identifies this public facility. The pin marks its approximate riverfront location."
+    },
+    "Sam Caudill SWA (West Bank Boat Ramp)": {
+      "id": "acc-0e56a0d289bc5a43a06e",
+      "aliases": [],
+      "areaCenter": {
+        "lat": 39.47954,
+        "lon": -107.28652,
+        "feature": "Boat ramp area"
+      },
+      "status": "access-verified",
+      "accessType": "Public boat ramp",
+      "operator": "Colorado Parks and Wildlife",
+      "sourceName": "Colorado Parks and Wildlife",
+      "sourceUrl": "https://cpw.state.co.us/state-wildlife-areas/sam-caudill-swa",
+      "coordinateSourceUrl": "https://pitkincountyrivers.com/wp-content/uploads/2026/03/PCHR_Project_Diagrams_v23-scaled.png",
+      "verifiedOn": "2026-11-28",
+      "directions": "Use the rebuilt Sam Caudill ramp on County Road 154. Check the signed ramp approach during your shuttle.",
+      "note": "The operator identifies this public facility. The pin marks its approximate riverfront location."
+    },
+    "Veltus Park (hand-carry take-out)": {
+      "id": "acc-a28d6b8d100b5b2daa62",
+      "aliases": [],
+      "areaCenter": {
+        "lat": 39.5445426,
+        "lon": -107.330176,
+        "feature": "Park shore access area"
+      },
+      "status": "access-verified",
+      "accessType": "Municipal park hand-carry access",
+      "operator": "City of Glenwood Springs",
+      "sourceName": "City of Glenwood Springs",
+      "sourceUrl": "https://www.glenwoodrec.com/facilities/facility/details/Veltus-Park-20",
+      "coordinateSourceUrl": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox/-11948163.2107,4799797.7912,-11947723.2107,4800112.077/1400x1000.png?collection=naip&item=co_m_3910730_sw_13_030_20230924_20240104&assets=image&asset_bidx=image%7C1%2C2%2C3&coord_crs=EPSG%3A3857&dst_crs=EPSG%3A3857&return_mask=true",
+      "verifiedOn": "2026-11-28",
+      "directions": "At Veltus Park, use the river-left shore at the park upstream of the 7th Street Bridge. This is a hand-carry take-out for private boaters.",
+      "note": "The operator identifies this public facility. The pin marks its approximate riverfront location."
+    },
+    "Two Rivers Park Boat Ramp": {
+      "id": "acc-6629a252872a5c86bc69",
+      "aliases": [],
+      "areaCenter": {
+        "lat": 39.5509768,
+        "lon": -107.3336869,
+        "feature": "Boat ramp area"
+      },
+      "status": "access-verified",
+      "accessType": "Public boat ramp",
+      "operator": "City of Glenwood Springs",
+      "sourceName": "City of Glenwood Springs",
+      "sourceUrl": "https://www.glenwoodrec.com/271/River-Access",
+      "coordinateSourceUrl": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox/-11948550.9365,4800764.1746,-11948110.9365,4801078.4603/1400x1000.png?collection=naip&item=co_m_3910730_sw_13_030_20230924_20240104&assets=image&asset_bidx=image%7C1%2C2%2C3&coord_crs=EPSG%3A3857&dst_crs=EPSG%3A3857&return_mask=true",
+      "verifiedOn": "2026-11-28",
+      "directions": "After the confluence, continue downstream on the Colorado River to the city ramp at Two Rivers Park. Check city requirements for outfitted trips.",
+      "note": "The operator identifies this public facility. The pin marks its approximate riverfront location."
+    },
+    "Wingo Junction River Access": {
+      "id": "acc-55ebce0f1cbc5a5f8429",
+      "aliases": [],
+      "areaCenter": {
+        "lon": -107.0061016,
+        "lat": 39.3426313,
+        "feature": "Boat ramp area"
+      },
+      "status": "access-verified",
+      "accessType": "Public boat ramp",
+      "operator": "Bureau of Land Management",
+      "sourceName": "Bureau of Land Management",
+      "sourceUrl": "https://www.blm.gov/visit/wingo-junction-river-access",
+      "coordinateSourceUrl": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox/-11912179.8898,4770614.514,-11911499.8898,4771100.2283/1400x1000.png?collection=naip&item=co_m_3910748_ne_13_030_20230924_20240104&assets=image&asset_bidx=image%7C1%2C2%2C3&coord_crs=EPSG%3A3857&dst_crs=EPSG%3A3857&return_mask=true",
+      "verifiedOn": "2026-11-29",
+      "directions": "Look for the signed BLM pullout beside State Highway 82 and scout the short approach to the concrete ramp.",
+      "note": "The agency documents the ramp. The marker locates its approximate shore area."
+    },
+    "Fisherman’s Park Boat Ramp": {
+      "id": "acc-73b8544f562152f7bc11",
+      "aliases": [],
+      "areaCenter": {
+        "lon": -107.0278755,
+        "lat": 39.3606275,
+        "feature": "Boat ramp area"
+      },
+      "status": "access-verified",
+      "accessType": "Public boat ramp",
+      "operator": "Town of Basalt",
+      "sourceName": "Pitkin County Healthy Rivers",
+      "sourceUrl": "https://pitkincountyrivers.com/projects/roaring-fork-river-park/",
+      "coordinateSourceUrl": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox/-11914547.0829,4773200.3852,-11913867.0829,4773686.0994/1400x1000.png?collection=naip&item=co_m_3910748_ne_13_030_20230924_20240104&assets=image&asset_bidx=image%7C1%2C2%2C3&coord_crs=EPSG%3A3857&dst_crs=EPSG%3A3857&return_mask=true",
+      "verifiedOn": "2026-11-29",
+      "directions": "Use the river-right ramp immediately downstream of the Highway 82 bridge in Basalt. The boardwalk leads from the ramp to the whitewater park.",
+      "note": "The agency documents the ramp. The marker locates its approximate shore area."
+    },
+    "Duroux Park Boat Ramp": {
+      "id": "acc-26fb9715479b5750b006",
+      "aliases": [],
+      "areaCenter": {
+        "lat": 39.3728096,
+        "lon": -107.0819568,
+        "feature": "Boat ramp area"
+      },
+      "status": "access-verified",
+      "accessType": "Public boat ramp",
+      "operator": "Town of Basalt",
+      "sourceName": "Town of Basalt",
+      "sourceUrl": "https://www.basalt.net/390/Parks",
+      "coordinateSourceUrl": "https://www.basalt.net/DocumentCenter/View/7082/RFP-for-the-Duroux-Park-Boat-Ramp?bidId=",
+      "verifiedOn": "2026-11-29",
+      "directions": "Use the Duroux Park ramp on river right beside Willits Lane, upstream of the Hooks Lane bridge. Use the signed staging area and check parking during the shuttle.",
+      "note": "Town records identify the river-access project as complete. The marker locates the ramp area from the site plan and older aerial imagery."
     }
   }
 }

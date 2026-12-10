@@ -1,0 +1,272 @@
+{
+  "version": 1,
+  "state": "WI",
+  "riverId": "wolf-river",
+  "sectionId": "wolf-river-carry-in-access-to-hwy-52-access",
+  "status": "reviewed",
+  "scope": "river-course-overview",
+  "source": {
+    "name": "OpenStreetMap original river ways",
+    "url": "https://api.openstreetmap.org/api/0.6/map?bbox=-88.905,45.30,-88.85,45.345",
+    "checkedOn": "2026-11-19",
+    "streamId": "Wolf River",
+    "evidenceFile": "research/wolf-upper-short-osm-20261119/sources/river-native.xml",
+    "sha256": "b13b2988bb45c87482380f603b20aefe6672d8a5d62af0ba02f30f9b0b56767a"
+  },
+  "license": {
+    "name": "ODbL 1.0",
+    "url": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "attribution": "© OpenStreetMap contributors",
+    "attributionUrl": "https://www.openstreetmap.org/copyright"
+  },
+  "putIn": {
+    "name": "Wolf River Carry-in Access",
+    "lat": 45.32721551369935,
+    "lon": -88.86496341550226
+  },
+  "takeOut": {
+    "name": "Hwy 52 Access",
+    "lat": 45.30753423963145,
+    "lon": -88.85837959005426
+  },
+  "catalogMiles": 2.0,
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        -88.8652471,
+        45.3273275
+      ],
+      [
+        -88.8669165,
+        45.3266227
+      ],
+      [
+        -88.867234,
+        45.3263216
+      ],
+      [
+        -88.8672428,
+        45.3259564
+      ],
+      [
+        -88.8667932,
+        45.32515
+      ],
+      [
+        -88.8668158,
+        45.3248948
+      ],
+      [
+        -88.8674501,
+        45.3237234
+      ],
+      [
+        -88.8694662,
+        45.3219717
+      ],
+      [
+        -88.8708932,
+        45.3211269
+      ],
+      [
+        -88.8726222,
+        45.3206823
+      ],
+      [
+        -88.873214,
+        45.320213
+      ],
+      [
+        -88.8733615,
+        45.3190168
+      ],
+      [
+        -88.8729171,
+        45.3183237
+      ],
+      [
+        -88.8725725,
+        45.3174891
+      ],
+      [
+        -88.871662,
+        45.3168755
+      ],
+      [
+        -88.8691577,
+        45.3165221
+      ],
+      [
+        -88.8679691,
+        45.3161352
+      ],
+      [
+        -88.8670491,
+        45.3161135
+      ],
+      [
+        -88.8651167,
+        45.3157829
+      ],
+      [
+        -88.8633078,
+        45.3157117
+      ],
+      [
+        -88.8624149,
+        45.315317
+      ],
+      [
+        -88.8615245,
+        45.3144728
+      ],
+      [
+        -88.8615583,
+        45.3138924
+      ],
+      [
+        -88.8625128,
+        45.3128179
+      ],
+      [
+        -88.8625762,
+        45.3124462
+      ],
+      [
+        -88.8613019,
+        45.3100093
+      ],
+      [
+        -88.8601394,
+        45.3090624
+      ],
+      [
+        -88.8591914,
+        45.3089283
+      ],
+      [
+        -88.8585707,
+        45.3083865
+      ],
+      [
+        -88.85787479008124,
+        45.30787191182602
+      ]
+    ]
+  },
+  "direction": {
+    "method": "osm-original-river-way-order",
+    "parts": [
+      {
+        "wayId": "273624070",
+        "wayVersion": 42,
+        "fromNodeIndex": 0,
+        "toNodeIndex": 610
+      }
+    ],
+    "clip": {
+      "start": {
+        "segment": 561,
+        "fraction": 1.0
+      },
+      "end": {
+        "segment": 590,
+        "fraction": 0.8160294544497021
+      }
+    }
+  },
+  "features": {
+    "display": true,
+    "landOverlay": false,
+    "distanceEstimate": false,
+    "remainingTime": false
+  },
+  "note": "Approximate upper Wolf River course from original OpenStreetMap river-way nodes. Banks, bars, islands and channels are locally generalized and may differ with conditions; this is not a safe-navigation or usable-depth track. Access markers retain their existing precision. Exact shoreline, driving and carry connections are not mapped. Planning distance and float-time guidance remain separate.",
+  "checks": {
+    "metrics": {
+      "routeMiles": 2.0502,
+      "endpointOffsetsMeters": [
+        25.4,
+        54.5
+      ],
+      "mileageDifferencePercent": 2.51,
+      "maxSegmentMeters": 288.7,
+      "vertices": 30
+    },
+    "issues": []
+  },
+  "osmReview": {
+    "parts": [
+      {
+        "part": {
+          "wayId": "273624070",
+          "wayVersion": 42,
+          "fromNodeIndex": 0,
+          "toNodeIndex": 610
+        },
+        "reason": "Original native river-way order retained. Full clipped course and both access contexts visually reviewed; no synthetic join, exact landing or depth claim.",
+        "imageryEvidence": [
+          {
+            "file": "research/wolf-upper-short-osm-20261119/imagery/lower-course-1.jpg",
+            "sha256": "8e811450f34b706b4e7eef09e220c76fdd32b7d8cb745218f43f74724bab870d"
+          },
+          {
+            "file": "research/wolf-upper-short-osm-20261119/imagery/lower-course-2.jpg",
+            "sha256": "c20878334998faa9850b2d094f06b5f6ce647b6258100f4c2226c7999e880892"
+          },
+          {
+            "file": "research/wolf-upper-short-osm-20261119/imagery/lower-course-3.jpg",
+            "sha256": "466641adb0dfb6117c04c27425062fa510d7a1397d6b2d0f3574dee22fb1b6b7"
+          },
+          {
+            "file": "research/wolf-upper-short-osm-20261119/imagery/lower-course-4.jpg",
+            "sha256": "50744430f0d15338e784894adfcc0b0cb68f11fdf066e9ddf769d9eaf795a3dd"
+          },
+          {
+            "file": "research/wolf-upper-short-osm-20261119/imagery/lower-course-5.jpg",
+            "sha256": "f3cb18119eb2714bec5793e302214c9ba0e1d0f3a53c12d42d2823ae0e3919af"
+          },
+          {
+            "file": "research/wolf-upper-short-osm-20261119/imagery/lower-putIn.jpg",
+            "sha256": "e1afd9cf51a0f209010713e45bba65fd2897936891a7b2f9db7997d0a016734d"
+          },
+          {
+            "file": "research/wolf-upper-short-osm-20261119/imagery/lower-takeOut.jpg",
+            "sha256": "1e0afb23a757cb0fd480d6f944d0fc9fcf5f6f30a4f8b64b96c574bbe6d4ebef"
+          }
+        ]
+      }
+    ],
+    "fullCourse": {
+      "file": "research/wolf-upper-short-osm-20261119/lower-full-course-review.json",
+      "sha256": "78725d28ac44807e285f1b046da92f7593329423dfa4549549e7a17058d650a4"
+    }
+  },
+  "review": {
+    "checkedOn": "2026-11-19",
+    "reviewer": "Float ETA full native river and agency context review",
+    "evidenceFile": "research/wolf-upper-short-osm-20261119/decisions.json",
+    "fullCourse": {
+      "file": "research/wolf-upper-short-osm-20261119/lower-full-course-review.json",
+      "sha256": "78725d28ac44807e285f1b046da92f7593329423dfa4549549e7a17058d650a4"
+    },
+    "note": "Source-only display overview; all existing access/planning/timing data retained."
+  },
+  "overviewReview": {
+    "signature": "ffa221b1b8bbedf79d2a8f3dd39d7dc142e5f4d08b0b0d15c7d5bc4e5163feb9",
+    "acceptedIssues": {},
+    "routeReview": null,
+    "note": "Approximate upper Wolf River course from original OpenStreetMap river-way nodes. Banks, bars, islands and channels are locally generalized and may differ with conditions; this is not a safe-navigation or usable-depth track. Access markers retain their existing precision. Exact shoreline, driving and carry connections are not mapped. Planning distance and float-time guidance remain separate.",
+    "connections": {
+      "putIn": {
+        "status": "not-mapped",
+        "note": "Existing agency access marker retained. Exact shoreline, walking, driving and carry connections are not mapped."
+      },
+      "takeOut": {
+        "status": "not-mapped",
+        "note": "Existing agency access marker retained. Exact shoreline, walking, driving and carry connections are not mapped."
+      }
+    }
+  }
+}

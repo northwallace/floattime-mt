@@ -114,6 +114,367 @@
           "checkedOn": "2026-10-31"
         }
       ]
+    },
+    {
+      "id": "florence-2643-to-brule-bridge",
+      "putIn": "Brule River Access — Town of Florence #2643",
+      "takeOut": "Brule Bridge Access",
+      "miles": 13.1,
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "Start at the Forest Service carry-in in Florence and continue past the county access to Brule Bridge. The dotted line follows the two reviewed stretches. Take out at Brule Bridge upstream of Brule Dam. Check bridge clearance and possible obstructions before starting.",
+      "notices": [
+        {
+          "title": "Take out upstream of Brule Dam",
+          "text": "Use Brule Bridge Access. The pin marks the approximate facility area. The operating hydroelectric dam is farther downstream.",
+          "sourceName": "Wisconsin DNR hydroelectric inventory",
+          "sourceUrl": "https://apps.dnr.wi.gov/swims/Documents/DownloadDocument?id=368918603#page=15",
+          "checkedOn": "2026-12-04"
+        },
+        {
+          "title": "Use designated access",
+          "text": "Check signed approaches and current rules with the land manager.",
+          "sourceName": "Florence County Forestry and Parks",
+          "sourceUrl": "https://www.florencecountywi.com/departments/forestry-and-parks/recreation/boat-landings-and-carry-in-access-sites/",
+          "checkedOn": "2026-12-04"
+        }
+      ],
+      "putInAccessId": "acc-719e772567095ac4830c",
+      "takeOutAccessId": "acc-97f7300de46a56c0a7a2"
+    },
+    {
+      "id": "florence-2643-to-carney-dam",
+      "putIn": "Brule River Access — Town of Florence #2643",
+      "takeOut": "Carney Dam",
+      "putInAccessId": "acc-719e772567095ac4830c",
+      "takeOutAccessId": "acc-a1c96faab4a85e4392e8",
+      "miles": 3.5,
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "Start at Florence #2643 and take out at the Carney Dam public access on the Michigan bank. The review follows the existing river bends to the access.",
+      "notices": [
+        {
+          "title": "Natural bank access at Carney Dam",
+          "text": "Carney Dam is the Michigan DNR site name. Use the signed bank approach at the end of the access track. The dotted line ends or starts on the river nearby.",
+          "sourceUrl": "https://services3.arcgis.com/Jdnp1TjADvSDxMAX/arcgis/rest/services/PRDBASPublicView/FeatureServer/0/query?where=OBJECTID%3D474&outFields=*&outSR=4326&f=json",
+          "sourceName": "Michigan DNR public boating access",
+          "checkedOn": "2026-12-04"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "sourceName": "Float ETA · reviewed border Brule imagery",
+        "sourceUrl": "https://services3.arcgis.com/Jdnp1TjADvSDxMAX/arcgis/rest/services/PRDBASPublicView/FeatureServer/0/query?where=OBJECTID%3D474&outFields=*&outSR=4326&f=json",
+        "checkedOn": "2026-12-04",
+        "streamId": "Brule River",
+        "note": "Planning mileage follows the reviewed river course between the water points beside the named accesses.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "brule-river-access-town-of-florence-2643-to-brule-river-access-town-of-florence-2651",
+          "parentSha256": "bf5926075f23ce93df8b9dd6975e65b8c97d573b427c926f512e761ea27cb893",
+          "interval": {
+            "start": {
+              "segment": 0,
+              "fraction": 0.004783823652383621
+            },
+            "end": {
+              "segment": 169,
+              "fraction": 1.0
+            }
+          },
+          "measuredMiles": 3.453644400844942,
+          "reviewNote": "The two dated aerial views support the Carney Dam approach and its shared water point."
+        },
+        "putIn": {
+          "name": "Brule River Access — Town of Florence #2643",
+          "lat": 45.99007846792906,
+          "lon": -88.4504248499498,
+          "sourceLocation": "https://dnrmaps.wi.gov/arcgis2/rest/services/PR_Recreation/PR_Boat_Access_Shore_Fishing_WTM_Ext/MapServer/2/query?where=BOATLANDING_SEQ_NO%3D3058&outFields=BOATLANDING_SEQ_NO%2CLMS_BOAT_LANDING_NAME%2CLANDING_TYPE_CODE%2CRAMP_TYPE_CODE%2COWNERSHIP_NAME_TEXT%2COWNERSHIP_MANAGER_NAME_TEXT%2CLL_LAT_DD_AMT%2CLL_LONG_DD_AMT%2CWATERBODY_NAME_TEXT%2CCOUNTY_NAME_TEXT%2CMUNICIPALITY_NAME_TEXT%2CABANDON_FLAG&outSR=4326&f=json"
+        },
+        "takeOut": {
+          "name": "Carney Dam",
+          "lat": 45.980609,
+          "lon": -88.398401,
+          "sourceLocation": "https://services3.arcgis.com/Jdnp1TjADvSDxMAX/arcgis/rest/services/PRDBASPublicView/FeatureServer/0/query?where=OBJECTID%3D474&outFields=*&outSR=4326&f=json"
+        }
+      }
+    },
+    {
+      "id": "carney-dam-to-florence-2651",
+      "putIn": "Carney Dam",
+      "takeOut": "Brule River Access — Town of Florence #2651",
+      "putInAccessId": "acc-a1c96faab4a85e4392e8",
+      "takeOutAccessId": "acc-93c71ff58bff5c24a474",
+      "miles": 6.2,
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "Start at Carney Dam and follow the channel south of the island to the Florence #2651 carry-in. Check bridge clearance and river conditions.",
+      "notices": [
+        {
+          "title": "Natural bank access at Carney Dam",
+          "text": "Carney Dam is the Michigan DNR site name. Use the signed bank approach at the end of the access track. The dotted line ends or starts on the river nearby.",
+          "sourceUrl": "https://services3.arcgis.com/Jdnp1TjADvSDxMAX/arcgis/rest/services/PRDBASPublicView/FeatureServer/0/query?where=OBJECTID%3D474&outFields=*&outSR=4326&f=json",
+          "sourceName": "Michigan DNR public boating access",
+          "checkedOn": "2026-12-04"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "sourceName": "Float ETA · reviewed border Brule imagery",
+        "sourceUrl": "https://services3.arcgis.com/Jdnp1TjADvSDxMAX/arcgis/rest/services/PRDBASPublicView/FeatureServer/0/query?where=OBJECTID%3D474&outFields=*&outSR=4326&f=json",
+        "checkedOn": "2026-12-04",
+        "streamId": "Brule River",
+        "note": "Planning mileage follows the reviewed river course between the water points beside the named accesses.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "brule-river-access-town-of-florence-2643-to-brule-river-access-town-of-florence-2651",
+          "parentSha256": "bf5926075f23ce93df8b9dd6975e65b8c97d573b427c926f512e761ea27cb893",
+          "interval": {
+            "start": {
+              "segment": 169,
+              "fraction": 1.0
+            },
+            "end": {
+              "segment": 494,
+              "fraction": 0.9998216806375086
+            }
+          },
+          "measuredMiles": 6.223660789468916,
+          "reviewNote": "The two dated aerial views support the Carney Dam approach and its shared water point."
+        },
+        "putIn": {
+          "name": "Carney Dam",
+          "lat": 45.980609,
+          "lon": -88.398401,
+          "sourceLocation": "https://services3.arcgis.com/Jdnp1TjADvSDxMAX/arcgis/rest/services/PRDBASPublicView/FeatureServer/0/query?where=OBJECTID%3D474&outFields=*&outSR=4326&f=json"
+        },
+        "takeOut": {
+          "name": "Brule River Access — Town of Florence #2651",
+          "lat": 45.96011044639976,
+          "lon": -88.3199627428035,
+          "sourceLocation": "https://dnrmaps.wi.gov/arcgis2/rest/services/PR_Recreation/PR_Boat_Access_Shore_Fishing_WTM_Ext/MapServer/2/query?where=BOATLANDING_SEQ_NO%3D3066&outFields=BOATLANDING_SEQ_NO%2CLMS_BOAT_LANDING_NAME%2CLANDING_TYPE_CODE%2CRAMP_TYPE_CODE%2COWNERSHIP_NAME_TEXT%2COWNERSHIP_MANAGER_NAME_TEXT%2CLL_LAT_DD_AMT%2CLL_LONG_DD_AMT%2CWATERBODY_NAME_TEXT%2CCOUNTY_NAME_TEXT%2CMUNICIPALITY_NAME_TEXT%2CABANDON_FLAG&outSR=4326&f=json"
+        }
+      }
+    },
+    {
+      "id": "carney-dam-to-brule-bridge",
+      "putIn": "Carney Dam",
+      "takeOut": "Brule Bridge Access",
+      "putInAccessId": "acc-a1c96faab4a85e4392e8",
+      "takeOutAccessId": "acc-97f7300de46a56c0a7a2",
+      "miles": 9.7,
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "Start at Carney Dam, pass the Florence #2651 carry-in and take out at Brule Bridge before the operating dam. Check bridge clearance and river conditions.",
+      "notices": [
+        {
+          "title": "Natural bank access at Carney Dam",
+          "text": "Carney Dam is the Michigan DNR site name. Use the signed bank approach at the end of the access track. The dotted line ends or starts on the river nearby.",
+          "sourceUrl": "https://services3.arcgis.com/Jdnp1TjADvSDxMAX/arcgis/rest/services/PRDBASPublicView/FeatureServer/0/query?where=OBJECTID%3D474&outFields=*&outSR=4326&f=json",
+          "sourceName": "Michigan DNR public boating access",
+          "checkedOn": "2026-12-04"
+        },
+        {
+          "title": "Take out upstream of Brule Dam",
+          "text": "Use Brule Bridge Access. Its pin marks the approximate facility area. The operating hydroelectric dam is farther downstream.",
+          "sourceUrl": "https://apps.dnr.wi.gov/swims/Documents/DownloadDocument?id=368918603#page=15",
+          "sourceName": "Wisconsin DNR hydroelectric inventory",
+          "checkedOn": "2026-12-04"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "sourceName": "Float ETA · reviewed border Brule imagery",
+        "sourceUrl": "https://services3.arcgis.com/Jdnp1TjADvSDxMAX/arcgis/rest/services/PRDBASPublicView/FeatureServer/0/query?where=OBJECTID%3D474&outFields=*&outSR=4326&f=json",
+        "checkedOn": "2026-12-04",
+        "streamId": "Brule River",
+        "note": "Planning mileage follows the reviewed river course between the water points beside the named accesses.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "florence-2643-to-brule-bridge",
+          "parentSha256": "a1e1788bd2a2f508ac6bb25cfe27409bf228df6646abc3ef7851a84220971ab5",
+          "interval": {
+            "start": {
+              "segment": 169,
+              "fraction": 1.0
+            },
+            "end": {
+              "segment": 623,
+              "fraction": 0.9994531779554602
+            }
+          },
+          "measuredMiles": 9.717062279103306,
+          "reviewNote": "The two dated aerial views support the Carney Dam approach and its shared water point."
+        },
+        "putIn": {
+          "name": "Carney Dam",
+          "lat": 45.980609,
+          "lon": -88.398401,
+          "sourceLocation": "https://services3.arcgis.com/Jdnp1TjADvSDxMAX/arcgis/rest/services/PRDBASPublicView/FeatureServer/0/query?where=OBJECTID%3D474&outFields=*&outSR=4326&f=json"
+        },
+        "takeOut": {
+          "name": "Brule Bridge Access",
+          "lat": 45.958217778866775,
+          "lon": -88.26573574497,
+          "sourceLocation": "https://dnrmaps.wi.gov/arcgis2/rest/services/PR_Recreation/PR_Boat_Access_Shore_Fishing_WTM_Ext/MapServer/2/query?where=BOATLANDING_SEQ_NO%3D3067&outFields=BOATLANDING_SEQ_NO%2CLMS_BOAT_LANDING_NAME%2CLANDING_TYPE_CODE%2CRAMP_TYPE_CODE%2COWNERSHIP_NAME_TEXT%2COWNERSHIP_MANAGER_NAME_TEXT%2CLL_LAT_DD_AMT%2CLL_LONG_DD_AMT%2CWATERBODY_NAME_TEXT%2CCOUNTY_NAME_TEXT%2CMUNICIPALITY_NAME_TEXT%2CABANDON_FLAG&outSR=4326&f=json"
+        }
+      }
+    },
+    {
+      "id": "access-2-to-florence-2651",
+      "putIn": "Brule River Access 2",
+      "takeOut": "Brule River Access — Town of Florence #2651",
+      "putInAccessId": "acc-2de0f4cbe32f520e8be6",
+      "takeOutAccessId": "acc-93c71ff58bff5c24a474",
+      "miles": 13.7,
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "Launch below the Access 2 road crossing and continue past Florence #2643. Take out at the Florence #2651 carry-in.",
+      "notices": [],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "sourceName": "Float ETA · reviewed border Brule reaches",
+        "sourceUrl": "https://www.florencecountywi.com/departments/forestry-and-parks/recreation/boat-landings-and-carry-in-access-sites/",
+        "checkedOn": "2026-12-04",
+        "streamId": "Brule River",
+        "note": "Planning miles follow the reviewed water course between the access points.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "measuredMiles": 13.736056436059263,
+          "reviewNote": "The combined course reuses the reviewed water stations and dated imagery.",
+          "components": [
+            {
+              "sectionId": "brule-river-access-2-to-brule-river-access-town-of-florence-2643",
+              "sha256": "e99905e7461bed5354ffae9fc70003ed6eee445294e151726300a7dc59992b55"
+            },
+            {
+              "sectionId": "brule-river-access-town-of-florence-2643-to-brule-river-access-town-of-florence-2651",
+              "sha256": "bf5926075f23ce93df8b9dd6975e65b8c97d573b427c926f512e761ea27cb893"
+            }
+          ]
+        },
+        "putIn": {
+          "name": "Brule River Access 2",
+          "lat": 46.00184714070567,
+          "lon": -88.50108794699842,
+          "sourceLocation": "https://dnrmaps.wi.gov/arcgis2/rest/services/PR_Recreation/PR_Boat_Access_Shore_Fishing_WTM_Ext/MapServer/2/query?where=BOATLANDING_SEQ_NO%3D3057&outFields=BOATLANDING_SEQ_NO%2CLMS_BOAT_LANDING_NAME%2CLANDING_TYPE_CODE%2CRAMP_TYPE_CODE%2COWNERSHIP_NAME_TEXT%2COWNERSHIP_MANAGER_NAME_TEXT%2CLL_LAT_DD_AMT%2CLL_LONG_DD_AMT%2CWATERBODY_NAME_TEXT%2CCOUNTY_NAME_TEXT%2CMUNICIPALITY_NAME_TEXT%2CABANDON_FLAG&outSR=4326&f=json"
+        },
+        "takeOut": {
+          "name": "Brule River Access — Town of Florence #2651",
+          "lat": 45.96011044639976,
+          "lon": -88.3199627428035,
+          "sourceLocation": "https://dnrmaps.wi.gov/arcgis2/rest/services/PR_Recreation/PR_Boat_Access_Shore_Fishing_WTM_Ext/MapServer/2/query?where=BOATLANDING_SEQ_NO%3D3066&outFields=BOATLANDING_SEQ_NO%2CLMS_BOAT_LANDING_NAME%2CLANDING_TYPE_CODE%2CRAMP_TYPE_CODE%2COWNERSHIP_NAME_TEXT%2COWNERSHIP_MANAGER_NAME_TEXT%2CLL_LAT_DD_AMT%2CLL_LONG_DD_AMT%2CWATERBODY_NAME_TEXT%2CCOUNTY_NAME_TEXT%2CMUNICIPALITY_NAME_TEXT%2CABANDON_FLAG&outSR=4326&f=json"
+        }
+      }
+    },
+    {
+      "id": "access-2-to-brule-bridge",
+      "putIn": "Brule River Access 2",
+      "takeOut": "Brule Bridge Access",
+      "putInAccessId": "acc-2de0f4cbe32f520e8be6",
+      "takeOutAccessId": "acc-97f7300de46a56c0a7a2",
+      "miles": 17.2,
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "Launch below the Access 2 road crossing. Continue past the two Florence carry-ins and take out at the approximate Brule Bridge access area upstream of the operating dam.",
+      "notices": [
+        {
+          "title": "Take out upstream of Brule Dam",
+          "text": "Use the approximate Brule Bridge access area. The operating hydroelectric dam is farther downstream.",
+          "sourceName": "Wisconsin DNR hydroelectric inventory",
+          "sourceUrl": "https://apps.dnr.wi.gov/swims/Documents/DownloadDocument?id=368918603#page=15",
+          "checkedOn": "2026-12-04"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "sourceName": "Float ETA · reviewed border Brule reaches",
+        "sourceUrl": "https://www.florencecountywi.com/departments/forestry-and-parks/recreation/boat-landings-and-carry-in-access-sites/",
+        "checkedOn": "2026-12-04",
+        "streamId": "Brule River",
+        "note": "Planning miles follow the reviewed water course between the access points.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "measuredMiles": 17.229499903985896,
+          "reviewNote": "The combined course reuses the reviewed water stations and dated imagery.",
+          "components": [
+            {
+              "sectionId": "brule-river-access-2-to-brule-river-access-town-of-florence-2643",
+              "sha256": "e99905e7461bed5354ffae9fc70003ed6eee445294e151726300a7dc59992b55"
+            },
+            {
+              "sectionId": "brule-river-access-town-of-florence-2643-to-brule-river-access-town-of-florence-2651",
+              "sha256": "bf5926075f23ce93df8b9dd6975e65b8c97d573b427c926f512e761ea27cb893"
+            },
+            {
+              "sectionId": "brule-river-access-town-of-florence-2651-to-brule-bridge-access",
+              "sha256": "e86f9e77d811fa78fa8dc71656ebd8b770809118af7a8906481fa2444fab6e2b"
+            }
+          ]
+        },
+        "putIn": {
+          "name": "Brule River Access 2",
+          "lat": 46.00184714070567,
+          "lon": -88.50108794699842,
+          "sourceLocation": "https://dnrmaps.wi.gov/arcgis2/rest/services/PR_Recreation/PR_Boat_Access_Shore_Fishing_WTM_Ext/MapServer/2/query?where=BOATLANDING_SEQ_NO%3D3057&outFields=BOATLANDING_SEQ_NO%2CLMS_BOAT_LANDING_NAME%2CLANDING_TYPE_CODE%2CRAMP_TYPE_CODE%2COWNERSHIP_NAME_TEXT%2COWNERSHIP_MANAGER_NAME_TEXT%2CLL_LAT_DD_AMT%2CLL_LONG_DD_AMT%2CWATERBODY_NAME_TEXT%2CCOUNTY_NAME_TEXT%2CMUNICIPALITY_NAME_TEXT%2CABANDON_FLAG&outSR=4326&f=json"
+        },
+        "takeOut": {
+          "name": "Brule Bridge Access",
+          "lat": 45.958217778866775,
+          "lon": -88.26573574497,
+          "sourceLocation": "https://dnrmaps.wi.gov/arcgis2/rest/services/PR_Recreation/PR_Boat_Access_Shore_Fishing_WTM_Ext/MapServer/2/query?where=BOATLANDING_SEQ_NO%3D3067&outFields=BOATLANDING_SEQ_NO%2CLMS_BOAT_LANDING_NAME%2CLANDING_TYPE_CODE%2CRAMP_TYPE_CODE%2COWNERSHIP_NAME_TEXT%2COWNERSHIP_MANAGER_NAME_TEXT%2CLL_LAT_DD_AMT%2CLL_LONG_DD_AMT%2CWATERBODY_NAME_TEXT%2CCOUNTY_NAME_TEXT%2CMUNICIPALITY_NAME_TEXT%2CABANDON_FLAG&outSR=4326&f=json"
+        }
+      }
+    },
+    {
+      "id": "access-2-to-carney-dam",
+      "putIn": "Brule River Access 2",
+      "takeOut": "Carney Dam",
+      "putInAccessId": "acc-2de0f4cbe32f520e8be6",
+      "takeOutAccessId": "acc-a1c96faab4a85e4392e8",
+      "miles": 7.5,
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "Launch below the Access 2 road crossing. Take out at the natural Carney Dam access on the Michigan bank.",
+      "notices": [
+        {
+          "title": "Natural bank access at Carney Dam",
+          "text": "Use the Michigan DNR access approach at the end of the track. Follow posted signs.",
+          "sourceName": "Michigan DNR",
+          "sourceUrl": "https://services3.arcgis.com/Jdnp1TjADvSDxMAX/arcgis/rest/services/PRDBASPublicView/FeatureServer/0/query?where=OBJECTID%3D474&outFields=*&outSR=4326&f=json",
+          "checkedOn": "2026-12-04"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "sourceName": "Float ETA · reviewed border Brule reaches",
+        "sourceUrl": "https://www.florencecountywi.com/departments/forestry-and-parks/recreation/boat-landings-and-carry-in-access-sites/",
+        "checkedOn": "2026-12-04",
+        "streamId": "Brule River",
+        "note": "Planning miles follow the reviewed water course between the access points.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "measuredMiles": 7.51239488565415,
+          "reviewNote": "The combined course reuses the reviewed water stations and dated imagery.",
+          "parentSectionId": "access-2-to-florence-2651",
+          "parentSha256": "4068b3509fb410fec3523da279ab7129feba0c2a45559e8fc1cdc7119e1c8dcf",
+          "interval": {
+            "start": {
+              "segment": 0,
+              "fraction": 0.0
+            },
+            "end": {
+              "segment": 306,
+              "fraction": 1.0
+            }
+          }
+        },
+        "putIn": {
+          "name": "Brule River Access 2",
+          "lat": 46.00184714070567,
+          "lon": -88.50108794699842,
+          "sourceLocation": "https://dnrmaps.wi.gov/arcgis2/rest/services/PR_Recreation/PR_Boat_Access_Shore_Fishing_WTM_Ext/MapServer/2/query?where=BOATLANDING_SEQ_NO%3D3057&outFields=BOATLANDING_SEQ_NO%2CLMS_BOAT_LANDING_NAME%2CLANDING_TYPE_CODE%2CRAMP_TYPE_CODE%2COWNERSHIP_NAME_TEXT%2COWNERSHIP_MANAGER_NAME_TEXT%2CLL_LAT_DD_AMT%2CLL_LONG_DD_AMT%2CWATERBODY_NAME_TEXT%2CCOUNTY_NAME_TEXT%2CMUNICIPALITY_NAME_TEXT%2CABANDON_FLAG&outSR=4326&f=json"
+        },
+        "takeOut": {
+          "name": "Carney Dam",
+          "lat": 45.980609,
+          "lon": -88.398401,
+          "sourceLocation": "https://services3.arcgis.com/Jdnp1TjADvSDxMAX/arcgis/rest/services/PRDBASPublicView/FeatureServer/0/query?where=OBJECTID%3D474&outFields=*&outSR=4326&f=json"
+        }
+      }
     }
   ],
   "gaugeRelationship": "representative"

@@ -1,0 +1,2503 @@
+{
+  "id": "saline-river-lower",
+  "name": "Lower Saline River — Highway 167 to Longview",
+  "state": "AR",
+  "timezone": "America/Chicago",
+  "lat": 33.701264,
+  "lon": -92.02603,
+  "blurb": "Nine boating facilities connect the Lower Saline from Highway 167 to Longview. Choose a shorter trip from Lee’s Ferry, Rye, or Ozment Bluff, or combine stretches for a longer float.",
+  "gauge": "07363500",
+  "gaugeName": "Saline River near Rye, AR",
+  "gaugeRelationship": "representative",
+  "refFlowCfs": null,
+  "refSpeedMph": null,
+  "timing": {
+    "mode": "unavailable",
+    "note": "The Rye gauge measures flow on this stretch. A travel-time model has yet to be calibrated."
+  },
+  "sections": [
+    {
+      "id": "cowford-to-hwy-278",
+      "putIn": "Cowford Boat Ramp",
+      "takeOut": "Hwy 278 Boat Ramp",
+      "putInAccessId": "acc-fa1ebe9ae41b5016a46e",
+      "takeOutAccessId": "acc-f5ce1e8936e45566b9b4",
+      "miles": 17.1,
+      "difficulty": "Not rated",
+      "notes": "Follow the approach road to the Cowford launch on the west bank. The facility marker is inland of the water. Use the ramp on the southwest side of the Highway 278 bridge. Sandbars and the open channel can shift with river level.",
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "sourceName": "Float ETA · Lower Saline River main-channel trace",
+        "sourceUrl": "https://planetarycomputer.microsoft.com/dataset/naip",
+        "streamId": "Lower Saline River — Highway 167 to Longview",
+        "checkedOn": "2026-11-28",
+        "note": "Mileage follows the mapped river between access areas. Ramp approaches vary with water level.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "hwy-167-to-longview",
+          "parentSha256": "74ec250435a1938b3fb2b21a104d49f6729efa18f2964296759777bb44775ef8",
+          "interval": {
+            "start": {
+              "segment": 3978,
+              "fraction": 1.0
+            },
+            "end": {
+              "segment": 5135,
+              "fraction": 0.4414423307370609
+            }
+          },
+          "measuredMiles": 17.14004997666194,
+          "reviewNote": "Sliced the imagery-reviewed Highway 167 to Longview course at the documented access areas."
+        },
+        "putIn": {
+          "name": "Cowford Boat Ramp",
+          "lat": 33.746071,
+          "lon": -92.060373,
+          "sourceLocation": "Cowford Boat Ramp"
+        },
+        "takeOut": {
+          "name": "Hwy 278 Boat Ramp",
+          "lat": 33.606843,
+          "lon": -92.011476,
+          "sourceLocation": "Hwy 278 Boat Ramp"
+        }
+      }
+    },
+    {
+      "id": "cowford-to-hwy-15-63",
+      "putIn": "Cowford Boat Ramp",
+      "takeOut": "Hwy 15/63 Boat Ramp",
+      "putInAccessId": "acc-fa1ebe9ae41b5016a46e",
+      "takeOutAccessId": "acc-cf664277d59f54a3a9d5",
+      "miles": 5.5,
+      "difficulty": "Not rated",
+      "notes": "Follow the approach road to the Cowford launch on the west bank. The facility marker is inland of the water. Use the concrete ramp northeast of the Highway 15/63 bridge near Rye. Sandbars and the open channel can shift with river level.",
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "sourceName": "Float ETA · Lower Saline River main-channel trace",
+        "sourceUrl": "https://planetarycomputer.microsoft.com/dataset/naip",
+        "streamId": "Lower Saline River — Highway 167 to Longview",
+        "checkedOn": "2026-11-28",
+        "note": "Mileage follows the mapped river between access areas. Ramp approaches vary with water level.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "hwy-167-to-longview",
+          "parentSha256": "74ec250435a1938b3fb2b21a104d49f6729efa18f2964296759777bb44775ef8",
+          "interval": {
+            "start": {
+              "segment": 3978,
+              "fraction": 1.0
+            },
+            "end": {
+              "segment": 4363,
+              "fraction": 0.5415808171949889
+            }
+          },
+          "measuredMiles": 5.505976380759548,
+          "reviewNote": "Sliced the imagery-reviewed Highway 167 to Longview course at the documented access areas."
+        },
+        "putIn": {
+          "name": "Cowford Boat Ramp",
+          "lat": 33.746071,
+          "lon": -92.060373,
+          "sourceLocation": "Cowford Boat Ramp"
+        },
+        "takeOut": {
+          "name": "Hwy 15/63 Boat Ramp",
+          "lat": 33.701264,
+          "lon": -92.02603,
+          "sourceLocation": "Hwy 15/63 Boat Ramp"
+        }
+      }
+    },
+    {
+      "id": "hwy-15-63-to-hwy-278",
+      "putIn": "Hwy 15/63 Boat Ramp",
+      "takeOut": "Hwy 278 Boat Ramp",
+      "putInAccessId": "acc-cf664277d59f54a3a9d5",
+      "takeOutAccessId": "acc-f5ce1e8936e45566b9b4",
+      "miles": 11.6,
+      "difficulty": "Not rated",
+      "notes": "Use the concrete ramp northeast of the Highway 15/63 bridge near Rye. Use the ramp on the southwest side of the Highway 278 bridge. Sandbars and the open channel can shift with river level.",
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "sourceName": "Float ETA · Lower Saline River main-channel trace",
+        "sourceUrl": "https://planetarycomputer.microsoft.com/dataset/naip",
+        "streamId": "Lower Saline River — Highway 167 to Longview",
+        "checkedOn": "2026-11-28",
+        "note": "Mileage follows the mapped river between access areas. Ramp approaches vary with water level.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "hwy-167-to-longview",
+          "parentSha256": "74ec250435a1938b3fb2b21a104d49f6729efa18f2964296759777bb44775ef8",
+          "interval": {
+            "start": {
+              "segment": 4363,
+              "fraction": 0.5415808171949889
+            },
+            "end": {
+              "segment": 5135,
+              "fraction": 0.4414423307370609
+            }
+          },
+          "measuredMiles": 11.634073595902413,
+          "reviewNote": "Sliced the imagery-reviewed Highway 167 to Longview course at the documented access areas."
+        },
+        "putIn": {
+          "name": "Hwy 15/63 Boat Ramp",
+          "lat": 33.701264,
+          "lon": -92.02603,
+          "sourceLocation": "Hwy 15/63 Boat Ramp"
+        },
+        "takeOut": {
+          "name": "Hwy 278 Boat Ramp",
+          "lat": 33.606843,
+          "lon": -92.011476,
+          "sourceLocation": "Hwy 278 Boat Ramp"
+        }
+      }
+    },
+    {
+      "id": "cowford-to-longview",
+      "putIn": "Cowford Boat Ramp",
+      "takeOut": "Longview Boat Ramp",
+      "putInAccessId": "acc-fa1ebe9ae41b5016a46e",
+      "takeOutAccessId": "acc-0bb7bcb4e6665ddf8192",
+      "miles": 42.1,
+      "difficulty": "Not rated",
+      "notes": "Follow the approach road to the Cowford launch on the west bank. The facility marker is inland of the water. Use the Longview ramp on the northeast bank where the access road reaches the river. This is a long stretch. Arrange your shuttle and any overnight stop in advance.",
+      "notices": [
+        {
+          "title": "Casey Jones leased lands",
+          "text": "Some nearby tracts are privately owned and managed for recreation. Check the area rules before stopping or camping on shore.",
+          "sourceName": "Arkansas Game and Fish Commission",
+          "sourceUrl": "https://www.agfc.com/wma/casey-jones-wma/",
+          "checkedOn": "2026-11-28"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "sourceName": "Float ETA · Lower Saline River main-channel trace",
+        "sourceUrl": "https://planetarycomputer.microsoft.com/dataset/naip",
+        "streamId": "Lower Saline River — Highway 167 to Longview",
+        "checkedOn": "2026-11-28",
+        "note": "Mileage follows the mapped river between access areas. Ramp approaches vary with water level.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "hwy-167-to-longview",
+          "parentSha256": "74ec250435a1938b3fb2b21a104d49f6729efa18f2964296759777bb44775ef8",
+          "interval": {
+            "start": {
+              "segment": 3978,
+              "fraction": 1.0
+            },
+            "end": {
+              "segment": 6789,
+              "fraction": 0.9858219058865999
+            }
+          },
+          "measuredMiles": 42.08282313998921,
+          "reviewNote": "Sliced the imagery-reviewed Highway 167 to Longview course at the documented access areas."
+        },
+        "putIn": {
+          "name": "Cowford Boat Ramp",
+          "lat": 33.746071,
+          "lon": -92.060373,
+          "sourceLocation": "Cowford Boat Ramp"
+        },
+        "takeOut": {
+          "name": "Longview Boat Ramp",
+          "lat": 33.379529,
+          "lon": -91.959804,
+          "sourceLocation": "Longview Boat Ramp"
+        }
+      }
+    },
+    {
+      "id": "cowford-to-ozment-bluff",
+      "putIn": "Cowford Boat Ramp",
+      "takeOut": "Ozment Bluff Boat Ramp",
+      "putInAccessId": "acc-fa1ebe9ae41b5016a46e",
+      "takeOutAccessId": "acc-b3529ab8ac2c564bb6d7",
+      "miles": 30.2,
+      "difficulty": "Not rated",
+      "notes": "Follow the approach road to the Cowford launch on the west bank. The facility marker is inland of the water. Use the concrete ramp at Ozment Bluff on the east bank, at the end of the access road. This is a long stretch. Arrange your shuttle and any overnight stop in advance.",
+      "notices": [
+        {
+          "title": "Casey Jones leased lands",
+          "text": "Some nearby tracts are privately owned and managed for recreation. Check the area rules before stopping or camping on shore.",
+          "sourceName": "Arkansas Game and Fish Commission",
+          "sourceUrl": "https://www.agfc.com/wma/casey-jones-wma/",
+          "checkedOn": "2026-11-28"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "sourceName": "Float ETA · Lower Saline River main-channel trace",
+        "sourceUrl": "https://planetarycomputer.microsoft.com/dataset/naip",
+        "streamId": "Lower Saline River — Highway 167 to Longview",
+        "checkedOn": "2026-11-28",
+        "note": "Mileage follows the mapped river between access areas. Ramp approaches vary with water level.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "hwy-167-to-longview",
+          "parentSha256": "74ec250435a1938b3fb2b21a104d49f6729efa18f2964296759777bb44775ef8",
+          "interval": {
+            "start": {
+              "segment": 3978,
+              "fraction": 1.0
+            },
+            "end": {
+              "segment": 6066,
+              "fraction": 1.0
+            }
+          },
+          "measuredMiles": 30.169239882147362,
+          "reviewNote": "Sliced the imagery-reviewed Highway 167 to Longview course at the documented access areas."
+        },
+        "putIn": {
+          "name": "Cowford Boat Ramp",
+          "lat": 33.746071,
+          "lon": -92.060373,
+          "sourceLocation": "Cowford Boat Ramp"
+        },
+        "takeOut": {
+          "name": "Ozment Bluff Boat Ramp",
+          "lat": 33.499352,
+          "lon": -91.99931,
+          "sourceLocation": "Ozment Bluff Boat Ramp"
+        }
+      }
+    },
+    {
+      "id": "cowford-to-bradley-339",
+      "putIn": "Cowford Boat Ramp",
+      "takeOut": "Bradley Road 339 Boat Ramp",
+      "putInAccessId": "acc-fa1ebe9ae41b5016a46e",
+      "takeOutAccessId": "acc-a7c70c1dd07952419e6b",
+      "miles": 33.1,
+      "difficulty": "Not rated",
+      "notes": "Follow the approach road to the Cowford launch on the west bank. The facility marker is inland of the water. From Arkansas Highway 8 south of Sumpter, take Bradley Road 339 east about 2.5 miles to the west-bank boat ramp. Follow posted access signs. This is a long stretch. Arrange your shuttle and any overnight stop in advance.",
+      "notices": [
+        {
+          "title": "Casey Jones leased lands",
+          "text": "Some nearby tracts are privately owned and managed for recreation. Check the area rules before stopping or camping on shore.",
+          "sourceName": "Arkansas Game and Fish Commission",
+          "sourceUrl": "https://www.agfc.com/wma/casey-jones-wma/",
+          "checkedOn": "2026-11-28"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "sourceName": "Float ETA · Lower Saline River main-channel trace",
+        "sourceUrl": "https://planetarycomputer.microsoft.com/dataset/naip",
+        "streamId": "Lower Saline River — Highway 167 to Longview",
+        "checkedOn": "2026-11-28",
+        "note": "Mileage follows the mapped river between access areas. Ramp approaches vary with water level.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "hwy-167-to-longview",
+          "parentSha256": "74ec250435a1938b3fb2b21a104d49f6729efa18f2964296759777bb44775ef8",
+          "interval": {
+            "start": {
+              "segment": 3978,
+              "fraction": 1.0
+            },
+            "end": {
+              "segment": 6247,
+              "fraction": 0.6686677534614476
+            }
+          },
+          "measuredMiles": 33.10405536614503,
+          "reviewNote": "Sliced the imagery-reviewed Highway 167 to Longview course at the documented access areas."
+        },
+        "putIn": {
+          "name": "Cowford Boat Ramp",
+          "lat": 33.746071,
+          "lon": -92.060373,
+          "sourceLocation": "Cowford Boat Ramp"
+        },
+        "takeOut": {
+          "name": "Bradley Road 339 Boat Ramp",
+          "lat": 33.46914249358455,
+          "lon": -92.00748148810537,
+          "sourceLocation": "Bradley Road 339 Boat Ramp"
+        }
+      }
+    },
+    {
+      "id": "hwy-15-63-to-ozment-bluff",
+      "putIn": "Hwy 15/63 Boat Ramp",
+      "takeOut": "Ozment Bluff Boat Ramp",
+      "putInAccessId": "acc-cf664277d59f54a3a9d5",
+      "takeOutAccessId": "acc-b3529ab8ac2c564bb6d7",
+      "miles": 24.7,
+      "difficulty": "Not rated",
+      "notes": "Use the concrete ramp northeast of the Highway 15/63 bridge near Rye. Use the concrete ramp at Ozment Bluff on the east bank, at the end of the access road.",
+      "notices": [
+        {
+          "title": "Casey Jones leased lands",
+          "text": "Some nearby tracts are privately owned and managed for recreation. Check the area rules before stopping or camping on shore.",
+          "sourceName": "Arkansas Game and Fish Commission",
+          "sourceUrl": "https://www.agfc.com/wma/casey-jones-wma/",
+          "checkedOn": "2026-11-28"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "sourceName": "Float ETA · Lower Saline River main-channel trace",
+        "sourceUrl": "https://planetarycomputer.microsoft.com/dataset/naip",
+        "streamId": "Lower Saline River — Highway 167 to Longview",
+        "checkedOn": "2026-11-28",
+        "note": "Mileage follows the mapped river between access areas. Ramp approaches vary with water level.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "hwy-167-to-longview",
+          "parentSha256": "74ec250435a1938b3fb2b21a104d49f6729efa18f2964296759777bb44775ef8",
+          "interval": {
+            "start": {
+              "segment": 4363,
+              "fraction": 0.5415808171949889
+            },
+            "end": {
+              "segment": 6066,
+              "fraction": 1.0
+            }
+          },
+          "measuredMiles": 24.663263501387842,
+          "reviewNote": "Sliced the imagery-reviewed Highway 167 to Longview course at the documented access areas."
+        },
+        "putIn": {
+          "name": "Hwy 15/63 Boat Ramp",
+          "lat": 33.701264,
+          "lon": -92.02603,
+          "sourceLocation": "Hwy 15/63 Boat Ramp"
+        },
+        "takeOut": {
+          "name": "Ozment Bluff Boat Ramp",
+          "lat": 33.499352,
+          "lon": -91.99931,
+          "sourceLocation": "Ozment Bluff Boat Ramp"
+        }
+      }
+    },
+    {
+      "id": "hwy-15-63-to-bradley-339",
+      "putIn": "Hwy 15/63 Boat Ramp",
+      "takeOut": "Bradley Road 339 Boat Ramp",
+      "putInAccessId": "acc-cf664277d59f54a3a9d5",
+      "takeOutAccessId": "acc-a7c70c1dd07952419e6b",
+      "miles": 27.6,
+      "difficulty": "Not rated",
+      "notes": "Use the concrete ramp northeast of the Highway 15/63 bridge near Rye. From Arkansas Highway 8 south of Sumpter, take Bradley Road 339 east about 2.5 miles to the west-bank boat ramp. Follow posted access signs. This is a long stretch. Arrange your shuttle and any overnight stop in advance.",
+      "notices": [
+        {
+          "title": "Casey Jones leased lands",
+          "text": "Some nearby tracts are privately owned and managed for recreation. Check the area rules before stopping or camping on shore.",
+          "sourceName": "Arkansas Game and Fish Commission",
+          "sourceUrl": "https://www.agfc.com/wma/casey-jones-wma/",
+          "checkedOn": "2026-11-28"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "sourceName": "Float ETA · Lower Saline River main-channel trace",
+        "sourceUrl": "https://planetarycomputer.microsoft.com/dataset/naip",
+        "streamId": "Lower Saline River — Highway 167 to Longview",
+        "checkedOn": "2026-11-28",
+        "note": "Mileage follows the mapped river between access areas. Ramp approaches vary with water level.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "hwy-167-to-longview",
+          "parentSha256": "74ec250435a1938b3fb2b21a104d49f6729efa18f2964296759777bb44775ef8",
+          "interval": {
+            "start": {
+              "segment": 4363,
+              "fraction": 0.5415808171949889
+            },
+            "end": {
+              "segment": 6247,
+              "fraction": 0.6686677534614476
+            }
+          },
+          "measuredMiles": 27.598078985385506,
+          "reviewNote": "Sliced the imagery-reviewed Highway 167 to Longview course at the documented access areas."
+        },
+        "putIn": {
+          "name": "Hwy 15/63 Boat Ramp",
+          "lat": 33.701264,
+          "lon": -92.02603,
+          "sourceLocation": "Hwy 15/63 Boat Ramp"
+        },
+        "takeOut": {
+          "name": "Bradley Road 339 Boat Ramp",
+          "lat": 33.46914249358455,
+          "lon": -92.00748148810537,
+          "sourceLocation": "Bradley Road 339 Boat Ramp"
+        }
+      }
+    },
+    {
+      "id": "hwy-15-63-to-longview",
+      "putIn": "Hwy 15/63 Boat Ramp",
+      "takeOut": "Longview Boat Ramp",
+      "putInAccessId": "acc-cf664277d59f54a3a9d5",
+      "takeOutAccessId": "acc-0bb7bcb4e6665ddf8192",
+      "miles": 36.6,
+      "difficulty": "Not rated",
+      "notes": "Use the concrete ramp northeast of the Highway 15/63 bridge near Rye. Use the Longview ramp on the northeast bank where the access road reaches the river. This is a long stretch. Arrange your shuttle and any overnight stop in advance.",
+      "notices": [
+        {
+          "title": "Casey Jones leased lands",
+          "text": "Some nearby tracts are privately owned and managed for recreation. Check the area rules before stopping or camping on shore.",
+          "sourceName": "Arkansas Game and Fish Commission",
+          "sourceUrl": "https://www.agfc.com/wma/casey-jones-wma/",
+          "checkedOn": "2026-11-28"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "sourceName": "Float ETA · Lower Saline River main-channel trace",
+        "sourceUrl": "https://planetarycomputer.microsoft.com/dataset/naip",
+        "streamId": "Lower Saline River — Highway 167 to Longview",
+        "checkedOn": "2026-11-28",
+        "note": "Mileage follows the mapped river between access areas. Ramp approaches vary with water level.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "hwy-167-to-longview",
+          "parentSha256": "74ec250435a1938b3fb2b21a104d49f6729efa18f2964296759777bb44775ef8",
+          "interval": {
+            "start": {
+              "segment": 4363,
+              "fraction": 0.5415808171949889
+            },
+            "end": {
+              "segment": 6789,
+              "fraction": 0.9858219058865999
+            }
+          },
+          "measuredMiles": 36.576846759229696,
+          "reviewNote": "Sliced the imagery-reviewed Highway 167 to Longview course at the documented access areas."
+        },
+        "putIn": {
+          "name": "Hwy 15/63 Boat Ramp",
+          "lat": 33.701264,
+          "lon": -92.02603,
+          "sourceLocation": "Hwy 15/63 Boat Ramp"
+        },
+        "takeOut": {
+          "name": "Longview Boat Ramp",
+          "lat": 33.379529,
+          "lon": -91.959804,
+          "sourceLocation": "Longview Boat Ramp"
+        }
+      }
+    },
+    {
+      "id": "hwy-278-to-ozment-bluff",
+      "putIn": "Hwy 278 Boat Ramp",
+      "takeOut": "Ozment Bluff Boat Ramp",
+      "putInAccessId": "acc-f5ce1e8936e45566b9b4",
+      "takeOutAccessId": "acc-b3529ab8ac2c564bb6d7",
+      "miles": 13.0,
+      "difficulty": "Not rated",
+      "notes": "Use the ramp on the southwest side of the Highway 278 bridge. Use the concrete ramp at Ozment Bluff on the east bank, at the end of the access road.",
+      "notices": [
+        {
+          "title": "Casey Jones leased lands",
+          "text": "Some nearby tracts are privately owned and managed for recreation. Check the area rules before stopping or camping on shore.",
+          "sourceName": "Arkansas Game and Fish Commission",
+          "sourceUrl": "https://www.agfc.com/wma/casey-jones-wma/",
+          "checkedOn": "2026-11-28"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "sourceName": "Float ETA · Lower Saline River main-channel trace",
+        "sourceUrl": "https://planetarycomputer.microsoft.com/dataset/naip",
+        "streamId": "Lower Saline River — Highway 167 to Longview",
+        "checkedOn": "2026-11-28",
+        "note": "Mileage follows the mapped river between access areas. Ramp approaches vary with water level.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "hwy-167-to-longview",
+          "parentSha256": "74ec250435a1938b3fb2b21a104d49f6729efa18f2964296759777bb44775ef8",
+          "interval": {
+            "start": {
+              "segment": 5135,
+              "fraction": 0.4414423307370609
+            },
+            "end": {
+              "segment": 6066,
+              "fraction": 1.0
+            }
+          },
+          "measuredMiles": 13.029189905485433,
+          "reviewNote": "Sliced the imagery-reviewed Highway 167 to Longview course at the documented access areas."
+        },
+        "putIn": {
+          "name": "Hwy 278 Boat Ramp",
+          "lat": 33.606843,
+          "lon": -92.011476,
+          "sourceLocation": "Hwy 278 Boat Ramp"
+        },
+        "takeOut": {
+          "name": "Ozment Bluff Boat Ramp",
+          "lat": 33.499352,
+          "lon": -91.99931,
+          "sourceLocation": "Ozment Bluff Boat Ramp"
+        }
+      }
+    },
+    {
+      "id": "hwy-278-to-bradley-339",
+      "putIn": "Hwy 278 Boat Ramp",
+      "takeOut": "Bradley Road 339 Boat Ramp",
+      "putInAccessId": "acc-f5ce1e8936e45566b9b4",
+      "takeOutAccessId": "acc-a7c70c1dd07952419e6b",
+      "miles": 16.0,
+      "difficulty": "Not rated",
+      "notes": "Use the ramp on the southwest side of the Highway 278 bridge. From Arkansas Highway 8 south of Sumpter, take Bradley Road 339 east about 2.5 miles to the west-bank boat ramp. Follow posted access signs.",
+      "notices": [
+        {
+          "title": "Casey Jones leased lands",
+          "text": "Some nearby tracts are privately owned and managed for recreation. Check the area rules before stopping or camping on shore.",
+          "sourceName": "Arkansas Game and Fish Commission",
+          "sourceUrl": "https://www.agfc.com/wma/casey-jones-wma/",
+          "checkedOn": "2026-11-28"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "sourceName": "Float ETA · Lower Saline River main-channel trace",
+        "sourceUrl": "https://planetarycomputer.microsoft.com/dataset/naip",
+        "streamId": "Lower Saline River — Highway 167 to Longview",
+        "checkedOn": "2026-11-28",
+        "note": "Mileage follows the mapped river between access areas. Ramp approaches vary with water level.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "hwy-167-to-longview",
+          "parentSha256": "74ec250435a1938b3fb2b21a104d49f6729efa18f2964296759777bb44775ef8",
+          "interval": {
+            "start": {
+              "segment": 5135,
+              "fraction": 0.4414423307370609
+            },
+            "end": {
+              "segment": 6247,
+              "fraction": 0.6686677534614476
+            }
+          },
+          "measuredMiles": 15.964005389483042,
+          "reviewNote": "Sliced the imagery-reviewed Highway 167 to Longview course at the documented access areas."
+        },
+        "putIn": {
+          "name": "Hwy 278 Boat Ramp",
+          "lat": 33.606843,
+          "lon": -92.011476,
+          "sourceLocation": "Hwy 278 Boat Ramp"
+        },
+        "takeOut": {
+          "name": "Bradley Road 339 Boat Ramp",
+          "lat": 33.46914249358455,
+          "lon": -92.00748148810537,
+          "sourceLocation": "Bradley Road 339 Boat Ramp"
+        }
+      }
+    },
+    {
+      "id": "hwy-278-to-longview",
+      "putIn": "Hwy 278 Boat Ramp",
+      "takeOut": "Longview Boat Ramp",
+      "putInAccessId": "acc-f5ce1e8936e45566b9b4",
+      "takeOutAccessId": "acc-0bb7bcb4e6665ddf8192",
+      "miles": 24.9,
+      "difficulty": "Not rated",
+      "notes": "Use the ramp on the southwest side of the Highway 278 bridge. Use the Longview ramp on the northeast bank where the access road reaches the river.",
+      "notices": [
+        {
+          "title": "Casey Jones leased lands",
+          "text": "Some nearby tracts are privately owned and managed for recreation. Check the area rules before stopping or camping on shore.",
+          "sourceName": "Arkansas Game and Fish Commission",
+          "sourceUrl": "https://www.agfc.com/wma/casey-jones-wma/",
+          "checkedOn": "2026-11-28"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "sourceName": "Float ETA · Lower Saline River main-channel trace",
+        "sourceUrl": "https://planetarycomputer.microsoft.com/dataset/naip",
+        "streamId": "Lower Saline River — Highway 167 to Longview",
+        "checkedOn": "2026-11-28",
+        "note": "Mileage follows the mapped river between access areas. Ramp approaches vary with water level.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "hwy-167-to-longview",
+          "parentSha256": "74ec250435a1938b3fb2b21a104d49f6729efa18f2964296759777bb44775ef8",
+          "interval": {
+            "start": {
+              "segment": 5135,
+              "fraction": 0.4414423307370609
+            },
+            "end": {
+              "segment": 6789,
+              "fraction": 0.9858219058865999
+            }
+          },
+          "measuredMiles": 24.94277316332723,
+          "reviewNote": "Sliced the imagery-reviewed Highway 167 to Longview course at the documented access areas."
+        },
+        "putIn": {
+          "name": "Hwy 278 Boat Ramp",
+          "lat": 33.606843,
+          "lon": -92.011476,
+          "sourceLocation": "Hwy 278 Boat Ramp"
+        },
+        "takeOut": {
+          "name": "Longview Boat Ramp",
+          "lat": 33.379529,
+          "lon": -91.959804,
+          "sourceLocation": "Longview Boat Ramp"
+        }
+      }
+    },
+    {
+      "id": "ozment-bluff-to-bradley-339",
+      "putIn": "Ozment Bluff Boat Ramp",
+      "takeOut": "Bradley Road 339 Boat Ramp",
+      "putInAccessId": "acc-b3529ab8ac2c564bb6d7",
+      "takeOutAccessId": "acc-a7c70c1dd07952419e6b",
+      "miles": 2.9,
+      "difficulty": "Not rated",
+      "notes": "Use the concrete ramp at Ozment Bluff on the east bank, at the end of the access road. From Arkansas Highway 8 south of Sumpter, take Bradley Road 339 east about 2.5 miles to the west-bank boat ramp. Follow posted access signs.",
+      "notices": [
+        {
+          "title": "Casey Jones leased lands",
+          "text": "Some nearby tracts are privately owned and managed for recreation. Check the area rules before stopping or camping on shore.",
+          "sourceName": "Arkansas Game and Fish Commission",
+          "sourceUrl": "https://www.agfc.com/wma/casey-jones-wma/",
+          "checkedOn": "2026-11-28"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "sourceName": "Float ETA · Lower Saline River main-channel trace",
+        "sourceUrl": "https://planetarycomputer.microsoft.com/dataset/naip",
+        "streamId": "Lower Saline River — Highway 167 to Longview",
+        "checkedOn": "2026-11-28",
+        "note": "Mileage follows the mapped river between access areas. Ramp approaches vary with water level.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "hwy-167-to-longview",
+          "parentSha256": "74ec250435a1938b3fb2b21a104d49f6729efa18f2964296759777bb44775ef8",
+          "interval": {
+            "start": {
+              "segment": 6066,
+              "fraction": 1.0
+            },
+            "end": {
+              "segment": 6247,
+              "fraction": 0.6686677534614476
+            }
+          },
+          "measuredMiles": 2.934815483997629,
+          "reviewNote": "Sliced the imagery-reviewed Highway 167 to Longview course at the documented access areas."
+        },
+        "putIn": {
+          "name": "Ozment Bluff Boat Ramp",
+          "lat": 33.499352,
+          "lon": -91.99931,
+          "sourceLocation": "Ozment Bluff Boat Ramp"
+        },
+        "takeOut": {
+          "name": "Bradley Road 339 Boat Ramp",
+          "lat": 33.46914249358455,
+          "lon": -92.00748148810537,
+          "sourceLocation": "Bradley Road 339 Boat Ramp"
+        }
+      }
+    },
+    {
+      "id": "ozment-bluff-to-longview",
+      "putIn": "Ozment Bluff Boat Ramp",
+      "takeOut": "Longview Boat Ramp",
+      "putInAccessId": "acc-b3529ab8ac2c564bb6d7",
+      "takeOutAccessId": "acc-0bb7bcb4e6665ddf8192",
+      "miles": 11.9,
+      "difficulty": "Not rated",
+      "notes": "Use the concrete ramp at Ozment Bluff on the east bank, at the end of the access road. Use the Longview ramp on the northeast bank where the access road reaches the river.",
+      "notices": [
+        {
+          "title": "Casey Jones leased lands",
+          "text": "Some nearby tracts are privately owned and managed for recreation. Check the area rules before stopping or camping on shore.",
+          "sourceName": "Arkansas Game and Fish Commission",
+          "sourceUrl": "https://www.agfc.com/wma/casey-jones-wma/",
+          "checkedOn": "2026-11-28"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "sourceName": "Float ETA · Lower Saline River main-channel trace",
+        "sourceUrl": "https://planetarycomputer.microsoft.com/dataset/naip",
+        "streamId": "Lower Saline River — Highway 167 to Longview",
+        "checkedOn": "2026-11-28",
+        "note": "Mileage follows the mapped river between access areas. Ramp approaches vary with water level.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "hwy-167-to-longview",
+          "parentSha256": "74ec250435a1938b3fb2b21a104d49f6729efa18f2964296759777bb44775ef8",
+          "interval": {
+            "start": {
+              "segment": 6066,
+              "fraction": 1.0
+            },
+            "end": {
+              "segment": 6789,
+              "fraction": 0.9858219058865999
+            }
+          },
+          "measuredMiles": 11.913583257841825,
+          "reviewNote": "Sliced the imagery-reviewed Highway 167 to Longview course at the documented access areas."
+        },
+        "putIn": {
+          "name": "Ozment Bluff Boat Ramp",
+          "lat": 33.499352,
+          "lon": -91.99931,
+          "sourceLocation": "Ozment Bluff Boat Ramp"
+        },
+        "takeOut": {
+          "name": "Longview Boat Ramp",
+          "lat": 33.379529,
+          "lon": -91.959804,
+          "sourceLocation": "Longview Boat Ramp"
+        }
+      }
+    },
+    {
+      "id": "bradley-339-to-longview",
+      "putIn": "Bradley Road 339 Boat Ramp",
+      "takeOut": "Longview Boat Ramp",
+      "putInAccessId": "acc-a7c70c1dd07952419e6b",
+      "takeOutAccessId": "acc-0bb7bcb4e6665ddf8192",
+      "miles": 9.0,
+      "difficulty": "Not rated",
+      "notes": "From Arkansas Highway 8 south of Sumpter, take Bradley Road 339 east about 2.5 miles to the west-bank boat ramp. Follow posted access signs. Use the Longview ramp on the northeast bank where the access road reaches the river.",
+      "notices": [
+        {
+          "title": "Casey Jones leased lands",
+          "text": "Some nearby tracts are privately owned and managed for recreation. Check the area rules before stopping or camping on shore.",
+          "sourceName": "Arkansas Game and Fish Commission",
+          "sourceUrl": "https://www.agfc.com/wma/casey-jones-wma/",
+          "checkedOn": "2026-11-28"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "sourceName": "Float ETA · Lower Saline River main-channel trace",
+        "sourceUrl": "https://planetarycomputer.microsoft.com/dataset/naip",
+        "streamId": "Lower Saline River — Highway 167 to Longview",
+        "checkedOn": "2026-11-28",
+        "note": "Mileage follows the mapped river between access areas. Ramp approaches vary with water level.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "hwy-167-to-longview",
+          "parentSha256": "74ec250435a1938b3fb2b21a104d49f6729efa18f2964296759777bb44775ef8",
+          "interval": {
+            "start": {
+              "segment": 6247,
+              "fraction": 0.6686677534614476
+            },
+            "end": {
+              "segment": 6789,
+              "fraction": 0.9858219058865999
+            }
+          },
+          "measuredMiles": 8.97876777384424,
+          "reviewNote": "Sliced the imagery-reviewed Highway 167 to Longview course at the documented access areas."
+        },
+        "putIn": {
+          "name": "Bradley Road 339 Boat Ramp",
+          "lat": 33.46914249358455,
+          "lon": -92.00748148810537,
+          "sourceLocation": "Bradley Road 339 Boat Ramp"
+        },
+        "takeOut": {
+          "name": "Longview Boat Ramp",
+          "lat": 33.379529,
+          "lon": -91.959804,
+          "sourceLocation": "Longview Boat Ramp"
+        }
+      }
+    },
+    {
+      "id": "hwy-79-to-longview",
+      "putIn": "Hwy 79 Pool Boat Ramp",
+      "takeOut": "Longview Boat Ramp",
+      "putInAccessId": "acc-63736cab6efb5904947d",
+      "takeOutAccessId": "acc-0bb7bcb4e6665ddf8192",
+      "miles": 67.3,
+      "difficulty": "Not rated",
+      "notes": "Use the signed boat ramp just downstream of the Highway 79 bridge near Rison. The marker identifies the access area. Use the Longview ramp on the northeast bank where the access road reaches the river. This is a long stretch. Arrange your shuttle and any overnight stop in advance.",
+      "notices": [
+        {
+          "title": "Casey Jones leased lands",
+          "text": "Some nearby tracts are privately owned and managed for recreation. Check the area rules before stopping or camping on shore.",
+          "sourceName": "Arkansas Game and Fish Commission",
+          "sourceUrl": "https://www.agfc.com/wma/casey-jones-wma/",
+          "checkedOn": "2026-11-28"
+        },
+        {
+          "title": "Highway 79 ramp",
+          "text": "Camping is prohibited at the Highway 79 boating facility.",
+          "sourceName": "Arkansas Game and Fish Commission",
+          "sourceUrl": "https://gisec2.agfc.com/arcgis/rest/services/GIS/AGFC_DATA/FeatureServer/1/query?where=objectid%3D676&outFields=*&outSR=4326&f=json",
+          "checkedOn": "2026-11-28"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "sourceName": "Float ETA · Lower Saline River main-channel trace",
+        "sourceUrl": "https://planetarycomputer.microsoft.com/dataset/naip",
+        "streamId": "Lower Saline River — Highway 167 to Longview",
+        "checkedOn": "2026-11-28",
+        "note": "Mileage follows the mapped river between access areas. Ramp approaches vary with water level.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "hwy-167-to-longview",
+          "parentSha256": "74ec250435a1938b3fb2b21a104d49f6729efa18f2964296759777bb44775ef8",
+          "interval": {
+            "start": {
+              "segment": 2278,
+              "fraction": 1.0
+            },
+            "end": {
+              "segment": 6789,
+              "fraction": 0.9858219058865999
+            }
+          },
+          "measuredMiles": 67.28653955303062,
+          "reviewNote": "Sliced the imagery-reviewed Highway 167 to Longview course at the documented access areas."
+        },
+        "putIn": {
+          "name": "Hwy 79 Pool Boat Ramp",
+          "lat": 33.895318,
+          "lon": -92.233469,
+          "sourceLocation": "Hwy 79 Pool Boat Ramp"
+        },
+        "takeOut": {
+          "name": "Longview Boat Ramp",
+          "lat": 33.379529,
+          "lon": -91.959804,
+          "sourceLocation": "Longview Boat Ramp"
+        }
+      }
+    },
+    {
+      "id": "hwy-79-to-cowford",
+      "putIn": "Hwy 79 Pool Boat Ramp",
+      "takeOut": "Cowford Boat Ramp",
+      "putInAccessId": "acc-63736cab6efb5904947d",
+      "takeOutAccessId": "acc-fa1ebe9ae41b5016a46e",
+      "miles": 25.2,
+      "difficulty": "Not rated",
+      "notes": "Use the signed boat ramp just downstream of the Highway 79 bridge near Rison. The marker identifies the access area. Follow the approach road to the Cowford launch on the west bank. The facility marker is inland of the water. This is a long stretch. Arrange your shuttle and any overnight stop in advance.",
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "sourceName": "Float ETA · Lower Saline River main-channel trace",
+        "sourceUrl": "https://planetarycomputer.microsoft.com/dataset/naip",
+        "streamId": "Lower Saline River — Highway 167 to Longview",
+        "checkedOn": "2026-11-28",
+        "note": "Mileage follows the mapped river between access areas. Ramp approaches vary with water level.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "hwy-167-to-longview",
+          "parentSha256": "74ec250435a1938b3fb2b21a104d49f6729efa18f2964296759777bb44775ef8",
+          "interval": {
+            "start": {
+              "segment": 2278,
+              "fraction": 1.0
+            },
+            "end": {
+              "segment": 3978,
+              "fraction": 1.0
+            }
+          },
+          "measuredMiles": 25.20371641304155,
+          "reviewNote": "Sliced the imagery-reviewed Highway 167 to Longview course at the documented access areas."
+        },
+        "putIn": {
+          "name": "Hwy 79 Pool Boat Ramp",
+          "lat": 33.895318,
+          "lon": -92.233469,
+          "sourceLocation": "Hwy 79 Pool Boat Ramp"
+        },
+        "takeOut": {
+          "name": "Cowford Boat Ramp",
+          "lat": 33.746071,
+          "lon": -92.060373,
+          "sourceLocation": "Cowford Boat Ramp"
+        }
+      },
+      "notices": [
+        {
+          "title": "Highway 79 ramp",
+          "text": "Camping is prohibited at the Highway 79 boating facility.",
+          "sourceName": "Arkansas Game and Fish Commission",
+          "sourceUrl": "https://gisec2.agfc.com/arcgis/rest/services/GIS/AGFC_DATA/FeatureServer/1/query?where=objectid%3D676&outFields=*&outSR=4326&f=json",
+          "checkedOn": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "id": "hwy-79-to-hwy-15-63",
+      "putIn": "Hwy 79 Pool Boat Ramp",
+      "takeOut": "Hwy 15/63 Boat Ramp",
+      "putInAccessId": "acc-63736cab6efb5904947d",
+      "takeOutAccessId": "acc-cf664277d59f54a3a9d5",
+      "miles": 30.7,
+      "difficulty": "Not rated",
+      "notes": "Use the signed boat ramp just downstream of the Highway 79 bridge near Rison. The marker identifies the access area. Use the concrete ramp northeast of the Highway 15/63 bridge near Rye. This is a long stretch. Arrange your shuttle and any overnight stop in advance.",
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "sourceName": "Float ETA · Lower Saline River main-channel trace",
+        "sourceUrl": "https://planetarycomputer.microsoft.com/dataset/naip",
+        "streamId": "Lower Saline River — Highway 167 to Longview",
+        "checkedOn": "2026-11-28",
+        "note": "Mileage follows the mapped river between access areas. Ramp approaches vary with water level.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "hwy-167-to-longview",
+          "parentSha256": "74ec250435a1938b3fb2b21a104d49f6729efa18f2964296759777bb44775ef8",
+          "interval": {
+            "start": {
+              "segment": 2278,
+              "fraction": 1.0
+            },
+            "end": {
+              "segment": 4363,
+              "fraction": 0.5415808171949889
+            }
+          },
+          "measuredMiles": 30.7096927938011,
+          "reviewNote": "Sliced the imagery-reviewed Highway 167 to Longview course at the documented access areas."
+        },
+        "putIn": {
+          "name": "Hwy 79 Pool Boat Ramp",
+          "lat": 33.895318,
+          "lon": -92.233469,
+          "sourceLocation": "Hwy 79 Pool Boat Ramp"
+        },
+        "takeOut": {
+          "name": "Hwy 15/63 Boat Ramp",
+          "lat": 33.701264,
+          "lon": -92.02603,
+          "sourceLocation": "Hwy 15/63 Boat Ramp"
+        }
+      },
+      "notices": [
+        {
+          "title": "Highway 79 ramp",
+          "text": "Camping is prohibited at the Highway 79 boating facility.",
+          "sourceName": "Arkansas Game and Fish Commission",
+          "sourceUrl": "https://gisec2.agfc.com/arcgis/rest/services/GIS/AGFC_DATA/FeatureServer/1/query?where=objectid%3D676&outFields=*&outSR=4326&f=json",
+          "checkedOn": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "id": "hwy-79-to-hwy-278",
+      "putIn": "Hwy 79 Pool Boat Ramp",
+      "takeOut": "Hwy 278 Boat Ramp",
+      "putInAccessId": "acc-63736cab6efb5904947d",
+      "takeOutAccessId": "acc-f5ce1e8936e45566b9b4",
+      "miles": 42.3,
+      "difficulty": "Not rated",
+      "notes": "Use the signed boat ramp just downstream of the Highway 79 bridge near Rison. The marker identifies the access area. Use the ramp on the southwest side of the Highway 278 bridge. This is a long stretch. Arrange your shuttle and any overnight stop in advance.",
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "sourceName": "Float ETA · Lower Saline River main-channel trace",
+        "sourceUrl": "https://planetarycomputer.microsoft.com/dataset/naip",
+        "streamId": "Lower Saline River — Highway 167 to Longview",
+        "checkedOn": "2026-11-28",
+        "note": "Mileage follows the mapped river between access areas. Ramp approaches vary with water level.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "hwy-167-to-longview",
+          "parentSha256": "74ec250435a1938b3fb2b21a104d49f6729efa18f2964296759777bb44775ef8",
+          "interval": {
+            "start": {
+              "segment": 2278,
+              "fraction": 1.0
+            },
+            "end": {
+              "segment": 5135,
+              "fraction": 0.4414423307370609
+            }
+          },
+          "measuredMiles": 42.34376638970352,
+          "reviewNote": "Sliced the imagery-reviewed Highway 167 to Longview course at the documented access areas."
+        },
+        "putIn": {
+          "name": "Hwy 79 Pool Boat Ramp",
+          "lat": 33.895318,
+          "lon": -92.233469,
+          "sourceLocation": "Hwy 79 Pool Boat Ramp"
+        },
+        "takeOut": {
+          "name": "Hwy 278 Boat Ramp",
+          "lat": 33.606843,
+          "lon": -92.011476,
+          "sourceLocation": "Hwy 278 Boat Ramp"
+        }
+      },
+      "notices": [
+        {
+          "title": "Highway 79 ramp",
+          "text": "Camping is prohibited at the Highway 79 boating facility.",
+          "sourceName": "Arkansas Game and Fish Commission",
+          "sourceUrl": "https://gisec2.agfc.com/arcgis/rest/services/GIS/AGFC_DATA/FeatureServer/1/query?where=objectid%3D676&outFields=*&outSR=4326&f=json",
+          "checkedOn": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "id": "hwy-79-to-ozment-bluff",
+      "putIn": "Hwy 79 Pool Boat Ramp",
+      "takeOut": "Ozment Bluff Boat Ramp",
+      "putInAccessId": "acc-63736cab6efb5904947d",
+      "takeOutAccessId": "acc-b3529ab8ac2c564bb6d7",
+      "miles": 55.4,
+      "difficulty": "Not rated",
+      "notes": "Use the signed boat ramp just downstream of the Highway 79 bridge near Rison. The marker identifies the access area. Use the concrete ramp at Ozment Bluff on the east bank, at the end of the access road. This is a long stretch. Arrange your shuttle and any overnight stop in advance.",
+      "notices": [
+        {
+          "title": "Casey Jones leased lands",
+          "text": "Some nearby tracts are privately owned and managed for recreation. Check the area rules before stopping or camping on shore.",
+          "sourceName": "Arkansas Game and Fish Commission",
+          "sourceUrl": "https://www.agfc.com/wma/casey-jones-wma/",
+          "checkedOn": "2026-11-28"
+        },
+        {
+          "title": "Highway 79 ramp",
+          "text": "Camping is prohibited at the Highway 79 boating facility.",
+          "sourceName": "Arkansas Game and Fish Commission",
+          "sourceUrl": "https://gisec2.agfc.com/arcgis/rest/services/GIS/AGFC_DATA/FeatureServer/1/query?where=objectid%3D676&outFields=*&outSR=4326&f=json",
+          "checkedOn": "2026-11-28"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "sourceName": "Float ETA · Lower Saline River main-channel trace",
+        "sourceUrl": "https://planetarycomputer.microsoft.com/dataset/naip",
+        "streamId": "Lower Saline River — Highway 167 to Longview",
+        "checkedOn": "2026-11-28",
+        "note": "Mileage follows the mapped river between access areas. Ramp approaches vary with water level.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "hwy-167-to-longview",
+          "parentSha256": "74ec250435a1938b3fb2b21a104d49f6729efa18f2964296759777bb44775ef8",
+          "interval": {
+            "start": {
+              "segment": 2278,
+              "fraction": 1.0
+            },
+            "end": {
+              "segment": 6066,
+              "fraction": 1.0
+            }
+          },
+          "measuredMiles": 55.37295629518889,
+          "reviewNote": "Sliced the imagery-reviewed Highway 167 to Longview course at the documented access areas."
+        },
+        "putIn": {
+          "name": "Hwy 79 Pool Boat Ramp",
+          "lat": 33.895318,
+          "lon": -92.233469,
+          "sourceLocation": "Hwy 79 Pool Boat Ramp"
+        },
+        "takeOut": {
+          "name": "Ozment Bluff Boat Ramp",
+          "lat": 33.499352,
+          "lon": -91.99931,
+          "sourceLocation": "Ozment Bluff Boat Ramp"
+        }
+      }
+    },
+    {
+      "id": "hwy-79-to-bradley-339",
+      "putIn": "Hwy 79 Pool Boat Ramp",
+      "takeOut": "Bradley Road 339 Boat Ramp",
+      "putInAccessId": "acc-63736cab6efb5904947d",
+      "takeOutAccessId": "acc-a7c70c1dd07952419e6b",
+      "miles": 58.3,
+      "difficulty": "Not rated",
+      "notes": "Use the signed boat ramp just downstream of the Highway 79 bridge near Rison. The marker identifies the access area. From Arkansas Highway 8 south of Sumpter, take Bradley Road 339 east about 2.5 miles to the west-bank boat ramp. Follow posted access signs. This is a long stretch. Arrange your shuttle and any overnight stop in advance.",
+      "notices": [
+        {
+          "title": "Casey Jones leased lands",
+          "text": "Some nearby tracts are privately owned and managed for recreation. Check the area rules before stopping or camping on shore.",
+          "sourceName": "Arkansas Game and Fish Commission",
+          "sourceUrl": "https://www.agfc.com/wma/casey-jones-wma/",
+          "checkedOn": "2026-11-28"
+        },
+        {
+          "title": "Highway 79 ramp",
+          "text": "Camping is prohibited at the Highway 79 boating facility.",
+          "sourceName": "Arkansas Game and Fish Commission",
+          "sourceUrl": "https://gisec2.agfc.com/arcgis/rest/services/GIS/AGFC_DATA/FeatureServer/1/query?where=objectid%3D676&outFields=*&outSR=4326&f=json",
+          "checkedOn": "2026-11-28"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "sourceName": "Float ETA · Lower Saline River main-channel trace",
+        "sourceUrl": "https://planetarycomputer.microsoft.com/dataset/naip",
+        "streamId": "Lower Saline River — Highway 167 to Longview",
+        "checkedOn": "2026-11-28",
+        "note": "Mileage follows the mapped river between access areas. Ramp approaches vary with water level.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "hwy-167-to-longview",
+          "parentSha256": "74ec250435a1938b3fb2b21a104d49f6729efa18f2964296759777bb44775ef8",
+          "interval": {
+            "start": {
+              "segment": 2278,
+              "fraction": 1.0
+            },
+            "end": {
+              "segment": 6247,
+              "fraction": 0.6686677534614476
+            }
+          },
+          "measuredMiles": 58.30777177918653,
+          "reviewNote": "Sliced the imagery-reviewed Highway 167 to Longview course at the documented access areas."
+        },
+        "putIn": {
+          "name": "Hwy 79 Pool Boat Ramp",
+          "lat": 33.895318,
+          "lon": -92.233469,
+          "sourceLocation": "Hwy 79 Pool Boat Ramp"
+        },
+        "takeOut": {
+          "name": "Bradley Road 339 Boat Ramp",
+          "lat": 33.46914249358455,
+          "lon": -92.00748148810537,
+          "sourceLocation": "Bradley Road 339 Boat Ramp"
+        }
+      }
+    },
+    {
+      "id": "hwy-167-to-longview",
+      "putIn": "Hwy 167 Boat Ramp",
+      "takeOut": "Longview Boat Ramp",
+      "putInAccessId": "acc-cce7a5a0b12457ecbac6",
+      "takeOutAccessId": "acc-0bb7bcb4e6665ddf8192",
+      "miles": 97.9,
+      "difficulty": "Not rated",
+      "notes": "Use the Highway 167 concrete ramp by the bridge. Parking is limited. Use the Longview ramp on the northeast bank where the access road reaches the river. This is a long stretch. Arrange your shuttle and any overnight stop in advance.",
+      "notices": [
+        {
+          "title": "Casey Jones leased lands",
+          "text": "Some nearby tracts are privately owned and managed for recreation. Check the area rules before stopping or camping on shore.",
+          "sourceName": "Arkansas Game and Fish Commission",
+          "sourceUrl": "https://www.agfc.com/wma/casey-jones-wma/",
+          "checkedOn": "2026-11-28"
+        },
+        {
+          "title": "Highway 79 ramp",
+          "text": "Camping is prohibited at the Highway 79 boating facility.",
+          "sourceName": "Arkansas Game and Fish Commission",
+          "sourceUrl": "https://gisec2.agfc.com/arcgis/rest/services/GIS/AGFC_DATA/FeatureServer/1/query?where=objectid%3D676&outFields=*&outSR=4326&f=json",
+          "checkedOn": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "id": "hwy-167-to-lees-ferry",
+      "putIn": "Hwy 167 Boat Ramp",
+      "takeOut": "Lee's Ferry Boat Ramp",
+      "putInAccessId": "acc-cce7a5a0b12457ecbac6",
+      "takeOutAccessId": "acc-6ef85479ff0153b99262",
+      "miles": 6.6,
+      "difficulty": "Not rated",
+      "notes": "Use the Highway 167 concrete ramp by the bridge. Parking is limited. Follow the access road to the concrete ramp at Lee’s Ferry.",
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "sourceName": "Float ETA · Lower Saline River main-channel trace",
+        "sourceUrl": "https://planetarycomputer.microsoft.com/dataset/naip",
+        "streamId": "Lower Saline River — Highway 167 to Longview",
+        "checkedOn": "2026-11-28",
+        "note": "Mileage follows the mapped river between access areas. Ramp approaches vary with water level.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "hwy-167-to-longview",
+          "parentSha256": "74ec250435a1938b3fb2b21a104d49f6729efa18f2964296759777bb44775ef8",
+          "interval": {
+            "start": {
+              "segment": 0,
+              "fraction": 0.0
+            },
+            "end": {
+              "segment": 521,
+              "fraction": 0.09733022130486067
+            }
+          },
+          "measuredMiles": 6.633540409405114,
+          "reviewNote": "Sliced the imagery-reviewed Highway 167 to Longview course at the documented access areas."
+        },
+        "putIn": {
+          "name": "Hwy 167 Boat Ramp",
+          "lat": 34.115378,
+          "lon": -92.406242,
+          "sourceLocation": "Hwy 167 Boat Ramp"
+        },
+        "takeOut": {
+          "name": "Lee's Ferry Boat Ramp",
+          "lat": 34.071362,
+          "lon": -92.365746,
+          "sourceLocation": "Lee's Ferry Boat Ramp"
+        }
+      }
+    },
+    {
+      "id": "hwy-167-to-hwy-79",
+      "putIn": "Hwy 167 Boat Ramp",
+      "takeOut": "Hwy 79 Pool Boat Ramp",
+      "putInAccessId": "acc-cce7a5a0b12457ecbac6",
+      "takeOutAccessId": "acc-63736cab6efb5904947d",
+      "miles": 30.6,
+      "difficulty": "Not rated",
+      "notes": "Use the Highway 167 concrete ramp by the bridge. Parking is limited. Use the signed boat ramp just downstream of the Highway 79 bridge near Rison. The marker identifies the access area. This is a long stretch. Arrange your shuttle and any overnight stop in advance.",
+      "notices": [
+        {
+          "title": "Highway 79 ramp",
+          "text": "Camping is prohibited at the Highway 79 boating facility.",
+          "sourceName": "Arkansas Game and Fish Commission",
+          "sourceUrl": "https://gisec2.agfc.com/arcgis/rest/services/GIS/AGFC_DATA/FeatureServer/1/query?where=objectid%3D676&outFields=*&outSR=4326&f=json",
+          "checkedOn": "2026-11-28"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "sourceName": "Float ETA · Lower Saline River main-channel trace",
+        "sourceUrl": "https://planetarycomputer.microsoft.com/dataset/naip",
+        "streamId": "Lower Saline River — Highway 167 to Longview",
+        "checkedOn": "2026-11-28",
+        "note": "Mileage follows the mapped river between access areas. Ramp approaches vary with water level.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "hwy-167-to-longview",
+          "parentSha256": "74ec250435a1938b3fb2b21a104d49f6729efa18f2964296759777bb44775ef8",
+          "interval": {
+            "start": {
+              "segment": 0,
+              "fraction": 0.0
+            },
+            "end": {
+              "segment": 2278,
+              "fraction": 1.0
+            }
+          },
+          "measuredMiles": 30.6039792222474,
+          "reviewNote": "Sliced the imagery-reviewed Highway 167 to Longview course at the documented access areas."
+        },
+        "putIn": {
+          "name": "Hwy 167 Boat Ramp",
+          "lat": 34.115378,
+          "lon": -92.406242,
+          "sourceLocation": "Hwy 167 Boat Ramp"
+        },
+        "takeOut": {
+          "name": "Hwy 79 Pool Boat Ramp",
+          "lat": 33.895318,
+          "lon": -92.233469,
+          "sourceLocation": "Hwy 79 Pool Boat Ramp"
+        }
+      }
+    },
+    {
+      "id": "hwy-167-to-cowford",
+      "putIn": "Hwy 167 Boat Ramp",
+      "takeOut": "Cowford Boat Ramp",
+      "putInAccessId": "acc-cce7a5a0b12457ecbac6",
+      "takeOutAccessId": "acc-fa1ebe9ae41b5016a46e",
+      "miles": 55.8,
+      "difficulty": "Not rated",
+      "notes": "Use the Highway 167 concrete ramp by the bridge. Parking is limited. Follow the approach road to the Cowford launch on the west bank. The facility marker is inland of the water. This is a long stretch. Arrange your shuttle and any overnight stop in advance.",
+      "notices": [
+        {
+          "title": "Highway 79 ramp",
+          "text": "Camping is prohibited at the Highway 79 boating facility.",
+          "sourceName": "Arkansas Game and Fish Commission",
+          "sourceUrl": "https://gisec2.agfc.com/arcgis/rest/services/GIS/AGFC_DATA/FeatureServer/1/query?where=objectid%3D676&outFields=*&outSR=4326&f=json",
+          "checkedOn": "2026-11-28"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "sourceName": "Float ETA · Lower Saline River main-channel trace",
+        "sourceUrl": "https://planetarycomputer.microsoft.com/dataset/naip",
+        "streamId": "Lower Saline River — Highway 167 to Longview",
+        "checkedOn": "2026-11-28",
+        "note": "Mileage follows the mapped river between access areas. Ramp approaches vary with water level.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "hwy-167-to-longview",
+          "parentSha256": "74ec250435a1938b3fb2b21a104d49f6729efa18f2964296759777bb44775ef8",
+          "interval": {
+            "start": {
+              "segment": 0,
+              "fraction": 0.0
+            },
+            "end": {
+              "segment": 3978,
+              "fraction": 1.0
+            }
+          },
+          "measuredMiles": 55.80769563528891,
+          "reviewNote": "Sliced the imagery-reviewed Highway 167 to Longview course at the documented access areas."
+        },
+        "putIn": {
+          "name": "Hwy 167 Boat Ramp",
+          "lat": 34.115378,
+          "lon": -92.406242,
+          "sourceLocation": "Hwy 167 Boat Ramp"
+        },
+        "takeOut": {
+          "name": "Cowford Boat Ramp",
+          "lat": 33.746071,
+          "lon": -92.060373,
+          "sourceLocation": "Cowford Boat Ramp"
+        }
+      }
+    },
+    {
+      "id": "hwy-167-to-hwy-15-63",
+      "putIn": "Hwy 167 Boat Ramp",
+      "takeOut": "Hwy 15/63 Boat Ramp",
+      "putInAccessId": "acc-cce7a5a0b12457ecbac6",
+      "takeOutAccessId": "acc-cf664277d59f54a3a9d5",
+      "miles": 61.3,
+      "difficulty": "Not rated",
+      "notes": "Use the Highway 167 concrete ramp by the bridge. Parking is limited. Use the concrete ramp northeast of the Highway 15/63 bridge near Rye. This is a long stretch. Arrange your shuttle and any overnight stop in advance.",
+      "notices": [
+        {
+          "title": "Highway 79 ramp",
+          "text": "Camping is prohibited at the Highway 79 boating facility.",
+          "sourceName": "Arkansas Game and Fish Commission",
+          "sourceUrl": "https://gisec2.agfc.com/arcgis/rest/services/GIS/AGFC_DATA/FeatureServer/1/query?where=objectid%3D676&outFields=*&outSR=4326&f=json",
+          "checkedOn": "2026-11-28"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "sourceName": "Float ETA · Lower Saline River main-channel trace",
+        "sourceUrl": "https://planetarycomputer.microsoft.com/dataset/naip",
+        "streamId": "Lower Saline River — Highway 167 to Longview",
+        "checkedOn": "2026-11-28",
+        "note": "Mileage follows the mapped river between access areas. Ramp approaches vary with water level.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "hwy-167-to-longview",
+          "parentSha256": "74ec250435a1938b3fb2b21a104d49f6729efa18f2964296759777bb44775ef8",
+          "interval": {
+            "start": {
+              "segment": 0,
+              "fraction": 0.0
+            },
+            "end": {
+              "segment": 4363,
+              "fraction": 0.5415808171949889
+            }
+          },
+          "measuredMiles": 61.3136720160485,
+          "reviewNote": "Sliced the imagery-reviewed Highway 167 to Longview course at the documented access areas."
+        },
+        "putIn": {
+          "name": "Hwy 167 Boat Ramp",
+          "lat": 34.115378,
+          "lon": -92.406242,
+          "sourceLocation": "Hwy 167 Boat Ramp"
+        },
+        "takeOut": {
+          "name": "Hwy 15/63 Boat Ramp",
+          "lat": 33.701264,
+          "lon": -92.02603,
+          "sourceLocation": "Hwy 15/63 Boat Ramp"
+        }
+      }
+    },
+    {
+      "id": "hwy-167-to-hwy-278",
+      "putIn": "Hwy 167 Boat Ramp",
+      "takeOut": "Hwy 278 Boat Ramp",
+      "putInAccessId": "acc-cce7a5a0b12457ecbac6",
+      "takeOutAccessId": "acc-f5ce1e8936e45566b9b4",
+      "miles": 72.9,
+      "difficulty": "Not rated",
+      "notes": "Use the Highway 167 concrete ramp by the bridge. Parking is limited. Use the ramp on the southwest side of the Highway 278 bridge. This is a long stretch. Arrange your shuttle and any overnight stop in advance.",
+      "notices": [
+        {
+          "title": "Highway 79 ramp",
+          "text": "Camping is prohibited at the Highway 79 boating facility.",
+          "sourceName": "Arkansas Game and Fish Commission",
+          "sourceUrl": "https://gisec2.agfc.com/arcgis/rest/services/GIS/AGFC_DATA/FeatureServer/1/query?where=objectid%3D676&outFields=*&outSR=4326&f=json",
+          "checkedOn": "2026-11-28"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "sourceName": "Float ETA · Lower Saline River main-channel trace",
+        "sourceUrl": "https://planetarycomputer.microsoft.com/dataset/naip",
+        "streamId": "Lower Saline River — Highway 167 to Longview",
+        "checkedOn": "2026-11-28",
+        "note": "Mileage follows the mapped river between access areas. Ramp approaches vary with water level.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "hwy-167-to-longview",
+          "parentSha256": "74ec250435a1938b3fb2b21a104d49f6729efa18f2964296759777bb44775ef8",
+          "interval": {
+            "start": {
+              "segment": 0,
+              "fraction": 0.0
+            },
+            "end": {
+              "segment": 5135,
+              "fraction": 0.4414423307370609
+            }
+          },
+          "measuredMiles": 72.94774561195095,
+          "reviewNote": "Sliced the imagery-reviewed Highway 167 to Longview course at the documented access areas."
+        },
+        "putIn": {
+          "name": "Hwy 167 Boat Ramp",
+          "lat": 34.115378,
+          "lon": -92.406242,
+          "sourceLocation": "Hwy 167 Boat Ramp"
+        },
+        "takeOut": {
+          "name": "Hwy 278 Boat Ramp",
+          "lat": 33.606843,
+          "lon": -92.011476,
+          "sourceLocation": "Hwy 278 Boat Ramp"
+        }
+      }
+    },
+    {
+      "id": "hwy-167-to-ozment-bluff",
+      "putIn": "Hwy 167 Boat Ramp",
+      "takeOut": "Ozment Bluff Boat Ramp",
+      "putInAccessId": "acc-cce7a5a0b12457ecbac6",
+      "takeOutAccessId": "acc-b3529ab8ac2c564bb6d7",
+      "miles": 86.0,
+      "difficulty": "Not rated",
+      "notes": "Use the Highway 167 concrete ramp by the bridge. Parking is limited. Use the concrete ramp at Ozment Bluff on the east bank, at the end of the access road. This is a long stretch. Arrange your shuttle and any overnight stop in advance.",
+      "notices": [
+        {
+          "title": "Casey Jones leased lands",
+          "text": "Some nearby tracts are privately owned and managed for recreation. Check the area rules before stopping or camping on shore.",
+          "sourceName": "Arkansas Game and Fish Commission",
+          "sourceUrl": "https://www.agfc.com/wma/casey-jones-wma/",
+          "checkedOn": "2026-11-28"
+        },
+        {
+          "title": "Highway 79 ramp",
+          "text": "Camping is prohibited at the Highway 79 boating facility.",
+          "sourceName": "Arkansas Game and Fish Commission",
+          "sourceUrl": "https://gisec2.agfc.com/arcgis/rest/services/GIS/AGFC_DATA/FeatureServer/1/query?where=objectid%3D676&outFields=*&outSR=4326&f=json",
+          "checkedOn": "2026-11-28"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "sourceName": "Float ETA · Lower Saline River main-channel trace",
+        "sourceUrl": "https://planetarycomputer.microsoft.com/dataset/naip",
+        "streamId": "Lower Saline River — Highway 167 to Longview",
+        "checkedOn": "2026-11-28",
+        "note": "Mileage follows the mapped river between access areas. Ramp approaches vary with water level.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "hwy-167-to-longview",
+          "parentSha256": "74ec250435a1938b3fb2b21a104d49f6729efa18f2964296759777bb44775ef8",
+          "interval": {
+            "start": {
+              "segment": 0,
+              "fraction": 0.0
+            },
+            "end": {
+              "segment": 6066,
+              "fraction": 1.0
+            }
+          },
+          "measuredMiles": 85.97693551743649,
+          "reviewNote": "Sliced the imagery-reviewed Highway 167 to Longview course at the documented access areas."
+        },
+        "putIn": {
+          "name": "Hwy 167 Boat Ramp",
+          "lat": 34.115378,
+          "lon": -92.406242,
+          "sourceLocation": "Hwy 167 Boat Ramp"
+        },
+        "takeOut": {
+          "name": "Ozment Bluff Boat Ramp",
+          "lat": 33.499352,
+          "lon": -91.99931,
+          "sourceLocation": "Ozment Bluff Boat Ramp"
+        }
+      }
+    },
+    {
+      "id": "hwy-167-to-bradley-339",
+      "putIn": "Hwy 167 Boat Ramp",
+      "takeOut": "Bradley Road 339 Boat Ramp",
+      "putInAccessId": "acc-cce7a5a0b12457ecbac6",
+      "takeOutAccessId": "acc-a7c70c1dd07952419e6b",
+      "miles": 88.9,
+      "difficulty": "Not rated",
+      "notes": "Use the Highway 167 concrete ramp by the bridge. Parking is limited. From Arkansas Highway 8 south of Sumpter, take Bradley Road 339 east about 2.5 miles to the west-bank boat ramp. Follow posted access signs. This is a long stretch. Arrange your shuttle and any overnight stop in advance.",
+      "notices": [
+        {
+          "title": "Casey Jones leased lands",
+          "text": "Some nearby tracts are privately owned and managed for recreation. Check the area rules before stopping or camping on shore.",
+          "sourceName": "Arkansas Game and Fish Commission",
+          "sourceUrl": "https://www.agfc.com/wma/casey-jones-wma/",
+          "checkedOn": "2026-11-28"
+        },
+        {
+          "title": "Highway 79 ramp",
+          "text": "Camping is prohibited at the Highway 79 boating facility.",
+          "sourceName": "Arkansas Game and Fish Commission",
+          "sourceUrl": "https://gisec2.agfc.com/arcgis/rest/services/GIS/AGFC_DATA/FeatureServer/1/query?where=objectid%3D676&outFields=*&outSR=4326&f=json",
+          "checkedOn": "2026-11-28"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "sourceName": "Float ETA · Lower Saline River main-channel trace",
+        "sourceUrl": "https://planetarycomputer.microsoft.com/dataset/naip",
+        "streamId": "Lower Saline River — Highway 167 to Longview",
+        "checkedOn": "2026-11-28",
+        "note": "Mileage follows the mapped river between access areas. Ramp approaches vary with water level.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "hwy-167-to-longview",
+          "parentSha256": "74ec250435a1938b3fb2b21a104d49f6729efa18f2964296759777bb44775ef8",
+          "interval": {
+            "start": {
+              "segment": 0,
+              "fraction": 0.0
+            },
+            "end": {
+              "segment": 6247,
+              "fraction": 0.6686677534614476
+            }
+          },
+          "measuredMiles": 88.91175100143408,
+          "reviewNote": "Sliced the imagery-reviewed Highway 167 to Longview course at the documented access areas."
+        },
+        "putIn": {
+          "name": "Hwy 167 Boat Ramp",
+          "lat": 34.115378,
+          "lon": -92.406242,
+          "sourceLocation": "Hwy 167 Boat Ramp"
+        },
+        "takeOut": {
+          "name": "Bradley Road 339 Boat Ramp",
+          "lat": 33.46914249358455,
+          "lon": -92.00748148810537,
+          "sourceLocation": "Bradley Road 339 Boat Ramp"
+        }
+      }
+    },
+    {
+      "id": "lees-ferry-to-hwy-79",
+      "putIn": "Lee's Ferry Boat Ramp",
+      "takeOut": "Hwy 79 Pool Boat Ramp",
+      "putInAccessId": "acc-6ef85479ff0153b99262",
+      "takeOutAccessId": "acc-63736cab6efb5904947d",
+      "miles": 24.0,
+      "difficulty": "Not rated",
+      "notes": "Follow the access road to the concrete ramp at Lee’s Ferry. Use the signed boat ramp just downstream of the Highway 79 bridge near Rison. The marker identifies the access area.",
+      "notices": [
+        {
+          "title": "Highway 79 ramp",
+          "text": "Camping is prohibited at the Highway 79 boating facility.",
+          "sourceName": "Arkansas Game and Fish Commission",
+          "sourceUrl": "https://gisec2.agfc.com/arcgis/rest/services/GIS/AGFC_DATA/FeatureServer/1/query?where=objectid%3D676&outFields=*&outSR=4326&f=json",
+          "checkedOn": "2026-11-28"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "sourceName": "Float ETA · Lower Saline River main-channel trace",
+        "sourceUrl": "https://planetarycomputer.microsoft.com/dataset/naip",
+        "streamId": "Lower Saline River — Highway 167 to Longview",
+        "checkedOn": "2026-11-28",
+        "note": "Mileage follows the mapped river between access areas. Ramp approaches vary with water level.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "hwy-167-to-longview",
+          "parentSha256": "74ec250435a1938b3fb2b21a104d49f6729efa18f2964296759777bb44775ef8",
+          "interval": {
+            "start": {
+              "segment": 521,
+              "fraction": 0.09733022130486067
+            },
+            "end": {
+              "segment": 2278,
+              "fraction": 1.0
+            }
+          },
+          "measuredMiles": 23.970438812842325,
+          "reviewNote": "Sliced the imagery-reviewed Highway 167 to Longview course at the documented access areas."
+        },
+        "putIn": {
+          "name": "Lee's Ferry Boat Ramp",
+          "lat": 34.071362,
+          "lon": -92.365746,
+          "sourceLocation": "Lee's Ferry Boat Ramp"
+        },
+        "takeOut": {
+          "name": "Hwy 79 Pool Boat Ramp",
+          "lat": 33.895318,
+          "lon": -92.233469,
+          "sourceLocation": "Hwy 79 Pool Boat Ramp"
+        }
+      }
+    },
+    {
+      "id": "lees-ferry-to-cowford",
+      "putIn": "Lee's Ferry Boat Ramp",
+      "takeOut": "Cowford Boat Ramp",
+      "putInAccessId": "acc-6ef85479ff0153b99262",
+      "takeOutAccessId": "acc-fa1ebe9ae41b5016a46e",
+      "miles": 49.2,
+      "difficulty": "Not rated",
+      "notes": "Follow the access road to the concrete ramp at Lee’s Ferry. Follow the approach road to the Cowford launch on the west bank. The facility marker is inland of the water. This is a long stretch. Arrange your shuttle and any overnight stop in advance.",
+      "notices": [
+        {
+          "title": "Highway 79 ramp",
+          "text": "Camping is prohibited at the Highway 79 boating facility.",
+          "sourceName": "Arkansas Game and Fish Commission",
+          "sourceUrl": "https://gisec2.agfc.com/arcgis/rest/services/GIS/AGFC_DATA/FeatureServer/1/query?where=objectid%3D676&outFields=*&outSR=4326&f=json",
+          "checkedOn": "2026-11-28"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "sourceName": "Float ETA · Lower Saline River main-channel trace",
+        "sourceUrl": "https://planetarycomputer.microsoft.com/dataset/naip",
+        "streamId": "Lower Saline River — Highway 167 to Longview",
+        "checkedOn": "2026-11-28",
+        "note": "Mileage follows the mapped river between access areas. Ramp approaches vary with water level.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "hwy-167-to-longview",
+          "parentSha256": "74ec250435a1938b3fb2b21a104d49f6729efa18f2964296759777bb44775ef8",
+          "interval": {
+            "start": {
+              "segment": 521,
+              "fraction": 0.09733022130486067
+            },
+            "end": {
+              "segment": 3978,
+              "fraction": 1.0
+            }
+          },
+          "measuredMiles": 49.17415522588378,
+          "reviewNote": "Sliced the imagery-reviewed Highway 167 to Longview course at the documented access areas."
+        },
+        "putIn": {
+          "name": "Lee's Ferry Boat Ramp",
+          "lat": 34.071362,
+          "lon": -92.365746,
+          "sourceLocation": "Lee's Ferry Boat Ramp"
+        },
+        "takeOut": {
+          "name": "Cowford Boat Ramp",
+          "lat": 33.746071,
+          "lon": -92.060373,
+          "sourceLocation": "Cowford Boat Ramp"
+        }
+      }
+    },
+    {
+      "id": "lees-ferry-to-hwy-15-63",
+      "putIn": "Lee's Ferry Boat Ramp",
+      "takeOut": "Hwy 15/63 Boat Ramp",
+      "putInAccessId": "acc-6ef85479ff0153b99262",
+      "takeOutAccessId": "acc-cf664277d59f54a3a9d5",
+      "miles": 54.7,
+      "difficulty": "Not rated",
+      "notes": "Follow the access road to the concrete ramp at Lee’s Ferry. Use the concrete ramp northeast of the Highway 15/63 bridge near Rye. This is a long stretch. Arrange your shuttle and any overnight stop in advance.",
+      "notices": [
+        {
+          "title": "Highway 79 ramp",
+          "text": "Camping is prohibited at the Highway 79 boating facility.",
+          "sourceName": "Arkansas Game and Fish Commission",
+          "sourceUrl": "https://gisec2.agfc.com/arcgis/rest/services/GIS/AGFC_DATA/FeatureServer/1/query?where=objectid%3D676&outFields=*&outSR=4326&f=json",
+          "checkedOn": "2026-11-28"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "sourceName": "Float ETA · Lower Saline River main-channel trace",
+        "sourceUrl": "https://planetarycomputer.microsoft.com/dataset/naip",
+        "streamId": "Lower Saline River — Highway 167 to Longview",
+        "checkedOn": "2026-11-28",
+        "note": "Mileage follows the mapped river between access areas. Ramp approaches vary with water level.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "hwy-167-to-longview",
+          "parentSha256": "74ec250435a1938b3fb2b21a104d49f6729efa18f2964296759777bb44775ef8",
+          "interval": {
+            "start": {
+              "segment": 521,
+              "fraction": 0.09733022130486067
+            },
+            "end": {
+              "segment": 4363,
+              "fraction": 0.5415808171949889
+            }
+          },
+          "measuredMiles": 54.68013160664337,
+          "reviewNote": "Sliced the imagery-reviewed Highway 167 to Longview course at the documented access areas."
+        },
+        "putIn": {
+          "name": "Lee's Ferry Boat Ramp",
+          "lat": 34.071362,
+          "lon": -92.365746,
+          "sourceLocation": "Lee's Ferry Boat Ramp"
+        },
+        "takeOut": {
+          "name": "Hwy 15/63 Boat Ramp",
+          "lat": 33.701264,
+          "lon": -92.02603,
+          "sourceLocation": "Hwy 15/63 Boat Ramp"
+        }
+      }
+    },
+    {
+      "id": "lees-ferry-to-hwy-278",
+      "putIn": "Lee's Ferry Boat Ramp",
+      "takeOut": "Hwy 278 Boat Ramp",
+      "putInAccessId": "acc-6ef85479ff0153b99262",
+      "takeOutAccessId": "acc-f5ce1e8936e45566b9b4",
+      "miles": 66.3,
+      "difficulty": "Not rated",
+      "notes": "Follow the access road to the concrete ramp at Lee’s Ferry. Use the ramp on the southwest side of the Highway 278 bridge. This is a long stretch. Arrange your shuttle and any overnight stop in advance.",
+      "notices": [
+        {
+          "title": "Highway 79 ramp",
+          "text": "Camping is prohibited at the Highway 79 boating facility.",
+          "sourceName": "Arkansas Game and Fish Commission",
+          "sourceUrl": "https://gisec2.agfc.com/arcgis/rest/services/GIS/AGFC_DATA/FeatureServer/1/query?where=objectid%3D676&outFields=*&outSR=4326&f=json",
+          "checkedOn": "2026-11-28"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "sourceName": "Float ETA · Lower Saline River main-channel trace",
+        "sourceUrl": "https://planetarycomputer.microsoft.com/dataset/naip",
+        "streamId": "Lower Saline River — Highway 167 to Longview",
+        "checkedOn": "2026-11-28",
+        "note": "Mileage follows the mapped river between access areas. Ramp approaches vary with water level.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "hwy-167-to-longview",
+          "parentSha256": "74ec250435a1938b3fb2b21a104d49f6729efa18f2964296759777bb44775ef8",
+          "interval": {
+            "start": {
+              "segment": 521,
+              "fraction": 0.09733022130486067
+            },
+            "end": {
+              "segment": 5135,
+              "fraction": 0.4414423307370609
+            }
+          },
+          "measuredMiles": 66.31420520254582,
+          "reviewNote": "Sliced the imagery-reviewed Highway 167 to Longview course at the documented access areas."
+        },
+        "putIn": {
+          "name": "Lee's Ferry Boat Ramp",
+          "lat": 34.071362,
+          "lon": -92.365746,
+          "sourceLocation": "Lee's Ferry Boat Ramp"
+        },
+        "takeOut": {
+          "name": "Hwy 278 Boat Ramp",
+          "lat": 33.606843,
+          "lon": -92.011476,
+          "sourceLocation": "Hwy 278 Boat Ramp"
+        }
+      }
+    },
+    {
+      "id": "lees-ferry-to-ozment-bluff",
+      "putIn": "Lee's Ferry Boat Ramp",
+      "takeOut": "Ozment Bluff Boat Ramp",
+      "putInAccessId": "acc-6ef85479ff0153b99262",
+      "takeOutAccessId": "acc-b3529ab8ac2c564bb6d7",
+      "miles": 79.3,
+      "difficulty": "Not rated",
+      "notes": "Follow the access road to the concrete ramp at Lee’s Ferry. Use the concrete ramp at Ozment Bluff on the east bank, at the end of the access road. This is a long stretch. Arrange your shuttle and any overnight stop in advance.",
+      "notices": [
+        {
+          "title": "Casey Jones leased lands",
+          "text": "Some nearby tracts are privately owned and managed for recreation. Check the area rules before stopping or camping on shore.",
+          "sourceName": "Arkansas Game and Fish Commission",
+          "sourceUrl": "https://www.agfc.com/wma/casey-jones-wma/",
+          "checkedOn": "2026-11-28"
+        },
+        {
+          "title": "Highway 79 ramp",
+          "text": "Camping is prohibited at the Highway 79 boating facility.",
+          "sourceName": "Arkansas Game and Fish Commission",
+          "sourceUrl": "https://gisec2.agfc.com/arcgis/rest/services/GIS/AGFC_DATA/FeatureServer/1/query?where=objectid%3D676&outFields=*&outSR=4326&f=json",
+          "checkedOn": "2026-11-28"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "sourceName": "Float ETA · Lower Saline River main-channel trace",
+        "sourceUrl": "https://planetarycomputer.microsoft.com/dataset/naip",
+        "streamId": "Lower Saline River — Highway 167 to Longview",
+        "checkedOn": "2026-11-28",
+        "note": "Mileage follows the mapped river between access areas. Ramp approaches vary with water level.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "hwy-167-to-longview",
+          "parentSha256": "74ec250435a1938b3fb2b21a104d49f6729efa18f2964296759777bb44775ef8",
+          "interval": {
+            "start": {
+              "segment": 521,
+              "fraction": 0.09733022130486067
+            },
+            "end": {
+              "segment": 6066,
+              "fraction": 1.0
+            }
+          },
+          "measuredMiles": 79.3433951080312,
+          "reviewNote": "Sliced the imagery-reviewed Highway 167 to Longview course at the documented access areas."
+        },
+        "putIn": {
+          "name": "Lee's Ferry Boat Ramp",
+          "lat": 34.071362,
+          "lon": -92.365746,
+          "sourceLocation": "Lee's Ferry Boat Ramp"
+        },
+        "takeOut": {
+          "name": "Ozment Bluff Boat Ramp",
+          "lat": 33.499352,
+          "lon": -91.99931,
+          "sourceLocation": "Ozment Bluff Boat Ramp"
+        }
+      }
+    },
+    {
+      "id": "lees-ferry-to-bradley-339",
+      "putIn": "Lee's Ferry Boat Ramp",
+      "takeOut": "Bradley Road 339 Boat Ramp",
+      "putInAccessId": "acc-6ef85479ff0153b99262",
+      "takeOutAccessId": "acc-a7c70c1dd07952419e6b",
+      "miles": 82.3,
+      "difficulty": "Not rated",
+      "notes": "Follow the access road to the concrete ramp at Lee’s Ferry. From Arkansas Highway 8 south of Sumpter, take Bradley Road 339 east about 2.5 miles to the west-bank boat ramp. Follow posted access signs. This is a long stretch. Arrange your shuttle and any overnight stop in advance.",
+      "notices": [
+        {
+          "title": "Casey Jones leased lands",
+          "text": "Some nearby tracts are privately owned and managed for recreation. Check the area rules before stopping or camping on shore.",
+          "sourceName": "Arkansas Game and Fish Commission",
+          "sourceUrl": "https://www.agfc.com/wma/casey-jones-wma/",
+          "checkedOn": "2026-11-28"
+        },
+        {
+          "title": "Highway 79 ramp",
+          "text": "Camping is prohibited at the Highway 79 boating facility.",
+          "sourceName": "Arkansas Game and Fish Commission",
+          "sourceUrl": "https://gisec2.agfc.com/arcgis/rest/services/GIS/AGFC_DATA/FeatureServer/1/query?where=objectid%3D676&outFields=*&outSR=4326&f=json",
+          "checkedOn": "2026-11-28"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "sourceName": "Float ETA · Lower Saline River main-channel trace",
+        "sourceUrl": "https://planetarycomputer.microsoft.com/dataset/naip",
+        "streamId": "Lower Saline River — Highway 167 to Longview",
+        "checkedOn": "2026-11-28",
+        "note": "Mileage follows the mapped river between access areas. Ramp approaches vary with water level.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "hwy-167-to-longview",
+          "parentSha256": "74ec250435a1938b3fb2b21a104d49f6729efa18f2964296759777bb44775ef8",
+          "interval": {
+            "start": {
+              "segment": 521,
+              "fraction": 0.09733022130486067
+            },
+            "end": {
+              "segment": 6247,
+              "fraction": 0.6686677534614476
+            }
+          },
+          "measuredMiles": 82.27821059202886,
+          "reviewNote": "Sliced the imagery-reviewed Highway 167 to Longview course at the documented access areas."
+        },
+        "putIn": {
+          "name": "Lee's Ferry Boat Ramp",
+          "lat": 34.071362,
+          "lon": -92.365746,
+          "sourceLocation": "Lee's Ferry Boat Ramp"
+        },
+        "takeOut": {
+          "name": "Bradley Road 339 Boat Ramp",
+          "lat": 33.46914249358455,
+          "lon": -92.00748148810537,
+          "sourceLocation": "Bradley Road 339 Boat Ramp"
+        }
+      }
+    },
+    {
+      "id": "lees-ferry-to-longview",
+      "putIn": "Lee's Ferry Boat Ramp",
+      "takeOut": "Longview Boat Ramp",
+      "putInAccessId": "acc-6ef85479ff0153b99262",
+      "takeOutAccessId": "acc-0bb7bcb4e6665ddf8192",
+      "miles": 91.3,
+      "difficulty": "Not rated",
+      "notes": "Follow the access road to the concrete ramp at Lee’s Ferry. Use the Longview ramp on the northeast bank where the access road reaches the river. This is a long stretch. Arrange your shuttle and any overnight stop in advance.",
+      "notices": [
+        {
+          "title": "Casey Jones leased lands",
+          "text": "Some nearby tracts are privately owned and managed for recreation. Check the area rules before stopping or camping on shore.",
+          "sourceName": "Arkansas Game and Fish Commission",
+          "sourceUrl": "https://www.agfc.com/wma/casey-jones-wma/",
+          "checkedOn": "2026-11-28"
+        },
+        {
+          "title": "Highway 79 ramp",
+          "text": "Camping is prohibited at the Highway 79 boating facility.",
+          "sourceName": "Arkansas Game and Fish Commission",
+          "sourceUrl": "https://gisec2.agfc.com/arcgis/rest/services/GIS/AGFC_DATA/FeatureServer/1/query?where=objectid%3D676&outFields=*&outSR=4326&f=json",
+          "checkedOn": "2026-11-28"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "sourceName": "Float ETA · Lower Saline River main-channel trace",
+        "sourceUrl": "https://planetarycomputer.microsoft.com/dataset/naip",
+        "streamId": "Lower Saline River — Highway 167 to Longview",
+        "checkedOn": "2026-11-28",
+        "note": "Mileage follows the mapped river between access areas. Ramp approaches vary with water level.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "hwy-167-to-longview",
+          "parentSha256": "74ec250435a1938b3fb2b21a104d49f6729efa18f2964296759777bb44775ef8",
+          "interval": {
+            "start": {
+              "segment": 521,
+              "fraction": 0.09733022130486067
+            },
+            "end": {
+              "segment": 6789,
+              "fraction": 0.9858219058865999
+            }
+          },
+          "measuredMiles": 91.25697836587298,
+          "reviewNote": "Sliced the imagery-reviewed Highway 167 to Longview course at the documented access areas."
+        },
+        "putIn": {
+          "name": "Lee's Ferry Boat Ramp",
+          "lat": 34.071362,
+          "lon": -92.365746,
+          "sourceLocation": "Lee's Ferry Boat Ramp"
+        },
+        "takeOut": {
+          "name": "Longview Boat Ramp",
+          "lat": 33.379529,
+          "lon": -91.959804,
+          "sourceLocation": "Longview Boat Ramp"
+        }
+      }
+    },
+    {
+      "id": "hwy-167-to-mount-elba",
+      "putIn": "Hwy 167 Boat Ramp",
+      "takeOut": "Mount Elba Boat Ramp",
+      "putInAccessId": "acc-cce7a5a0b12457ecbac6",
+      "takeOutAccessId": "acc-15d3d37adde75bf68ce1",
+      "difficulty": "Not rated",
+      "miles": 40.1,
+      "notes": "Use the county concrete ramp at Mount Elba. The marker sits on the approach beside the island. Confirm the water entry during your shuttle. Arrange your shuttle and any permitted overnight stop in advance for this longer stretch.",
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "streamId": "Lower Saline River — Highway 167 to Longview",
+        "sourceName": "Float ETA · reviewed Lower Saline River course",
+        "sourceUrl": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox",
+        "checkedOn": "2026-11-28",
+        "note": "Planning mileage follows the mapped main channel. The approach from the ramp to that channel varies.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "hwy-167-to-longview",
+          "parentSha256": "74ec250435a1938b3fb2b21a104d49f6729efa18f2964296759777bb44775ef8",
+          "interval": {
+            "start": {
+              "segment": 0,
+              "fraction": 0.0
+            },
+            "end": {
+              "segment": 2955,
+              "fraction": 0.0
+            }
+          },
+          "measuredMiles": 40.05124679809689,
+          "reviewNote": "Mount Elba is beside a wooded island. Both ends are clipped to their nearest station on the reviewed main channel."
+        },
+        "putIn": {
+          "name": "Hwy 167 Boat Ramp",
+          "lat": 34.115378,
+          "lon": -92.406242,
+          "sourceLocation": "Hwy 167 Boat Ramp"
+        },
+        "takeOut": {
+          "name": "Mount Elba Boat Ramp",
+          "lon": -92.15987390068548,
+          "lat": 33.85009644078011,
+          "sourceLocation": "Mount Elba Boat Ramp"
+        }
+      },
+      "notices": [
+        {
+          "title": "Highway 79 ramp",
+          "text": "Camping is prohibited at the Highway 79 boating facility.",
+          "sourceName": "Arkansas Game and Fish Commission",
+          "sourceUrl": "https://gisec2.agfc.com/arcgis/rest/services/GIS/AGFC_DATA/FeatureServer/1/query?where=objectid%3D676&outFields=*&outSR=4326&f=json",
+          "checkedOn": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "id": "lees-ferry-to-mount-elba",
+      "putIn": "Lee's Ferry Boat Ramp",
+      "takeOut": "Mount Elba Boat Ramp",
+      "putInAccessId": "acc-6ef85479ff0153b99262",
+      "takeOutAccessId": "acc-15d3d37adde75bf68ce1",
+      "difficulty": "Not rated",
+      "miles": 33.4,
+      "notes": "Use the county concrete ramp at Mount Elba. The marker sits on the approach beside the island. Confirm the water entry during your shuttle. Arrange your shuttle and any permitted overnight stop in advance for this longer stretch.",
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "streamId": "Lower Saline River — Highway 167 to Longview",
+        "sourceName": "Float ETA · reviewed Lower Saline River course",
+        "sourceUrl": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox",
+        "checkedOn": "2026-11-28",
+        "note": "Planning mileage follows the mapped main channel. The approach from the ramp to that channel varies.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "hwy-167-to-longview",
+          "parentSha256": "74ec250435a1938b3fb2b21a104d49f6729efa18f2964296759777bb44775ef8",
+          "interval": {
+            "start": {
+              "segment": 521,
+              "fraction": 0.09733022130486067
+            },
+            "end": {
+              "segment": 2955,
+              "fraction": 0.0
+            }
+          },
+          "measuredMiles": 33.41770638869182,
+          "reviewNote": "Mount Elba is beside a wooded island. Both ends are clipped to their nearest station on the reviewed main channel."
+        },
+        "putIn": {
+          "name": "Lee's Ferry Boat Ramp",
+          "lat": 34.071362,
+          "lon": -92.365746,
+          "sourceLocation": "Lee's Ferry Boat Ramp"
+        },
+        "takeOut": {
+          "name": "Mount Elba Boat Ramp",
+          "lon": -92.15987390068548,
+          "lat": 33.85009644078011,
+          "sourceLocation": "Mount Elba Boat Ramp"
+        }
+      },
+      "notices": [
+        {
+          "title": "Highway 79 ramp",
+          "text": "Camping is prohibited at the Highway 79 boating facility.",
+          "sourceName": "Arkansas Game and Fish Commission",
+          "sourceUrl": "https://gisec2.agfc.com/arcgis/rest/services/GIS/AGFC_DATA/FeatureServer/1/query?where=objectid%3D676&outFields=*&outSR=4326&f=json",
+          "checkedOn": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "id": "hwy-79-to-mount-elba",
+      "putIn": "Hwy 79 Pool Boat Ramp",
+      "takeOut": "Mount Elba Boat Ramp",
+      "putInAccessId": "acc-63736cab6efb5904947d",
+      "takeOutAccessId": "acc-15d3d37adde75bf68ce1",
+      "difficulty": "Not rated",
+      "miles": 9.4,
+      "notes": "Use the county concrete ramp at Mount Elba. The marker sits on the approach beside the island. Confirm the water entry during your shuttle.",
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "streamId": "Lower Saline River — Highway 167 to Longview",
+        "sourceName": "Float ETA · reviewed Lower Saline River course",
+        "sourceUrl": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox",
+        "checkedOn": "2026-11-28",
+        "note": "Planning mileage follows the mapped main channel. The approach from the ramp to that channel varies.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "hwy-167-to-longview",
+          "parentSha256": "74ec250435a1938b3fb2b21a104d49f6729efa18f2964296759777bb44775ef8",
+          "interval": {
+            "start": {
+              "segment": 2278,
+              "fraction": 1.0
+            },
+            "end": {
+              "segment": 2955,
+              "fraction": 0.0
+            }
+          },
+          "measuredMiles": 9.447267575849517,
+          "reviewNote": "Mount Elba is beside a wooded island. Both ends are clipped to their nearest station on the reviewed main channel."
+        },
+        "putIn": {
+          "name": "Hwy 79 Pool Boat Ramp",
+          "lat": 33.895318,
+          "lon": -92.233469,
+          "sourceLocation": "Hwy 79 Pool Boat Ramp"
+        },
+        "takeOut": {
+          "name": "Mount Elba Boat Ramp",
+          "lon": -92.15987390068548,
+          "lat": 33.85009644078011,
+          "sourceLocation": "Mount Elba Boat Ramp"
+        }
+      },
+      "notices": [
+        {
+          "title": "Highway 79 ramp",
+          "text": "Camping is prohibited at the Highway 79 boating facility.",
+          "sourceName": "Arkansas Game and Fish Commission",
+          "sourceUrl": "https://gisec2.agfc.com/arcgis/rest/services/GIS/AGFC_DATA/FeatureServer/1/query?where=objectid%3D676&outFields=*&outSR=4326&f=json",
+          "checkedOn": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "id": "mount-elba-to-cowford",
+      "putIn": "Mount Elba Boat Ramp",
+      "takeOut": "Cowford Boat Ramp",
+      "putInAccessId": "acc-15d3d37adde75bf68ce1",
+      "takeOutAccessId": "acc-fa1ebe9ae41b5016a46e",
+      "difficulty": "Not rated",
+      "miles": 15.8,
+      "notes": "Use the county concrete ramp at Mount Elba. The marker sits on the approach beside the island. Confirm the water entry during your shuttle.",
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "streamId": "Lower Saline River — Highway 167 to Longview",
+        "sourceName": "Float ETA · reviewed Lower Saline River course",
+        "sourceUrl": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox",
+        "checkedOn": "2026-11-28",
+        "note": "Planning mileage follows the mapped main channel. The approach from the ramp to that channel varies.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "hwy-167-to-longview",
+          "parentSha256": "74ec250435a1938b3fb2b21a104d49f6729efa18f2964296759777bb44775ef8",
+          "interval": {
+            "start": {
+              "segment": 2955,
+              "fraction": 0.0
+            },
+            "end": {
+              "segment": 3978,
+              "fraction": 1.0
+            }
+          },
+          "measuredMiles": 15.756448837192012,
+          "reviewNote": "Mount Elba is beside a wooded island. Both ends are clipped to their nearest station on the reviewed main channel."
+        },
+        "putIn": {
+          "name": "Mount Elba Boat Ramp",
+          "lon": -92.15987390068548,
+          "lat": 33.85009644078011,
+          "sourceLocation": "Mount Elba Boat Ramp"
+        },
+        "takeOut": {
+          "name": "Cowford Boat Ramp",
+          "lat": 33.746071,
+          "lon": -92.060373,
+          "sourceLocation": "Cowford Boat Ramp"
+        }
+      }
+    },
+    {
+      "id": "mount-elba-to-hwy-15-63",
+      "putIn": "Mount Elba Boat Ramp",
+      "takeOut": "Hwy 15/63 Boat Ramp",
+      "putInAccessId": "acc-15d3d37adde75bf68ce1",
+      "takeOutAccessId": "acc-cf664277d59f54a3a9d5",
+      "difficulty": "Not rated",
+      "miles": 21.3,
+      "notes": "Use the county concrete ramp at Mount Elba. The marker sits on the approach beside the island. Confirm the water entry during your shuttle.",
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "streamId": "Lower Saline River — Highway 167 to Longview",
+        "sourceName": "Float ETA · reviewed Lower Saline River course",
+        "sourceUrl": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox",
+        "checkedOn": "2026-11-28",
+        "note": "Planning mileage follows the mapped main channel. The approach from the ramp to that channel varies.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "hwy-167-to-longview",
+          "parentSha256": "74ec250435a1938b3fb2b21a104d49f6729efa18f2964296759777bb44775ef8",
+          "interval": {
+            "start": {
+              "segment": 2955,
+              "fraction": 0.0
+            },
+            "end": {
+              "segment": 4363,
+              "fraction": 0.5415808171949889
+            }
+          },
+          "measuredMiles": 21.262425217951545,
+          "reviewNote": "Mount Elba is beside a wooded island. Both ends are clipped to their nearest station on the reviewed main channel."
+        },
+        "putIn": {
+          "name": "Mount Elba Boat Ramp",
+          "lon": -92.15987390068548,
+          "lat": 33.85009644078011,
+          "sourceLocation": "Mount Elba Boat Ramp"
+        },
+        "takeOut": {
+          "name": "Hwy 15/63 Boat Ramp",
+          "lat": 33.701264,
+          "lon": -92.02603,
+          "sourceLocation": "Hwy 15/63 Boat Ramp"
+        }
+      }
+    },
+    {
+      "id": "mount-elba-to-hwy-278",
+      "putIn": "Mount Elba Boat Ramp",
+      "takeOut": "Hwy 278 Boat Ramp",
+      "putInAccessId": "acc-15d3d37adde75bf68ce1",
+      "takeOutAccessId": "acc-f5ce1e8936e45566b9b4",
+      "difficulty": "Not rated",
+      "miles": 32.9,
+      "notes": "Use the county concrete ramp at Mount Elba. The marker sits on the approach beside the island. Confirm the water entry during your shuttle. Arrange your shuttle and any permitted overnight stop in advance for this longer stretch.",
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "streamId": "Lower Saline River — Highway 167 to Longview",
+        "sourceName": "Float ETA · reviewed Lower Saline River course",
+        "sourceUrl": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox",
+        "checkedOn": "2026-11-28",
+        "note": "Planning mileage follows the mapped main channel. The approach from the ramp to that channel varies.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "hwy-167-to-longview",
+          "parentSha256": "74ec250435a1938b3fb2b21a104d49f6729efa18f2964296759777bb44775ef8",
+          "interval": {
+            "start": {
+              "segment": 2955,
+              "fraction": 0.0
+            },
+            "end": {
+              "segment": 5135,
+              "fraction": 0.4414423307370609
+            }
+          },
+          "measuredMiles": 32.89649881385394,
+          "reviewNote": "Mount Elba is beside a wooded island. Both ends are clipped to their nearest station on the reviewed main channel."
+        },
+        "putIn": {
+          "name": "Mount Elba Boat Ramp",
+          "lon": -92.15987390068548,
+          "lat": 33.85009644078011,
+          "sourceLocation": "Mount Elba Boat Ramp"
+        },
+        "takeOut": {
+          "name": "Hwy 278 Boat Ramp",
+          "lat": 33.606843,
+          "lon": -92.011476,
+          "sourceLocation": "Hwy 278 Boat Ramp"
+        }
+      }
+    },
+    {
+      "id": "mount-elba-to-ozment-bluff",
+      "putIn": "Mount Elba Boat Ramp",
+      "takeOut": "Ozment Bluff Boat Ramp",
+      "putInAccessId": "acc-15d3d37adde75bf68ce1",
+      "takeOutAccessId": "acc-b3529ab8ac2c564bb6d7",
+      "difficulty": "Not rated",
+      "miles": 45.9,
+      "notes": "Use the county concrete ramp at Mount Elba. The marker sits on the approach beside the island. Confirm the water entry during your shuttle. Arrange your shuttle and any permitted overnight stop in advance for this longer stretch.",
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "streamId": "Lower Saline River — Highway 167 to Longview",
+        "sourceName": "Float ETA · reviewed Lower Saline River course",
+        "sourceUrl": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox",
+        "checkedOn": "2026-11-28",
+        "note": "Planning mileage follows the mapped main channel. The approach from the ramp to that channel varies.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "hwy-167-to-longview",
+          "parentSha256": "74ec250435a1938b3fb2b21a104d49f6729efa18f2964296759777bb44775ef8",
+          "interval": {
+            "start": {
+              "segment": 2955,
+              "fraction": 0.0
+            },
+            "end": {
+              "segment": 6066,
+              "fraction": 1.0
+            }
+          },
+          "measuredMiles": 45.9256887193393,
+          "reviewNote": "Mount Elba is beside a wooded island. Both ends are clipped to their nearest station on the reviewed main channel."
+        },
+        "putIn": {
+          "name": "Mount Elba Boat Ramp",
+          "lon": -92.15987390068548,
+          "lat": 33.85009644078011,
+          "sourceLocation": "Mount Elba Boat Ramp"
+        },
+        "takeOut": {
+          "name": "Ozment Bluff Boat Ramp",
+          "lat": 33.499352,
+          "lon": -91.99931,
+          "sourceLocation": "Ozment Bluff Boat Ramp"
+        }
+      },
+      "notices": [
+        {
+          "title": "Casey Jones leased lands",
+          "text": "Some nearby tracts are privately owned and managed for recreation. Check the area rules before stopping or camping on shore.",
+          "sourceName": "Arkansas Game and Fish Commission",
+          "sourceUrl": "https://www.agfc.com/wma/casey-jones-wma/",
+          "checkedOn": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "id": "mount-elba-to-bradley-339",
+      "putIn": "Mount Elba Boat Ramp",
+      "takeOut": "Bradley Road 339 Boat Ramp",
+      "putInAccessId": "acc-15d3d37adde75bf68ce1",
+      "takeOutAccessId": "acc-a7c70c1dd07952419e6b",
+      "difficulty": "Not rated",
+      "miles": 48.9,
+      "notes": "Use the county concrete ramp at Mount Elba. The marker sits on the approach beside the island. Confirm the water entry during your shuttle. Arrange your shuttle and any permitted overnight stop in advance for this longer stretch.",
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "streamId": "Lower Saline River — Highway 167 to Longview",
+        "sourceName": "Float ETA · reviewed Lower Saline River course",
+        "sourceUrl": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox",
+        "checkedOn": "2026-11-28",
+        "note": "Planning mileage follows the mapped main channel. The approach from the ramp to that channel varies.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "hwy-167-to-longview",
+          "parentSha256": "74ec250435a1938b3fb2b21a104d49f6729efa18f2964296759777bb44775ef8",
+          "interval": {
+            "start": {
+              "segment": 2955,
+              "fraction": 0.0
+            },
+            "end": {
+              "segment": 6247,
+              "fraction": 0.6686677534614476
+            }
+          },
+          "measuredMiles": 48.86050420333694,
+          "reviewNote": "Mount Elba is beside a wooded island. Both ends are clipped to their nearest station on the reviewed main channel."
+        },
+        "putIn": {
+          "name": "Mount Elba Boat Ramp",
+          "lon": -92.15987390068548,
+          "lat": 33.85009644078011,
+          "sourceLocation": "Mount Elba Boat Ramp"
+        },
+        "takeOut": {
+          "name": "Bradley Road 339 Boat Ramp",
+          "lat": 33.46914249358455,
+          "lon": -92.00748148810537,
+          "sourceLocation": "Bradley Road 339 Boat Ramp"
+        }
+      },
+      "notices": [
+        {
+          "title": "Casey Jones leased lands",
+          "text": "Some nearby tracts are privately owned and managed for recreation. Check the area rules before stopping or camping on shore.",
+          "sourceName": "Arkansas Game and Fish Commission",
+          "sourceUrl": "https://www.agfc.com/wma/casey-jones-wma/",
+          "checkedOn": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "id": "mount-elba-to-longview",
+      "putIn": "Mount Elba Boat Ramp",
+      "takeOut": "Longview Boat Ramp",
+      "putInAccessId": "acc-15d3d37adde75bf68ce1",
+      "takeOutAccessId": "acc-0bb7bcb4e6665ddf8192",
+      "difficulty": "Not rated",
+      "miles": 57.8,
+      "notes": "Use the county concrete ramp at Mount Elba. The marker sits on the approach beside the island. Confirm the water entry during your shuttle. Arrange your shuttle and any permitted overnight stop in advance for this longer stretch.",
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "streamId": "Lower Saline River — Highway 167 to Longview",
+        "sourceName": "Float ETA · reviewed Lower Saline River course",
+        "sourceUrl": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox",
+        "checkedOn": "2026-11-28",
+        "note": "Planning mileage follows the mapped main channel. The approach from the ramp to that channel varies.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "hwy-167-to-longview",
+          "parentSha256": "74ec250435a1938b3fb2b21a104d49f6729efa18f2964296759777bb44775ef8",
+          "interval": {
+            "start": {
+              "segment": 2955,
+              "fraction": 0.0
+            },
+            "end": {
+              "segment": 6789,
+              "fraction": 0.9858219058865999
+            }
+          },
+          "measuredMiles": 57.83927197718103,
+          "reviewNote": "Mount Elba is beside a wooded island. Both ends are clipped to their nearest station on the reviewed main channel."
+        },
+        "putIn": {
+          "name": "Mount Elba Boat Ramp",
+          "lon": -92.15987390068548,
+          "lat": 33.85009644078011,
+          "sourceLocation": "Mount Elba Boat Ramp"
+        },
+        "takeOut": {
+          "name": "Longview Boat Ramp",
+          "lat": 33.379529,
+          "lon": -91.959804,
+          "sourceLocation": "Longview Boat Ramp"
+        }
+      },
+      "notices": [
+        {
+          "title": "Casey Jones leased lands",
+          "text": "Some nearby tracts are privately owned and managed for recreation. Check the area rules before stopping or camping on shore.",
+          "sourceName": "Arkansas Game and Fish Commission",
+          "sourceUrl": "https://www.agfc.com/wma/casey-jones-wma/",
+          "checkedOn": "2026-11-28"
+        }
+      ]
+    }
+  ]
+}

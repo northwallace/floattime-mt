@@ -3,15 +3,21 @@
   "state": "MT",
   "riverId": "yellowstone-paradise",
   "sectionId": "carters-mayors",
-  "status": "candidate",
+  "status": "reviewed",
+  "scope": "river-course-overview",
   "source": {
-    "name": "Montana FWP hydrography (NHD)",
-    "url": "https://fwp-gis.mt.gov/arcgis/rest/services/refrnc/hydrography/MapServer/20",
-    "checkedOn": "2026-10-27",
-    "streamId": "1039825479787",
-    "objectId": 67559,
-    "evidenceFile": "research/routes/MT/sources/fwp-1039825479787-5fef5f9330e59928.json",
-    "sha256": "5fef5f9330e5992838c90c0c794f5c7ac7b6306b83b2515cc443d3c456fb7928"
+    "name": "OpenStreetMap original river ways",
+    "url": "https://api.openstreetmap.org/api/0.6/map?bbox=-110.58,45.59,-110.395,45.74",
+    "checkedOn": "2026-11-18",
+    "streamId": "Yellowstone River (Paradise Valley)",
+    "evidenceFile": "research/yellowstone-livingston-osm-courses-20261118/sources/yellowstone.osm",
+    "sha256": "ea57503463552b155665437f0412e50a0932897deff1a1b5237448744681b75a"
+  },
+  "license": {
+    "name": "ODbL 1.0",
+    "url": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "attribution": "© OpenStreetMap contributors",
+    "attributionUrl": "https://www.openstreetmap.org/copyright"
   },
   "putIn": {
     "name": "Carter's Bridge",
@@ -28,292 +34,530 @@
     "type": "LineString",
     "coordinates": [
       [
-        -110.56653294490796,
-        45.59724947069611
+        -110.56654188353731,
+        45.5973120427191
       ],
       [
-        -110.5665182340532,
-        45.597294157769355
+        -110.5659557,
+        45.5987258
       ],
       [
-        -110.56702643526394,
-        45.601815157638136
+        -110.5655265,
+        45.6002721
       ],
       [
-        -110.56662493504435,
-        45.60220015781361
+        -110.5658484,
+        45.6013831
       ],
       [
-        -110.5670651355847,
-        45.6042014582542
+        -110.5676294,
+        45.60365
       ],
       [
-        -110.56750373532722,
-        45.60442705822415
+        -110.5689812,
+        45.604926
       ],
       [
-        -110.56811843630648,
-        45.60545315782254
+        -110.5691099,
+        45.6059318
       ],
       [
-        -110.57020983645879,
-        45.607002058409414
+        -110.568831,
+        45.607553
       ],
       [
-        -110.57038593769549,
-        45.60780255809795
+        -110.5702794,
+        45.6099247
       ],
       [
-        -110.56993343742228,
-        45.608398057908204
+        -110.5723286,
+        45.613422
       ],
       [
-        -110.57076933776044,
-        45.61131265819955
+        -110.5744958,
+        45.6161537
       ],
       [
-        -110.57141353761699,
-        45.61247215867655
+        -110.5753434,
+        45.6187352
       ],
       [
-        -110.57265703953222,
-        45.613703258755656
+        -110.574646,
+        45.6207537
       ],
       [
-        -110.57375393908796,
-        45.614267259155106
+        -110.5731118,
+        45.6248281
       ],
       [
-        -110.57425143956704,
-        45.61475965876864
+        -110.5725861,
+        45.6264638
       ],
       [
-        -110.5743875397225,
-        45.61527465885187
+        -110.572629,
+        45.6286247
       ],
       [
-        -110.57541044055672,
-        45.61914185891423
+        -110.5725646,
+        45.6304253
       ],
       [
-        -110.57490104099338,
-        45.62124625895447
+        -110.5716849,
+        45.6316857
       ],
       [
-        -110.5741272402925,
-        45.62214995927453
+        -110.5685091,
+        45.6332762
       ],
       [
-        -110.57418604131604,
-        45.62241675919372
+        -110.5671705,
+        45.6344905
       ],
       [
-        -110.56856304038837,
-        45.627808260029454
+        -110.5669213,
+        45.6347166
       ],
       [
-        -110.56774584117775,
-        45.62939966088987
+        -110.5642176,
+        45.6357668
       ],
       [
-        -110.56770254058442,
-        45.63008736076921
+        -110.5610204,
+        45.6373722
       ],
       [
-        -110.56781414188545,
-        45.63170356024901
+        -110.5604625,
+        45.6381523
       ],
       [
-        -110.56788044114668,
-        45.63266366027999
+        -110.5599904,
+        45.6399226
       ],
       [
-        -110.56833464103242,
-        45.633843961680114
+        -110.5606985,
+        45.642548
       ],
       [
-        -110.56771914145088,
-        45.63443406128766
+        -110.56072,
+        45.6446782
       ],
       [
-        -110.56776384161942,
-        45.63472936126923
+        -110.5605698,
+        45.6465683
       ],
       [
-        -110.56793934188323,
-        45.63538226125687
+        -110.5590892,
+        45.6479034
       ],
       [
-        -110.56808384128658,
-        45.636038561158735
+        -110.5572868,
+        45.6488934
       ],
       [
-        -110.56854054208205,
-        45.6372434614062
+        -110.5566001,
+        45.6504684
       ],
       [
-        -110.56883394263366,
-        45.638286861142205
+        -110.5557699,
+        45.6533076
       ],
       [
-        -110.56898334324518,
-        45.639256161537354
+        -110.5555425,
+        45.6535807
       ],
       [
-        -110.56933674317288,
-        45.64013626201872
+        -110.5513752,
+        45.6541057
       ],
       [
-        -110.56934564278241,
-        45.640142662036524
+        -110.5458176,
+        45.655883
       ],
       [
-        -110.56936344289976,
-        45.64023046153974
+        -110.5419445,
+        45.6577427
       ],
       [
-        -110.56954344282481,
-        45.64137546204034
+        -110.5404317,
+        45.6591187
       ],
       [
-        -110.5691757435144,
-        45.642086061774464
+        -110.5396217,
+        45.6609296
       ],
       [
-        -110.56802144340863,
-        45.643030961937704
+        -110.5390048,
+        45.6628005
       ],
       [
-        -110.56443934204292,
-        45.64355606168825
+        -110.5387431,
+        45.6659017
       ],
       [
-        -110.5626700427172,
-        45.64347466200945
-      ],
-      [
-        -110.56199784237326,
-        45.64395746259981
-      ],
-      [
-        -110.56189574255299,
-        45.6443783625736
-      ],
-      [
-        -110.56220324306128,
-        45.64489146277008
-      ],
-      [
-        -110.56289094293713,
-        45.645363362715436
-      ],
-      [
-        -110.56400354324745,
-        45.64688206228537
-      ],
-      [
-        -110.56426784287538,
-        45.64808296210741
-      ],
-      [
-        -110.56217824294693,
-        45.65008556338779
-      ],
-      [
-        -110.55970854336384,
-        45.65212926295338
-      ],
-      [
-        -110.55881664205084,
-        45.652499163875284
-      ],
-      [
-        -110.55760504380295,
-        45.65317616430857
-      ],
-      [
-        -110.55760324268083,
-        45.653177163960905
-      ],
-      [
-        -110.55206074248069,
-        45.65364106413984
-      ],
-      [
-        -110.55141774187506,
-        45.65425716423353
-      ],
-      [
-        -110.54833244120081,
-        45.6552743651358
-      ],
-      [
-        -110.54801084073584,
-        45.655582464811985
-      ],
-      [
-        -110.5447060403152,
-        45.65648676494779
-      ],
-      [
-        -110.54246904122164,
-        45.6578218659291
-      ],
-      [
-        -110.53998324023541,
-        45.65891056601271
-      ],
-      [
-        -110.53885753979331,
-        45.65998866635333
-      ],
-      [
-        -110.53854344026095,
-        45.660774066608106
-      ],
-      [
-        -110.53912224096818,
-        45.662965566457125
-      ],
-      [
-        -110.53871354075157,
-        45.664649266617936
-      ],
-      [
-        -110.53894804146492,
-        45.66571676685419
-      ],
-      [
-        -110.53887960964003,
-        45.66599865832298
+        -110.53873011217944,
+        45.666049547874046
       ]
     ]
   },
   "direction": {
-    "method": "agency-measures-increase-upstream",
-    "putInMeasure": 500.69176568683235,
-    "takeOutMeasure": 494.6427790525828
+    "method": "osm-original-river-way-order",
+    "parts": [
+      {
+        "wayId": "716762930",
+        "wayVersion": 11,
+        "fromNodeIndex": 0,
+        "toNodeIndex": 239
+      },
+      {
+        "wayId": "722794204",
+        "wayVersion": 8,
+        "fromNodeIndex": 0,
+        "toNodeIndex": 13
+      },
+      {
+        "wayId": "722794205",
+        "wayVersion": 8,
+        "fromNodeIndex": 0,
+        "toNodeIndex": 7
+      },
+      {
+        "wayId": "1393030185",
+        "wayVersion": 4,
+        "fromNodeIndex": 0,
+        "toNodeIndex": 52
+      }
+    ],
+    "clip": {
+      "start": {
+        "segment": 220,
+        "fraction": 0.4187570279578329
+      },
+      "end": {
+        "segment": 259,
+        "fraction": 0.15916446769697085
+      }
+    }
   },
   "features": {
-    "display": false,
+    "display": true,
     "landOverlay": false,
     "distanceEstimate": false,
     "remainingTime": false
   },
-  "note": "Approximate agency centerline. Not a surveyed landing-to-landing or recommended navigable channel. Side channels and current conditions may differ.",
+  "note": "Approximate original OpenStreetMap river-course overview. The Yellowstone braids and shifts; generalized lines may cross gravel bars and short bank margins. Access markers retain their independently sourced locations; facility areas may be approximate. Exact shoreline connections, side-channel approaches and navigable channels are not mapped.",
   "checks": {
     "metrics": {
-      "routeMiles": 6.0474,
+      "routeMiles": 5.7189,
       "endpointOffsetsMeters": [
-        119.1,
-        59.1
+        121.5,
+        70.0
       ],
-      "mileageDifferencePercent": 0.79,
-      "maxSegmentMeters": 742.0,
-      "vertices": 65
+      "mileageDifferencePercent": 4.69,
+      "maxSegmentMeters": 475.0,
+      "vertices": 41
     },
     "issues": [
       "endpoint-offset-over-100m"
     ]
+  },
+  "osmReview": {
+    "fullCourse": {
+      "file": "research/yellowstone-livingston-osm-courses-20261118/carters-mayors-candidate/full-course-review.json",
+      "sha256": "0519e4c45cf474671834720c9cac8a8b448bf5be5a1a08f8285c442f663871a5"
+    },
+    "parts": [
+      {
+        "part": {
+          "wayId": "716762930",
+          "wayVersion": 11,
+          "fromNodeIndex": 0,
+          "toNodeIndex": 239
+        },
+        "reason": "Original Yellowstone river-way order with exact shared-node joins follows the reviewed river corridor. Full overlapping imagery review retains generalized gravel-bar crossings, with no wooded-island shortcut or invented shore connector.",
+        "imageryEvidence": [
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/carters-mayors-course-1.jpg",
+            "sha256": "96eaabc38d5b39f243adf149eadda75bca99f8fd7c63e375b6a944c56252801e"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/carters-mayors-course-2.jpg",
+            "sha256": "bbd6a367e4da1a3b5cb4ad30fb1ba5d403ee0b763c434c24b6cb5bfb795ab60c"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/carters-mayors-course-3.jpg",
+            "sha256": "798be52cb02c717cc8ddae308214c163425a9bdba8a90a1b9a1ee0c0ef77edc6"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/carters-mayors-course-4.jpg",
+            "sha256": "1057602ac3e40d0b97de23f607c6cd6f6b75a1b91d63ffdf5d8be0b116f4e563"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/carters-mayors-course-5.jpg",
+            "sha256": "a841993c4c4819b6da71f43bfeadce5d4769238ff910a90c0df4439a4a6051ee"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/carters-mayors-course-6.jpg",
+            "sha256": "1149b6bd01d1be722f7e060d8a03f96a29b04b20a5337c44a361f2b05cfff7c9"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/carters-mayors-course-7.jpg",
+            "sha256": "1a22eed7929ec9f42c4635e5f8909d3dc34d957773ccbdd52001b21d1b1d0cbd"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/carters-mayors-course-8.jpg",
+            "sha256": "bd879204701924255c97b066e4335dc3bb739a88b4d7b75af889c02856bdf733"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/carters-mayors-course-9.jpg",
+            "sha256": "17c1cce9225cd9c996f822700cdfe888321cd54164bc0ec2eb17a4e9f6d24c75"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/carters-mayors-course-10.jpg",
+            "sha256": "eb3f6c97872d39a75ae2c3969c43f0bf8b150dfc3eabf5af45d66a5456358375"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/carters-mayors-course-11.jpg",
+            "sha256": "84b7b6ade1a7e76db9d5a92b3938c0539fd3e31990419d357a94723f416c6e61"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/carters-mayors-course-12.jpg",
+            "sha256": "ea7e233c19c85df9854a7d030cd1d75d8b46a1ff09468f6af7dca6687bbfefe3"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/carters-mayors-putIn.jpg",
+            "sha256": "9779f1599749608e2ba141809e7754ceae63b0faa77fa3ebc7195ba177478760"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/carters-mayors-takeOut.jpg",
+            "sha256": "14b5f994f65326b1962be1cf8bcd176cd4b31d9330f03790e60f37eb362ac733"
+          }
+        ]
+      },
+      {
+        "part": {
+          "wayId": "722794204",
+          "wayVersion": 8,
+          "fromNodeIndex": 0,
+          "toNodeIndex": 13
+        },
+        "reason": "Original Yellowstone river-way order with exact shared-node joins follows the reviewed river corridor. Full overlapping imagery review retains generalized gravel-bar crossings, with no wooded-island shortcut or invented shore connector.",
+        "imageryEvidence": [
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/carters-mayors-course-1.jpg",
+            "sha256": "96eaabc38d5b39f243adf149eadda75bca99f8fd7c63e375b6a944c56252801e"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/carters-mayors-course-2.jpg",
+            "sha256": "bbd6a367e4da1a3b5cb4ad30fb1ba5d403ee0b763c434c24b6cb5bfb795ab60c"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/carters-mayors-course-3.jpg",
+            "sha256": "798be52cb02c717cc8ddae308214c163425a9bdba8a90a1b9a1ee0c0ef77edc6"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/carters-mayors-course-4.jpg",
+            "sha256": "1057602ac3e40d0b97de23f607c6cd6f6b75a1b91d63ffdf5d8be0b116f4e563"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/carters-mayors-course-5.jpg",
+            "sha256": "a841993c4c4819b6da71f43bfeadce5d4769238ff910a90c0df4439a4a6051ee"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/carters-mayors-course-6.jpg",
+            "sha256": "1149b6bd01d1be722f7e060d8a03f96a29b04b20a5337c44a361f2b05cfff7c9"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/carters-mayors-course-7.jpg",
+            "sha256": "1a22eed7929ec9f42c4635e5f8909d3dc34d957773ccbdd52001b21d1b1d0cbd"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/carters-mayors-course-8.jpg",
+            "sha256": "bd879204701924255c97b066e4335dc3bb739a88b4d7b75af889c02856bdf733"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/carters-mayors-course-9.jpg",
+            "sha256": "17c1cce9225cd9c996f822700cdfe888321cd54164bc0ec2eb17a4e9f6d24c75"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/carters-mayors-course-10.jpg",
+            "sha256": "eb3f6c97872d39a75ae2c3969c43f0bf8b150dfc3eabf5af45d66a5456358375"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/carters-mayors-course-11.jpg",
+            "sha256": "84b7b6ade1a7e76db9d5a92b3938c0539fd3e31990419d357a94723f416c6e61"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/carters-mayors-course-12.jpg",
+            "sha256": "ea7e233c19c85df9854a7d030cd1d75d8b46a1ff09468f6af7dca6687bbfefe3"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/carters-mayors-putIn.jpg",
+            "sha256": "9779f1599749608e2ba141809e7754ceae63b0faa77fa3ebc7195ba177478760"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/carters-mayors-takeOut.jpg",
+            "sha256": "14b5f994f65326b1962be1cf8bcd176cd4b31d9330f03790e60f37eb362ac733"
+          }
+        ]
+      },
+      {
+        "part": {
+          "wayId": "722794205",
+          "wayVersion": 8,
+          "fromNodeIndex": 0,
+          "toNodeIndex": 7
+        },
+        "reason": "Original Yellowstone river-way order with exact shared-node joins follows the reviewed river corridor. Full overlapping imagery review retains generalized gravel-bar crossings, with no wooded-island shortcut or invented shore connector.",
+        "imageryEvidence": [
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/carters-mayors-course-1.jpg",
+            "sha256": "96eaabc38d5b39f243adf149eadda75bca99f8fd7c63e375b6a944c56252801e"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/carters-mayors-course-2.jpg",
+            "sha256": "bbd6a367e4da1a3b5cb4ad30fb1ba5d403ee0b763c434c24b6cb5bfb795ab60c"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/carters-mayors-course-3.jpg",
+            "sha256": "798be52cb02c717cc8ddae308214c163425a9bdba8a90a1b9a1ee0c0ef77edc6"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/carters-mayors-course-4.jpg",
+            "sha256": "1057602ac3e40d0b97de23f607c6cd6f6b75a1b91d63ffdf5d8be0b116f4e563"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/carters-mayors-course-5.jpg",
+            "sha256": "a841993c4c4819b6da71f43bfeadce5d4769238ff910a90c0df4439a4a6051ee"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/carters-mayors-course-6.jpg",
+            "sha256": "1149b6bd01d1be722f7e060d8a03f96a29b04b20a5337c44a361f2b05cfff7c9"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/carters-mayors-course-7.jpg",
+            "sha256": "1a22eed7929ec9f42c4635e5f8909d3dc34d957773ccbdd52001b21d1b1d0cbd"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/carters-mayors-course-8.jpg",
+            "sha256": "bd879204701924255c97b066e4335dc3bb739a88b4d7b75af889c02856bdf733"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/carters-mayors-course-9.jpg",
+            "sha256": "17c1cce9225cd9c996f822700cdfe888321cd54164bc0ec2eb17a4e9f6d24c75"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/carters-mayors-course-10.jpg",
+            "sha256": "eb3f6c97872d39a75ae2c3969c43f0bf8b150dfc3eabf5af45d66a5456358375"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/carters-mayors-course-11.jpg",
+            "sha256": "84b7b6ade1a7e76db9d5a92b3938c0539fd3e31990419d357a94723f416c6e61"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/carters-mayors-course-12.jpg",
+            "sha256": "ea7e233c19c85df9854a7d030cd1d75d8b46a1ff09468f6af7dca6687bbfefe3"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/carters-mayors-putIn.jpg",
+            "sha256": "9779f1599749608e2ba141809e7754ceae63b0faa77fa3ebc7195ba177478760"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/carters-mayors-takeOut.jpg",
+            "sha256": "14b5f994f65326b1962be1cf8bcd176cd4b31d9330f03790e60f37eb362ac733"
+          }
+        ]
+      },
+      {
+        "part": {
+          "wayId": "1393030185",
+          "wayVersion": 4,
+          "fromNodeIndex": 0,
+          "toNodeIndex": 52
+        },
+        "reason": "Original Yellowstone river-way order with exact shared-node joins follows the reviewed river corridor. Full overlapping imagery review retains generalized gravel-bar crossings, with no wooded-island shortcut or invented shore connector.",
+        "imageryEvidence": [
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/carters-mayors-course-1.jpg",
+            "sha256": "96eaabc38d5b39f243adf149eadda75bca99f8fd7c63e375b6a944c56252801e"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/carters-mayors-course-2.jpg",
+            "sha256": "bbd6a367e4da1a3b5cb4ad30fb1ba5d403ee0b763c434c24b6cb5bfb795ab60c"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/carters-mayors-course-3.jpg",
+            "sha256": "798be52cb02c717cc8ddae308214c163425a9bdba8a90a1b9a1ee0c0ef77edc6"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/carters-mayors-course-4.jpg",
+            "sha256": "1057602ac3e40d0b97de23f607c6cd6f6b75a1b91d63ffdf5d8be0b116f4e563"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/carters-mayors-course-5.jpg",
+            "sha256": "a841993c4c4819b6da71f43bfeadce5d4769238ff910a90c0df4439a4a6051ee"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/carters-mayors-course-6.jpg",
+            "sha256": "1149b6bd01d1be722f7e060d8a03f96a29b04b20a5337c44a361f2b05cfff7c9"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/carters-mayors-course-7.jpg",
+            "sha256": "1a22eed7929ec9f42c4635e5f8909d3dc34d957773ccbdd52001b21d1b1d0cbd"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/carters-mayors-course-8.jpg",
+            "sha256": "bd879204701924255c97b066e4335dc3bb739a88b4d7b75af889c02856bdf733"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/carters-mayors-course-9.jpg",
+            "sha256": "17c1cce9225cd9c996f822700cdfe888321cd54164bc0ec2eb17a4e9f6d24c75"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/carters-mayors-course-10.jpg",
+            "sha256": "eb3f6c97872d39a75ae2c3969c43f0bf8b150dfc3eabf5af45d66a5456358375"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/carters-mayors-course-11.jpg",
+            "sha256": "84b7b6ade1a7e76db9d5a92b3938c0539fd3e31990419d357a94723f416c6e61"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/carters-mayors-course-12.jpg",
+            "sha256": "ea7e233c19c85df9854a7d030cd1d75d8b46a1ff09468f6af7dca6687bbfefe3"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/carters-mayors-putIn.jpg",
+            "sha256": "9779f1599749608e2ba141809e7754ceae63b0faa77fa3ebc7195ba177478760"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/carters-mayors-takeOut.jpg",
+            "sha256": "14b5f994f65326b1962be1cf8bcd176cd4b31d9330f03790e60f37eb362ac733"
+          }
+        ]
+      }
+    ]
+  },
+  "review": {
+    "checkedOn": "2026-11-18",
+    "reviewer": "Float ETA original river nodes, full-course imagery and independent FWP facility-source review",
+    "evidenceFile": "research/yellowstone-livingston-osm-courses-20261118/decisions.json",
+    "note": "All14 course and endpoint frames inspected. Source node order retained. No exact shoreline, new bank-side or navigation approval inferred."
+  },
+  "overviewReview": {
+    "signature": "3e5dda5e2cc39f755f65b5d2077f266905809b59bc0df73174c8a7206d156e4d",
+    "acceptedIssues": {
+      "endpoint-offset-over-100m": "The original Carter’s Bridge agency facility-area point is121.5m from the source river trim; it is preserved as approximate, with no landing connector."
+    },
+    "routeReview": null,
+    "note": "Approximate original OpenStreetMap river-course overview. The Yellowstone braids and shifts; generalized lines may cross gravel bars and short bank margins. Access markers retain their independently sourced locations; facility areas may be approximate. Exact shoreline connections, side-channel approaches and navigable channels are not mapped.",
+    "connections": {
+      "putIn": {
+        "status": "not-mapped",
+        "note": "Sourced access marker retained. Exact landing, side-channel approach and carry connection are not drawn."
+      },
+      "takeOut": {
+        "status": "not-mapped",
+        "note": "Sourced access marker retained. Exact landing, side-channel approach and carry connection are not drawn."
+      }
+    }
   }
 }

@@ -41,10 +41,10 @@
       "takeOut": "Bayou Boat Ramp",
       "miles": 2.7,
       "difficulty": "Not rated (no agency rating found)",
-      "notes": "Put-in Dam 3: approximate public facility area; confirm the signed ramp on site. Take-out Bayou: agency access pin, slide-in only. Nearby dam structures are not part of this access map. Arkansas law: no glass containers in canoes, kayaks or tubes; keep food and drink in sealed containers, carry a closable trash bag affixed to the boat and use floating drink holders; children 12 and under wear life jackets. Banks and gravel bars beside private land may be private — use public accesses. Mileage: preliminary, measured along USGS river geometry (no agency mileage found).",
+      "notes": "Put-in Dam 3: approximate public facility area; confirm the signed ramp on site. Take-out Bayou: agency access pin, slide-in only. Nearby dam structures are not part of this access map. Arkansas law: no glass containers in canoes, kayaks or tubes; keep food and drink in sealed containers, carry a closable trash bag affixed to the boat and use floating drink holders; children 12 and under wear life jackets. Banks and gravel bars beside private land may be private — use public accesses. Planning distance from the Dam 3 and Bayou river-mile labels in the AGFC access guide.",
       "putInAccessId": "acc-e1ff7f8bb48f55f283c0",
       "takeOutAccessId": "acc-e2353909bfe45e118a79",
-      "routeReview": "The Dam 3 marker is an approximate public facility area. The historical source line crosses hatchery grounds and is not approved for display. No dam passage or exact launch connection is mapped.",
+      "routeReview": "The dotted main-channel overview begins below both hatchery branches, over a quarter mile from the approximate Dam 3 facility marker. Confirm the signed launch and local conditions. Dam passage and the approach from the launch are omitted.",
       "notices": [
         {
           "title": "Dam 3 and Bayou: inspect both accesses",
@@ -52,8 +52,36 @@
           "sourceUrl": "https://gisec2.agfc.com/arcgis/rest/services/GIS/AGFC_DATA/FeatureServer/1/query?where=objectid%3D723&outFields=*&outSR=4326&f=json",
           "sourceName": "Arkansas Game and Fish Commission — public-use facility inventory",
           "checkedOn": "2026-11-09"
+        },
+        {
+          "title": "Dam 3 approach omitted",
+          "text": "The map begins in the main channel below both hatchery branches. The Dam 3 marker identifies the public facility area. Confirm the current signed launch and route with AGFC before putting in.",
+          "sourceName": "Arkansas Game and Fish Commission · Spring River access guide",
+          "sourceUrl": "https://www.agfc.com/wp-content/uploads/2023/05/spring_river.pdf#page=2",
+          "checkedOn": "2026-12-04"
         }
-      ]
+      ],
+      "distanceEvidence": {
+        "method": "published-guide-miles",
+        "measureDirection": "increases-downstream",
+        "sourceName": "Arkansas Game and Fish Commission · Spring River access guide",
+        "sourceUrl": "https://www.agfc.com/wp-content/uploads/2023/05/spring_river.pdf#page=2",
+        "checkedOn": "2026-12-04",
+        "streamId": "Spring River",
+        "note": "The guide labels Dam 3 at river mile 3.2 and Bayou at river mile 5.9. The dotted main-channel overview shows only the reach below the hatchery.",
+        "putIn": {
+          "name": "Dam 3 Boat Ramp",
+          "riverMile": 3.2,
+          "sourceLocation": "Page 2 · Dam 3 Access caption"
+        },
+        "takeOut": {
+          "name": "Bayou Boat Ramp",
+          "riverMile": 5.9,
+          "sourceLocation": "Page 2 · Bayou Access caption"
+        },
+        "file": "research/spring-dam3-bayou-intake-20261204/agfc-access-map.pdf",
+        "sha256": "465f424fe48f55e66c9645c0832f2f6e5f5233ed0f44f1d88708a4928caef491"
+      }
     },
     {
       "id": "bayou-boat-ramp-to-hardy-beach-access-boat-ramp",

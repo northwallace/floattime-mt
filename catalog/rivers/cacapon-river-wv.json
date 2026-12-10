@@ -1,0 +1,628 @@
+{
+  "id": "cacapon-river-wv",
+  "name": "Cacapon River — Wardensville to Great Cacapon",
+  "gauge": "01611500",
+  "gaugeName": "CACAPON RIVER NEAR GREAT CACAPON, WV (USGS 01611500)",
+  "lat": 39.0921,
+  "lon": -78.58683,
+  "refFlowCfs": null,
+  "refSpeedMph": null,
+  "blurb": "Cacapon River: official WVDNR public accesses from Wardensville (Lost River confluence reach) and Capon Lake to Great Cacapon. Official public access sites listed by the West Virginia Division of Natural Resources or, in the New River Gorge and Gauley River units, river accesses published by the National Park Service.",
+  "state": "WV",
+  "timezone": "America/New_York",
+  "timing": {
+    "mode": "unavailable",
+    "note": "A reviewed speed and flow calibration is still needed for a live float estimate."
+  },
+  "sections": [
+    {
+      "id": "wardensville-to-capon-lake",
+      "putIn": "Wardensville",
+      "takeOut": "Capon Lake",
+      "miles": 8.9,
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "Use the designated access areas. Check river conditions and scout the take-out before launching.",
+      "putInAccessId": "acc-153b288e54635f0e90bf",
+      "takeOutAccessId": "acc-aaefd5c36c4952fdbce7",
+      "routeReview": "The dotted line follows the reviewed Cacapon River channel from Wardensville to Capon Lake.",
+      "notices": [
+        {
+          "title": "Wardensville put-in",
+          "text": "Use the designated WVDNR carry-down and pull-off by the Route 259 bridge near the water treatment plant.",
+          "sourceName": "WVDNR Public Fishing Access Sites",
+          "sourceUrl": "https://services9.arcgis.com/SQbkdxLkuQJuLGtx/arcgis/rest/services/West_Virginia_Public_Fishing_Access_Sites/FeatureServer/28/query?where=OBJECTID%3D452&outFields=*&outSR=4326&f=json",
+          "checkedOn": "2026-12-04"
+        },
+        {
+          "title": "Capon Lake take-out and shuttle",
+          "text": "Use the designated gravel river ramp beside the bridge at Capon Lake.",
+          "sourceName": "WVDNR Public Fishing Access Sites",
+          "sourceUrl": "https://services9.arcgis.com/SQbkdxLkuQJuLGtx/arcgis/rest/services/West_Virginia_Public_Fishing_Access_Sites/FeatureServer/28/query?where=OBJECTID%3D90&outFields=*&outSR=4326&f=json",
+          "checkedOn": "2026-12-04"
+        },
+        {
+          "title": "WVDNR float guide mileage",
+          "text": "WVDNR lists 8.5 miles. The mapped main-channel trace measures about 8.9 miles.",
+          "sourceName": "WVDNR 2026 Fishing Regulations · Float Trips",
+          "sourceUrl": "https://wvdnr.gov/wp-content/uploads/2026/02/Pub_Regs_Fishing_2026_DNR_WILD_pp.pdf#page=22",
+          "checkedOn": "2026-12-04"
+        },
+        {
+          "title": "Wardensville and Capon Lake field map",
+          "text": "Friends of the Cacapon maps both designated accesses. The Forest Service shading shows a dry river-facing area. Check site rules and use designated landings.",
+          "sourceName": "Friends of the Cacapon River · Field maps",
+          "sourceUrl": "https://cacaponriver.org/events/avenza/",
+          "checkedOn": "2026-12-04"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "streamId": "Cacapon River",
+        "miles": 8.9,
+        "sourceName": "Float ETA · Reviewed Cacapon River imagery",
+        "sourceUrl": "https://services9.arcgis.com/SQbkdxLkuQJuLGtx/arcgis/rest/services/West_Virginia_Public_Fishing_Access_Sites/FeatureServer/28/query?where=OBJECTID%3D90&outFields=*&outSR=4326&f=json",
+        "checkedOn": "2026-12-04",
+        "note": "Measured along the reviewed river channel between water points beside the two approximate access areas.",
+        "putIn": {
+          "name": "Wardensville",
+          "lat": 39.092104,
+          "lon": -78.586835,
+          "sourceLocation": "Documented paddling facility area"
+        },
+        "takeOut": {
+          "name": "Capon Lake",
+          "lat": 39.15817,
+          "lon": -78.534754,
+          "sourceLocation": "Documented paddling facility area"
+        },
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "sectionRouteSha256": "ecfa27f8b9e4639423cf323de722acbc9f140ae64b829783b39772cd4ac987e6",
+          "measuredMiles": 8.863893291719629,
+          "reviewNote": "Reviewed in 2020 and 2022 aerial imagery, with separate facility and river-course points."
+        }
+      }
+    },
+    {
+      "id": "capon-lake-to-yellow-springs",
+      "putIn": "Capon Lake",
+      "takeOut": "Yellow Springs",
+      "miles": 2.7,
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "Use the designated access areas. Check river conditions and scout the take-out before launching.",
+      "putInAccessId": "acc-aaefd5c36c4952fdbce7",
+      "takeOutAccessId": "acc-110e346fa5d25f6eb403",
+      "routeReview": "The dotted line follows the reviewed Cacapon River channel from Capon Lake to Yellow Springs.",
+      "notices": [
+        {
+          "title": "Capon Lake put-in",
+          "text": "Use the designated gravel river ramp beside the bridge at Capon Lake.",
+          "sourceName": "WVDNR Public Fishing Access Sites",
+          "sourceUrl": "https://services9.arcgis.com/SQbkdxLkuQJuLGtx/arcgis/rest/services/West_Virginia_Public_Fishing_Access_Sites/FeatureServer/28/query?where=OBJECTID%3D90&outFields=*&outSR=4326&f=json",
+          "checkedOn": "2026-12-04"
+        },
+        {
+          "title": "Yellow Springs take-out and shuttle",
+          "text": "Use the designated carry-down and pull-off at Yellow Springs Bridge.",
+          "sourceName": "WVDNR Public Fishing Access Sites",
+          "sourceUrl": "https://services9.arcgis.com/SQbkdxLkuQJuLGtx/arcgis/rest/services/West_Virginia_Public_Fishing_Access_Sites/FeatureServer/28/query?where=OBJECTID%3D93&outFields=*&outSR=4326&f=json",
+          "checkedOn": "2026-12-04"
+        },
+        {
+          "title": "WVDNR float guide mileage",
+          "text": "The WVDNR float guide lists 2.5 miles. The mapped main-channel trace measures about 2.7 miles.",
+          "sourceName": "WVDNR 2026 Fishing Regulations · Float Trips",
+          "sourceUrl": "https://wvdnr.gov/wp-content/uploads/2026/02/Pub_Regs_Fishing_2026_DNR_WILD_pp.pdf#page=22",
+          "checkedOn": "2026-12-04"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "streamId": "Cacapon River",
+        "miles": 2.7,
+        "sourceName": "Float ETA · Reviewed Cacapon River imagery",
+        "sourceUrl": "https://wvdnr.gov/wp-content/uploads/2026/02/Pub_Regs_Fishing_2026_DNR_WILD_pp.pdf#page=22",
+        "checkedOn": "2026-12-04",
+        "note": "Measured along the reviewed river channel between water points beside the two approximate access areas.",
+        "putIn": {
+          "name": "Capon Lake",
+          "lat": 39.15817,
+          "lon": -78.534754,
+          "sourceLocation": "Documented paddling facility area"
+        },
+        "takeOut": {
+          "name": "Yellow Springs",
+          "lat": 39.182821,
+          "lon": -78.506024,
+          "sourceLocation": "Documented paddling facility area"
+        },
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "sectionRouteSha256": "925e8397be6df2bc68a8ac47d797abc8feb7032ba47f9ec90a2b8f5ab1310eda",
+          "measuredMiles": 2.746174342476649,
+          "reviewNote": "Reviewed in 2020 and 2022 aerial imagery, with separate facility and river-course points."
+        }
+      }
+    },
+    {
+      "id": "yellow-springs-to-yellow-springs-north",
+      "putIn": "Yellow Springs",
+      "takeOut": "Yellow Springs North",
+      "miles": 5.0,
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "Use the designated access areas. Check river conditions and scout the take-out before launching.",
+      "putInAccessId": "acc-110e346fa5d25f6eb403",
+      "takeOutAccessId": "acc-13a5a2f7b5955e49b878",
+      "routeReview": "The dotted line follows the reviewed Cacapon River channel from Yellow Springs to Yellow Springs North.",
+      "notices": [
+        {
+          "title": "Yellow Springs put-in",
+          "text": "Use the designated carry-down and pull-off at Yellow Springs Bridge.",
+          "sourceName": "WVDNR Public Fishing Access Sites",
+          "sourceUrl": "https://services9.arcgis.com/SQbkdxLkuQJuLGtx/arcgis/rest/services/West_Virginia_Public_Fishing_Access_Sites/FeatureServer/28/query?where=OBJECTID%3D93&outFields=*&outSR=4326&f=json",
+          "checkedOn": "2026-12-04"
+        },
+        {
+          "title": "Yellow Springs North take-out and shuttle",
+          "text": "Use the designated carry-down and parking lot at Yellow Springs North.",
+          "sourceName": "WVDNR Public Fishing Access Sites",
+          "sourceUrl": "https://services9.arcgis.com/SQbkdxLkuQJuLGtx/arcgis/rest/services/West_Virginia_Public_Fishing_Access_Sites/FeatureServer/28/query?where=OBJECTID%3D94&outFields=*&outSR=4326&f=json",
+          "checkedOn": "2026-12-04"
+        },
+        {
+          "title": "WVDNR float guide mileage",
+          "text": "The WVDNR float guide lists 5.0 miles. The mapped main-channel trace measures about 5.0 miles.",
+          "sourceName": "WVDNR 2026 Fishing Regulations · Float Trips",
+          "sourceUrl": "https://wvdnr.gov/wp-content/uploads/2026/02/Pub_Regs_Fishing_2026_DNR_WILD_pp.pdf#page=22",
+          "checkedOn": "2026-12-04"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "streamId": "Cacapon River",
+        "miles": 5.0,
+        "sourceName": "Float ETA · Reviewed Cacapon River imagery",
+        "sourceUrl": "https://wvdnr.gov/wp-content/uploads/2026/02/Pub_Regs_Fishing_2026_DNR_WILD_pp.pdf#page=22",
+        "checkedOn": "2026-12-04",
+        "note": "Measured along the reviewed river channel between water points beside the two approximate access areas.",
+        "putIn": {
+          "name": "Yellow Springs",
+          "lat": 39.182821,
+          "lon": -78.506024,
+          "sourceLocation": "Documented paddling facility area"
+        },
+        "takeOut": {
+          "name": "Yellow Springs North",
+          "lat": 39.233939,
+          "lon": -78.465106,
+          "sourceLocation": "Documented paddling facility area"
+        },
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "sectionRouteSha256": "29e7b8ad3d46937fe716fb985fb18494c7cc768670ce504d2c8c0b2f4379e0ec",
+          "measuredMiles": 5.000087845979547,
+          "reviewNote": "Reviewed in 2020 and 2022 aerial imagery, with separate facility and river-course points."
+        }
+      }
+    },
+    {
+      "id": "yellow-springs-north-to-hooks-mill",
+      "putIn": "Yellow Springs North",
+      "takeOut": "Hooks Mill",
+      "miles": 2.5,
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "Use the designated access areas. Check river conditions and scout the take-out before launching.",
+      "putInAccessId": "acc-13a5a2f7b5955e49b878",
+      "takeOutAccessId": "acc-9b8979cb2d1a5ac1bee3",
+      "routeReview": "The dotted line follows the reviewed Cacapon River channel from Yellow Springs North to Hooks Mill.",
+      "notices": [
+        {
+          "title": "Yellow Springs North put-in",
+          "text": "Use the designated carry-down and parking lot at Yellow Springs North.",
+          "sourceName": "WVDNR Public Fishing Access Sites",
+          "sourceUrl": "https://services9.arcgis.com/SQbkdxLkuQJuLGtx/arcgis/rest/services/West_Virginia_Public_Fishing_Access_Sites/FeatureServer/28/query?where=OBJECTID%3D94&outFields=*&outSR=4326&f=json",
+          "checkedOn": "2026-12-04"
+        },
+        {
+          "title": "Hooks Mill take-out and shuttle",
+          "text": "Use the designated WVDNR carry-down and pull-off at Hooks Mill.",
+          "sourceName": "WVDNR Public Fishing Access Sites",
+          "sourceUrl": "https://services9.arcgis.com/SQbkdxLkuQJuLGtx/arcgis/rest/services/West_Virginia_Public_Fishing_Access_Sites/FeatureServer/28/query?where=OBJECTID%3D532&outFields=*&outSR=4326&f=json",
+          "checkedOn": "2026-12-04"
+        },
+        {
+          "title": "Riffles and riverside access",
+          "text": "The Cacapon Water Trail guide describes riffles at medium flow. Check current conditions and use designated accesses. Shaded banks show ownership.",
+          "sourceName": "Cacapon River Water Trail Guide",
+          "sourceUrl": "https://diyoutdoors.wvu.edu/files/d/880f944e-a57e-4552-a47d-1816d7bfd8d7/cacapon-water-trail-guide-text-side.pdf#page=1",
+          "checkedOn": "2026-12-04"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "streamId": "Cacapon River",
+        "miles": 2.5,
+        "sourceName": "Float ETA · Reviewed Cacapon River imagery",
+        "sourceUrl": "https://services9.arcgis.com/SQbkdxLkuQJuLGtx/arcgis/rest/services/West_Virginia_Public_Fishing_Access_Sites/FeatureServer/28/query?where=OBJECTID%3D532&outFields=*&outSR=4326&f=json",
+        "checkedOn": "2026-12-04",
+        "note": "Measured along the reviewed river channel between water points beside the two approximate access areas.",
+        "putIn": {
+          "name": "Yellow Springs North",
+          "lat": 39.233939,
+          "lon": -78.465106,
+          "sourceLocation": "Documented paddling facility area"
+        },
+        "takeOut": {
+          "name": "Hooks Mill",
+          "lat": 39.241701,
+          "lon": -78.461247,
+          "sourceLocation": "Documented paddling facility area"
+        },
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "sectionRouteSha256": "0c251c44c3c56ec16d007fd7d397090a3de7f4e1eda150a889f9c7b8f082191a",
+          "measuredMiles": 2.4929704938692057,
+          "reviewNote": "Reviewed in 2020 and 2022 aerial imagery, with separate facility and river-course points."
+        }
+      }
+    },
+    {
+      "id": "hooks-mill-to-capon-bridge",
+      "putIn": "Hooks Mill",
+      "takeOut": "Capon Bridge",
+      "miles": 4.6,
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "Use the designated access areas. Check river conditions and scout the take-out before launching.",
+      "putInAccessId": "acc-9b8979cb2d1a5ac1bee3",
+      "takeOutAccessId": "acc-38f2bb47ee885068a7df",
+      "routeReview": "The dotted line follows the reviewed Cacapon River channel from Hooks Mill to Capon Bridge.",
+      "notices": [
+        {
+          "title": "Hooks Mill put-in",
+          "text": "Use the designated WVDNR carry-down and pull-off at Hooks Mill.",
+          "sourceName": "WVDNR Public Fishing Access Sites",
+          "sourceUrl": "https://services9.arcgis.com/SQbkdxLkuQJuLGtx/arcgis/rest/services/West_Virginia_Public_Fishing_Access_Sites/FeatureServer/28/query?where=OBJECTID%3D532&outFields=*&outSR=4326&f=json",
+          "checkedOn": "2026-12-04"
+        },
+        {
+          "title": "Capon Bridge take-out and shuttle",
+          "text": "Use the WVDNR concrete ramp and its small parking lot upstream of the US 50 bridge.",
+          "sourceName": "WVDNR Public Fishing Access Sites",
+          "sourceUrl": "https://services9.arcgis.com/SQbkdxLkuQJuLGtx/arcgis/rest/services/West_Virginia_Public_Fishing_Access_Sites/FeatureServer/28/query?where=OBJECTID%3D547&outFields=*&outSR=4326&f=json",
+          "checkedOn": "2026-12-04"
+        },
+        {
+          "title": "Riffles and riverside access",
+          "text": "The Cacapon Water Trail guide describes riffles at medium flow. Check current conditions and use designated accesses. Shaded banks show ownership.",
+          "sourceName": "Cacapon River Water Trail Guide",
+          "sourceUrl": "https://diyoutdoors.wvu.edu/files/d/880f944e-a57e-4552-a47d-1816d7bfd8d7/cacapon-water-trail-guide-text-side.pdf#page=1",
+          "checkedOn": "2026-12-04"
+        },
+        {
+          "title": "Capon Bridge take-out",
+          "text": "This map ends at the current WVDNR public ramp. Older trail maps may show a different take-out near the bridge.",
+          "sourceName": "WVDNR annual report and public access inventory",
+          "sourceUrl": "https://wvdnr.gov/wp-content/uploads/2023/03/2021-2022-DNR-Annual-Report.pdf#page=82",
+          "checkedOn": "2026-12-04"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "streamId": "Cacapon River",
+        "miles": 4.6,
+        "sourceName": "Float ETA · Reviewed Cacapon River imagery",
+        "sourceUrl": "https://services9.arcgis.com/SQbkdxLkuQJuLGtx/arcgis/rest/services/West_Virginia_Public_Fishing_Access_Sites/FeatureServer/28/query?where=OBJECTID%3D547&outFields=*&outSR=4326&f=json",
+        "checkedOn": "2026-12-04",
+        "note": "Measured along the reviewed river channel between water points beside the two approximate access areas.",
+        "putIn": {
+          "name": "Hooks Mill",
+          "lat": 39.241701,
+          "lon": -78.461247,
+          "sourceLocation": "Documented paddling facility area"
+        },
+        "takeOut": {
+          "name": "Capon Bridge",
+          "lat": 39.293008,
+          "lon": -78.432013,
+          "sourceLocation": "Documented paddling facility area"
+        },
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "sectionRouteSha256": "d71123dfe2cffba6cf4c59cf90afcacb4d00163d6fe980103dfc184cd36e62c6",
+          "measuredMiles": 4.622110964925671,
+          "reviewNote": "Reviewed in 2020 and 2022 aerial imagery, with separate facility and river-course points."
+        }
+      }
+    },
+    {
+      "id": "capon-bridge-to-rt-127-bridge",
+      "putIn": "Capon Bridge",
+      "takeOut": "Rt. 127 Bridge",
+      "miles": 12.4,
+      "difficulty": "Class I–II (III)",
+      "notes": "Use the designated access areas. Check river conditions and scout the take-out before launching.",
+      "putInAccessId": "acc-38f2bb47ee885068a7df",
+      "takeOutAccessId": "acc-02145a67fbf05639a6c2",
+      "routeReview": "The dotted line follows the reviewed Cacapon River channel from Capon Bridge to Rt. 127 Bridge.",
+      "notices": [
+        {
+          "title": "Capon Bridge put-in",
+          "text": "Use the WVDNR concrete ramp and its small parking lot upstream of the US 50 bridge.",
+          "sourceName": "WVDNR Public Fishing Access Sites",
+          "sourceUrl": "https://services9.arcgis.com/SQbkdxLkuQJuLGtx/arcgis/rest/services/West_Virginia_Public_Fishing_Access_Sites/FeatureServer/28/query?where=OBJECTID%3D547&outFields=*&outSR=4326&f=json",
+          "checkedOn": "2026-12-04"
+        },
+        {
+          "title": "Rt. 127 Bridge take-out and shuttle",
+          "text": "Use the WVDNR-listed concrete ramp on the east bank by the Route 127 bridge and park in the designated lot.",
+          "sourceName": "WVDNR Public Fishing Access Sites",
+          "sourceUrl": "https://services9.arcgis.com/SQbkdxLkuQJuLGtx/arcgis/rest/services/West_Virginia_Public_Fishing_Access_Sites/FeatureServer/28/query?where=OBJECTID%3D98&outFields=*&outSR=4326&f=json",
+          "checkedOn": "2026-12-04"
+        },
+        {
+          "title": "Whitewater and river-wide ledges",
+          "text": "The water-trail guide identifies three river-wide ledges, including one at Chapel Rock. Scout the ledges and plan for changing conditions. The dotted line shows the river course.",
+          "sourceName": "Cacapon River Water Trail Guide",
+          "sourceUrl": "https://diyoutdoors.wvu.edu/files/d/880f944e-a57e-4552-a47d-1816d7bfd8d7/cacapon-water-trail-guide-text-side.pdf#page=1",
+          "checkedOn": "2026-12-04"
+        },
+        {
+          "title": "Capon Bridge put-in mileage",
+          "text": "The older trail guide measures 11.5 miles from the US 50 bridge area. This map starts at the current public ramp upstream and measures about 12.4 miles.",
+          "sourceName": "West Virginia University · Cacapon River",
+          "sourceUrl": "https://diyoutdoors.wvu.edu/whitewater/cacapon-river",
+          "checkedOn": "2026-12-04"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "streamId": "Cacapon River",
+        "miles": 12.4,
+        "sourceName": "Float ETA · Reviewed Cacapon River imagery",
+        "sourceUrl": "https://services9.arcgis.com/SQbkdxLkuQJuLGtx/arcgis/rest/services/West_Virginia_Public_Fishing_Access_Sites/FeatureServer/28/query?where=OBJECTID%3D98&outFields=*&outSR=4326&f=json",
+        "checkedOn": "2026-12-04",
+        "note": "Measured along the reviewed river channel between water points beside the two approximate access areas.",
+        "putIn": {
+          "name": "Capon Bridge",
+          "lat": 39.293008,
+          "lon": -78.432013,
+          "sourceLocation": "Documented paddling facility area"
+        },
+        "takeOut": {
+          "name": "Rt. 127 Bridge",
+          "lat": 39.403248,
+          "lon": -78.417365,
+          "sourceLocation": "Documented paddling facility area"
+        },
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "sectionRouteSha256": "06db9542637dfdb15683c89976272a6568418547eab49e36f223c595d4b2e1c2",
+          "measuredMiles": 12.355605406581741,
+          "reviewNote": "Reviewed in 2020 and 2022 aerial imagery, with separate facility and river-course points."
+        }
+      }
+    },
+    {
+      "id": "rt-127-bridge-to-cacapon-crossing",
+      "putIn": "Rt. 127 Bridge",
+      "takeOut": "Cacapon Crossing",
+      "miles": 9.4,
+      "difficulty": "Class I–II",
+      "notes": "Use the designated access areas. Check river conditions and scout the take-out before launching.",
+      "putInAccessId": "acc-02145a67fbf05639a6c2",
+      "takeOutAccessId": "acc-b3f87a52b0055b928f29",
+      "routeReview": "The dotted line follows the reviewed Cacapon River channel from Rt. 127 Bridge to Cacapon Crossing.",
+      "notices": [
+        {
+          "title": "Rt. 127 Bridge put-in",
+          "text": "Use the WVDNR-listed concrete ramp on the east bank by the Route 127 bridge and park in the designated lot.",
+          "sourceName": "WVDNR Public Fishing Access Sites",
+          "sourceUrl": "https://services9.arcgis.com/SQbkdxLkuQJuLGtx/arcgis/rest/services/West_Virginia_Public_Fishing_Access_Sites/FeatureServer/28/query?where=OBJECTID%3D98&outFields=*&outSR=4326&f=json",
+          "checkedOn": "2026-12-04"
+        },
+        {
+          "title": "Cacapon Crossing take-out and shuttle",
+          "text": "Use the designated WVDNR gravel ramp at Cacapon Crossing. Follow the river approach from the gravel lot.",
+          "sourceName": "WVDNR Public Fishing Access Sites",
+          "sourceUrl": "https://services9.arcgis.com/SQbkdxLkuQJuLGtx/arcgis/rest/services/West_Virginia_Public_Fishing_Access_Sites/FeatureServer/28/query?where=OBJECTID%3D96&outFields=*&outSR=4326&f=json",
+          "checkedOn": "2026-12-04"
+        },
+        {
+          "title": "Whitewater near Cacapon Crossing",
+          "text": "This reach includes a rapid near Deer Meadow Bridge. Check conditions and scout before continuing.",
+          "sourceName": "American Whitewater · Middle Cacapon",
+          "sourceUrl": "https://www.americanwhitewater.org/content/River/view/river-index/state/USA-WVR",
+          "checkedOn": "2026-12-04"
+        },
+        {
+          "title": "WVDNR float guide mileage",
+          "text": "WVDNR lists 9.0 miles. The mapped main-channel trace measures about 9.4 miles.",
+          "sourceName": "WVDNR 2026 Fishing Regulations · Float Trips",
+          "sourceUrl": "https://wvdnr.gov/wp-content/uploads/2026/02/Pub_Regs_Fishing_2026_DNR_WILD_pp.pdf#page=22",
+          "checkedOn": "2026-12-04"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "streamId": "Cacapon River",
+        "miles": 9.4,
+        "sourceName": "Float ETA · Reviewed Cacapon River imagery",
+        "sourceUrl": "https://services9.arcgis.com/SQbkdxLkuQJuLGtx/arcgis/rest/services/West_Virginia_Public_Fishing_Access_Sites/FeatureServer/28/query?where=OBJECTID%3D96&outFields=*&outSR=4326&f=json",
+        "checkedOn": "2026-12-04",
+        "note": "Measured along the reviewed river channel between water points beside the two approximate access areas.",
+        "putIn": {
+          "name": "Rt. 127 Bridge",
+          "lat": 39.403248,
+          "lon": -78.417365,
+          "sourceLocation": "Documented paddling facility area"
+        },
+        "takeOut": {
+          "name": "Cacapon Crossing",
+          "lat": 39.452303,
+          "lon": -78.425584,
+          "sourceLocation": "Documented paddling facility area"
+        },
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "sectionRouteSha256": "1bb89515671dd2b8f86124931accd4161bb378d01280451f0702c95ed1a6c2b8",
+          "measuredMiles": 9.436002386548898,
+          "reviewNote": "Reviewed in 2020 and 2022 aerial imagery, with separate facility and river-course points."
+        }
+      }
+    },
+    {
+      "id": "cacapon-crossing-to-fishers-ford-bridge",
+      "putIn": "Cacapon Crossing",
+      "takeOut": "Fishers Ford Bridge",
+      "miles": 18.4,
+      "difficulty": "Class I–II",
+      "notes": "Use the designated access areas. Check river conditions and scout the take-out before launching.",
+      "putInAccessId": "acc-b3f87a52b0055b928f29",
+      "takeOutAccessId": "acc-b4dd8221d775591887a5",
+      "routeReview": "The dotted line follows the reviewed Cacapon River channel from Cacapon Crossing to Fishers Ford Bridge.",
+      "notices": [
+        {
+          "title": "Cacapon Crossing put-in",
+          "text": "Use the designated WVDNR gravel ramp at Cacapon Crossing. Follow the river approach from the gravel lot.",
+          "sourceName": "WVDNR Public Fishing Access Sites",
+          "sourceUrl": "https://services9.arcgis.com/SQbkdxLkuQJuLGtx/arcgis/rest/services/West_Virginia_Public_Fishing_Access_Sites/FeatureServer/28/query?where=OBJECTID%3D96&outFields=*&outSR=4326&f=json",
+          "checkedOn": "2026-12-04"
+        },
+        {
+          "title": "Fishers Ford Bridge take-out and shuttle",
+          "text": "Use the designated WVDNR carry-down and gravel pull-off by Fishers Ford Bridge on Route 9.",
+          "sourceName": "WVDNR Public Fishing Access Sites",
+          "sourceUrl": "https://services9.arcgis.com/SQbkdxLkuQJuLGtx/arcgis/rest/services/West_Virginia_Public_Fishing_Access_Sites/FeatureServer/28/query?where=OBJECTID%3D116&outFields=*&outSR=4326&f=json",
+          "checkedOn": "2026-12-04"
+        },
+        {
+          "title": "WVDNR float guide mileage",
+          "text": "WVDNR lists 18.0 miles. The mapped main-channel trace measures about 18.4 miles.",
+          "sourceName": "WVDNR 2026 Fishing Regulations · Float Trips",
+          "sourceUrl": "https://wvdnr.gov/wp-content/uploads/2026/02/Pub_Regs_Fishing_2026_DNR_WILD_pp.pdf#page=22",
+          "checkedOn": "2026-12-04"
+        },
+        {
+          "title": "Shallow rapids and Largent access",
+          "text": "American Whitewater describes a shallow Class II rapid downstream of Largent. The outfitter at Stoney Creek Country Store serves booked trips. Confirm permission before planning an intermediate stop there.",
+          "sourceName": "American Whitewater · Lower Cacapon",
+          "sourceUrl": "https://www.americanwhitewater.org/content/River/view/river-detail/11577/main",
+          "checkedOn": "2026-12-04"
+        },
+        {
+          "title": "Sideling Hill Wildlife Management Area",
+          "text": "The shaded bank shows part of the state property. Follow posted rules, use designated landings, and plan to camp elsewhere.",
+          "sourceName": "WVDNR · Sideling Hill Wildlife Management Area",
+          "sourceUrl": "https://wvdnr.gov/lands-waters/wildlife-management-areas/district-2-wildlife-management-areas/",
+          "checkedOn": "2026-12-04"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "streamId": "Cacapon River",
+        "miles": 18.4,
+        "sourceName": "Float ETA · Reviewed Cacapon River imagery",
+        "sourceUrl": "https://services9.arcgis.com/SQbkdxLkuQJuLGtx/arcgis/rest/services/West_Virginia_Public_Fishing_Access_Sites/FeatureServer/28/query?where=OBJECTID%3D116&outFields=*&outSR=4326&f=json",
+        "checkedOn": "2026-12-04",
+        "note": "Measured along the reviewed river channel between water points beside the two approximate access areas.",
+        "putIn": {
+          "name": "Cacapon Crossing",
+          "lat": 39.452303,
+          "lon": -78.425584,
+          "sourceLocation": "Documented paddling facility area"
+        },
+        "takeOut": {
+          "name": "Fishers Ford Bridge",
+          "lat": 39.528016,
+          "lon": -78.346734,
+          "sourceLocation": "Documented paddling facility area"
+        },
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "sectionRouteSha256": "d9283c43faa2b2b49f7f6e7ab4cbe6954d91adb9868e1233abed3a24b8faaf85",
+          "measuredMiles": 18.384357089748224,
+          "reviewNote": "Reviewed in 2020 and 2022 aerial imagery, with separate facility and river-course points."
+        }
+      }
+    },
+    {
+      "id": "fishers-ford-bridge-to-power-house",
+      "putIn": "Fishers Ford Bridge",
+      "takeOut": "Power House",
+      "miles": 9.7,
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "Put-in Fishers Ford Bridge: approximate facility area. Take-out Power House: approximate facility area. USACE National Inventory of Dams record WV06514 'Old Cacapon Power Dam' on the Cacapon River, height 17 ft, owner WV DNR, Wildlife Resources, lies 13 m from the routed river line inside this section. It has no WVDNR-named dam record within 400 m and no agency portage description was found in this package; treat it as a dam to scout and carry around. West Virginia: there is no official statewide roster of public rivers. W. Va. Code §5A-11-1 vests the State's interest in rivers, streams and their beds in the Division of Natural Resources for the use and enjoyment of the citizens, but does not list which streams that covers, and the banks are often private. Launch and land only at public accesses and do not cross private land. Do not boat over dams or falls; scout and carry around them. Check current WVDNR, National Park Service and U.S. Army Corps of Engineers rules and release schedules, including life-jacket requirements, before you go. Mileage: preliminary, measured along USGS river geometry (no agency mileage for this pair).",
+      "accessReview": "Confirm a lawful take-out, carry and re-entry around the documented dam before using this stretch.",
+      "putInAccessId": "acc-b4dd8221d775591887a5",
+      "takeOutAccessId": "acc-0e6fe0e9796c5ca0a5d8"
+    },
+    {
+      "id": "power-house-to-great-cacapon",
+      "putIn": "Power House",
+      "takeOut": "Great Cacapon",
+      "miles": 1.6,
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "Use the designated access areas. Check river conditions and scout the take-out before launching.",
+      "putInAccessId": "acc-0e6fe0e9796c5ca0a5d8",
+      "takeOutAccessId": "acc-421fcfb2f965576fa508",
+      "routeReview": "The dotted line follows the reviewed Cacapon River channel from Power House to Great Cacapon.",
+      "notices": [
+        {
+          "title": "Power House put-in",
+          "text": "Start at the designated WVDNR Power House carry-down off Power House Road, downstream of the old dam.",
+          "sourceName": "WVDNR Public Fishing Access Sites",
+          "sourceUrl": "https://services9.arcgis.com/SQbkdxLkuQJuLGtx/arcgis/rest/services/West_Virginia_Public_Fishing_Access_Sites/FeatureServer/28/query?where=OBJECTID%3D117&outFields=*&outSR=4326&f=json",
+          "checkedOn": "2026-12-04"
+        },
+        {
+          "title": "Great Cacapon take-out and shuttle",
+          "text": "Use the designated Great Cacapon carry-down and lot near the Route 9 bridge. Scout the take-out before launching.",
+          "sourceName": "WVDNR Public Fishing Access Sites",
+          "sourceUrl": "https://services9.arcgis.com/SQbkdxLkuQJuLGtx/arcgis/rest/services/West_Virginia_Public_Fishing_Access_Sites/FeatureServer/28/query?where=OBJECTID%3D120&outFields=*&outSR=4326&f=json",
+          "checkedOn": "2026-12-04"
+        },
+        {
+          "title": "This float starts below the dam",
+          "text": "Use the designated Power House carry-down. The old dam is upstream of this float.",
+          "sourceName": "WVDNR 2026 Fishing Regulations · Float Trips",
+          "sourceUrl": "https://wvdnr.gov/wp-content/uploads/2026/02/Pub_Regs_Fishing_2026_DNR_WILD_pp.pdf#page=22",
+          "checkedOn": "2026-12-04"
+        },
+        {
+          "title": "WVDNR float guide mileage",
+          "text": "WVDNR lists 2.8 miles. The mapped river channel between the current carry-down areas measures about 1.6 miles.",
+          "sourceName": "WVDNR 2026 Fishing Regulations · Float Trips",
+          "sourceUrl": "https://wvdnr.gov/wp-content/uploads/2026/02/Pub_Regs_Fishing_2026_DNR_WILD_pp.pdf#page=22",
+          "checkedOn": "2026-12-04"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "streamId": "Cacapon River",
+        "miles": 1.6,
+        "sourceName": "Float ETA · Reviewed Cacapon River imagery",
+        "sourceUrl": "https://services9.arcgis.com/SQbkdxLkuQJuLGtx/arcgis/rest/services/West_Virginia_Public_Fishing_Access_Sites/FeatureServer/28/query?where=OBJECTID%3D120&outFields=*&outSR=4326&f=json",
+        "checkedOn": "2026-12-04",
+        "note": "Measured along the reviewed river channel between water points beside the two approximate access areas.",
+        "putIn": {
+          "name": "Power House",
+          "lat": 39.60543,
+          "lon": -78.282868,
+          "sourceLocation": "Documented paddling facility area"
+        },
+        "takeOut": {
+          "name": "Great Cacapon",
+          "lat": 39.618552,
+          "lon": -78.282399,
+          "sourceLocation": "Documented paddling facility area"
+        },
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "sectionRouteSha256": "b18ac6ec0642d48f9546949ea9caf774c37ee6987223ec5244a0861a1017b422",
+          "measuredMiles": 1.601130276918501,
+          "reviewNote": "Reviewed in 2020 and 2022 aerial imagery, with separate facility and river-course points."
+        }
+      }
+    }
+  ]
+}

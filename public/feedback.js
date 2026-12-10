@@ -10,11 +10,14 @@
   if (["putIn", "takeOut"].includes(params.get("endpoint"))) $("locationEndpoint").value = params.get("endpoint");
 
   function selectedRiver() { return rivers.find(r => r.id === $("feedbackRiver").value); }
+  function sectionLabel(section) {
+    return section.outAndBack ? `${section.putIn} to ${section.outAndBack.name} and back` : `${section.putIn} → ${section.takeOut}`;
+  }
   function fillSections(sectionId = "") {
     const select = $("feedbackSection");
     select.replaceChildren(new Option("Whole river / general correction", ""));
     const river = selectedRiver();
-    for (const s of river?.sections || []) select.add(new Option(`${s.putIn} → ${s.takeOut}`, s.id));
+    for (const s of river?.sections || []) select.add(new Option(sectionLabel(s), s.id));
     if (river?.sections.some(s => s.id === sectionId)) select.value = sectionId;
     showContext();
   }
@@ -24,7 +27,7 @@
     const endpoint = $("locationEndpoint").value;
     const landing = section && $("feedbackType").value === "access-suggestion" && ["putIn", "takeOut"].includes(endpoint)
       ? ` · Pin suggestion for ${endpoint === "putIn" ? "put-in" : "take-out"}: ${section[endpoint]}` : "";
-    $("feedbackContext").textContent = river ? `${river.name}${section ? ` · ${section.putIn} → ${section.takeOut}` : " · Whole river"}${landing}` : "";
+    $("feedbackContext").textContent = river ? `${river.name}${section ? ` · ${sectionLabel(section)}` : " · Whole river"}${landing}` : "";
     $("feedbackBack").href = river ? `/?river=${encodeURIComponent(river.id)}#calculator` : "/";
   }
   function updateMode() {

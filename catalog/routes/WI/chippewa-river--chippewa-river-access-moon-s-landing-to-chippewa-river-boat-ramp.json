@@ -1,0 +1,216 @@
+{
+  "version": 1,
+  "state": "WI",
+  "riverId": "chippewa-river",
+  "sectionId": "chippewa-river-access-moon-s-landing-to-chippewa-river-boat-ramp",
+  "status": "reviewed",
+  "scope": "river-course-overview",
+  "source": {
+    "name": "OpenStreetMap original river ways",
+    "url": "https://api.openstreetmap.org/api/0.6/map?bbox=-91.27,45.48,-91.24,45.51",
+    "checkedOn": "2026-11-18",
+    "streamId": "Chippewa River",
+    "evidenceFile": "research/chippewa-moons-osm-course-20261118/sources/osm.xml",
+    "sha256": "38a5e165557ec95ca3eecb5bbd320ca186225f2a33226e25190addcac9bca344"
+  },
+  "license": {
+    "name": "ODbL 1.0",
+    "url": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "attribution": "© OpenStreetMap contributors",
+    "attributionUrl": "https://www.openstreetmap.org/copyright"
+  },
+  "putIn": {
+    "name": "Chippewa River Access Moon's Landing",
+    "lat": 45.50090455300113,
+    "lon": -91.25210656806503
+  },
+  "takeOut": {
+    "name": "Chippewa River Boat Ramp",
+    "lat": 45.4881045570073,
+    "lon": -91.25482851087087
+  },
+  "catalogMiles": 1.5,
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        -91.25224910171976,
+        45.50092734059375
+      ],
+      [
+        -91.2522621,
+        45.5008874
+      ],
+      [
+        -91.2529487,
+        45.4993082
+      ],
+      [
+        -91.2527127,
+        45.4974282
+      ],
+      [
+        -91.2536783,
+        45.4957737
+      ],
+      [
+        -91.2547726,
+        45.4950217
+      ],
+      [
+        -91.2569184,
+        45.4942395
+      ],
+      [
+        -91.2594504,
+        45.4938184
+      ],
+      [
+        -91.2630553,
+        45.4916523
+      ],
+      [
+        -91.2635059,
+        45.4903286
+      ],
+      [
+        -91.2632913,
+        45.4889597
+      ],
+      [
+        -91.2626261,
+        45.4884031
+      ],
+      [
+        -91.2622794,
+        45.4881515
+      ],
+      [
+        -91.2613639,
+        45.4877619
+      ],
+      [
+        -91.2607173,
+        45.4877174
+      ],
+      [
+        -91.2589354,
+        45.4879368
+      ],
+      [
+        -91.2557382,
+        45.4881925
+      ],
+      [
+        -91.25494561898836,
+        45.48836659191002
+      ]
+    ]
+  },
+  "direction": {
+    "method": "osm-original-river-way-order",
+    "parts": [
+      {
+        "wayId": "662406229",
+        "wayVersion": 8,
+        "fromNodeIndex": 0,
+        "toNodeIndex": 70
+      }
+    ],
+    "clip": {
+      "start": {
+        "segment": 39,
+        "fraction": 0.9534111819175173
+      },
+      "end": {
+        "segment": 55,
+        "fraction": 0.44502021989550256
+      }
+    }
+  },
+  "features": {
+    "display": true,
+    "landOverlay": false,
+    "distanceEstimate": false,
+    "remainingTime": false
+  },
+  "note": "Approximate Chippewa River course from original OpenStreetMap nodes. Bars, bank margins and channels can differ. Access markers identify existing facility areas; exact shoreline connections are not drawn. Planning distance and timing are unchanged.",
+  "checks": {
+    "metrics": {
+      "routeMiles": 1.5488,
+      "endpointOffsetsMeters": [
+        11.4,
+        30.5
+      ],
+      "mileageDifferencePercent": 3.25,
+      "maxSegmentMeters": 370.1,
+      "vertices": 18
+    },
+    "issues": []
+  },
+  "osmReview": {
+    "fullCourse": {
+      "file": "research/chippewa-moons-osm-course-20261118/chippewa-river-access-moon-s-landing-to-chippewa-river-boat-ramp-candidate/full-course-review.json",
+      "sha256": "b9dc9e986b93a78fc3cc9f690f4614b6eea97b0b206fee10f5e472f5aa0e31fc"
+    },
+    "parts": [
+      {
+        "part": {
+          "wayId": "662406229",
+          "wayVersion": 8,
+          "fromNodeIndex": 0,
+          "toNodeIndex": 70
+        },
+        "reason": "Original source node order follows the Chippewa main river in all inspected panels; no shore connector is fabricated.",
+        "imageryEvidence": [
+          {
+            "file": "research/chippewa-moons-osm-course-20261118/imagery/chippewa-river-access-moon-s-landing-to-chippewa-river-boat-ramp-course-1.jpg",
+            "sha256": "44d21a3d8a65e78b918a90bcd41b33a4e0f4f4b4657fe4984ac55cf923c7bccf"
+          },
+          {
+            "file": "research/chippewa-moons-osm-course-20261118/imagery/chippewa-river-access-moon-s-landing-to-chippewa-river-boat-ramp-course-2.jpg",
+            "sha256": "bc702fcab8fedeeb3a32183a5e701a61a926d4609ec4bdd18e314a53cd134eab"
+          },
+          {
+            "file": "research/chippewa-moons-osm-course-20261118/imagery/chippewa-river-access-moon-s-landing-to-chippewa-river-boat-ramp-course-3.jpg",
+            "sha256": "e208df7d4462b40663420521266ec02466a8a9465d66111ab694228f7736b9b0"
+          },
+          {
+            "file": "research/chippewa-moons-osm-course-20261118/imagery/chippewa-river-access-moon-s-landing-to-chippewa-river-boat-ramp-course-4.jpg",
+            "sha256": "95bf06294b452f3a14941fbd76a97599c7a11db687099c52b9386f6ec1c244dc"
+          },
+          {
+            "file": "research/chippewa-moons-osm-course-20261118/imagery/chippewa-river-access-moon-s-landing-to-chippewa-river-boat-ramp-putIn.jpg",
+            "sha256": "440c13864eef4b6b8167767e37d5d1611606276a680ef09de486db865dc57083"
+          },
+          {
+            "file": "research/chippewa-moons-osm-course-20261118/imagery/chippewa-river-access-moon-s-landing-to-chippewa-river-boat-ramp-takeOut.jpg",
+            "sha256": "1bdec4d43693ae43921db5d3a02f03be3298669eca44950b1d52c38634b4b7a7"
+          }
+        ]
+      }
+    ]
+  },
+  "review": {
+    "checkedOn": "2026-11-18",
+    "reviewer": "Float ETA full imagery and stable DNR facility review",
+    "evidenceFile": "research/chippewa-moons-osm-course-20261118/decisions.json",
+    "note": "All6 frames inspected; approximate course only, no field verification or condition guarantee."
+  },
+  "overviewReview": {
+    "signature": "d35493e942db53d0a306d3983e62c7e657a309619a03a8bb149380a3503457fe",
+    "acceptedIssues": {},
+    "routeReview": null,
+    "note": "Approximate Chippewa River course from original OpenStreetMap nodes. Bars, bank margins and channels can differ. Access markers identify existing facility areas; exact shoreline connections are not drawn. Planning distance and timing are unchanged.",
+    "connections": {
+      "putIn": {
+        "status": "not-mapped",
+        "note": "Existing facility area retained; exact shoreline, walking and driving connections not mapped."
+      },
+      "takeOut": {
+        "status": "not-mapped",
+        "note": "Existing facility area retained; exact shoreline, walking and driving connections not mapped."
+      }
+    }
+  }
+}

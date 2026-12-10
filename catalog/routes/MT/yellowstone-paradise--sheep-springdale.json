@@ -3,15 +3,21 @@
   "state": "MT",
   "riverId": "yellowstone-paradise",
   "sectionId": "sheep-springdale",
-  "status": "candidate",
+  "status": "reviewed",
+  "scope": "river-course-overview",
   "source": {
-    "name": "Montana FWP hydrography (NHD)",
-    "url": "https://fwp-gis.mt.gov/arcgis/rest/services/refrnc/hydrography/MapServer/20",
-    "checkedOn": "2026-10-27",
-    "streamId": "1039825479787",
-    "objectId": 67559,
-    "evidenceFile": "research/routes/MT/sources/fwp-1039825479787-5fef5f9330e59928.json",
-    "sha256": "5fef5f9330e5992838c90c0c794f5c7ac7b6306b83b2515cc443d3c456fb7928"
+    "name": "OpenStreetMap original river ways",
+    "url": "https://api.openstreetmap.org/api/0.6/map?bbox=-110.43,45.685,-110.05,45.80",
+    "checkedOn": "2026-11-18",
+    "streamId": "Yellowstone River (Paradise Valley)",
+    "evidenceFile": "research/yellowstone-valley-osm-courses-20261118/sources/lower-expanded.osm",
+    "sha256": "fe4bb88f08528979db163319ca3c2c750dc99979fa565509da5298902fb8a321"
+  },
+  "license": {
+    "name": "ODbL 1.0",
+    "url": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "attribution": "© OpenStreetMap contributors",
+    "attributionUrl": "https://www.openstreetmap.org/copyright"
   },
   "putIn": {
     "name": "Sheep Mountain",
@@ -28,468 +34,644 @@
     "type": "LineString",
     "coordinates": [
       [
-        -110.40826263632805,
-        45.72942696590082
+        -110.40436247512027,
+        45.72756119338583
       ],
       [
-        -110.40577182412548,
-        45.728143284998055
+        -110.4037106,
+        45.727846
       ],
       [
-        -110.40366462350566,
-        45.7274126854103
+        -110.4030792,
+        45.7275955
       ],
       [
-        -110.40034392200614,
-        45.72558258578472
+        -110.4026413,
+        45.7271015
       ],
       [
-        -110.39879492192746,
-        45.72383598501319
+        -110.4012466,
+        45.7261953
       ],
       [
-        -110.39813662211421,
-        45.723496585201715
+        -110.3998947,
+        45.7239184
       ],
       [
-        -110.39790412105069,
-        45.722428685314625
+        -110.3987146,
+        45.7226301
       ],
       [
-        -110.39743622095854,
-        45.722068984909974
+        -110.3973627,
+        45.7208624
       ],
       [
-        -110.39704242109754,
-        45.72115488516977
+        -110.3930497,
+        45.7206302
       ],
       [
-        -110.39553562027763,
-        45.72049658499066
+        -110.3913331,
+        45.7189298
       ],
       [
-        -110.39357401949735,
-        45.72043328560731
+        -110.3890157,
+        45.7179261
       ],
       [
-        -110.39247701933027,
-        45.71986768588615
+        -110.3868951,
+        45.7171612
       ],
       [
-        -110.39086711886519,
-        45.71963018581921
+        -110.3845445,
+        45.7163644
       ],
       [
-        -110.38955081837769,
-        45.718951486066864
+        -110.3829689,
+        45.7165693
       ],
       [
-        -110.3875021187441,
-        45.718487685641826
+        -110.3813768,
+        45.7165103
       ],
       [
-        -110.38588591749561,
-        45.717772686129756
+        -110.3782084,
+        45.7155812
       ],
       [
-        -110.38498561783304,
-        45.71766408612089
+        -110.3764844,
+        45.71463
       ],
       [
-        -110.38308221800172,
-        45.71786768642533
+        -110.3727293,
+        45.712053
       ],
       [
-        -110.38176601722719,
-        45.71718888686394
+        -110.3713346,
+        45.7111915
       ],
       [
-        -110.38115311647176,
-        45.71616158652784
+        -110.3692317,
+        45.7113937
       ],
       [
-        -110.38144671644935,
-        45.71572038680098
+        -110.3654981,
+        45.7116709
       ],
       [
-        -110.38108221603966,
-        45.71493978636754
+        -110.3612924,
+        45.7113488
       ],
       [
-        -110.37924031577099,
-        45.71363418671407
+        -110.3550482,
+        45.7097306
       ],
       [
-        -110.377911414615,
-        45.712000486712896
+        -110.3516793,
+        45.7091462
       ],
       [
-        -110.37703381448132,
-        45.71154798652849
+        -110.3461004,
+        45.7092061
       ],
       [
-        -110.37571791374413,
-        45.7108690863639
+        -110.3423456,
+        45.7088934
       ],
       [
-        -110.37410821360335,
-        45.71063138621238
+        -110.3414226,
+        45.7088165
       ],
       [
-        -110.3710630128251,
-        45.71095688725249
+        -110.3366375,
+        45.7075729
       ],
       [
-        -110.36979281297965,
-        45.71130808754584
+        -110.3327322,
+        45.7065539
       ],
       [
-        -110.36975771310657,
-        45.71131778702445
+        -110.3294674,
+        45.7048924
       ],
       [
-        -110.36864381293402,
-        45.711400486882646
+        -110.3289342,
+        45.7046209
       ],
       [
-        -110.36768561325813,
-        45.71148678651091
+        -110.3259301,
+        45.7035494
       ],
       [
-        -110.36755251167911,
-        45.7114780869273
+        -110.3239024,
+        45.7031223
       ],
       [
-        -110.36115321183571,
-        45.71105958762106
+        -110.3199864,
+        45.7036318
       ],
       [
-        -110.35863731010093,
-        45.71023548719625
+        -110.3182912,
+        45.7033022
       ],
       [
-        -110.3531219084797,
-        45.70904868854667
+        -110.3163815,
+        45.7019684
       ],
       [
-        -110.34764770719062,
-        45.70894998851805
+        -110.3114677,
+        45.699196
       ],
       [
-        -110.34691170759686,
-        45.70902868910536
+        -110.3076267,
+        45.6976524
       ],
       [
-        -110.34670040767234,
-        45.709054888735885
+        -110.3043652,
+        45.6969779
       ],
       [
-        -110.34476380700644,
-        45.70912108907398
+        -110.2992583,
+        45.6964684
       ],
       [
-        -110.3437253069273,
-        45.70882208884964
+        -110.2937651,
+        45.695764
       ],
       [
-        -110.3415448064752,
-        45.70864488939437
+        -110.2914047,
+        45.6960187
       ],
       [
-        -110.33512370541818,
-        45.70687108925665
+        -110.2887225,
+        45.6964983
       ],
       [
-        -110.33225680405414,
-        45.706220589740596
+        -110.285461,
+        45.6961087
       ],
       [
-        -110.32896800262868,
-        45.70452238951745
+        -110.2812445,
+        45.6951644
       ],
       [
-        -110.32680450189505,
-        45.703523689705115
+        -110.2801287,
+        45.6948122
       ],
       [
-        -110.32475680208637,
-        45.703058889830714
+        -110.2775431,
+        45.6945874
       ],
       [
-        -110.32396660174166,
-        45.703006489955584
+        -110.2751398,
+        45.6949546
       ],
       [
-        -110.31961810089467,
-        45.703606291307864
+        -110.2715779,
+        45.6960637
       ],
       [
-        -110.3183895002334,
-        45.70332739042686
+        -110.2678228,
+        45.6967831
       ],
       [
-        -110.3156575985886,
-        45.701793991034336
+        -110.2640891,
+        45.6984766
       ],
       [
-        -110.31556369948855,
-        45.70174119096156
+        -110.2629733,
+        45.7003649
       ],
       [
-        -110.31383189853774,
-        45.700261591686434
+        -110.2626193,
+        45.7033171
       ],
       [
-        -110.30966719659115,
-        45.69810989061691
+        -110.2631128,
+        45.7064041
       ],
       [
-        -110.30712369591592,
-        45.697151391098146
+        -110.2656019,
+        45.7122403
       ],
       [
-        -110.30368639578748,
-        45.696561091401676
+        -110.2668636,
+        45.7147236
       ],
       [
-        -110.30194469540224,
-        45.69660979231303
+        -110.2665246,
+        45.7158661
       ],
       [
-        -110.29946119589978,
-        45.69686249188265
+        -110.2643466,
+        45.717192
       ],
       [
-        -110.29862289436483,
-        45.69655349189983
+        -110.2604199,
+        45.7209673
       ],
       [
-        -110.29336909293409,
-        45.69656579277729
+        -110.258596,
+        45.7233791
       ],
       [
-        -110.29136219280899,
-        45.697188893149665
+        -110.2545834,
+        45.7250568
       ],
       [
-        -110.28918799224198,
-        45.69748829315208
+        -110.2520192,
+        45.7258732
       ],
       [
-        -110.28666779117026,
-        45.69618549331919
+        -110.2511394,
+        45.7259706
       ],
       [
-        -110.28311549141415,
-        45.69506069303796
+        -110.2505815,
+        45.7257459
       ],
       [
-        -110.28153539076197,
-        45.69495539385234
+        -110.249809,
+        45.7250868
       ],
       [
-        -110.2783288893896,
-        45.695432493828555
+        -110.2488542,
+        45.7247048
       ],
       [
-        -110.27522619014493,
-        45.69548889450716
+        -110.2471912,
+        45.724585
       ],
       [
-        -110.27141988814896,
-        45.69589289472797
+        -110.2460647,
+        45.72457
       ],
       [
-        -110.27090658899895,
-        45.696220594180005
+        -110.2430391,
+        45.7259406
       ],
       [
-        -110.26919368860172,
-        45.69640239511658
+        -110.2396917,
+        45.7280078
       ],
       [
-        -110.26829968792593,
-        45.696770394779556
+        -110.2389836,
+        45.7290188
       ],
       [
-        -110.26623498839879,
-        45.697126095661275
+        -110.2390695,
+        45.7317823
       ],
       [
-        -110.26375428714844,
-        45.69916459535874
+        -110.2379966,
+        45.7335197
       ],
       [
-        -110.26311368684124,
-        45.700256895640756
+        -110.237546,
+        45.7363204
       ],
       [
-        -110.26281838814946,
-        45.70295129637946
+        -110.2378679,
+        45.740933
       ],
       [
-        -110.2635955889737,
-        45.70655629604747
+        -110.2372563,
+        45.7417492
       ],
       [
-        -110.26407379004723,
-        45.707871196544076
+        -110.2361405,
+        45.7425204
       ],
       [
-        -110.26531348939383,
-        45.709105497033036
+        -110.2334905,
+        45.7431643
       ],
       [
-        -110.26590689041937,
-        45.71095449608336
+        -110.2330882,
+        45.7435349
       ],
       [
-        -110.26727949102069,
-        45.71190149645558
+        -110.2327444,
+        45.7438516
       ],
       [
-        -110.26758499098082,
-        45.712415396077404
+        -110.2326515,
+        45.7439372
       ],
       [
-        -110.26779219189267,
-        45.71382739701303
-      ],
-      [
-        -110.26631479113539,
-        45.715554797153914
-      ],
-      [
-        -110.26318709087805,
-        45.7182082976726
-      ],
-      [
-        -110.26086059173441,
-        45.721869398633466
-      ],
-      [
-        -110.25807339069901,
-        45.72339409833762
-      ],
-      [
-        -110.25240109022853,
-        45.72508789853175
-      ],
-      [
-        -110.25087788886648,
-        45.725249299028526
-      ],
-      [
-        -110.24915318909798,
-        45.7244759990946
-      ],
-      [
-        -110.24722038920403,
-        45.72454419924354
-      ],
-      [
-        -110.24667798823212,
-        45.72473819961831
-      ],
-      [
-        -110.24474968799942,
-        45.72657160036313
-      ],
-      [
-        -110.2436065880886,
-        45.72765850017332
-      ],
-      [
-        -110.24255038760508,
-        45.728179999966294
-      ],
-      [
-        -110.24178858839636,
-        45.728260700195584
-      ],
-      [
-        -110.2398196888044,
-        45.72997140073624
-      ],
-      [
-        -110.23874558849054,
-        45.7313143009863
-      ],
-      [
-        -110.23768208919535,
-        45.733612101389916
-      ],
-      [
-        -110.23779708882306,
-        45.73414620124583
-      ],
-      [
-        -110.23726528886984,
-        45.73529510140647
-      ],
-      [
-        -110.23769648918935,
-        45.737298102184496
-      ],
-      [
-        -110.23667968881422,
-        45.73890810200133
-      ],
-      [
-        -110.23669038954586,
-        45.73986300216189
-      ],
-      [
-        -110.23593938988351,
-        45.74089850213205
-      ],
-      [
-        -110.23602548981023,
-        45.74129910281914
-      ],
-      [
-        -110.23505529043877,
-        45.742221302534475
-      ],
-      [
-        -110.23377948959754,
-        45.74262940296186
-      ],
-      [
-        -110.23264748837201,
-        45.74370520310536
-      ],
-      [
-        -110.23217509729903,
-        45.744063369085666
+        -110.23245677061391,
+        45.74411658461947
       ]
     ]
   },
   "direction": {
-    "method": "agency-measures-increase-upstream",
-    "putInMeasure": 485.5323023740471,
-    "takeOutMeasure": 473.36424991165103
+    "method": "osm-original-river-way-order",
+    "parts": [
+      {
+        "wayId": "1393030188",
+        "wayVersion": 5,
+        "fromNodeIndex": 0,
+        "toNodeIndex": 100
+      },
+      {
+        "wayId": "718987030",
+        "wayVersion": 13,
+        "fromNodeIndex": 0,
+        "toNodeIndex": 290
+      }
+    ],
+    "clip": {
+      "start": {
+        "segment": 21,
+        "fraction": 0.5619707564370954
+      },
+      "end": {
+        "segment": 101,
+        "fraction": 0.25279681435762275
+      }
+    }
   },
   "features": {
-    "display": false,
+    "display": true,
     "landOverlay": false,
     "distanceEstimate": false,
     "remainingTime": false
   },
-  "note": "Approximate agency centerline. Not a surveyed landing-to-landing or recommended navigable channel. Side channels and current conditions may differ.",
+  "note": "Approximate original OpenStreetMap river-course overview. Channels and gravel bars shift, and generalized lines may cross exposed bars or short bank margins. Access markers retain their independently sourced positions; Area markers identify facilities rather than exact landings. Shore connections, side-channel approaches and navigable passages are not mapped. The Sheep Mountain side-channel landing approach is not traced by this main-river overview.",
   "checks": {
     "metrics": {
-      "routeMiles": 12.1526,
+      "routeMiles": 11.8879,
       "endpointOffsetsMeters": [
-        157.7,
-        85.9
+        394.8,
+        106.5
       ],
-      "mileageDifferencePercent": 1.27,
-      "maxSegmentMeters": 536.2,
-      "vertices": 109
+      "mileageDifferencePercent": 0.93,
+      "maxSegmentMeters": 677.1,
+      "vertices": 82
     },
     "issues": [
       "endpoint-offset-over-100m"
     ]
+  },
+  "osmReview": {
+    "fullCourse": {
+      "file": "research/yellowstone-valley-osm-courses-20261118/sheep-springdale-candidate/full-course-review.json",
+      "sha256": "04c7c54fa4ced68d5ae81f559fe02349f6e6c4aa5c4483fbddb4f47bc2573544"
+    },
+    "parts": [
+      {
+        "part": {
+          "wayId": "1393030188",
+          "wayVersion": 5,
+          "fromNodeIndex": 0,
+          "toNodeIndex": 100
+        },
+        "reason": "Original Yellowstone source way follows the fully reviewed river corridor with no fabricated vertices or joins. Generalized bars and shore margins remain approximate. This does not establish landing permission, a navigable channel or passage through hazards.",
+        "imageryEvidence": [
+          {
+            "file": "research/yellowstone-valley-osm-courses-20261118/imagery/sheep-springdale-course-1.jpg",
+            "sha256": "36d0185b3971a614b42dca2f39903b9081cdc032c473c2ace5c3f9cf262b20e2"
+          },
+          {
+            "file": "research/yellowstone-valley-osm-courses-20261118/imagery/sheep-springdale-course-2.jpg",
+            "sha256": "bb051d84df6ea8b3a06faf01c5a60bbf114c19420b84d930a2131dbb15437645"
+          },
+          {
+            "file": "research/yellowstone-valley-osm-courses-20261118/imagery/sheep-springdale-course-3.jpg",
+            "sha256": "f3a7326803a22738ebcd76377f03242453c8888409a49e9fec07a0bf5f96846c"
+          },
+          {
+            "file": "research/yellowstone-valley-osm-courses-20261118/imagery/sheep-springdale-course-4.jpg",
+            "sha256": "c04b6dad431ec1ebbc1ed32fe132d2319063defb2f849816a76eda4a97d2642d"
+          },
+          {
+            "file": "research/yellowstone-valley-osm-courses-20261118/imagery/sheep-springdale-course-5.jpg",
+            "sha256": "54c5fd2b36ebe2eaded367b94072e596f101cc696aab0330b98cc53102de6232"
+          },
+          {
+            "file": "research/yellowstone-valley-osm-courses-20261118/imagery/sheep-springdale-course-6.jpg",
+            "sha256": "680e84ce494e6408669ea5edd6f958cb93d2d8bc11804f3f1700692c0a2a6c6c"
+          },
+          {
+            "file": "research/yellowstone-valley-osm-courses-20261118/imagery/sheep-springdale-course-7.jpg",
+            "sha256": "ae2bf5d120ce68b4e6357e9139f27a41026030c561def0cdac704ad5ce598804"
+          },
+          {
+            "file": "research/yellowstone-valley-osm-courses-20261118/imagery/sheep-springdale-course-8.jpg",
+            "sha256": "2320f5afa6b655ad7d440f66565ad775e5fecf86d2fa876dd5baccdba9ec5679"
+          },
+          {
+            "file": "research/yellowstone-valley-osm-courses-20261118/imagery/sheep-springdale-course-9.jpg",
+            "sha256": "5ce5203e3882cbbf7fb83d5e34d42c451223230d855ff94315bf665c6db8a529"
+          },
+          {
+            "file": "research/yellowstone-valley-osm-courses-20261118/imagery/sheep-springdale-course-10.jpg",
+            "sha256": "e098b54360e1ac9a4be1029b8ff9a1496ef7fa2fd86cf87b2b5af486a2e2248c"
+          },
+          {
+            "file": "research/yellowstone-valley-osm-courses-20261118/imagery/sheep-springdale-course-11.jpg",
+            "sha256": "30ccfde522d0b1cdf4e8af92530d164603020ee8b3dcb5917df757cc8b8ef793"
+          },
+          {
+            "file": "research/yellowstone-valley-osm-courses-20261118/imagery/sheep-springdale-course-12.jpg",
+            "sha256": "8c7b9be2138dfd9d0c519e420dcf5649e61fc69c51ac2b0ebc6b1d64f54735e5"
+          },
+          {
+            "file": "research/yellowstone-valley-osm-courses-20261118/imagery/sheep-springdale-course-13.jpg",
+            "sha256": "d642c28a57cdf6db97d257750987a3cbd80f1e338eeb2bd0723020f9ca0f18eb"
+          },
+          {
+            "file": "research/yellowstone-valley-osm-courses-20261118/imagery/sheep-springdale-course-14.jpg",
+            "sha256": "a4f6584c24b2be1ac36460fff3f9ef94a1fcf43e89502efa2162a81ecaa0639a"
+          },
+          {
+            "file": "research/yellowstone-valley-osm-courses-20261118/imagery/sheep-springdale-course-15.jpg",
+            "sha256": "cdcff8ad3d94f36e98719d54d20969c48e3b02e145d683004beb1317bbfee82c"
+          },
+          {
+            "file": "research/yellowstone-valley-osm-courses-20261118/imagery/sheep-springdale-course-16.jpg",
+            "sha256": "cbbc33a2e9221d578bbf6a1d42a78383855661b2d69422b59e5b1c329041b930"
+          },
+          {
+            "file": "research/yellowstone-valley-osm-courses-20261118/imagery/sheep-springdale-course-17.jpg",
+            "sha256": "030de3804f8ad490771e29eb5c9881475dcfcef3bf8251315e737429b072ef8f"
+          },
+          {
+            "file": "research/yellowstone-valley-osm-courses-20261118/imagery/sheep-springdale-course-18.jpg",
+            "sha256": "5eadfe1f8cd53dd3ab64d65a35e06a43354178128aa059928a767e8d1dae2ad7"
+          },
+          {
+            "file": "research/yellowstone-valley-osm-courses-20261118/imagery/sheep-springdale-course-19.jpg",
+            "sha256": "a57199a00201a03d2a9c1caaa85fb0ef0ccb18fabefb6972afcf83ffcb494000"
+          },
+          {
+            "file": "research/yellowstone-valley-osm-courses-20261118/imagery/sheep-springdale-course-20.jpg",
+            "sha256": "11cbba42fbfa6c13fa619803dfb319d3b1a63ee26d03285b5a96bd0724a2c9dd"
+          },
+          {
+            "file": "research/yellowstone-valley-osm-courses-20261118/imagery/sheep-springdale-course-21.jpg",
+            "sha256": "0b5693ce255885d62cdfdd28d1f5403a35c387c78b1142454109a3b29e535cb0"
+          },
+          {
+            "file": "research/yellowstone-valley-osm-courses-20261118/imagery/sheep-springdale-course-22.jpg",
+            "sha256": "7b1f732334d854e4a8f795a5db2aabdf31d26958dc5dd9901adc8c464d7e9423"
+          },
+          {
+            "file": "research/yellowstone-valley-osm-courses-20261118/imagery/sheep-springdale-course-23.jpg",
+            "sha256": "0c9721cfd5e10f3c0988f1174528de3c366b286814fa4f5674369e5be5f96d9d"
+          },
+          {
+            "file": "research/yellowstone-valley-osm-courses-20261118/imagery/sheep-springdale-course-24.jpg",
+            "sha256": "d60f3718373fa5387ea9ae2c07853c05db6e4dc82f5115eb63c97fd4c458229a"
+          },
+          {
+            "file": "research/yellowstone-valley-osm-courses-20261118/imagery/sheep-springdale-putIn.jpg",
+            "sha256": "07d4b50a06fde466f4e1ea8f1f802e7acadb7f63bd8950df0f3c67ebaf78436e"
+          },
+          {
+            "file": "research/yellowstone-valley-osm-courses-20261118/imagery/sheep-springdale-takeOut.jpg",
+            "sha256": "f80e30bc6f69aee0d9a2c8fd190049d040cc16234e8a0194342571921ef5dd0d"
+          }
+        ]
+      },
+      {
+        "part": {
+          "wayId": "718987030",
+          "wayVersion": 13,
+          "fromNodeIndex": 0,
+          "toNodeIndex": 290
+        },
+        "reason": "Original Yellowstone source way follows the fully reviewed river corridor with no fabricated vertices or joins. Generalized bars and shore margins remain approximate. This does not establish landing permission, a navigable channel or passage through hazards.",
+        "imageryEvidence": [
+          {
+            "file": "research/yellowstone-valley-osm-courses-20261118/imagery/sheep-springdale-course-1.jpg",
+            "sha256": "36d0185b3971a614b42dca2f39903b9081cdc032c473c2ace5c3f9cf262b20e2"
+          },
+          {
+            "file": "research/yellowstone-valley-osm-courses-20261118/imagery/sheep-springdale-course-2.jpg",
+            "sha256": "bb051d84df6ea8b3a06faf01c5a60bbf114c19420b84d930a2131dbb15437645"
+          },
+          {
+            "file": "research/yellowstone-valley-osm-courses-20261118/imagery/sheep-springdale-course-3.jpg",
+            "sha256": "f3a7326803a22738ebcd76377f03242453c8888409a49e9fec07a0bf5f96846c"
+          },
+          {
+            "file": "research/yellowstone-valley-osm-courses-20261118/imagery/sheep-springdale-course-4.jpg",
+            "sha256": "c04b6dad431ec1ebbc1ed32fe132d2319063defb2f849816a76eda4a97d2642d"
+          },
+          {
+            "file": "research/yellowstone-valley-osm-courses-20261118/imagery/sheep-springdale-course-5.jpg",
+            "sha256": "54c5fd2b36ebe2eaded367b94072e596f101cc696aab0330b98cc53102de6232"
+          },
+          {
+            "file": "research/yellowstone-valley-osm-courses-20261118/imagery/sheep-springdale-course-6.jpg",
+            "sha256": "680e84ce494e6408669ea5edd6f958cb93d2d8bc11804f3f1700692c0a2a6c6c"
+          },
+          {
+            "file": "research/yellowstone-valley-osm-courses-20261118/imagery/sheep-springdale-course-7.jpg",
+            "sha256": "ae2bf5d120ce68b4e6357e9139f27a41026030c561def0cdac704ad5ce598804"
+          },
+          {
+            "file": "research/yellowstone-valley-osm-courses-20261118/imagery/sheep-springdale-course-8.jpg",
+            "sha256": "2320f5afa6b655ad7d440f66565ad775e5fecf86d2fa876dd5baccdba9ec5679"
+          },
+          {
+            "file": "research/yellowstone-valley-osm-courses-20261118/imagery/sheep-springdale-course-9.jpg",
+            "sha256": "5ce5203e3882cbbf7fb83d5e34d42c451223230d855ff94315bf665c6db8a529"
+          },
+          {
+            "file": "research/yellowstone-valley-osm-courses-20261118/imagery/sheep-springdale-course-10.jpg",
+            "sha256": "e098b54360e1ac9a4be1029b8ff9a1496ef7fa2fd86cf87b2b5af486a2e2248c"
+          },
+          {
+            "file": "research/yellowstone-valley-osm-courses-20261118/imagery/sheep-springdale-course-11.jpg",
+            "sha256": "30ccfde522d0b1cdf4e8af92530d164603020ee8b3dcb5917df757cc8b8ef793"
+          },
+          {
+            "file": "research/yellowstone-valley-osm-courses-20261118/imagery/sheep-springdale-course-12.jpg",
+            "sha256": "8c7b9be2138dfd9d0c519e420dcf5649e61fc69c51ac2b0ebc6b1d64f54735e5"
+          },
+          {
+            "file": "research/yellowstone-valley-osm-courses-20261118/imagery/sheep-springdale-course-13.jpg",
+            "sha256": "d642c28a57cdf6db97d257750987a3cbd80f1e338eeb2bd0723020f9ca0f18eb"
+          },
+          {
+            "file": "research/yellowstone-valley-osm-courses-20261118/imagery/sheep-springdale-course-14.jpg",
+            "sha256": "a4f6584c24b2be1ac36460fff3f9ef94a1fcf43e89502efa2162a81ecaa0639a"
+          },
+          {
+            "file": "research/yellowstone-valley-osm-courses-20261118/imagery/sheep-springdale-course-15.jpg",
+            "sha256": "cdcff8ad3d94f36e98719d54d20969c48e3b02e145d683004beb1317bbfee82c"
+          },
+          {
+            "file": "research/yellowstone-valley-osm-courses-20261118/imagery/sheep-springdale-course-16.jpg",
+            "sha256": "cbbc33a2e9221d578bbf6a1d42a78383855661b2d69422b59e5b1c329041b930"
+          },
+          {
+            "file": "research/yellowstone-valley-osm-courses-20261118/imagery/sheep-springdale-course-17.jpg",
+            "sha256": "030de3804f8ad490771e29eb5c9881475dcfcef3bf8251315e737429b072ef8f"
+          },
+          {
+            "file": "research/yellowstone-valley-osm-courses-20261118/imagery/sheep-springdale-course-18.jpg",
+            "sha256": "5eadfe1f8cd53dd3ab64d65a35e06a43354178128aa059928a767e8d1dae2ad7"
+          },
+          {
+            "file": "research/yellowstone-valley-osm-courses-20261118/imagery/sheep-springdale-course-19.jpg",
+            "sha256": "a57199a00201a03d2a9c1caaa85fb0ef0ccb18fabefb6972afcf83ffcb494000"
+          },
+          {
+            "file": "research/yellowstone-valley-osm-courses-20261118/imagery/sheep-springdale-course-20.jpg",
+            "sha256": "11cbba42fbfa6c13fa619803dfb319d3b1a63ee26d03285b5a96bd0724a2c9dd"
+          },
+          {
+            "file": "research/yellowstone-valley-osm-courses-20261118/imagery/sheep-springdale-course-21.jpg",
+            "sha256": "0b5693ce255885d62cdfdd28d1f5403a35c387c78b1142454109a3b29e535cb0"
+          },
+          {
+            "file": "research/yellowstone-valley-osm-courses-20261118/imagery/sheep-springdale-course-22.jpg",
+            "sha256": "7b1f732334d854e4a8f795a5db2aabdf31d26958dc5dd9901adc8c464d7e9423"
+          },
+          {
+            "file": "research/yellowstone-valley-osm-courses-20261118/imagery/sheep-springdale-course-23.jpg",
+            "sha256": "0c9721cfd5e10f3c0988f1174528de3c366b286814fa4f5674369e5be5f96d9d"
+          },
+          {
+            "file": "research/yellowstone-valley-osm-courses-20261118/imagery/sheep-springdale-course-24.jpg",
+            "sha256": "d60f3718373fa5387ea9ae2c07853c05db6e4dc82f5115eb63c97fd4c458229a"
+          },
+          {
+            "file": "research/yellowstone-valley-osm-courses-20261118/imagery/sheep-springdale-putIn.jpg",
+            "sha256": "07d4b50a06fde466f4e1ea8f1f802e7acadb7f63bd8950df0f3c67ebaf78436e"
+          },
+          {
+            "file": "research/yellowstone-valley-osm-courses-20261118/imagery/sheep-springdale-takeOut.jpg",
+            "sha256": "f80e30bc6f69aee0d9a2c8fd190049d040cc16234e8a0194342571921ef5dd0d"
+          }
+        ]
+      }
+    ]
+  },
+  "review": {
+    "checkedOn": "2026-11-18",
+    "reviewer": "Float ETA original river nodes, complete overlapping imagery and independent FWP facility-source review",
+    "evidenceFile": "research/yellowstone-valley-osm-courses-20261118/decisions.json",
+    "note": "All26 course/endpoint views inspected. Source nodes retained; no exact landing, new bank-side, hazard-passage or GPS timing approval."
+  },
+  "overviewReview": {
+    "signature": "3b86bfbc646d10dfd9ec485ea7137d2bdb04691efae3c6b1bd53b04c4a961154",
+    "acceptedIssues": {
+      "endpoint-offset-over-100m": "Retained agency facility coordinates are [394.8, 106.5]m from the native river trims. Approximate facility markers disclose this separation; exact shore connections are not drawn."
+    },
+    "routeReview": null,
+    "note": "Approximate original OpenStreetMap river-course overview. Channels and gravel bars shift, and generalized lines may cross exposed bars or short bank margins. Access markers retain their independently sourced positions; Area markers identify facilities rather than exact landings. Shore connections, side-channel approaches and navigable passages are not mapped. The Sheep Mountain side-channel landing approach is not traced by this main-river overview.",
+    "connections": {
+      "putIn": {
+        "status": "not-mapped",
+        "note": "Independently sourced access coordinate retained; no exact shore landing, side-channel approach, carry or driving connector drawn."
+      },
+      "takeOut": {
+        "status": "not-mapped",
+        "note": "Independently sourced access coordinate retained; no exact shore landing, side-channel approach, carry or driving connector drawn."
+      }
+    }
   }
 }

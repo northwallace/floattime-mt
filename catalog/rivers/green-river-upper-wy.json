@@ -32,7 +32,8 @@
           "sourceUrl": "https://wgfd.wyo.gov/media/27075/download?inline=",
           "checkedOn": "2026-10-30"
         }
-      ]
+      ],
+      "routeReview": "Approximate upper Green River course overview. Original source bends generalize gravel bars and bank margins; this is not a navigation track or a recommended channel. Both access markers identify approximate agency-documented areas, not surveyed landings. Shore connections and GPS remaining time are not mapped. Retain the existing planning mileage and check current river, road and seasonal access conditions."
     },
     {
       "id": "roaring-fork-to-the-bend",
@@ -51,7 +52,8 @@
           "sourceUrl": "https://wgfd.wyo.gov/media/27075/download?inline=",
           "checkedOn": "2026-10-30"
         }
-      ]
+      ],
+      "routeReview": "Approximate upper Green River course overview. Original source bends generalize gravel bars and bank margins; this is not a navigation track or a recommended channel. Both access markers identify approximate agency-documented areas, not surveyed landings. Shore connections and GPS remaining time are not mapped. Retain the existing planning mileage and check current river, road and seasonal access conditions."
     },
     {
       "id": "the-bend-to-campfire-ring",
@@ -88,6 +90,13 @@
           "sourceName": "WGFD Green River access map",
           "sourceUrl": "https://wgfd.wyo.gov/media/27075/download?inline=",
           "checkedOn": "2026-10-30"
+        },
+        {
+          "title": "Kendall Warm Springs closure",
+          "text": "Stay out of Kendall Warm Springs and its outlet stream all the way to the Green River. The access marker identifies an approximate Green River facility. Follow posted signs when choosing where to land.",
+          "sourceName": "Bridger-Teton National Forest, Order 04-03-311",
+          "sourceUrl": "https://www.fs.usda.gov/r04/bridger-teton/alerts/kendall-dace-pinedale-ranger-district",
+          "checkedOn": "2026-11-24"
         }
       ]
     },
@@ -107,6 +116,13 @@
           "sourceName": "USFS — 2026 Pinedale Ranger District Motor Vehicle Use Map",
           "sourceUrl": "https://usfs-public.box.com/shared/static/atr9m57kcysrgm0wzg1y7jimy25u3hck.pdf",
           "checkedOn": "2026-11-09"
+        },
+        {
+          "title": "Kendall Warm Springs closure",
+          "text": "Stay out of Kendall Warm Springs and its outlet stream all the way to the Green River. The access marker identifies an approximate Green River facility. Follow posted signs when choosing where to land.",
+          "sourceName": "Bridger-Teton National Forest, Order 04-03-311",
+          "sourceUrl": "https://www.fs.usda.gov/r04/bridger-teton/alerts/kendall-dace-pinedale-ranger-district",
+          "checkedOn": "2026-11-24"
         }
       ],
       "routeReview": "Approximate river-course overview. Historical source lines generalize river bends and bank margins; the usable channel varies with water level. Exact landing connections, rapid lines and GPS remaining time are not mapped."
@@ -157,9 +173,26 @@
       "takeOut": "Warren Bridge BLM 12 (Green)",
       "miles": 16.5,
       "difficulty": "Not rated (no agency rating found)",
-      "notes": "Put-in USFS Boundary (Green): exact agency facility pin. Take-out Warren Bridge BLM 12 (Green): exact agency facility pin. Wyoming: next to private land the streambed is private — no anchoring, wading or getting out without landowner permission; floating through is legal. Watercraft entering Wyoming Mar 1–Nov 30 need an AIS inspection. Mileage: preliminary NHDPlus V2 routed geometry (16.5 mi); no agency mileage found.",
+      "notes": "Float downstream from the Forest Service boundary to Warren Bridge access site 12. The agency guide lists 16.5 river miles between these access areas.",
       "putInAccessId": "acc-d73cac3a53d05a01b91d",
-      "takeOutAccessId": "acc-d3d77a4306f55f0a88b3"
+      "takeOutAccessId": "acc-d3d77a4306f55f0a88b3",
+      "distanceEvidence": {
+        "method": "published-trip-length",
+        "streamId": "Green River",
+        "miles": 16.5,
+        "putIn": {
+          "name": "USFS Boundary (Green)",
+          "sourceLocation": "Forest Boundary"
+        },
+        "takeOut": {
+          "name": "Warren Bridge BLM 12 (Green)",
+          "sourceLocation": "Warren Bridge #12"
+        },
+        "sourceName": "Wyoming Game and Fish Department Upper Green River guide",
+        "sourceUrl": "https://wgfd.wyo.gov/media/27075/download",
+        "checkedOn": "2026-11-25",
+        "note": "The guide lists the distance between these two access areas in its Green River distance table. Channel choices can change the miles floated."
+      }
     },
     {
       "id": "warren-bridge-blm-12-to-warren-bridge-blm-6",
@@ -248,39 +281,126 @@
       "takeOut": "Sommers (Green)",
       "miles": 5.3,
       "difficulty": "Not rated (no agency rating found)",
-      "notes": "Put-in Huston (Green): exact agency facility pin. Take-out Sommers (Green): exact agency facility pin. WGFD PAA 'Green River-Sommers Boat Launch': access dates June 1-March 31; seasonal closure April 1-May 31 (Early opener may be granted during April at landowners discretion). Wyoming: next to private land the streambed is private — no anchoring, wading or getting out without landowner permission; floating through is legal. Watercraft entering Wyoming Mar 1–Nov 30 need an AIS inspection. Mileage: preliminary NHDPlus V2 routed geometry (5.3 mi); no agency mileage found.",
+      "notes": "Put-in Huston (Green): exact agency facility pin. Take-out Sommers (Green): exact agency facility pin. WGFD PAA 'Green River-Sommers Boat Launch': access dates June 1-March 31; seasonal closure April 1-May 31 (Early opener may be granted during April at landowners discretion). Wyoming: next to private land the streambed is private — no anchoring, wading or getting out without landowner permission; floating through is legal. Watercraft entering Wyoming Mar 1–Nov 30 need an AIS inspection. The planner uses 5.3 preliminary river miles from USGS hydrography. A 2005 Wyoming Game and Fish guide listed 7 miles for this float.",
       "putInAccessId": "acc-c17389f793455bb29dc0",
-      "takeOutAccessId": "acc-2d1215e2cd845c6cbaf3"
+      "takeOutAccessId": "acc-2d1215e2cd845c6cbaf3",
+      "notices": [
+        {
+          "title": "Sommers-Grindstone fishing easement",
+          "text": "This marked easement allows walk-in fishing. Keep boats afloat along the easement. Use the designated Sommers boat launch for fishing access and approach it from the east. The bridge is closed to public crossing. Check the agency’s seasonal dates before your trip.",
+          "sourceName": "Wyoming Game and Fish Department",
+          "sourceUrl": "https://wgfd.wyo.gov/Public-Access/Public-Access-Areas/green-river-sommers-grindstone",
+          "checkedOn": "2026-11-24"
+        }
+      ]
     },
     {
       "id": "sommers-to-hwy-351",
       "putIn": "Sommers (Green)",
       "takeOut": "Hwy 351 (Green)",
-      "miles": 18.4,
+      "miles": 19.9,
       "difficulty": "Not rated (no agency rating found)",
-      "notes": "Put-in Sommers (Green): exact agency facility pin. Take-out Hwy 351 (Green): exact agency facility pin. WGFD PAA 'Green River-Sommers Boat Launch': access dates June 1-March 31; seasonal closure April 1-May 31 (Early opener may be granted during April at landowners discretion). Wyoming: next to private land the streambed is private — no anchoring, wading or getting out without landowner permission; floating through is legal. Watercraft entering Wyoming Mar 1–Nov 30 need an AIS inspection. Mileage: preliminary NHDPlus V2 routed geometry (18.4 mi); no agency mileage found.",
+      "notes": "Launch at the designated Sommers fishing access and take out at the Highway 351 crossing. Approach Sommers from the east. The access road and parking area are not plowed in winter.",
       "putInAccessId": "acc-2d1215e2cd845c6cbaf3",
-      "takeOutAccessId": "acc-62b5de11421356bea13e"
+      "takeOutAccessId": "acc-62b5de11421356bea13e",
+      "distanceEvidence": {
+        "method": "published-trip-length",
+        "streamId": "Green River",
+        "miles": 19.9,
+        "putIn": {
+          "name": "Sommers (Green)",
+          "sourceLocation": "Sommers"
+        },
+        "takeOut": {
+          "name": "Hwy 351 (Green)",
+          "sourceLocation": "Big Piney 351 Cutoff"
+        },
+        "sourceName": "Wyoming Game and Fish Department Upper Green River guide",
+        "sourceUrl": "https://wgfd.wyo.gov/media/27075/download",
+        "checkedOn": "2026-11-25",
+        "note": "The guide lists the distance between these two access areas in its Green River distance table. Channel choices can change the miles floated."
+      },
+      "notices": [
+        {
+          "title": "Sommers-Grindstone fishing easement",
+          "text": "This marked easement allows walk-in fishing. Keep boats afloat along the easement. Use the designated Sommers boat launch for fishing access and approach it from the east. The bridge is closed to public crossing. Check the agency’s seasonal dates before your trip.",
+          "sourceName": "Wyoming Game and Fish Department",
+          "sourceUrl": "https://wgfd.wyo.gov/Public-Access/Public-Access-Areas/green-river-sommers-grindstone",
+          "checkedOn": "2026-11-24"
+        }
+      ]
     },
     {
       "id": "hwy-351-to-fears-ferry-island",
       "putIn": "Hwy 351 (Green)",
       "takeOut": "Fears/Ferry Island (Green)",
-      "miles": 12.6,
+      "miles": 10.3,
       "difficulty": "Not rated (no agency rating found)",
-      "notes": "Put-in Hwy 351 (Green): exact agency facility pin. Take-out Fears/Ferry Island (Green): exact agency facility pin. Wyoming: next to private land the streambed is private — no anchoring, wading or getting out without landowner permission; floating through is legal. Watercraft entering Wyoming Mar 1–Nov 30 need an AIS inspection. Mileage: preliminary NHDPlus V2 routed geometry (12.6 mi); no agency mileage found.",
+      "notes": "Put in at the Highway 351 crossing and take out at the Ferry Island boat ramp. Adjacent easements at Ferry Island are limited to walk-in fishing.",
       "putInAccessId": "acc-62b5de11421356bea13e",
-      "takeOutAccessId": "acc-cd75528be89a5fe18820"
+      "takeOutAccessId": "acc-cd75528be89a5fe18820",
+      "distanceEvidence": {
+        "method": "published-trip-length",
+        "streamId": "Green River",
+        "miles": 10.3,
+        "putIn": {
+          "name": "Hwy 351 (Green)",
+          "sourceLocation": "Big Piney 351 Cutoff"
+        },
+        "takeOut": {
+          "name": "Fears/Ferry Island (Green)",
+          "sourceLocation": "Ferry Island"
+        },
+        "sourceName": "Wyoming Game and Fish Department Upper Green River guide",
+        "sourceUrl": "https://wgfd.wyo.gov/media/27075/download",
+        "checkedOn": "2026-11-25",
+        "note": "The guide lists the distance between these two access areas in its Green River distance table. Channel choices can change the miles floated."
+      },
+      "notices": [
+        {
+          "title": "Use the marked access areas",
+          "text": "Ferry Island has a boat ramp on public land. The adjacent easements on private land are limited to walk-in fishing.",
+          "sourceName": "Wyoming Game and Fish Department",
+          "sourceUrl": "https://wgfd.wyo.gov/Public-Access/Public-Access-Areas/green-river-fear-ferry-island",
+          "checkedOn": "2026-11-25"
+        }
+      ]
     },
     {
       "id": "fears-ferry-island-to-fears-dry-piney-reardon-draw",
       "putIn": "Fears/Ferry Island (Green)",
       "takeOut": "Fears/Dry Piney-Reardon Draw (Green)",
-      "miles": 8.6,
+      "miles": 8.4,
       "difficulty": "Not rated (no agency rating found)",
-      "notes": "Put-in Fears/Ferry Island (Green): exact agency facility pin. Take-out Fears/Dry Piney-Reardon Draw (Green): exact agency facility pin. Wyoming: next to private land the streambed is private — no anchoring, wading or getting out without landowner permission; floating through is legal. Watercraft entering Wyoming Mar 1–Nov 30 need an AIS inspection. Mileage: preliminary NHDPlus V2 routed geometry (8.6 mi); no agency mileage found.",
+      "notes": "Launch at the Ferry Island boat ramp and take out at Reardon Draw. The marked easements on private land adjoining Ferry Island are for walk-in fishing. Check posted boundaries before leaving your boat.",
       "putInAccessId": "acc-cd75528be89a5fe18820",
-      "takeOutAccessId": "acc-5e0d35956c9a5423b361"
+      "takeOutAccessId": "acc-5e0d35956c9a5423b361",
+      "distanceEvidence": {
+        "method": "published-trip-length",
+        "streamId": "Green River",
+        "miles": 8.4,
+        "putIn": {
+          "name": "Fears/Ferry Island (Green)",
+          "sourceLocation": "Ferry Island Public Access Area boat ramp"
+        },
+        "takeOut": {
+          "name": "Fears/Dry Piney-Reardon Draw (Green)",
+          "sourceLocation": "Next downstream ramp at Reardon Draw Public Access Area"
+        },
+        "sourceName": "Wyoming Game and Fish Department",
+        "sourceUrl": "https://wgfd.wyo.gov/Public-Access/Public-Access-Areas/green-river-fear-ferry-island",
+        "checkedOn": "2026-11-25",
+        "note": "The access manager gives the float distance between these two named ramps."
+      },
+      "notices": [
+        {
+          "title": "Use the marked access areas",
+          "text": "Ferry Island has a boat ramp on public land. The adjacent easements on private land are limited to walk-in fishing.",
+          "sourceName": "Wyoming Game and Fish Department",
+          "sourceUrl": "https://wgfd.wyo.gov/Public-Access/Public-Access-Areas/green-river-fear-ferry-island",
+          "checkedOn": "2026-11-25"
+        }
+      ]
     },
     {
       "id": "fears-dry-piney-reardon-draw-to-gas-wells",
@@ -339,6 +459,168 @@
       "notes": "Put-in Delaney Canyon (Green): exact agency facility pin. Take-out Names Hill (Green): exact agency facility pin. Wyoming: next to private land the streambed is private — no anchoring, wading or getting out without landowner permission; floating through is legal. Watercraft entering Wyoming Mar 1–Nov 30 need an AIS inspection. Mileage: preliminary NHDPlus V2 routed geometry (2.2 mi); no agency mileage found.",
       "putInAccessId": "acc-13c24a42fa445b5dbfd0",
       "takeOutAccessId": "acc-5e5ee970db18559ea70e"
+    },
+    {
+      "putIn": "Fears/Dry Piney-Reardon Draw (Green)",
+      "putInAccessId": "acc-5e0d35956c9a5423b361",
+      "difficulty": "Not rated",
+      "id": "fears-dry-piney-reardon-draw-to-labarge-whelan-bridge",
+      "takeOut": "LaBarge Whelan Bridge (Green)",
+      "takeOutAccessId": "acc-41a59619e64d550b85ee",
+      "miles": 15.2,
+      "distanceEvidence": {
+        "method": "published-trip-length",
+        "streamId": "Green River",
+        "miles": 15.2,
+        "sourceName": "Wyoming Game and Fish Department",
+        "sourceUrl": "https://wgfd.wyo.gov/Public-Access/Public-Access-Areas/green-river-fear-reardon-draw",
+        "checkedOn": "2026-11-25",
+        "note": "The Reardon Draw access guide gives the mileage to the Whelan Bridge ramp in LaBarge.",
+        "putIn": {
+          "name": "Fears/Dry Piney-Reardon Draw (Green)",
+          "sourceLocation": "Reardon Draw Public Access Area boat ramp"
+        },
+        "takeOut": {
+          "name": "LaBarge Whelan Bridge (Green)",
+          "sourceLocation": "Whelan Bridge ramp in LaBarge"
+        }
+      },
+      "notes": "Launch at Reardon Draw and continue past Gas Wells to the Whelan Bridge area in LaBarge. The take-out marker shows the general access area.",
+      "notices": [
+        {
+          "title": "Approximate Gas Wells access",
+          "text": "The marker identifies the agency-listed public access area. Confirm the current usable landing and approach before setting a shuttle. Help pinpoint the landing using the map’s correction link; the Green and New Fork Gas Wells sites are different places.",
+          "sourceUrl": "https://services6.arcgis.com/cWzdqIyxbijuhPLw/arcgis/rest/services/All_River_Access_Points/FeatureServer/0/query?where=GlobalID%3D%27%7B8204a199-a264-4423-a068-f39275f64a13%7D%27&outFields=%2A&outSR=4326&f=json",
+          "sourceName": "Wyoming Game and Fish Department",
+          "checkedOn": "2026-11-09"
+        }
+      ]
+    },
+    {
+      "putIn": "Fears/Ferry Island (Green)",
+      "putInAccessId": "acc-cd75528be89a5fe18820",
+      "difficulty": "Not rated (no agency rating found)",
+      "id": "fears-ferry-island-to-gas-wells",
+      "takeOut": "Gas Wells (Green)",
+      "takeOutAccessId": "acc-d0455a74a1ce5823b02b",
+      "miles": 22.4,
+      "notes": "Launch at Ferry Island and float past Reardon Draw to Gas Wells. The take-out marker identifies the general access area.",
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "sourceName": "Float ETA Green River course review",
+        "sourceUrl": "https://wgfd.wyo.gov/Public-Access/Public-Access-Areas/green-river-fear-reardon-draw",
+        "checkedOn": "2026-11-25",
+        "streamId": "Green River",
+        "note": "Approximate miles measured along the reviewed downstream channel.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "components": [
+            {
+              "sectionId": "fears-ferry-island-to-fears-dry-piney-reardon-draw",
+              "sha256": "444f3a3b7229323d2b5cf04a0f85d959af762f997523cde6614e985802a13d8a"
+            },
+            {
+              "sectionId": "fears-dry-piney-reardon-draw-to-gas-wells",
+              "sha256": "4bfaaa6c2c8ad5e198e470aaf02169d62c1c166f4d88859bfca4a910815b596c"
+            }
+          ],
+          "measuredMiles": 22.390454121033986,
+          "reviewNote": "Joined imagery-reviewed channel segments at shared stations on open water."
+        },
+        "putIn": {
+          "name": "Fears/Ferry Island (Green)",
+          "lat": 42.517307,
+          "lon": -110.073599,
+          "sourceLocation": "Wyoming Game and Fish river access inventory: Fears/Ferry Island (Green)"
+        },
+        "takeOut": {
+          "name": "Gas Wells (Green)",
+          "lat": 42.295711008927704,
+          "lon": -110.1867728219189,
+          "sourceLocation": "Wyoming Game and Fish river access inventory: Gas Wells (Green)"
+        }
+      },
+      "notices": [
+        {
+          "title": "Use the marked access areas",
+          "text": "Ferry Island has a boat ramp on public land. The adjacent easements on private land are limited to walk-in fishing.",
+          "sourceName": "Wyoming Game and Fish Department",
+          "sourceUrl": "https://wgfd.wyo.gov/Public-Access/Public-Access-Areas/green-river-fear-ferry-island",
+          "checkedOn": "2026-11-25"
+        },
+        {
+          "title": "Approximate Gas Wells access",
+          "text": "The marker identifies the agency-listed public access area. Confirm the current usable landing and approach before setting a shuttle. Help pinpoint the landing using the map’s correction link; the Green and New Fork Gas Wells sites are different places.",
+          "sourceUrl": "https://services6.arcgis.com/cWzdqIyxbijuhPLw/arcgis/rest/services/All_River_Access_Points/FeatureServer/0/query?where=GlobalID%3D%27%7B8204a199-a264-4423-a068-f39275f64a13%7D%27&outFields=%2A&outSR=4326&f=json",
+          "sourceName": "Wyoming Game and Fish Department",
+          "checkedOn": "2026-11-09"
+        }
+      ]
+    },
+    {
+      "putIn": "Fears/Ferry Island (Green)",
+      "putInAccessId": "acc-cd75528be89a5fe18820",
+      "difficulty": "Not rated (no agency rating found)",
+      "id": "fears-ferry-island-to-labarge-whelan-bridge",
+      "takeOut": "LaBarge Whelan Bridge (Green)",
+      "takeOutAccessId": "acc-41a59619e64d550b85ee",
+      "miles": 24.4,
+      "notes": "Launch at Ferry Island and float past Reardon Draw to LaBarge Whelan Bridge. The take-out marker identifies the general access area.",
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "sourceName": "Float ETA Green River course review",
+        "sourceUrl": "https://wgfd.wyo.gov/Public-Access/Public-Access-Areas/green-river-fear-reardon-draw",
+        "checkedOn": "2026-11-25",
+        "streamId": "Green River",
+        "note": "Approximate miles measured along the reviewed downstream channel.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "components": [
+            {
+              "sectionId": "fears-ferry-island-to-fears-dry-piney-reardon-draw",
+              "sha256": "444f3a3b7229323d2b5cf04a0f85d959af762f997523cde6614e985802a13d8a"
+            },
+            {
+              "sectionId": "fears-dry-piney-reardon-draw-to-gas-wells",
+              "sha256": "4bfaaa6c2c8ad5e198e470aaf02169d62c1c166f4d88859bfca4a910815b596c"
+            },
+            {
+              "sectionId": "gas-wells-to-labarge-whelan-bridge",
+              "sha256": "bebaea4c30e8b2e185d37067d24ce4ce509481cab14d58121ee97d6e4e10f884"
+            }
+          ],
+          "measuredMiles": 24.429650839308895,
+          "reviewNote": "Joined imagery-reviewed channel segments at shared stations on open water."
+        },
+        "putIn": {
+          "name": "Fears/Ferry Island (Green)",
+          "lat": 42.517307,
+          "lon": -110.073599,
+          "sourceLocation": "Wyoming Game and Fish river access inventory: Fears/Ferry Island (Green)"
+        },
+        "takeOut": {
+          "name": "LaBarge Whelan Bridge (Green)",
+          "lat": 42.271804,
+          "lon": -110.189674,
+          "sourceLocation": "Wyoming Game and Fish river access inventory: LaBarge Whelan Bridge (Green)"
+        }
+      },
+      "notices": [
+        {
+          "title": "Use the marked access areas",
+          "text": "Ferry Island has a boat ramp on public land. The adjacent easements on private land are limited to walk-in fishing.",
+          "sourceName": "Wyoming Game and Fish Department",
+          "sourceUrl": "https://wgfd.wyo.gov/Public-Access/Public-Access-Areas/green-river-fear-ferry-island",
+          "checkedOn": "2026-11-25"
+        },
+        {
+          "title": "Approximate Gas Wells access",
+          "text": "The marker identifies the agency-listed public access area. Confirm the current usable landing and approach before setting a shuttle. Help pinpoint the landing using the map’s correction link; the Green and New Fork Gas Wells sites are different places.",
+          "sourceUrl": "https://services6.arcgis.com/cWzdqIyxbijuhPLw/arcgis/rest/services/All_River_Access_Points/FeatureServer/0/query?where=GlobalID%3D%27%7B8204a199-a264-4423-a068-f39275f64a13%7D%27&outFields=%2A&outSR=4326&f=json",
+          "sourceName": "Wyoming Game and Fish Department",
+          "checkedOn": "2026-11-09"
+        }
+      ]
     }
   ]
 }

@@ -1,0 +1,254 @@
+{
+  "version": 1,
+  "state": "TX",
+  "riverId": "buffalo-bayou-tx",
+  "sectionId": "highway-6-to-terry-hershy-park",
+  "scope": "river-course-overview",
+  "status": "reviewed",
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        -95.64340276317664,
+        29.769387714609213
+      ],
+      [
+        -95.64250663248579,
+        29.76923429541875
+      ],
+      [
+        -95.64161050179496,
+        29.769080876228294
+      ],
+      [
+        -95.64055770109086,
+        29.768935877077563
+      ],
+      [
+        -95.640295501128,
+        29.768942009938236
+      ],
+      [
+        -95.63969296751542,
+        29.769057677064716
+      ],
+      [
+        -95.63849785065538,
+        29.76942087709126
+      ],
+      [
+        -95.6373027337954,
+        29.769784077117805
+      ],
+      [
+        -95.63610761693536,
+        29.77014727714438
+      ],
+      [
+        -95.63491250007533,
+        29.770510477170895
+      ],
+      [
+        -95.63433730024649,
+        29.770785277929214
+      ],
+      [
+        -95.63410670025614,
+        29.771081277851277
+      ],
+      [
+        -95.63390530076722,
+        29.771514610701193
+      ],
+      [
+        -95.63371523373249,
+        29.772251544372978
+      ],
+      [
+        -95.63352516669774,
+        29.772988478044763
+      ],
+      [
+        -95.6333633668056,
+        29.773319211378645
+      ],
+      [
+        -95.63279089941867,
+        29.773781810996045
+      ],
+      [
+        -95.63264090022092,
+        29.773842478203605
+      ],
+      [
+        -95.63199816662355,
+        29.773937678255855
+      ],
+      [
+        -95.63129923327271,
+        29.773888244783794
+      ],
+      [
+        -95.63060029992182,
+        29.77383881131173
+      ],
+      [
+        -95.62968292157674,
+        29.77380330024444
+      ],
+      [
+        -95.62876554323172,
+        29.773767789177157
+      ],
+      [
+        -95.62784816488669,
+        29.773732278109843
+      ],
+      [
+        -95.62686329855661,
+        29.773743277893534
+      ],
+      [
+        -95.62604573186039,
+        29.7736773780495
+      ],
+      [
+        -95.62522816516415,
+        29.77361147820544
+      ],
+      [
+        -95.62488909784416,
+        29.773483678521764
+      ],
+      [
+        -95.62412379768348,
+        29.773033445150396
+      ],
+      [
+        -95.62335849752282,
+        29.772583211779004
+      ],
+      [
+        -95.62314176368656,
+        29.772469678440274
+      ],
+      [
+        -95.62313869723333,
+        29.772467611043652
+      ],
+      [
+        -95.62317236370605,
+        29.77260481148598
+      ],
+      [
+        -95.6232633646345,
+        29.772747211377656
+      ],
+      [
+        -95.62353616347515,
+        29.773129677965596
+      ],
+      [
+        -95.62357086244174,
+        29.773204879271496
+      ]
+    ]
+  },
+  "catalogMiles": 1.5,
+  "note": "The dotted route follows Buffalo Bayou from Highway 6, then runs briefly upstream in South Mayde Creek to the Terry Hershey Park take-out. USDA NAIP, distributed by Microsoft Planetary Computer.",
+  "source": {
+    "kind": "imagery-traced-river-course-v1",
+    "name": "Float ETA · Buffalo Bayou USDA NAIP aerial imagery",
+    "url": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox",
+    "streamId": "Buffalo Bayou",
+    "checkedOn": "2026-12-05",
+    "evidenceFile": "research/buffalo-bayou-downtown-tx-intake-20261204/western-course/highway-6-to-terry-hershy-park/reviewed-2022-source.json",
+    "sha256": "5c52d7750c34979accde8767fa28236514ea50e607d115266539e479e60f372b"
+  },
+  "direction": {
+    "method": "reviewed-imagery-pixel-order",
+    "providerId": "usda-naip-stac-v1",
+    "fragmentIds": [
+      "fragment-1"
+    ],
+    "orientation": "interpreted-downstream"
+  },
+  "features": {
+    "display": true,
+    "landOverlay": true,
+    "distanceEstimate": false,
+    "remainingTime": false
+  },
+  "review": {
+    "fullCourse": {
+      "file": "research/buffalo-bayou-downtown-tx-intake-20261204/outer-local-maps/highway-6-to-terry-hershy-park-course-review.json",
+      "sha256": "67dfcd5cf68a270fb107f4a07463ce72e2557d0b57fd58b350b9067a2ee0c4f5"
+    },
+    "checkedOn": "2026-12-05",
+    "reviewer": "Float ETA imagery and access review",
+    "note": "The dotted route follows Buffalo Bayou from Highway 6, then runs briefly upstream in South Mayde Creek to the Terry Hershey Park take-out. USDA NAIP, distributed by Microsoft Planetary Computer."
+  },
+  "imageryTraceReview": {
+    "fullCourse": {
+      "file": "research/buffalo-bayou-downtown-tx-intake-20261204/outer-local-maps/highway-6-to-terry-hershy-park-course-review.json",
+      "sha256": "67dfcd5cf68a270fb107f4a07463ce72e2557d0b57fd58b350b9067a2ee0c4f5"
+    }
+  },
+  "landEvidence": {
+    "file": "research/buffalo-bayou-downtown-tx-intake-20261204/western-course/highway-6-to-terry-hershy-park/dry-outer-bank.geojson",
+    "sha256": "71c31932a2b6689daab3d4d6ee4b6fe945185ae79101bc4b0735f2237b389d6e",
+    "kind": "riverfront-areas",
+    "sourceName": "Harris County and Houston · public park boundaries",
+    "url": "https://www.gis.hctx.net/arcgishcpid/rest/services/Parks/Parks/MapServer/0",
+    "corridorMeters": 65,
+    "checkedOn": "2026-12-05",
+    "routeSha256": "0f2a1d68d95882b3579bca7ac3cd9bcc485cfe1bd598d3d9b9103a177c6d4446",
+    "inputs": [
+      {
+        "file": "research/buffalo-bayou-downtown-tx-intake-20261204/western-course/west-three-county-parks.geojson",
+        "sha256": "dd1335d60fb7eade44d75b8b72aab81918e68fffa50b98d6e23a3cf8e5929e93"
+      }
+    ],
+    "reviewFile": "research/buffalo-bayou-downtown-tx-intake-20261204/western-course/highway-6-to-terry-hershy-park/outer-bank-review.json",
+    "reviewSha256": "da102a5312cc0328504ecef077323bd2813a3ae0a1e28378e5b8a6a04df78903"
+  },
+  "putIn": {
+    "name": "Highway 6",
+    "lat": 29.7694,
+    "lon": -95.6434
+  },
+  "takeOut": {
+    "name": "Terry Hershey Park",
+    "lat": 29.7733,
+    "lon": -95.6233
+  },
+  "checks": {
+    "metrics": {
+      "routeMiles": 1.4645,
+      "endpointOffsetsMeters": [
+        1.4,
+        28.2
+      ],
+      "mileageDifferencePercent": 2.37,
+      "maxSegmentMeters": 122.2,
+      "vertices": 36
+    },
+    "issues": []
+  },
+  "overviewReview": {
+    "signature": "a21de7342f38336e55d5895481b7d4aef1f751b7f9646a1a61aa82a6c2e59f69",
+    "routeReview": "The dotted route follows Buffalo Bayou from Highway 6, then runs briefly upstream in South Mayde Creek to the Terry Hershey Park take-out.",
+    "note": "The dotted route follows Buffalo Bayou from Highway 6, then runs briefly upstream in South Mayde Creek to the Terry Hershey Park take-out. USDA NAIP, distributed by Microsoft Planetary Computer.",
+    "acceptedIssues": {},
+    "connections": {
+      "putIn": {
+        "status": "not-mapped",
+        "note": "The course uses a water point beside an approximate access area. Follow the signed approach."
+      },
+      "takeOut": {
+        "status": "not-mapped",
+        "note": "The course uses a water point beside an approximate access area. Follow the signed approach."
+      }
+    }
+  }
+}

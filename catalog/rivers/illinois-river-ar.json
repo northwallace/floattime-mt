@@ -21,7 +21,7 @@
       "takeOut": "Siloam Springs Kayak Park Access",
       "miles": 8.1,
       "difficulty": "Not rated (no agency rating found)",
-      "notes": "Put-in Chamber Springs Boating Access: exact agency access pin. Take-out Siloam Springs Kayak Park Access: exact agency access pin. AGFC Upper Illinois River Water Trail: Siloam Springs Kayak Park (Fisher Ford) and WOKA Whitewater Park have Class II+ rapids (carry around to avoid capsizing). Arkansas law: no glass containers in canoes, kayaks or tubes; keep food and drink in sealed containers, carry a closable trash bag affixed to the boat and use floating drink holders; children 12 and under wear life jackets. Banks and gravel bars beside private land may be private — use public accesses. Mileage: AGFC water-trail distance table.",
+      "notes": "Put-in Chamber Springs Boating Access: exact agency access pin. Take-out Siloam Springs Kayak Park Access: approximate facility area. Check the landing with the park. AGFC Upper Illinois River Water Trail: Siloam Springs Kayak Park (Fisher Ford) and WOKA Whitewater Park have Class II+ rapids (carry around to avoid capsizing). Arkansas law: no glass containers in canoes, kayaks or tubes; keep food and drink in sealed containers, carry a closable trash bag affixed to the boat and use floating drink holders; children 12 and under wear life jackets. Banks and gravel bars beside private land may be private — use public accesses. Mileage: AGFC water-trail distance table.",
       "putInAccessId": "acc-989d65ac8c305911932c",
       "takeOutAccessId": "acc-6580005376aa5e348755",
       "notices": [
@@ -31,8 +31,16 @@
           "sourceName": "AGFC — Upper Illinois River Water Trail",
           "sourceUrl": "https://www.agfc.com/things-to-do/water-trails/upper-illinois-river-water-trail/",
           "checkedOn": "2026-11-09"
+        },
+        {
+          "title": "Fisher Ford park access",
+          "text": "The park has engineered rapids and separate rules for private boaters and commercial outfitters. Check the City’s current closures and identify the posted landing or carry from shore before launching.",
+          "sourceName": "City of Siloam Springs · Kayak Park",
+          "sourceUrl": "https://www.siloamsprings.gov/1724/Kayak-Park",
+          "checkedOn": "2026-12-04"
         }
-      ]
+      ],
+      "routeReview": "Planning overview from Chamber Springs to the river above Fisher Ford. The course stops before the engineered rapids. The carry and take-out approach remain unmapped."
     },
     {
       "id": "siloam-springs-kayak-park-access-to-woka-whitewater-park-canoe-kayakng-access",
@@ -40,7 +48,7 @@
       "takeOut": "WOKA Whitewater Park Canoe-Kayakng Access",
       "miles": 7.4,
       "difficulty": "Not rated (no agency rating found)",
-      "notes": "Put-in Siloam Springs Kayak Park Access: exact agency access pin. Take-out WOKA Whitewater Park Canoe-Kayakng Access: exact agency access pin. AGFC Upper Illinois River Water Trail: Siloam Springs Kayak Park (Fisher Ford) and WOKA Whitewater Park have Class II+ rapids (carry around to avoid capsizing). Arkansas law: no glass containers in canoes, kayaks or tubes; keep food and drink in sealed containers, carry a closable trash bag affixed to the boat and use floating drink holders; children 12 and under wear life jackets. Banks and gravel bars beside private land may be private — use public accesses. Mileage: AGFC water-trail distance table.",
+      "notes": "Put-in Siloam Springs Kayak Park Access: approximate facility area. Check the landing with the park. Take-out WOKA Whitewater Park Canoe-Kayakng Access: exact agency access pin. AGFC Upper Illinois River Water Trail: Siloam Springs Kayak Park (Fisher Ford) and WOKA Whitewater Park have Class II+ rapids (carry around to avoid capsizing). Arkansas law: no glass containers in canoes, kayaks or tubes; keep food and drink in sealed containers, carry a closable trash bag affixed to the boat and use floating drink holders; children 12 and under wear life jackets. Banks and gravel bars beside private land may be private — use public accesses. Mileage: AGFC water-trail distance table.",
       "putInAccessId": "acc-6580005376aa5e348755",
       "takeOutAccessId": "acc-bc91ead7649c5d8585f1",
       "notices": [
@@ -57,8 +65,49 @@
           "sourceName": "AGFC — Upper Illinois River Water Trail",
           "sourceUrl": "https://www.agfc.com/things-to-do/water-trails/upper-illinois-river-water-trail/",
           "checkedOn": "2026-11-09"
+        },
+        {
+          "title": "Plan park access before launching",
+          "text": "The city closes Siloam Springs Kayak Park to private boaters when its Highway 16 gauge reaches 1,000 cfs and may close it earlier for an approaching flood. Check current park notices and capacity limits. The dotted line begins below the engineered rapids and ends above the WOKA downstream structure; it does not show how to launch, land, carry or run either park feature.",
+          "sourceName": "City of Siloam Springs — Kayak Park visitor rules",
+          "sourceUrl": "https://www.siloamsprings.gov/1724/Kayak-Park",
+          "checkedOn": "2026-11-20"
+        },
+        {
+          "title": "Fisher Ford park access",
+          "text": "The park has engineered rapids and separate rules for private boaters and commercial outfitters. Check the City’s current closures and identify the posted landing or carry from shore before launching.",
+          "sourceName": "City of Siloam Springs · Kayak Park",
+          "sourceUrl": "https://www.siloamsprings.gov/1724/Kayak-Park",
+          "checkedOn": "2026-12-04"
         }
-      ]
+      ],
+      "distanceEvidence": {
+        "method": "published-trip-length",
+        "miles": 7.4,
+        "sourceName": "Arkansas Game and Fish Commission — Upper Illinois River Water Trail",
+        "sourceUrl": "https://www.agfc.com/things-to-do/water-trails/upper-illinois-river-water-trail/",
+        "sourceLocation": "Water Trail Distances table: Siloam Springs Kayak Park to WOKA Whitewater Park, 7.4 river miles.",
+        "checkedOn": "2026-11-20",
+        "streamId": "Upper Illinois River Water Trail",
+        "note": "Published whole-trip distance retained. The display overview excludes the Siloam park feature approach and does not replace the planning distance or map a shore connection.",
+        "putIn": {
+          "name": "Siloam Springs Kayak Park Access",
+          "sourceLocation": "Upstream named site in the matching published distance-table row."
+        },
+        "takeOut": {
+          "name": "WOKA Whitewater Park Canoe-Kayakng Access",
+          "sourceLocation": "Downstream named site in the matching published distance-table row."
+        },
+        "downstreamOrder": {
+          "kind": "explicit-downstream-site-sequence",
+          "sourceLocation": "AGFC Upper Illinois River Water Trail page, ordered trip rows and linked park sites.",
+          "putIn": "Siloam Springs Kayak Park Access",
+          "takeOut": "WOKA Whitewater Park Canoe-Kayakng Access"
+        },
+        "evidenceFile": "research/arkansas-water-trail-expansion-20261120/upper-illinois.html",
+        "evidenceSha256": "cee9d06e2f31e3b8f2eab1415ecfabd7cf9bbb723653f603ab4b24a031c32a5b"
+      },
+      "routeReview": "Approximate agency-mapped river course between the parks. The dotted overview starts below the Siloam engineered rapids and ends above the WOKA downstream structure. Exact landings, portages and routes through either park feature are not mapped."
     }
   ]
 }

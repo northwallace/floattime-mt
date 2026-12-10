@@ -1,0 +1,263 @@
+{
+  "version": 1,
+  "state": "WI",
+  "riverId": "chippewa-river",
+  "sectionId": "chippewa-boat-ramp-to-bruce-highway-8",
+  "status": "reviewed",
+  "scope": "river-course-overview",
+  "source": {
+    "kind": "reviewed-section-interval",
+    "name": "Float ETA reviewed Chippewa River sections",
+    "url": "https://ruskcountywi.com/chippewa-river-imalone-to-bruce/",
+    "streamId": "Chippewa River",
+    "checkedOn": "2026-11-24",
+    "evidenceFile": "research/chippewa-bruce-corridor-20261124/course-review/chippewa-boat-ramp-to-bruce-highway-8/source.json",
+    "sha256": "0aa97f1777cb3117aa42a2e5a28dd95c90c74a6872bc908d60a3c186ea2953ca"
+  },
+  "direction": {
+    "method": "reviewed-section-interval",
+    "clip": {
+      "start": {
+        "segment": 17,
+        "fraction": 0.0
+      },
+      "end": {
+        "segment": 44,
+        "fraction": 0.691202715036032
+      }
+    }
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        -91.25494561898836,
+        45.48836659191002
+      ],
+      [
+        -91.2539572,
+        45.4885837
+      ],
+      [
+        -91.2518544,
+        45.488358
+      ],
+      [
+        -91.2514252,
+        45.4878616
+      ],
+      [
+        -91.2521548,
+        45.4863422
+      ],
+      [
+        -91.2538285,
+        45.4842963
+      ],
+      [
+        -91.2531848,
+        45.4831379
+      ],
+      [
+        -91.2512107,
+        45.4816484
+      ],
+      [
+        -91.2502021,
+        45.4792111
+      ],
+      [
+        -91.2491722,
+        45.4772702
+      ],
+      [
+        -91.2490649,
+        45.4745017
+      ],
+      [
+        -91.2499661,
+        45.4726359
+      ],
+      [
+        -91.2513609,
+        45.471071
+      ],
+      [
+        -91.2543006,
+        45.4700929
+      ],
+      [
+        -91.2547297,
+        45.4691599
+      ],
+      [
+        -91.2544799,
+        45.4685094
+      ],
+      [
+        -91.2538285,
+        45.467008
+      ],
+      [
+        -91.2531418,
+        45.4647356
+      ],
+      [
+        -91.2528629,
+        45.4631403
+      ],
+      [
+        -91.2525196,
+        45.4625684
+      ],
+      [
+        -91.2529916,
+        45.4613042
+      ],
+      [
+        -91.2529744,
+        45.4608872
+      ],
+      [
+        -91.2528844,
+        45.4587005
+      ],
+      [
+        -91.2527556,
+        45.456789
+      ],
+      [
+        -91.2532921,
+        45.4555246
+      ],
+      [
+        -91.2543435,
+        45.455043
+      ],
+      [
+        -91.2552876,
+        45.454456
+      ],
+      [
+        -91.255836,
+        45.4544367
+      ],
+      [
+        -91.25685939473988,
+        45.454249453184495
+      ]
+    ]
+  },
+  "catalogMiles": 2.9,
+  "license": {
+    "name": "ODbL 1.0",
+    "url": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "attribution": "© OpenStreetMap contributors",
+    "attributionUrl": "https://www.openstreetmap.org/copyright"
+  },
+  "putIn": {
+    "name": "Chippewa River Boat Ramp",
+    "lon": -91.25482851087087,
+    "lat": 45.4881045570073
+  },
+  "takeOut": {
+    "name": "Highway 8 Canoe Landing at Bruce",
+    "lon": -91.256361,
+    "lat": 45.452909
+  },
+  "features": {
+    "display": true,
+    "landOverlay": true,
+    "remainingTime": false,
+    "distanceEstimate": false
+  },
+  "review": {
+    "checkedOn": "2026-11-24",
+    "reviewer": "Float ETA Chippewa River imagery review",
+    "fullCourse": {
+      "file": "research/chippewa-bruce-corridor-20261124/course-review/chippewa-boat-ramp-to-bruce-highway-8/full-course.json",
+      "sha256": "640638b40eb5e900920ff931e28083a26471febfc8c34825657a13342d5bc995"
+    },
+    "note": "The main-channel course reproduces the registered reviews."
+  },
+  "note": "Pins show approximate access areas. At Bruce, the access is on a side channel. The dotted line follows the main channel across the island. Allow for the approach to the landing. Shading marks selected county-owned banks. Check local rules before going ashore. River guide: © OpenStreetMap contributors.",
+  "landEvidence": {
+    "kind": "riverfront-areas",
+    "file": "research/chippewa-bruce-corridor-20261124/course-review/chippewa-boat-ramp-to-bruce-highway-8/riverfront.geojson",
+    "sha256": "697a064ab5b4c3f83d4ebf9e26849948a57ad9d5bcf6b699f435347fc10a189a",
+    "sourceName": "Wisconsin DNR and Wisconsin Statewide Parcel Initiative",
+    "url": "https://ruskcounty.org/index.asp?SEC=%7BA059D936-2193-4E5C-BB98-9FE967F8CB91%7D",
+    "checkedOn": "2026-11-24",
+    "routeSha256": "958d36c7b40d0ae1eb0c95b94e471ca1dbbe3d7e311be173c2b33fda3e36ddef",
+    "corridorMeters": 125,
+    "inputs": [
+      {
+        "file": "research/chippewa-hatch-flowage-20261124/hatch-road-boat-access-to-chippewa-river-carry-in-access/bank-review.json",
+        "sha256": "14abbe3d8323f796760618f0fe9f55bea8dd28fcdc001ebce2476449d1ee5f92"
+      },
+      {
+        "file": "research/chippewa-hatch-flowage-20261124/banks/reviewed-county-banks.geojson",
+        "sha256": "64cfa332d766f905991c266e5990cfa14a6d921995bed90bc56a9e2c84bbdca6"
+      },
+      {
+        "file": "research/chippewa-bruce-corridor-20261124/sources/upstream-land/reviewed-parcels.geojson",
+        "sha256": "3a933f24c5bad25e3eac20d9ee8b3825d592236e198da27d1da22dcff7040946"
+      },
+      {
+        "file": "research/chippewa-bruce-corridor-20261124/sources/upstream-land/bank-candidates.json",
+        "sha256": "f9432b1b945c08ab3abe783c1f9c5aee45f84d27a8b096d9d201b97056a8760a"
+      },
+      {
+        "file": "research/chippewa-bruce-corridor-20261124/sources/upstream-land/sources.json",
+        "sha256": "d1f78e6658623a6523816386c9cee2532d81b9a1cf0e6d4230799f14c003e923"
+      },
+      {
+        "file": "research/chippewa-bruce-corridor-20261124/sources/upstream-land/parcels.geojson",
+        "sha256": "f2a7018512261844f05317c8ee517eb77285c3e0153f059cbb88bcb4f679ae7f"
+      },
+      {
+        "file": "research/chippewa-bruce-corridor-20261124/sources/upstream-land/open-water-source.json",
+        "sha256": "b3e458f36172338a98c85323e63e7d261bb23cf1295b3f7cfc49fc43e6f1ea82"
+      },
+      {
+        "file": "research/chippewa-bruce-corridor-20261124/sources/upstream-land/open-water.geojson",
+        "sha256": "65c930ff0a14cfb0953767d892e1a04255713e302656c87f8cf6b859da7c3230"
+      }
+    ],
+    "reviewFile": "research/chippewa-bruce-corridor-20261124/course-review/chippewa-boat-ramp-to-bruce-highway-8/bank-review.json",
+    "reviewSha256": "d8c76bcd721d6ae1848bf09d5e9684445969d3b0fd907b349928d64325266f65"
+  },
+  "checks": {
+    "metrics": {
+      "routeMiles": 2.8551,
+      "endpointOffsetsMeters": [
+        30.5,
+        154.0
+      ],
+      "mileageDifferencePercent": 1.55,
+      "maxSegmentMeters": 308.0,
+      "vertices": 29
+    },
+    "issues": [
+      "endpoint-offset-over-100m"
+    ]
+  },
+  "overviewReview": {
+    "signature": "33d2af1b591cae8a7ccdaca76c1158f70d5cd0fb32cb87472d6a60ff35001be8",
+    "acceptedIssues": {
+      "endpoint-offset-over-100m": "At Bruce, the access is on a side channel. The dotted line follows the main channel across the island. Allow for the approach to the landing."
+    },
+    "routeReview": null,
+    "note": "Pins show approximate access areas. At Bruce, the access is on a side channel. The dotted line follows the main channel across the island. Allow for the approach to the landing. Shading marks selected county-owned banks. Check local rules before going ashore. River guide: © OpenStreetMap contributors.",
+    "connections": {
+      "putIn": {
+        "status": "not-mapped",
+        "note": "Use the signed approach between the access area and the channel."
+      },
+      "takeOut": {
+        "status": "not-mapped",
+        "note": "At Bruce, the access is on a side channel. The dotted line follows the main channel across the island. Allow for the approach to the landing."
+      }
+    }
+  }
+}

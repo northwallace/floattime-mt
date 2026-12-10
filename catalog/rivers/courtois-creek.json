@@ -1,0 +1,643 @@
+{
+  "id": "courtois-creek",
+  "name": "Courtois Creek",
+  "state": "MO",
+  "timezone": "America/Chicago",
+  "lon": -91.139419,
+  "lat": 37.9567964,
+  "blurb": "Courtois Creek winds past wooded Ozark bluffs and gravel bars before joining Huzzah Creek. Longer trips continue on the Meramec to Onondaga Cave State Park. The Scotia to Onondaga section covers just the downstream Huzzah and Meramec portion.",
+  "gauge": null,
+  "gaugeName": null,
+  "gaugeRelationship": "none",
+  "refFlowCfs": null,
+  "refSpeedMph": null,
+  "gaugeContext": {
+    "status": "unresolved",
+    "sourceName": "USGS · Courtois Creek at Berryman",
+    "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-07014200/",
+    "checkedOn": "2026-11-28",
+    "note": "The Berryman station returned no recent discharge readings at review."
+  },
+  "timing": {
+    "mode": "unavailable",
+    "note": "The Berryman gauge has no recent discharge readings for a live estimate. Published trip times appear where the outfitter gives one."
+  },
+  "sections": [
+    {
+      "id": "berryman-to-scotia",
+      "putIn": "Berryman · Highway 8 access area",
+      "takeOut": "Huzzah Conservation Area — Huzzah Creek",
+      "putInAccessId": "acc-0e066c0d6ff955b4a532",
+      "takeOutAccessId": "acc-8286aefbbf71538689bb",
+      "difficulty": "Up to Class II",
+      "notes": "Mileage follows the mapped channel between the access areas. Arrange access and a shuttle with the outfitter. The Highway 8 marker locates the gravel approach. The state paddling guide describes a difficult carry here. Below Blunts, watch for fallen trees and small rapids. The Narrows has a tight, fast channel where trees can collect. Continue onto Huzzah Creek and identify the Scotia ramp beside the low-water bridge during your shuttle.",
+      "miles": 16.6,
+      "guideTimes": [
+        {
+          "min": 2,
+          "max": 2,
+          "unit": "days",
+          "conditions": "Canoe trip. The outfitter lists this itinerary as 20 miles. Water level and time ashore affect trip length.",
+          "sourceName": "Bass’ River Resort",
+          "sourceUrl": "https://bassresort.com/river-trips/",
+          "checkedOn": "2026-11-28"
+        }
+      ],
+      "multiDay": true
+    },
+    {
+      "id": "berryman-to-blunts",
+      "putIn": "Berryman · Highway 8 access area",
+      "takeOut": "Blunts · Blunt Road crossing",
+      "putInAccessId": "acc-0e066c0d6ff955b4a532",
+      "takeOutAccessId": "acc-bbc2f1f2fb625ef39dda",
+      "difficulty": "Up to Class II",
+      "notes": "Mileage follows the mapped channel between the access areas. Arrange access and a shuttle with the outfitter. The Highway 8 marker locates the gravel approach. The state paddling guide describes a difficult carry here. Arrange access with the outfitter before using the Blunt Road low-water crossing. The paddling guide identifies private parking here.",
+      "miles": 5.3,
+      "guideTimes": [
+        {
+          "min": 4,
+          "max": 5,
+          "unit": "hours",
+          "conditions": "Canoe trip. The outfitter lists this itinerary as 7 miles. Water level and time ashore affect trip length.",
+          "sourceName": "Bass’ River Resort",
+          "sourceUrl": "https://bassresort.com/river-trips/",
+          "checkedOn": "2026-11-28"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "streamId": "Courtois Creek and lower Huzzah Creek",
+        "sourceName": "Float ETA · reviewed Courtois Creek course",
+        "sourceUrl": "https://api.openstreetmap.org/api/0.6/way/448418405/full",
+        "checkedOn": "2026-11-28",
+        "note": "Planning mileage follows the reviewed channel between these access areas.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "berryman-to-scotia",
+          "parentSha256": "f4a1b8a581e772bc07881d0568b7a48cbb39ddc8bc2053587071630d81a4c07b",
+          "interval": {
+            "start": {
+              "segment": 0,
+              "fraction": 0.0
+            },
+            "end": {
+              "segment": 136,
+              "fraction": 0.5889830997616498
+            }
+          },
+          "measuredMiles": 5.294605094223862,
+          "reviewNote": "The main-channel distance excludes the carry and shoreline approaches."
+        },
+        "putIn": {
+          "name": "Berryman · Highway 8 access area",
+          "lon": -91.1012509,
+          "lat": 37.91751,
+          "sourceLocation": "Berryman · Highway 8 access area"
+        },
+        "takeOut": {
+          "name": "Blunts · Blunt Road crossing",
+          "lon": -91.139419,
+          "lat": 37.9567964,
+          "sourceLocation": "Blunts · Blunt Road crossing"
+        }
+      }
+    },
+    {
+      "id": "berryman-to-bass",
+      "putIn": "Berryman · Highway 8 access area",
+      "takeOut": "Bass’ River Resort take-out beach",
+      "putInAccessId": "acc-0e066c0d6ff955b4a532",
+      "takeOutAccessId": "acc-d7211d598dcf5977910e",
+      "difficulty": "Up to Class II",
+      "notes": "Mileage follows the mapped channel between the access areas. Arrange access and a shuttle with the outfitter. The Highway 8 marker locates the gravel approach. The state paddling guide describes a difficult carry here. Arrange landing and shuttle fees with the resort. Its campground map places the take-out beach upstream of the Butts Road crossing. Below Blunts, watch for fallen trees and small rapids.",
+      "miles": 9.9,
+      "guideTimes": [
+        {
+          "min": 5,
+          "max": 7,
+          "unit": "hours",
+          "conditions": "Canoe trip. The outfitter lists this itinerary as 13 miles. Water level and time ashore affect trip length.",
+          "sourceName": "Bass’ River Resort",
+          "sourceUrl": "https://bassresort.com/river-trips/",
+          "checkedOn": "2026-11-28"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "streamId": "Courtois Creek and lower Huzzah Creek",
+        "sourceName": "Float ETA · reviewed Courtois Creek course",
+        "sourceUrl": "https://api.openstreetmap.org/api/0.6/way/448418405/full",
+        "checkedOn": "2026-11-28",
+        "note": "Planning mileage follows the reviewed channel between these access areas.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "berryman-to-scotia",
+          "parentSha256": "f4a1b8a581e772bc07881d0568b7a48cbb39ddc8bc2053587071630d81a4c07b",
+          "interval": {
+            "start": {
+              "segment": 0,
+              "fraction": 0.0
+            },
+            "end": {
+              "segment": 254,
+              "fraction": 0.17051195365394134
+            }
+          },
+          "measuredMiles": 9.906556045107015,
+          "reviewNote": "The main-channel distance excludes the carry and shoreline approaches."
+        },
+        "putIn": {
+          "name": "Berryman · Highway 8 access area",
+          "lon": -91.1012509,
+          "lat": 37.91751,
+          "sourceLocation": "Berryman · Highway 8 access area"
+        },
+        "takeOut": {
+          "name": "Bass’ River Resort take-out beach",
+          "lon": -91.16538840739845,
+          "lat": 37.99192824881346,
+          "sourceLocation": "Bass’ River Resort take-out beach"
+        }
+      },
+      "notices": [
+        {
+          "title": "Private craft at Bass’ River Resort",
+          "text": "Arrange access and fees with the resort in advance. The resort prohibits privately owned inflatables at its launch and take-out. Its published raft times describe outfitter trips.",
+          "sourceName": "Bass’ River Resort · private shuttle policy",
+          "sourceUrl": "https://bassresort.com/river-trips/",
+          "checkedOn": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "id": "berryman-to-courtois-campground",
+      "putIn": "Berryman · Highway 8 access area",
+      "takeOut": "Huzzah Conservation Area — Courtois Creek",
+      "putInAccessId": "acc-0e066c0d6ff955b4a532",
+      "takeOutAccessId": "acc-6cee2426a9e65b41a341",
+      "difficulty": "Up to Class II",
+      "notes": "Mileage follows the mapped channel between the access areas. Arrange access and a shuttle with the outfitter. The Highway 8 marker locates the gravel approach. The state paddling guide describes a difficult carry here. Below Blunts, watch for fallen trees and small rapids. The Narrows has a tight, fast channel where trees can collect. Take out at the campground ramp before the Huzzah confluence.",
+      "miles": 15.3,
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "streamId": "Courtois Creek and lower Huzzah Creek",
+        "sourceName": "Float ETA · reviewed Courtois Creek course",
+        "sourceUrl": "https://api.openstreetmap.org/api/0.6/way/448418405/full",
+        "checkedOn": "2026-11-28",
+        "note": "Planning mileage follows the reviewed channel between these access areas.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "berryman-to-scotia",
+          "parentSha256": "f4a1b8a581e772bc07881d0568b7a48cbb39ddc8bc2053587071630d81a4c07b",
+          "interval": {
+            "start": {
+              "segment": 0,
+              "fraction": 0.0
+            },
+            "end": {
+              "segment": 410,
+              "fraction": 0.9910149071898399
+            }
+          },
+          "measuredMiles": 15.3382840752257,
+          "reviewNote": "The main-channel distance excludes the carry and shoreline approaches."
+        },
+        "putIn": {
+          "name": "Berryman · Highway 8 access area",
+          "lon": -91.1012509,
+          "lat": 37.91751,
+          "sourceLocation": "Berryman · Highway 8 access area"
+        },
+        "takeOut": {
+          "name": "Huzzah Conservation Area — Courtois Creek",
+          "lat": 38.023035819559134,
+          "lon": -91.19939535843122,
+          "sourceLocation": "Huzzah Conservation Area — Courtois Creek"
+        }
+      }
+    },
+    {
+      "id": "blunts-to-bass",
+      "putIn": "Blunts · Blunt Road crossing",
+      "takeOut": "Bass’ River Resort take-out beach",
+      "putInAccessId": "acc-bbc2f1f2fb625ef39dda",
+      "takeOutAccessId": "acc-d7211d598dcf5977910e",
+      "difficulty": "Up to Class II",
+      "notes": "Mileage follows the mapped channel between the access areas. Arrange access with the outfitter before using the Blunt Road low-water crossing. The paddling guide identifies private parking here. Arrange landing and shuttle fees with the resort. Its campground map places the take-out beach upstream of the Butts Road crossing. Below Blunts, watch for fallen trees and small rapids.",
+      "miles": 4.6,
+      "guideTimes": [
+        {
+          "min": 3,
+          "max": 5,
+          "unit": "hours",
+          "conditions": "Canoe trip. The outfitter lists this itinerary as 6 miles. Water level and time ashore affect trip length.",
+          "sourceName": "Bass’ River Resort",
+          "sourceUrl": "https://bassresort.com/river-trips/",
+          "checkedOn": "2026-11-28"
+        },
+        {
+          "min": 4,
+          "max": 6,
+          "unit": "hours",
+          "conditions": "Raft trip. The outfitter lists this itinerary as 6 miles. Water level and time ashore affect trip length.",
+          "sourceName": "Bass’ River Resort",
+          "sourceUrl": "https://bassresort.com/river-trips/",
+          "checkedOn": "2026-11-28"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "streamId": "Courtois Creek and lower Huzzah Creek",
+        "sourceName": "Float ETA · reviewed Courtois Creek course",
+        "sourceUrl": "https://api.openstreetmap.org/api/0.6/way/448418405/full",
+        "checkedOn": "2026-11-28",
+        "note": "Planning mileage follows the reviewed channel between these access areas.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "berryman-to-scotia",
+          "parentSha256": "f4a1b8a581e772bc07881d0568b7a48cbb39ddc8bc2053587071630d81a4c07b",
+          "interval": {
+            "start": {
+              "segment": 136,
+              "fraction": 0.5889830997616498
+            },
+            "end": {
+              "segment": 254,
+              "fraction": 0.17051195365394134
+            }
+          },
+          "measuredMiles": 4.611950950883185,
+          "reviewNote": "The main-channel distance excludes the carry and shoreline approaches."
+        },
+        "putIn": {
+          "name": "Blunts · Blunt Road crossing",
+          "lon": -91.139419,
+          "lat": 37.9567964,
+          "sourceLocation": "Blunts · Blunt Road crossing"
+        },
+        "takeOut": {
+          "name": "Bass’ River Resort take-out beach",
+          "lon": -91.16538840739845,
+          "lat": 37.99192824881346,
+          "sourceLocation": "Bass’ River Resort take-out beach"
+        }
+      },
+      "notices": [
+        {
+          "title": "Private craft at Bass’ River Resort",
+          "text": "Arrange access and fees with the resort in advance. The resort prohibits privately owned inflatables at its launch and take-out. Its published raft times describe outfitter trips.",
+          "sourceName": "Bass’ River Resort · private shuttle policy",
+          "sourceUrl": "https://bassresort.com/river-trips/",
+          "checkedOn": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "id": "blunts-to-courtois-campground",
+      "putIn": "Blunts · Blunt Road crossing",
+      "takeOut": "Huzzah Conservation Area — Courtois Creek",
+      "putInAccessId": "acc-bbc2f1f2fb625ef39dda",
+      "takeOutAccessId": "acc-6cee2426a9e65b41a341",
+      "difficulty": "Up to Class II",
+      "notes": "Mileage follows the mapped channel between the access areas. Arrange access with the outfitter before using the Blunt Road low-water crossing. The paddling guide identifies private parking here. Below Blunts, watch for fallen trees and small rapids. The Narrows has a tight, fast channel where trees can collect. Take out at the campground ramp before the Huzzah confluence.",
+      "miles": 10.0,
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "streamId": "Courtois Creek and lower Huzzah Creek",
+        "sourceName": "Float ETA · reviewed Courtois Creek course",
+        "sourceUrl": "https://api.openstreetmap.org/api/0.6/way/448418405/full",
+        "checkedOn": "2026-11-28",
+        "note": "Planning mileage follows the reviewed channel between these access areas.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "berryman-to-scotia",
+          "parentSha256": "f4a1b8a581e772bc07881d0568b7a48cbb39ddc8bc2053587071630d81a4c07b",
+          "interval": {
+            "start": {
+              "segment": 136,
+              "fraction": 0.5889830997616498
+            },
+            "end": {
+              "segment": 410,
+              "fraction": 0.9910149071898399
+            }
+          },
+          "measuredMiles": 10.043678981001882,
+          "reviewNote": "The main-channel distance excludes the carry and shoreline approaches."
+        },
+        "putIn": {
+          "name": "Blunts · Blunt Road crossing",
+          "lon": -91.139419,
+          "lat": 37.9567964,
+          "sourceLocation": "Blunts · Blunt Road crossing"
+        },
+        "takeOut": {
+          "name": "Huzzah Conservation Area — Courtois Creek",
+          "lat": 38.023035819559134,
+          "lon": -91.19939535843122,
+          "sourceLocation": "Huzzah Conservation Area — Courtois Creek"
+        }
+      }
+    },
+    {
+      "id": "blunts-to-scotia",
+      "putIn": "Blunts · Blunt Road crossing",
+      "takeOut": "Huzzah Conservation Area — Huzzah Creek",
+      "putInAccessId": "acc-bbc2f1f2fb625ef39dda",
+      "takeOutAccessId": "acc-8286aefbbf71538689bb",
+      "difficulty": "Up to Class II",
+      "notes": "Mileage follows the mapped channel between the access areas. Arrange access with the outfitter before using the Blunt Road low-water crossing. The paddling guide identifies private parking here. Below Blunts, watch for fallen trees and small rapids. The Narrows has a tight, fast channel where trees can collect. Continue onto Huzzah Creek and identify the Scotia ramp beside the low-water bridge during your shuttle.",
+      "miles": 11.3,
+      "guideTimes": [
+        {
+          "min": 6,
+          "max": 8,
+          "unit": "hours",
+          "conditions": "Canoe trip. The outfitter lists this itinerary as 13 miles. Water level and time ashore affect trip length.",
+          "sourceName": "Bass’ River Resort",
+          "sourceUrl": "https://bassresort.com/river-trips/",
+          "checkedOn": "2026-11-28"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "streamId": "Courtois Creek and lower Huzzah Creek",
+        "sourceName": "Float ETA · reviewed Courtois Creek course",
+        "sourceUrl": "https://api.openstreetmap.org/api/0.6/way/448418405/full",
+        "checkedOn": "2026-11-28",
+        "note": "Planning mileage follows the reviewed channel between these access areas.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "berryman-to-scotia",
+          "parentSha256": "f4a1b8a581e772bc07881d0568b7a48cbb39ddc8bc2053587071630d81a4c07b",
+          "interval": {
+            "start": {
+              "segment": 136,
+              "fraction": 0.5889830997616498
+            },
+            "end": {
+              "segment": 469,
+              "fraction": 1.0
+            }
+          },
+          "measuredMiles": 11.302419235686527,
+          "reviewNote": "The main-channel distance excludes the carry and shoreline approaches."
+        },
+        "putIn": {
+          "name": "Blunts · Blunt Road crossing",
+          "lon": -91.139419,
+          "lat": 37.9567964,
+          "sourceLocation": "Blunts · Blunt Road crossing"
+        },
+        "takeOut": {
+          "name": "Huzzah Conservation Area — Huzzah Creek",
+          "lon": -91.213192,
+          "lat": 38.029079,
+          "sourceLocation": "Huzzah Conservation Area — Huzzah Creek"
+        }
+      }
+    },
+    {
+      "id": "courtois-campground-to-scotia",
+      "putIn": "Huzzah Conservation Area — Courtois Creek",
+      "takeOut": "Huzzah Conservation Area — Huzzah Creek",
+      "putInAccessId": "acc-6cee2426a9e65b41a341",
+      "takeOutAccessId": "acc-8286aefbbf71538689bb",
+      "difficulty": "Not rated",
+      "notes": "Mileage follows the mapped channel between the access areas. Continue onto Huzzah Creek and identify the Scotia ramp beside the low-water bridge during your shuttle.",
+      "miles": 1.3,
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "streamId": "Courtois Creek and lower Huzzah Creek",
+        "sourceName": "Float ETA · reviewed Courtois Creek course",
+        "sourceUrl": "https://api.openstreetmap.org/api/0.6/way/448418405/full",
+        "checkedOn": "2026-11-28",
+        "note": "Planning mileage follows the reviewed channel between these access areas.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "berryman-to-scotia",
+          "parentSha256": "f4a1b8a581e772bc07881d0568b7a48cbb39ddc8bc2053587071630d81a4c07b",
+          "interval": {
+            "start": {
+              "segment": 410,
+              "fraction": 0.9910149071898399
+            },
+            "end": {
+              "segment": 469,
+              "fraction": 1.0
+            }
+          },
+          "measuredMiles": 1.258740254684645,
+          "reviewNote": "The main-channel distance excludes the carry and shoreline approaches."
+        },
+        "putIn": {
+          "name": "Huzzah Conservation Area — Courtois Creek",
+          "lat": 38.023035819559134,
+          "lon": -91.19939535843122,
+          "sourceLocation": "Huzzah Conservation Area — Courtois Creek"
+        },
+        "takeOut": {
+          "name": "Huzzah Conservation Area — Huzzah Creek",
+          "lon": -91.213192,
+          "lat": 38.029079,
+          "sourceLocation": "Huzzah Conservation Area — Huzzah Creek"
+        }
+      }
+    },
+    {
+      "id": "scotia-to-onondaga",
+      "putIn": "Huzzah Conservation Area — Huzzah Creek",
+      "takeOut": "Onondaga Cave State Park canoe launch",
+      "putInAccessId": "acc-8286aefbbf71538689bb",
+      "takeOutAccessId": "acc-06ccc11879b355d3a62b",
+      "difficulty": "Not rated",
+      "notes": "This downstream extension starts on Huzzah Creek at Scotia and continues on the Meramec. Confirm the launch below the low-water crossing during the shuttle. Use the park’s picnic-area canoe launch below the Route H bridge.",
+      "notices": [
+        {
+          "title": "Scotia low-water crossing",
+          "text": "Scout the crossing from shore before setting out. Arrange a carry or launch downstream if needed. The dotted line describes the river’s course through this area.",
+          "sourceName": "Missouri Department of Conservation · A Paddler’s Guide to Missouri",
+          "sourceUrl": "https://rivers.moherp.org/maps/20.pdf",
+          "checkedOn": "2026-11-28"
+        }
+      ],
+      "guideTimes": [
+        {
+          "min": 2,
+          "max": 3,
+          "unit": "hours",
+          "conditions": "Outfitter canoe trip, listed as 5 miles. Confirm the shuttle and exact pickup location with the operator. Special request.",
+          "sourceUrl": "https://bassresort.com/river-trips/",
+          "sourceName": "Bass’ River Resort",
+          "checkedOn": "2026-11-28"
+        },
+        {
+          "min": 3,
+          "max": 5,
+          "unit": "hours",
+          "conditions": "Outfitter raft trip, listed as 5 miles. Confirm the shuttle and exact pickup location with the operator. Special request.",
+          "sourceUrl": "https://bassresort.com/river-trips/",
+          "sourceName": "Bass’ River Resort",
+          "checkedOn": "2026-11-28"
+        }
+      ],
+      "miles": 4.5
+    },
+    {
+      "id": "berryman-to-onondaga",
+      "putIn": "Berryman · Highway 8 access area",
+      "takeOut": "Onondaga Cave State Park canoe launch",
+      "putInAccessId": "acc-0e066c0d6ff955b4a532",
+      "takeOutAccessId": "acc-06ccc11879b355d3a62b",
+      "difficulty": "Up to Class II",
+      "notes": "Mileage follows the mapped channel between the access areas. Arrange access and a shuttle with the outfitter. The Highway 8 marker locates the gravel approach. The state paddling guide describes a difficult carry here. Below Blunts, watch for fallen trees and small rapids. The Narrows has a tight, fast channel where trees can collect. Continue on Huzzah Creek past the Scotia crossing, then follow the Meramec downstream. Use the park’s picnic-area canoe launch below the Route H bridge.",
+      "notices": [
+        {
+          "title": "Scotia low-water crossing",
+          "text": "Scout the crossing from shore before setting out. Arrange a carry or launch downstream if needed. The dotted line describes the river’s course through this area.",
+          "sourceName": "Missouri Department of Conservation · A Paddler’s Guide to Missouri",
+          "sourceUrl": "https://rivers.moherp.org/maps/20.pdf",
+          "checkedOn": "2026-11-28"
+        }
+      ],
+      "guideTimes": [
+        {
+          "min": 2,
+          "max": 2,
+          "unit": "days",
+          "conditions": "Outfitter canoe trip, listed as 25 miles. Confirm the shuttle and exact pickup location with the operator.",
+          "sourceUrl": "https://bassresort.com/river-trips/",
+          "sourceName": "Bass’ River Resort",
+          "checkedOn": "2026-11-28"
+        }
+      ],
+      "multiDay": true,
+      "miles": 21.1
+    },
+    {
+      "id": "blunts-to-onondaga",
+      "putIn": "Blunts · Blunt Road crossing",
+      "takeOut": "Onondaga Cave State Park canoe launch",
+      "putInAccessId": "acc-bbc2f1f2fb625ef39dda",
+      "takeOutAccessId": "acc-06ccc11879b355d3a62b",
+      "difficulty": "Up to Class II",
+      "notes": "Mileage follows the mapped channel between the access areas. Arrange access with the outfitter before using the Blunt Road low-water crossing. The paddling guide identifies private parking here. Below Blunts, watch for fallen trees and small rapids. The Narrows has a tight, fast channel where trees can collect. Continue on Huzzah Creek past the Scotia crossing, then follow the Meramec downstream. Use the park’s picnic-area canoe launch below the Route H bridge.",
+      "notices": [
+        {
+          "title": "Scotia low-water crossing",
+          "text": "Scout the crossing from shore before setting out. Arrange a carry or launch downstream if needed. The dotted line describes the river’s course through this area.",
+          "sourceName": "Missouri Department of Conservation · A Paddler’s Guide to Missouri",
+          "sourceUrl": "https://rivers.moherp.org/maps/20.pdf",
+          "checkedOn": "2026-11-28"
+        }
+      ],
+      "guideTimes": [
+        {
+          "min": 2,
+          "max": 2,
+          "unit": "days",
+          "conditions": "Outfitter canoe or raft trip, listed as 18 miles. Confirm the shuttle and exact pickup location with the operator.",
+          "sourceUrl": "https://bassresort.com/river-trips/",
+          "sourceName": "Bass’ River Resort",
+          "checkedOn": "2026-11-28"
+        }
+      ],
+      "multiDay": true,
+      "miles": 15.8,
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "streamId": "Courtois Creek, Huzzah Creek and Meramec River",
+        "sourceName": "Float ETA · reviewed Courtois to Onondaga course",
+        "sourceUrl": "https://bassresort.com/river-trips/",
+        "checkedOn": "2026-11-28",
+        "note": "Planning mileage follows the reviewed channel past Scotia to the park canoe access.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "berryman-to-onondaga",
+          "parentSha256": "3da53278279cbf21496b0317f898481ac9ffa9945e81907991d8a642be0c0699",
+          "interval": {
+            "start": {
+              "segment": 136,
+              "fraction": 0.5889830997616498
+            },
+            "end": {
+              "segment": 715,
+              "fraction": 0.9337942322839298
+            }
+          },
+          "measuredMiles": 15.843250303495946,
+          "reviewNote": "Shore carries and the approach to the channel vary."
+        },
+        "putIn": {
+          "name": "Blunts · Blunt Road crossing",
+          "lon": -91.139419,
+          "lat": 37.9567964,
+          "sourceLocation": "Blunts · Blunt Road crossing"
+        },
+        "takeOut": {
+          "name": "Onondaga Cave State Park canoe launch",
+          "lon": -91.221584,
+          "lat": 38.059859,
+          "sourceLocation": "Onondaga Cave State Park canoe launch"
+        }
+      }
+    },
+    {
+      "id": "courtois-campground-to-onondaga",
+      "putIn": "Huzzah Conservation Area — Courtois Creek",
+      "takeOut": "Onondaga Cave State Park canoe launch",
+      "putInAccessId": "acc-6cee2426a9e65b41a341",
+      "takeOutAccessId": "acc-06ccc11879b355d3a62b",
+      "difficulty": "Not rated",
+      "notes": "Mileage follows the mapped channel between the access areas. Continue on Huzzah Creek past the Scotia crossing, then follow the Meramec downstream. Use the park’s picnic-area canoe launch below the Route H bridge.",
+      "notices": [
+        {
+          "title": "Scotia low-water crossing",
+          "text": "Scout the crossing from shore before setting out. Arrange a carry or launch downstream if needed. The dotted line describes the river’s course through this area.",
+          "sourceName": "Missouri Department of Conservation · A Paddler’s Guide to Missouri",
+          "sourceUrl": "https://rivers.moherp.org/maps/20.pdf",
+          "checkedOn": "2026-11-28"
+        }
+      ],
+      "miles": 5.8,
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "streamId": "Courtois Creek, Huzzah Creek and Meramec River",
+        "sourceName": "Float ETA · reviewed Courtois to Onondaga course",
+        "sourceUrl": "https://bassresort.com/river-trips/",
+        "checkedOn": "2026-11-28",
+        "note": "Planning mileage follows the reviewed channel past Scotia to the park canoe access.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "berryman-to-onondaga",
+          "parentSha256": "3da53278279cbf21496b0317f898481ac9ffa9945e81907991d8a642be0c0699",
+          "interval": {
+            "start": {
+              "segment": 410,
+              "fraction": 0.9910149071898399
+            },
+            "end": {
+              "segment": 715,
+              "fraction": 0.9337942322839298
+            }
+          },
+          "measuredMiles": 5.799571322494058,
+          "reviewNote": "Shore carries and the approach to the channel vary."
+        },
+        "putIn": {
+          "name": "Huzzah Conservation Area — Courtois Creek",
+          "lat": 38.023035819559134,
+          "lon": -91.19939535843122,
+          "sourceLocation": "Huzzah Conservation Area — Courtois Creek"
+        },
+        "takeOut": {
+          "name": "Onondaga Cave State Park canoe launch",
+          "lon": -91.221584,
+          "lat": 38.059859,
+          "sourceLocation": "Onondaga Cave State Park canoe launch"
+        }
+      }
+    }
+  ]
+}

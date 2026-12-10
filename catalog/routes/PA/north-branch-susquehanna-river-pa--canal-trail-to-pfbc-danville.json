@@ -1,0 +1,162 @@
+{
+  "version": 1,
+  "state": "PA",
+  "riverId": "north-branch-susquehanna-river-pa",
+  "sectionId": "canal-trail-to-pfbc-danville",
+  "status": "reviewed",
+  "scope": "river-course-overview",
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        -76.58663429791241,
+        40.94035623654491
+      ],
+      [
+        -76.587746002,
+        40.93993919299999
+      ],
+      [
+        -76.58896300199999,
+        40.9398719
+      ],
+      [
+        -76.59067056833332,
+        40.940093098407466
+      ],
+      [
+        -76.59237813466666,
+        40.94031429607411
+      ],
+      [
+        -76.594085701,
+        40.94053549300002
+      ],
+      [
+        -76.59554046899999,
+        40.94084526245281
+      ],
+      [
+        -76.596995237,
+        40.941155030452826
+      ],
+      [
+        -76.598450005,
+        40.941464796999995
+      ],
+      [
+        -76.59942614314298,
+        40.94176362025755
+      ]
+    ]
+  },
+  "catalogMiles": 0.7,
+  "putIn": {
+    "name": "North Branch Canal Trail Access",
+    "lat": 40.942102,
+    "lon": -76.587665
+  },
+  "takeOut": {
+    "name": "PFBC Danville Access",
+    "lat": 40.94349,
+    "lon": -76.598507
+  },
+  "source": {
+    "kind": "imagery-traced-river-course-v1",
+    "name": "Float ETA · North Branch Susquehanna 2022 NAIP imagery",
+    "url": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox",
+    "streamId": "North Branch Susquehanna River",
+    "checkedOn": "2026-12-03",
+    "evidenceFile": "research/north-branch-susquehanna-pa-20261203/bloomsburg-to-danville/canal-trail-to-pfbc-danville/dated/source.json",
+    "sha256": "e2bebcc1e8d49ae3e29561bec374f9155c02dd48f04458885568c2bcaa5f7908"
+  },
+  "direction": {
+    "method": "reviewed-imagery-pixel-order",
+    "providerId": "usda-naip-stac-v1",
+    "fragmentIds": [
+      "fragment-1"
+    ],
+    "orientation": "interpreted-downstream"
+  },
+  "features": {
+    "display": true,
+    "landOverlay": true,
+    "distanceEstimate": false,
+    "remainingTime": false
+  },
+  "note": "The dotted line follows the river visible in 2022 aerial imagery. Use the designated launches. Shading shows selected public land. Check the site rules before landing. USDA NAIP, distributed by Microsoft Planetary Computer.",
+  "landEvidence": {
+    "kind": "riverfront-areas",
+    "sourceName": "Pennsylvania Fish and Boat Commission and North Branch Water Trail · selected public launch grounds",
+    "url": "https://fbweb.pa.gov/arcgis/rest/services/PFBC_Map_Services/Watertrails/MapServer/1",
+    "corridorMeters": 280,
+    "checkedOn": "2026-12-03",
+    "routeSha256": "b515013f2aa2a4e9b89ecc9b109c458f353ac0f77709867ae53bd1308208bbbd",
+    "inputs": [
+      {
+        "file": "research/north-branch-susquehanna-pa-20261203/bloomsburg-to-danville/pfbc-water-trail.json",
+        "sha256": "4d8e52a1c3dfceeeee6ad19f42cb8feb19512fab77feb8e683f29cd4d2d6e885"
+      },
+      {
+        "file": "research/north-branch-susquehanna-pa-20261203/bloomsburg-to-danville/pfbc-facilities.json",
+        "sha256": "3a1564a41c68fdc690406aeb2b2a3a5f0b7b94a8ca935562c4de8593f61dcaff"
+      },
+      {
+        "file": "research/north-branch-susquehanna-pa-20261203/bloomsburg-to-danville/local-catalog/manager-and-mileage.json",
+        "sha256": "19949a7efce2ddd69f55567fe713f318c5fd1e0359a12455dfd0e1cae7f90e81"
+      }
+    ],
+    "file": "research/north-branch-susquehanna-pa-20261203/bloomsburg-to-danville/canal-trail-to-pfbc-danville/riverfront.geojson",
+    "sha256": "b64fb40d0e80e6d04dedfed72f24953a890961dbf09b155189ce444ddf91d12e",
+    "reviewFile": "research/north-branch-susquehanna-pa-20261203/bloomsburg-to-danville/canal-trail-to-pfbc-danville/bank-review.json",
+    "reviewSha256": "f28bfeb1b37d94704481e662290c565f822cab5f68480c6751b093b6432042ea"
+  },
+  "review": {
+    "fullCourse": {
+      "file": "research/north-branch-susquehanna-pa-20261203/bloomsburg-to-danville/canal-trail-to-pfbc-danville/course-review.json",
+      "sha256": "b9ddd84530845de7eaf9f5b4133d64502391a1b36e13cea962f75a073d324cb9"
+    },
+    "checkedOn": "2026-12-03",
+    "reviewer": "Float ETA · North Branch imagery and access review",
+    "note": "The dotted line follows the river visible in 2022 aerial imagery. Use the designated launches. Shading shows selected public land. Check the site rules before landing. USDA NAIP, distributed by Microsoft Planetary Computer."
+  },
+  "imageryTraceReview": {
+    "fullCourse": {
+      "file": "research/north-branch-susquehanna-pa-20261203/bloomsburg-to-danville/canal-trail-to-pfbc-danville/course-review.json",
+      "sha256": "b9ddd84530845de7eaf9f5b4133d64502391a1b36e13cea962f75a073d324cb9"
+    }
+  },
+  "checks": {
+    "metrics": {
+      "routeMiles": 0.6914,
+      "endpointOffsetsMeters": [
+        212.6,
+        206.9
+      ],
+      "mileageDifferencePercent": 1.23,
+      "maxSegmentMeters": 145.5,
+      "vertices": 10
+    },
+    "issues": [
+      "endpoint-offset-over-100m"
+    ]
+  },
+  "overviewReview": {
+    "signature": "47e891481a02f9f6ce4ea4416600734d60b32d2782718e4477091e108dee1f39",
+    "routeReview": null,
+    "acceptedIssues": {
+      "endpoint-offset-over-100m": "The route shows the reviewed main channel. Approximate riverbank access areas are on a wide channel or beside a gravel bar, and no exact connection is drawn."
+    },
+    "note": "The dotted line follows the river visible in 2022 aerial imagery. Use the designated launches. Shading shows selected public land. Check the site rules before landing. USDA NAIP, distributed by Microsoft Planetary Computer.",
+    "connections": {
+      "putIn": {
+        "status": "not-mapped",
+        "note": "Use the signed approach to the named boating facility."
+      },
+      "takeOut": {
+        "status": "not-mapped",
+        "note": "Use the signed approach to the named boating facility."
+      }
+    }
+  }
+}

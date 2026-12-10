@@ -1,0 +1,253 @@
+{
+  "id": "village-creek-tx",
+  "name": "Village Creek — Big Thicket Paddling Trail",
+  "gauge": "08041500",
+  "gaugeName": "Village Creek near Kountze, TX (USGS 08041500)",
+  "lat": 30.328,
+  "lon": -94.216,
+  "refFlowCfs": null,
+  "refSpeedMph": null,
+  "blurb": "Four canoe and kayak floats on the Village Creek Paddling Trail, from FM 418 to Village Creek State Park. The Big Thicket route passes forested banks and shifting sandbars.",
+  "state": "TX",
+  "timezone": "America/Chicago",
+  "timing": {
+    "mode": "unavailable",
+    "note": "A reviewed flow-to-speed model is not available. Published TPWD planning times appear for each float."
+  },
+  "sections": [
+    {
+      "id": "fm-418-to-sh-327",
+      "putIn": "Village Creek FM 418",
+      "takeOut": "Village Creek SH 327",
+      "putInAccessId": "acc-a7f8f3ed9afc572fb004",
+      "takeOutAccessId": "acc-e2bd469fe9775127a753",
+      "miles": 8.6,
+      "difficulty": "Not rated",
+      "notes": "Look for sandbars and fallen trees. Check current water levels and the Big Thicket conditions page before launching.",
+      "notices": [
+        {
+          "title": "Put-in",
+          "text": "Use the Village Creek access road on the west side of the FM 418 crossing.",
+          "sourceName": "Texas Parks and Wildlife Department",
+          "sourceUrl": "https://tpwd.texas.gov/boating/paddling-trails/pineywoods/village-creek/",
+          "checkedOn": "2026-12-04"
+        },
+        {
+          "title": "Take-out and shuttle",
+          "text": "Use the signed Village Creek launch road near the SH 327 crossing. Check the TPWD approach directions from Kountze or Silsbee. The marker shows the approximate access area.",
+          "sourceName": "Texas Parks and Wildlife Department",
+          "sourceUrl": "https://tpwd.texas.gov/boating/paddling-trails/pineywoods/village-creek/",
+          "checkedOn": "2026-12-04"
+        },
+        {
+          "title": "Mapped and published distance",
+          "text": "The reviewed main-channel trace measures about 8.1 miles. Texas Parks and Wildlife and the National Park Service list 8.6 miles for planning. Allow the published 4–6 hours and check current conditions.",
+          "sourceName": "Texas Parks and Wildlife Department · Village Creek Paddling Trail",
+          "sourceUrl": "https://tpwd.texas.gov/boating/paddling-trails/pineywoods/village-creek/",
+          "checkedOn": "2026-12-04"
+        }
+      ],
+      "guideTimes": [
+        {
+          "min": 4,
+          "max": 6,
+          "unit": "hours",
+          "conditions": "TPWD planning range for this paddling-trail segment. Time varies with flow and water level.",
+          "sourceName": "Texas Parks and Wildlife Department · Village Creek Paddling Trail",
+          "sourceUrl": "https://tpwd.texas.gov/boating/paddling-trails/pineywoods/village-creek/",
+          "checkedOn": "2026-12-04"
+        }
+      ],
+      "routeReview": "The dotted line follows the reviewed Village Creek main channel between FM 418 and SH 327, bypassing the former channels."
+    },
+    {
+      "id": "sh-327-to-baby-galvez-rd",
+      "putIn": "Village Creek SH 327",
+      "takeOut": "Village Creek Baby Galvez Road",
+      "putInAccessId": "acc-e2bd469fe9775127a753",
+      "takeOutAccessId": "acc-2ab87881a70f52c992e4",
+      "miles": 3.3,
+      "difficulty": "Not rated",
+      "notes": "Look for sandbars and fallen trees. Check current water levels and the Big Thicket conditions page before launching.",
+      "notices": [
+        {
+          "title": "Put-in",
+          "text": "Use the signed Village Creek launch road near the SH 327 crossing. Check the TPWD approach directions from Kountze or Silsbee. The marker shows the approximate access area.",
+          "sourceName": "Texas Parks and Wildlife Department",
+          "sourceUrl": "https://tpwd.texas.gov/boating/paddling-trails/pineywoods/village-creek/",
+          "checkedOn": "2026-12-04"
+        },
+        {
+          "title": "Take-out and shuttle",
+          "text": "Use the designated Baby Galvez Road access at Village Creek.",
+          "sourceName": "Texas Parks and Wildlife Department",
+          "sourceUrl": "https://tpwd.texas.gov/boating/paddling-trails/pineywoods/village-creek/",
+          "checkedOn": "2026-12-04"
+        },
+        {
+          "title": "Published distance differs by source",
+          "text": "TPWD lists about 3.4 miles. The National Park Service lists 2.1 miles between these accesses. Follow the signed put-in and take-out and allow extra time.",
+          "sourceName": "National Park Service · Big Thicket",
+          "sourceUrl": "https://www.nps.gov/thingstodo/paddle-village-creek.htm",
+          "checkedOn": "2026-12-04"
+        }
+      ],
+      "guideTimes": [
+        {
+          "min": 1,
+          "max": 2,
+          "unit": "hours",
+          "conditions": "TPWD planning range for this paddling-trail segment. Time varies with flow and water level.",
+          "sourceName": "Texas Parks and Wildlife Department · Village Creek Paddling Trail",
+          "sourceUrl": "https://tpwd.texas.gov/boating/paddling-trails/pineywoods/village-creek/",
+          "checkedOn": "2026-12-04"
+        }
+      ],
+      "routeReview": "The dotted line follows the reviewed Village Creek channel around the sandbars between SH 327 and Baby Galvez Road.",
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "streamId": "Village Creek",
+        "miles": 3.3,
+        "sourceName": "Float ETA · Reviewed Village Creek imagery",
+        "sourceUrl": "https://tpwd.texas.gov/boating/paddling-trails/pineywoods/village-creek/",
+        "checkedOn": "2026-12-04",
+        "note": "Measured along the reviewed river channel between water points beside the two approximate access areas.",
+        "putIn": {
+          "name": "Village Creek SH 327",
+          "lat": 30.3471,
+          "lon": -94.2388,
+          "sourceLocation": "Documented paddling facility area"
+        },
+        "takeOut": {
+          "name": "Village Creek Baby Galvez Road",
+          "lat": 30.3343,
+          "lon": -94.2041,
+          "sourceLocation": "Documented paddling facility area"
+        },
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "sectionRouteSha256": "b03194195ac7d30c320decdd0b0f48e360255b95e992e55830160e36e654673d",
+          "measuredMiles": 3.3110432629468445,
+          "reviewNote": "Reviewed in 2020 and 2022 aerial imagery, with separate facility and river-course points."
+        }
+      }
+    },
+    {
+      "id": "baby-galvez-rd-to-us-96",
+      "putIn": "Village Creek Baby Galvez Road",
+      "takeOut": "Village Creek US 96",
+      "putInAccessId": "acc-2ab87881a70f52c992e4",
+      "takeOutAccessId": "acc-6fe07db95b7255acb0b4",
+      "miles": 7.1,
+      "difficulty": "Not rated",
+      "notes": "Look for sandbars and fallen trees. Check current water levels and the Big Thicket conditions page before launching.",
+      "notices": [
+        {
+          "title": "Put-in",
+          "text": "Use the designated Baby Galvez Road access at Village Creek.",
+          "sourceName": "Texas Parks and Wildlife Department",
+          "sourceUrl": "https://tpwd.texas.gov/boating/paddling-trails/pineywoods/village-creek/",
+          "checkedOn": "2026-12-04"
+        },
+        {
+          "title": "Take-out and shuttle",
+          "text": "Turn off US 96 on the east side of the Village Creek crossing. Use the signed creek access road.",
+          "sourceName": "Texas Parks and Wildlife Department",
+          "sourceUrl": "https://tpwd.texas.gov/boating/paddling-trails/pineywoods/village-creek/",
+          "checkedOn": "2026-12-04"
+        },
+        {
+          "title": "Mapped and published distance",
+          "text": "The reviewed main-channel trace measures about 6.0 miles. Texas Parks and Wildlife and the National Park Service list 7.1 miles for planning. Allow the published 3–5 hours and check current conditions.",
+          "sourceName": "Texas Parks and Wildlife Department · Village Creek Paddling Trail",
+          "sourceUrl": "https://tpwd.texas.gov/boating/paddling-trails/pineywoods/village-creek/",
+          "checkedOn": "2026-12-04"
+        }
+      ],
+      "guideTimes": [
+        {
+          "min": 3,
+          "max": 5,
+          "unit": "hours",
+          "conditions": "TPWD planning range for this paddling-trail segment. Time varies with flow and water level.",
+          "sourceName": "Texas Parks and Wildlife Department · Village Creek Paddling Trail",
+          "sourceUrl": "https://tpwd.texas.gov/boating/paddling-trails/pineywoods/village-creek/",
+          "checkedOn": "2026-12-04"
+        }
+      ],
+      "routeReview": "The dotted line follows the reviewed Village Creek channel from Baby Galvez Road to US 96. The mapped route and the published planning distance differ."
+    },
+    {
+      "id": "us-96-to-village-creek-sp",
+      "putIn": "Village Creek US 96",
+      "takeOut": "Village Creek State Park Canoe Launch",
+      "putInAccessId": "acc-6fe07db95b7255acb0b4",
+      "takeOutAccessId": "acc-d8b21113952456669592",
+      "miles": 3.2,
+      "difficulty": "Not rated",
+      "notes": "Look for sandbars and fallen trees. Check current water levels and the Big Thicket conditions page before launching.",
+      "notices": [
+        {
+          "title": "Put-in",
+          "text": "Turn off US 96 on the east side of the Village Creek crossing. Use the signed creek access road.",
+          "sourceName": "Texas Parks and Wildlife Department",
+          "sourceUrl": "https://tpwd.texas.gov/boating/paddling-trails/pineywoods/village-creek/",
+          "checkedOn": "2026-12-04"
+        },
+        {
+          "title": "Take-out and shuttle",
+          "text": "Use the designated canoe launch at the Beechwood Day Use Area in Village Creek State Park. Check park entry and gate hours when setting the shuttle.",
+          "sourceName": "Texas Parks and Wildlife Department",
+          "sourceUrl": "https://tpwd.texas.gov/publications/pwdpubs/media/park_maps/pwd_mp_p4504_123d.pdf",
+          "checkedOn": "2026-12-04"
+        },
+        {
+          "title": "Check state park entry and access",
+          "text": "The take-out is at the state park canoe launch. Check entrance availability and parking before you start the float.",
+          "sourceName": "Texas Parks and Wildlife Department · Village Creek State Park",
+          "sourceUrl": "https://tpwd.texas.gov/state-parks/village-creek",
+          "checkedOn": "2026-12-04"
+        }
+      ],
+      "guideTimes": [
+        {
+          "min": 1,
+          "max": 3,
+          "unit": "hours",
+          "conditions": "TPWD planning range for this paddling-trail segment. Time varies with flow and water level.",
+          "sourceName": "Texas Parks and Wildlife Department · Village Creek Paddling Trail",
+          "sourceUrl": "https://tpwd.texas.gov/boating/paddling-trails/pineywoods/village-creek/",
+          "checkedOn": "2026-12-04"
+        }
+      ],
+      "routeReview": "The dotted line follows the reviewed Village Creek channel from Village Creek US 96 to Village Creek State Park Canoe Launch.",
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "streamId": "Village Creek",
+        "miles": 3.2,
+        "sourceName": "Float ETA · Reviewed Village Creek imagery",
+        "sourceUrl": "https://tpwd.texas.gov/boating/paddling-trails/pineywoods/village-creek/",
+        "checkedOn": "2026-12-04",
+        "note": "Measured along the reviewed river channel between water points beside the two approximate access areas.",
+        "putIn": {
+          "name": "Village Creek US 96",
+          "lat": 30.2859,
+          "lon": -94.1913,
+          "sourceLocation": "Documented paddling facility area"
+        },
+        "takeOut": {
+          "name": "Village Creek State Park Canoe Launch",
+          "lat": 30.2557,
+          "lon": -94.1707,
+          "sourceLocation": "Documented paddling facility area"
+        },
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "sectionRouteSha256": "a1970f2766c3ae41e1898bf00703f9211c8c8db364216333344def10dfb97a3d",
+          "measuredMiles": 3.2064630862390304,
+          "reviewNote": "Reviewed in 2020 and 2022 aerial imagery, with separate facility and river-course points."
+        }
+      }
+    }
+  ]
+}

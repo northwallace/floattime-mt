@@ -1,0 +1,78 @@
+{
+  "id": "green-river-lake-tailwater-ky",
+  "state": "KY",
+  "name": "Green River — Lake Tailwater to Roachville",
+  "timezone": "America/New_York",
+  "lat": 37.241599,
+  "lon": -85.344061,
+  "gauge": null,
+  "gaugeName": null,
+  "gaugeRelationship": "none",
+  "refFlowCfs": null,
+  "refSpeedMph": null,
+  "gaugeContext": {
+    "status": "context-only",
+    "sourceName": "USGS · Green River at Greensburg",
+    "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-03306500/",
+    "note": "The Greensburg station reports river height in feet. No reviewed current discharge is assigned to this reach.",
+    "checkedOn": "2026-12-04"
+  },
+  "timing": {
+    "mode": "unavailable",
+    "note": "Access and agency planning distances are available. A flow-based estimate is unavailable."
+  },
+  "blurb": "Agency-listed paddle trail below Green River Lake Dam toward Greensburg, Kentucky.",
+  "sections": [
+    {
+      "id": "tailwater-ramp-to-roachville",
+      "putIn": "Green River Lake Tailwater Ramp",
+      "takeOut": "Roachville Ford",
+      "putInAccessId": "acc-3effcff1d0365217a61e",
+      "takeOutAccessId": "acc-86c1d04a4a7b547981a8",
+      "miles": 12.5,
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "Trip distance from the state ramp-to-ramp table. Markers identify the listed facilities. Check the current river conditions and follow posted access signage.",
+      "distanceEvidence": {
+        "method": "published-trip-length",
+        "streamId": "Green River",
+        "miles": 12.5,
+        "sourceName": "Kentucky Fish and Wildlife · Green River Pool 6",
+        "sourceUrl": "https://fw.ky.gov/Fish/Pages/Pool-6-%E2%80%93-Green-River.aspx",
+        "checkedOn": "2026-12-04",
+        "note": "State ramp-to-ramp planning mileage.",
+        "putIn": {
+          "name": "Green River Lake Tailwater Ramp",
+          "sourceLocation": "Green River access site-to-site table"
+        },
+        "takeOut": {
+          "name": "Roachville Ford",
+          "sourceLocation": "Green River access site-to-site table"
+        }
+      },
+      "notices": [
+        {
+          "title": "Trip crosses a time zone",
+          "text": "The Tailwater launch is on Eastern time. Roachville Ford and the downstream launches are on Central time.",
+          "sourceName": "U.S. Department of Transportation · Eastern and Central boundary",
+          "sourceUrl": "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol1/xhtml/CFR-2025-title49-vol1-sec71-5.html",
+          "checkedOn": "2026-12-04"
+        },
+        {
+          "title": "Roachville Ford",
+          "text": "KDFWR describes a shallow gravel ford with limited roadside parking. A carry may be necessary at low flow.",
+          "sourceName": "Kentucky Fish and Wildlife · Green River Pool 6",
+          "sourceUrl": "https://fw.ky.gov/Fish/Pages/Pool-6-%E2%80%93-Green-River.aspx",
+          "checkedOn": "2026-12-04"
+        },
+        {
+          "title": "Green River Lake Dam boundary",
+          "text": "Follow posted signs that prohibit boats upstream of the Tailwater ramp. KDFWR identifies a shoal below the KY 55 bridge.",
+          "sourceName": "Kentucky Fish and Wildlife · Green River Pool 6",
+          "sourceUrl": "https://fw.ky.gov/Fish/Pages/Pool-6-%E2%80%93-Green-River.aspx",
+          "checkedOn": "2026-12-04"
+        }
+      ],
+      "routeReview": "Dotted line follows the main channel as it appears in dated aerials. Signed facility markers are approximate. Shore approaches are omitted."
+    }
+  ]
+}

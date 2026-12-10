@@ -1,0 +1,296 @@
+{
+  "version": 1,
+  "state": "WY",
+  "riverId": "bighorn-river-thermopolis",
+  "sectionId": "longwell-to-skelton",
+  "status": "reviewed",
+  "scope": "river-course-overview",
+  "source": {
+    "name": "OpenStreetMap original river ways",
+    "url": "https://api.openstreetmap.org/api/0.6/map?bbox=-108.23,43.67,-108.12,43.86",
+    "checkedOn": "2026-11-18",
+    "streamId": "Bighorn River — Wedding of the Waters (Thermopolis) to Eggert Tract",
+    "evidenceFile": "research/bighorn-wy-osm-courses-20261118/sources/bighorn.osm",
+    "sha256": "dc0700b6e8715eba1af1a2bc77c7fd7cb26cef790fa36a9daca8224cdbddca4d"
+  },
+  "license": {
+    "name": "ODbL 1.0",
+    "url": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "attribution": "© OpenStreetMap contributors",
+    "attributionUrl": "https://www.openstreetmap.org/copyright"
+  },
+  "putIn": {
+    "name": "Longwell (Bighorn)",
+    "lat": 43.723318,
+    "lon": -108.157538
+  },
+  "takeOut": {
+    "name": "Skelton (Bighorn)",
+    "lat": 43.750006,
+    "lon": -108.157439
+  },
+  "catalogMiles": 2.0,
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        -108.15741759622952,
+        43.72362264505452
+      ],
+      [
+        -108.1580307,
+        43.7237492
+      ],
+      [
+        -108.1586767,
+        43.7241337
+      ],
+      [
+        -108.1592846,
+        43.7245456
+      ],
+      [
+        -108.1599305,
+        43.7249025
+      ],
+      [
+        -108.1604625,
+        43.7253693
+      ],
+      [
+        -108.1606,
+        43.7257171
+      ],
+      [
+        -108.1607233,
+        43.7261629
+      ],
+      [
+        -108.1606905,
+        43.7270992
+      ],
+      [
+        -108.1606905,
+        43.7276758
+      ],
+      [
+        -108.1605385,
+        43.7282249
+      ],
+      [
+        -108.1602345,
+        43.7287466
+      ],
+      [
+        -108.1597406,
+        43.7291859
+      ],
+      [
+        -108.1591706,
+        43.7295703
+      ],
+      [
+        -108.1586767,
+        43.7299821
+      ],
+      [
+        -108.1582207,
+        43.7304764
+      ],
+      [
+        -108.1581067,
+        43.7323708
+      ],
+      [
+        -108.1586387,
+        43.7334964
+      ],
+      [
+        -108.1589426,
+        43.734073
+      ],
+      [
+        -108.1593608,
+        43.73453
+      ],
+      [
+        -108.1603371,
+        43.7354293
+      ],
+      [
+        -108.1616031,
+        43.7373207
+      ],
+      [
+        -108.1617544,
+        43.7387949
+      ],
+      [
+        -108.1615264,
+        43.739893
+      ],
+      [
+        -108.1612224,
+        43.7403872
+      ],
+      [
+        -108.1607285,
+        43.7414852
+      ],
+      [
+        -108.1603865,
+        43.7419793
+      ],
+      [
+        -108.1599305,
+        43.742446
+      ],
+      [
+        -108.1596646,
+        43.7428852
+      ],
+      [
+        -108.1579094,
+        43.7449223
+      ],
+      [
+        -108.1576385,
+        43.7460408
+      ],
+      [
+        -108.1573288,
+        43.7465441
+      ],
+      [
+        -108.1572127,
+        43.7471033
+      ],
+      [
+        -108.157174,
+        43.7482217
+      ],
+      [
+        -108.1572514,
+        43.7487809
+      ],
+      [
+        -108.1574836,
+        43.749368
+      ],
+      [
+        -108.15784297371319,
+        43.74984826366915
+      ]
+    ]
+  },
+  "direction": {
+    "method": "osm-original-river-way-order",
+    "parts": [
+      {
+        "wayId": "746955408",
+        "wayVersion": 5,
+        "fromNodeIndex": 0,
+        "toNodeIndex": 594
+      }
+    ],
+    "clip": {
+      "start": {
+        "segment": 303,
+        "fraction": 0.23160324541872934
+      },
+      "end": {
+        "segment": 338,
+        "fraction": 0.4642471427297577
+      }
+    }
+  },
+  "features": {
+    "display": true,
+    "landOverlay": false,
+    "distanceEstimate": false,
+    "remainingTime": false
+  },
+  "note": "Approximate river-course overview from original OpenStreetMap nodes. Generalized bends may cross bank margins or gravel bars; channels and conditions can differ. Exact shoreline connections are not drawn. Existing planning distances and timing are unchanged.",
+  "checks": {
+    "metrics": {
+      "routeMiles": 2.0351,
+      "endpointOffsetsMeters": [
+        35.2,
+        36.9
+      ],
+      "mileageDifferencePercent": 1.75,
+      "maxSegmentMeters": 266.8,
+      "vertices": 37
+    },
+    "issues": []
+  },
+  "osmReview": {
+    "fullCourse": {
+      "file": "research/bighorn-wy-osm-courses-20261118/longwell-to-skelton-candidate/full-course-review.json",
+      "sha256": "61e2ffd1485172b38266319f85d658a988f0557f1483f81edbe03de57fb3b840"
+    },
+    "parts": [
+      {
+        "part": {
+          "wayId": "746955408",
+          "wayVersion": 5,
+          "fromNodeIndex": 0,
+          "toNodeIndex": 594
+        },
+        "reason": "Source-bound original Bighorn River node order and shared-node joins retained. Full imagery review covers the trimmed course, without inventing shoreline connectors. No fabricated bank connections or routes across wooded meander interiors.",
+        "imageryEvidence": [
+          {
+            "file": "research/bighorn-wy-osm-courses-20261118/imagery/longwell-to-skelton-course-1.jpg",
+            "sha256": "e6a12972358c05fe94aca22f7922830a3b65bfe3bd7fb7f9c1bcbc73e75017a8"
+          },
+          {
+            "file": "research/bighorn-wy-osm-courses-20261118/imagery/longwell-to-skelton-course-2.jpg",
+            "sha256": "b1171401f5b824521c5bfc16bb5f9578e0b2d8273ef0bcc950895c71fe99ac10"
+          },
+          {
+            "file": "research/bighorn-wy-osm-courses-20261118/imagery/longwell-to-skelton-course-3.jpg",
+            "sha256": "91eb92a3cca007fd09bdd1357d04e535502840a9b1d317319572977ca79c1fe1"
+          },
+          {
+            "file": "research/bighorn-wy-osm-courses-20261118/imagery/longwell-to-skelton-course-4.jpg",
+            "sha256": "2aae3571fbf6d1de920e4f751c5053ae21ee8090f392369b24089e554b0adb75"
+          },
+          {
+            "file": "research/bighorn-wy-osm-courses-20261118/imagery/longwell-to-skelton-course-5.jpg",
+            "sha256": "070a447c59336f627de46910bcfd7810ed61b9d97c3c973716cfc892b8dffac9"
+          },
+          {
+            "file": "research/bighorn-wy-osm-courses-20261118/imagery/longwell-to-skelton-putIn.jpg",
+            "sha256": "3033087d32c486064c62a7d8beae45a9c4c10fd4bea3899adac5180f6d4cd7b8"
+          },
+          {
+            "file": "research/bighorn-wy-osm-courses-20261118/imagery/longwell-to-skelton-takeOut.jpg",
+            "sha256": "28de1a7d93251188f5557a1dab634daa146779617ac2e558cc6dd158702f11f4"
+          }
+        ]
+      }
+    ]
+  },
+  "review": {
+    "checkedOn": "2026-11-18",
+    "reviewer": "Float ETA original river nodes, complete course imagery, WGFD and BLM facility-source review",
+    "evidenceFile": "research/bighorn-wy-osm-courses-20261118/decisions.json",
+    "note": "The full trimmed course and both endpoints inspected. Public facilities and exact source geometry remain independent; no field test or access promotion claimed."
+  },
+  "overviewReview": {
+    "signature": "c35d377edf8beac757e881820e881fc1a61a29319bb2d1b6240e3d89ea21e6e8",
+    "acceptedIssues": {},
+    "routeReview": null,
+    "note": "Approximate river-course overview from original OpenStreetMap nodes. Generalized bends may cross bank margins or gravel bars; channels and conditions can differ. Exact shoreline connections are not drawn. Existing planning distances and timing are unchanged.",
+    "connections": {
+      "putIn": {
+        "status": "not-mapped",
+        "note": "Existing agency access coordinate retained; no exact shore, walking or driving connection drawn."
+      },
+      "takeOut": {
+        "status": "not-mapped",
+        "note": "Existing agency access coordinate retained; no exact shore, walking or driving connection drawn."
+      }
+    }
+  }
+}

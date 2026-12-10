@@ -61,9 +61,63 @@
       "takeOut": "Pontoon Park Boat Ramp",
       "miles": 8.3,
       "difficulty": "Not rated (no agency rating found)",
-      "notes": "Put-in Slaty Crossing Boat Ramp: exact agency access pin. Take-out Pontoon Park Boat Ramp: exact agency access pin. Arkansas law: no glass containers in canoes, kayaks or tubes; keep food and drink in sealed containers, carry a closable trash bag affixed to the boat and use floating drink holders; children 12 and under wear life jackets. Banks and gravel bars beside private land may be private — use public accesses. Mileage: preliminary, measured along USGS river geometry (no agency mileage found).",
+      "notes": "Put-in Slaty Crossing Boat Ramp: exact agency access pin. Take-out Pontoon Park Boat Ramp: exact agency access pin. Arkansas law: no glass containers in canoes, kayaks or tubes; keep food and drink in sealed containers, carry a closable trash bag affixed to the boat and use floating drink holders; children 12 and under wear life jackets. Banks and gravel bars beside private land may be private — use public accesses. The 8.3-mile planning distance follows the main channel visible in the 2023 and 2025 aerials.",
       "putInAccessId": "acc-44b982ebb388592e90dc",
       "takeOutAccessId": "acc-1b7635f89d7652d1b3c5"
+    },
+    {
+      "id": "petit-jean-river-highway-7-boat-ramp-to-pontoon-park-boat-ramp",
+      "putIn": "Petit Jean River Highway 7 Boat Ramp",
+      "takeOut": "Pontoon Park Boat Ramp",
+      "miles": 19.8,
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "The dotted line follows the Petit Jean River and joins two reviewed stretches at Slaty Crossing. Expect water levels and shoreline conditions to vary. Slaty Crossing Boat Ramp is an earlier take-out option. Confirm the signed accesses and current conditions before launching. Shading marks a documented public bank. Follow current wildlife management area rules before landing.",
+      "putInAccessId": "acc-b7a91f359645545bb467",
+      "takeOutAccessId": "acc-1b7635f89d7652d1b3c5",
+      "notices": [
+        {
+          "title": "Slaty Crossing access and wildlife area",
+          "text": "Slaty Crossing Boat Ramp is an earlier take-out option. Confirm the signed accesses and current conditions before launching.",
+          "sourceName": "Arkansas Game and Fish Commission",
+          "sourceUrl": "https://www.agfc.com/wma/petit-jean-river-wma/",
+          "checkedOn": "2026-12-03"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "sourceName": "Float ETA · reviewed Petit Jean River courses",
+        "sourceUrl": "https://www.agfc.com/wma/petit-jean-river-wma/",
+        "checkedOn": "2026-12-03",
+        "streamId": "Petit Jean River",
+        "note": "Planning distance along imagery-reviewed courses between verified boat ramps.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "measuredMiles": 19.822082410777625,
+          "reviewNote": "The component floats meet at the same mapped water points.",
+          "components": [
+            {
+              "sectionId": "petit-jean-river-highway-7-boat-ramp-to-slaty-crossing-boat-ramp",
+              "sha256": "a08289581e4fe3c9dda0b8269452cb2dd24e5c4880b9480a3f79bec0b005c38f"
+            },
+            {
+              "sectionId": "slaty-crossing-boat-ramp-to-pontoon-park-boat-ramp",
+              "sha256": "a2aecc14bae2091cd16ca3e768539847facc80635906afb5918abde0ae870e39"
+            }
+          ]
+        },
+        "putIn": {
+          "name": "Petit Jean River Highway 7 Boat Ramp",
+          "lat": 35.074443,
+          "lon": -93.200263,
+          "sourceLocation": "Petit Jean River Highway 7 Boat Ramp"
+        },
+        "takeOut": {
+          "name": "Pontoon Park Boat Ramp",
+          "lat": 35.114099,
+          "lon": -93.011575,
+          "sourceLocation": "Pontoon Park Boat Ramp"
+        }
+      }
     }
   ]
 }

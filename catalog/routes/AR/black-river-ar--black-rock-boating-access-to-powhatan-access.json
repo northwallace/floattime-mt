@@ -1,0 +1,240 @@
+{
+  "version": 1,
+  "state": "AR",
+  "riverId": "black-river-ar",
+  "sectionId": "black-rock-boating-access-to-powhatan-access",
+  "status": "reviewed",
+  "scope": "river-course-overview",
+  "source": {
+    "name": "OpenStreetMap original river ways",
+    "url": "https://api.openstreetmap.org/api/0.6/map?bbox=-91.116693,36.0810759,-91.0928253,36.104841",
+    "checkedOn": "2026-11-19",
+    "streamId": "Black River — Kody Riggan Datto Boat Ramp to Coffey Access Boat Ramp",
+    "evidenceFile": "research/black-river-ar-native-20261119/sources/black-rock-boating-access-to-powhatan-access.osm",
+    "sha256": "9f418ebbdca4a519898fac5c4476f13c0b671ef141f665493b182fbd3a194679"
+  },
+  "license": {
+    "name": "ODbL 1.0",
+    "url": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "attribution": "© OpenStreetMap contributors",
+    "attributionUrl": "https://www.openstreetmap.org/copyright"
+  },
+  "putIn": {
+    "name": "Black Rock Boating Access",
+    "lat": 36.104437,
+    "lon": -91.093664
+  },
+  "takeOut": {
+    "name": "Powhatan Access",
+    "lat": 36.082565,
+    "lon": -91.11637
+  },
+  "catalogMiles": 2.2,
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        -91.09382526668763,
+        36.103717170416076
+      ],
+      [
+        -91.094672,
+        36.103841
+      ],
+      [
+        -91.0968334,
+        36.1028676
+      ],
+      [
+        -91.0975668,
+        36.1018693
+      ],
+      [
+        -91.0983125,
+        36.1006426
+      ],
+      [
+        -91.0986483,
+        36.0984008
+      ],
+      [
+        -91.0984328,
+        36.0973512
+      ],
+      [
+        -91.0980206,
+        36.096401
+      ],
+      [
+        -91.0972398,
+        36.0955436
+      ],
+      [
+        -91.0973597,
+        36.0943906
+      ],
+      [
+        -91.0982418,
+        36.0935456
+      ],
+      [
+        -91.0994673,
+        36.0930346
+      ],
+      [
+        -91.1020944,
+        36.0926031
+      ],
+      [
+        -91.10292,
+        36.0924647
+      ],
+      [
+        -91.1034943,
+        36.0923684
+      ],
+      [
+        -91.1048697,
+        36.0916768
+      ],
+      [
+        -91.1066008,
+        36.0890472
+      ],
+      [
+        -91.1080676,
+        36.0876477
+      ],
+      [
+        -91.10934,
+        36.0856911
+      ],
+      [
+        -91.1108599,
+        36.0840058
+      ],
+      [
+        -91.1148538,
+        36.0828347
+      ],
+      [
+        -91.11569295252252,
+        36.082075941382655
+      ]
+    ]
+  },
+  "direction": {
+    "method": "osm-original-river-way-order",
+    "parts": [
+      {
+        "wayId": "343081726",
+        "wayVersion": 14,
+        "fromNodeIndex": 0,
+        "toNodeIndex": 148
+      }
+    ],
+    "clip": {
+      "start": {
+        "segment": 42,
+        "fraction": 0.5869593598174614
+      },
+      "end": {
+        "segment": 62,
+        "fraction": 0.4701397963594694
+      }
+    }
+  },
+  "features": {
+    "display": true,
+    "landOverlay": false,
+    "distanceEstimate": false,
+    "remainingTime": false
+  },
+  "note": "Approximate Black River course. Banks, bars, corners and side channels are generalized; channels and conditions may differ. The line does not establish navigable passage, usable depth or an exact landing connection. Existing planning distance and timing remain separate from this overview.",
+  "checks": {
+    "metrics": {
+      "routeMiles": 2.2236,
+      "endpointOffsetsMeters": [
+        81.3,
+        81.6
+      ],
+      "mileageDifferencePercent": 1.07,
+      "maxSegmentMeters": 381.8,
+      "vertices": 22
+    },
+    "issues": []
+  },
+  "osmReview": {
+    "fullCourse": {
+      "file": "research/black-river-ar-native-20261119/black-rock-boating-access-to-powhatan-access-full-course-review.json",
+      "sha256": "0cfa343c5029c1a5b6da900fe77896109fb4da70eb7fb8562fb6ae7f650b3e1b"
+    },
+    "parts": [
+      {
+        "part": {
+          "wayId": "343081726",
+          "wayVersion": 14,
+          "fromNodeIndex": 0,
+          "toNodeIndex": 148
+        },
+        "reason": "Full clipped course and both endpoint contexts read. Original versioned river vertices and exact shared nodes retained. Generalized corners, bars and wet side arms remain approximate; no navigation claim.",
+        "imageryEvidence": [
+          {
+            "file": "research/black-river-ar-native-20261119/imagery/black-rock-boating-access-to-powhatan-access-course-1.jpg",
+            "sha256": "5d955410f97fc822ec90bfc407df454b4370413b1441a502333dad8a1f94cf20"
+          },
+          {
+            "file": "research/black-river-ar-native-20261119/imagery/black-rock-boating-access-to-powhatan-access-course-2.jpg",
+            "sha256": "17081bcb1ad9447339b885d6024a25eed286890e9056397a14acf28c075dbd46"
+          },
+          {
+            "file": "research/black-river-ar-native-20261119/imagery/black-rock-boating-access-to-powhatan-access-course-3.jpg",
+            "sha256": "9bb35e548e66ab559e22444541cad2c5ac9c32cd2871dc01b99261377e18ba84"
+          },
+          {
+            "file": "research/black-river-ar-native-20261119/imagery/black-rock-boating-access-to-powhatan-access-course-4.jpg",
+            "sha256": "d6abbc59484d35d8306c6100bc45f578f6df5ebbccb6a46ac1e5eb05ebb07875"
+          },
+          {
+            "file": "research/black-river-ar-native-20261119/imagery/black-rock-boating-access-to-powhatan-access-course-5.jpg",
+            "sha256": "dd56984b5bc5e378bd513f94a88727071b0e970558d0f4619849c52141255b34"
+          },
+          {
+            "file": "research/black-river-ar-native-20261119/imagery/black-rock-boating-access-to-powhatan-access-putIn.jpg",
+            "sha256": "fb784bc5107a77a763187f0879e3145b0dc7f25b610217d8d7cb2195381f0969"
+          },
+          {
+            "file": "research/black-river-ar-native-20261119/imagery/black-rock-boating-access-to-powhatan-access-takeOut.jpg",
+            "sha256": "a00d191d6bb658f0673dbcfbd0d714e742b959061eba3680aafe1f9994542c4d"
+          }
+        ]
+      }
+    ]
+  },
+  "review": {
+    "checkedOn": "2026-11-19",
+    "reviewer": "Float ETA full native-course imagery and agency-facility review",
+    "evidenceFile": "research/black-river-ar-native-20261119/decisions.json",
+    "fullCourse": {
+      "file": "research/black-river-ar-native-20261119/black-rock-boating-access-to-powhatan-access-full-course-review.json",
+      "sha256": "0cfa343c5029c1a5b6da900fe77896109fb4da70eb7fb8562fb6ae7f650b3e1b"
+    },
+    "note": "Full clipped course and both endpoint contexts read; original coordinates retained. Access dates, statuses, planning miles and timing unchanged."
+  },
+  "overviewReview": {
+    "signature": "9fa95e5a92901a07d920180eac734b107ff4eced3acdcda93706703750d4b85e",
+    "acceptedIssues": {},
+    "routeReview": null,
+    "note": "Approximate Black River course. Banks, bars, corners and side channels are generalized; channels and conditions may differ. The line does not establish navigable passage, usable depth or an exact landing connection. Existing planning distance and timing remain separate from this overview.",
+    "connections": {
+      "putIn": {
+        "status": "not-mapped",
+        "note": "Existing agency facility marker retained; no exact shoreline, walking, driving or carry connector mapped."
+      },
+      "takeOut": {
+        "status": "not-mapped",
+        "note": "Existing agency facility marker retained; no exact shoreline, walking, driving or carry connector mapped."
+      }
+    }
+  }
+}

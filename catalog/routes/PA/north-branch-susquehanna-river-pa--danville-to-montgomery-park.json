@@ -1,0 +1,215 @@
+{
+  "version": 1,
+  "state": "PA",
+  "riverId": "north-branch-susquehanna-river-pa",
+  "sectionId": "danville-to-montgomery-park",
+  "status": "reviewed",
+  "scope": "river-course-overview",
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        -76.59942614314298,
+        40.94176362025755
+      ],
+      [
+        -76.6009745,
+        40.94223759299998
+      ],
+      [
+        -76.602021702,
+        40.94278229799999
+      ],
+      [
+        -76.60334630349999,
+        40.9435613015943
+      ],
+      [
+        -76.604670905,
+        40.94434029600001
+      ],
+      [
+        -76.60553679054613,
+        40.94506156876575
+      ],
+      [
+        -76.60640267609227,
+        40.94578283365395
+      ],
+      [
+        -76.6072685616384,
+        40.9465040906645
+      ],
+      [
+        -76.60786920000001,
+        40.9470044
+      ],
+      [
+        -76.60889812525001,
+        40.94776961230123
+      ],
+      [
+        -76.60992705049999,
+        40.948534815735
+      ],
+      [
+        -76.61095597574999,
+        40.94930001030126
+      ],
+      [
+        -76.61198490099999,
+        40.950065196000004
+      ],
+      [
+        -76.612831302,
+        40.9510256534857
+      ],
+      [
+        -76.61367770300001,
+        40.95198609700001
+      ],
+      [
+        -76.61464025275,
+        40.952836762940834
+      ],
+      [
+        -76.61560280250002,
+        40.95368741792112
+      ],
+      [
+        -76.61656535225002,
+        40.95453806194087
+      ],
+      [
+        -76.61752790200002,
+        40.95538869500003
+      ],
+      [
+        -76.61848673466669,
+        40.9560472359028
+      ],
+      [
+        -76.61944556733333,
+        40.95670577023614
+      ],
+      [
+        -76.6204044,
+        40.957364298000016
+      ],
+      [
+        -76.62110496975497,
+        40.95779615666805
+      ]
+    ]
+  },
+  "catalogMiles": 1.6,
+  "putIn": {
+    "name": "PFBC Danville Access",
+    "lat": 40.94349,
+    "lon": -76.598507
+  },
+  "takeOut": {
+    "name": "Montgomery Park Municipal Access",
+    "lat": 40.959161,
+    "lon": -76.619641
+  },
+  "source": {
+    "kind": "imagery-traced-river-course-v1",
+    "name": "Float ETA · North Branch Susquehanna 2022 NAIP imagery",
+    "url": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox",
+    "streamId": "North Branch Susquehanna River",
+    "checkedOn": "2026-12-03",
+    "evidenceFile": "research/north-branch-susquehanna-pa-20261203/bloomsburg-to-danville/danville-to-montgomery-park/dated/source.json",
+    "sha256": "7db561210188407a7e39680f1a8f25ea19db408ef14dd5ea2f81702c8b818f0b"
+  },
+  "direction": {
+    "method": "reviewed-imagery-pixel-order",
+    "providerId": "usda-naip-stac-v1",
+    "fragmentIds": [
+      "fragment-1",
+      "fragment-2"
+    ],
+    "orientation": "interpreted-downstream"
+  },
+  "features": {
+    "display": true,
+    "landOverlay": true,
+    "distanceEstimate": false,
+    "remainingTime": false
+  },
+  "note": "The dotted line follows the river visible in 2022 aerial imagery. Use the designated launches. Shading shows selected public land. Check the site rules before landing. USDA NAIP, distributed by Microsoft Planetary Computer.",
+  "landEvidence": {
+    "kind": "riverfront-areas",
+    "sourceName": "Pennsylvania Fish and Boat Commission and North Branch Water Trail · selected public launch grounds",
+    "url": "https://fbweb.pa.gov/arcgis/rest/services/PFBC_Map_Services/Watertrails/MapServer/1",
+    "corridorMeters": 280,
+    "checkedOn": "2026-12-03",
+    "routeSha256": "130aed06860a77554322fef00243e185092eb08604c4fa999af8725bf3ede337",
+    "inputs": [
+      {
+        "file": "research/north-branch-susquehanna-pa-20261203/bloomsburg-to-danville/pfbc-water-trail.json",
+        "sha256": "4d8e52a1c3dfceeeee6ad19f42cb8feb19512fab77feb8e683f29cd4d2d6e885"
+      },
+      {
+        "file": "research/north-branch-susquehanna-pa-20261203/bloomsburg-to-danville/pfbc-facilities.json",
+        "sha256": "3a1564a41c68fdc690406aeb2b2a3a5f0b7b94a8ca935562c4de8593f61dcaff"
+      },
+      {
+        "file": "research/north-branch-susquehanna-pa-20261203/bloomsburg-to-danville/local-catalog/manager-and-mileage.json",
+        "sha256": "19949a7efce2ddd69f55567fe713f318c5fd1e0359a12455dfd0e1cae7f90e81"
+      }
+    ],
+    "file": "research/north-branch-susquehanna-pa-20261203/bloomsburg-to-danville/danville-to-montgomery-park/riverfront.geojson",
+    "sha256": "b01b3fce3fc21cf5ca266ba77bd3f011a0ca4343c36e705072d6ff466bca9ca1",
+    "reviewFile": "research/north-branch-susquehanna-pa-20261203/bloomsburg-to-danville/danville-to-montgomery-park/bank-review.json",
+    "reviewSha256": "61cc6fafb27b2c3303e6e32829465ef84757a160eb4b692095d85eb911e5a8a7"
+  },
+  "review": {
+    "fullCourse": {
+      "file": "research/north-branch-susquehanna-pa-20261203/bloomsburg-to-danville/danville-to-montgomery-park/course-review.json",
+      "sha256": "bf2ab1c99ede137ed916f0b3ed7503c1427c9f4edf89fc471d9b76784f38c437"
+    },
+    "checkedOn": "2026-12-03",
+    "reviewer": "Float ETA · North Branch imagery and access review",
+    "note": "The dotted line follows the river visible in 2022 aerial imagery. Use the designated launches. Shading shows selected public land. Check the site rules before landing. USDA NAIP, distributed by Microsoft Planetary Computer."
+  },
+  "imageryTraceReview": {
+    "fullCourse": {
+      "file": "research/north-branch-susquehanna-pa-20261203/bloomsburg-to-danville/danville-to-montgomery-park/course-review.json",
+      "sha256": "bf2ab1c99ede137ed916f0b3ed7503c1427c9f4edf89fc471d9b76784f38c437"
+    }
+  },
+  "checks": {
+    "metrics": {
+      "routeMiles": 1.5974,
+      "endpointOffsetsMeters": [
+        206.9,
+        195.3
+      ],
+      "mileageDifferencePercent": 0.16,
+      "maxSegmentMeters": 141.0,
+      "vertices": 23
+    },
+    "issues": [
+      "endpoint-offset-over-100m"
+    ]
+  },
+  "overviewReview": {
+    "signature": "4b1254342b25f59232893898ea7b3665b2e41f6d778e21dc53f598426d65fcdd",
+    "routeReview": null,
+    "acceptedIssues": {
+      "endpoint-offset-over-100m": "The route shows the reviewed main channel. Approximate riverbank access areas are on a wide channel or beside a gravel bar, and no exact connection is drawn."
+    },
+    "note": "The dotted line follows the river visible in 2022 aerial imagery. Use the designated launches. Shading shows selected public land. Check the site rules before landing. USDA NAIP, distributed by Microsoft Planetary Computer.",
+    "connections": {
+      "putIn": {
+        "status": "not-mapped",
+        "note": "Use the signed approach to the named boating facility."
+      },
+      "takeOut": {
+        "status": "not-mapped",
+        "note": "Use the signed approach to the named boating facility."
+      }
+    }
+  }
+}

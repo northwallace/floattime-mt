@@ -1,0 +1,260 @@
+{
+  "version": 1,
+  "state": "WY",
+  "riverId": "north-platte-upper-wy",
+  "sectionId": "sanger-upstream-to-sanger-downstream",
+  "status": "reviewed",
+  "scope": "river-course-overview",
+  "source": {
+    "name": "OpenStreetMap original river ways",
+    "url": "https://api.openstreetmap.org/api/0.6/map?bbox=-106.954,41.545,-106.908,41.567",
+    "checkedOn": "2026-11-19",
+    "streamId": "North Platte River — Six Mile Gap to Saratoga and Sinclair",
+    "evidenceFile": "research/wyoming-short-native-20261119/sources/platte-native.xml",
+    "sha256": "b53da316e4ed45d0c4f66c91ac66191a171134dd4331b0371d8146f1b9adefd6"
+  },
+  "license": {
+    "name": "ODbL 1.0",
+    "url": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "attribution": "© OpenStreetMap contributors",
+    "attributionUrl": "https://www.openstreetmap.org/copyright"
+  },
+  "putIn": {
+    "name": "Sanger - upstream (North Platte)",
+    "lat": 41.555854,
+    "lon": -106.917119
+  },
+  "takeOut": {
+    "name": "Sanger - downstream (North Platte)",
+    "lat": 41.557234,
+    "lon": -106.94284
+  },
+  "catalogMiles": 1.8,
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        -106.9170172374935,
+        41.556236131104
+      ],
+      [
+        -106.9170519,
+        41.5562413
+      ],
+      [
+        -106.9185905,
+        41.5572361
+      ],
+      [
+        -106.919662,
+        41.5586281
+      ],
+      [
+        -106.9200603,
+        41.5590036
+      ],
+      [
+        -106.9205335,
+        41.5591353
+      ],
+      [
+        -106.9222289,
+        41.5594143
+      ],
+      [
+        -106.9233557,
+        41.5592752
+      ],
+      [
+        -106.9240526,
+        41.5584986
+      ],
+      [
+        -106.9242396,
+        41.5572392
+      ],
+      [
+        -106.9247753,
+        41.5560803
+      ],
+      [
+        -106.9258008,
+        41.555499
+      ],
+      [
+        -106.9286894,
+        41.5547587
+      ],
+      [
+        -106.9294678,
+        41.5548906
+      ],
+      [
+        -106.9301427,
+        41.5554686
+      ],
+      [
+        -106.9303785,
+        41.5565881
+      ],
+      [
+        -106.929933,
+        41.5575317
+      ],
+      [
+        -106.9307491,
+        41.5583262
+      ],
+      [
+        -106.9332238,
+        41.5580278
+      ],
+      [
+        -106.936124,
+        41.5570471
+      ],
+      [
+        -106.9385135,
+        41.5571018
+      ],
+      [
+        -106.94275725150457,
+        41.55761623144997
+      ]
+    ]
+  },
+  "direction": {
+    "method": "osm-original-river-way-order",
+    "parts": [
+      {
+        "wayId": "243748031",
+        "wayVersion": 48,
+        "fromNodeIndex": 0,
+        "toNodeIndex": 903
+      }
+    ],
+    "clip": {
+      "start": {
+        "segment": 126,
+        "fraction": 0.9894166748578053
+      },
+      "end": {
+        "segment": 146,
+        "fraction": 0.9475620739913738
+      }
+    }
+  },
+  "features": {
+    "display": true,
+    "landOverlay": false,
+    "distanceEstimate": false,
+    "remainingTime": false
+  },
+  "note": "Approximate North Platte River overview between the Sanger access areas, from original OpenStreetMap river-way nodes. Banks, bars and channels are generalized and may change; this is not a safe-navigation or usable-depth track. Use signed public easements; WGFD notes that roads and parking are not plowed in winter. Existing marker precision is retained and exact shoreline, driving and carry connections are not mapped. Planning mileage and float-time guidance remain separate.",
+  "checks": {
+    "metrics": {
+      "routeMiles": 1.8383,
+      "endpointOffsetsMeters": [
+        43.3,
+        43.1
+      ],
+      "mileageDifferencePercent": 2.13,
+      "maxSegmentMeters": 357.7,
+      "vertices": 22
+    },
+    "issues": []
+  },
+  "osmReview": {
+    "parts": [
+      {
+        "part": {
+          "wayId": "243748031",
+          "wayVersion": 48,
+          "fromNodeIndex": 0,
+          "toNodeIndex": 903
+        },
+        "reason": "Original native river-way order and clipped nodes retained. Full clipped course and endpoint contexts visually reviewed; no synthetic join, exact landing, safe channel or depth claim.",
+        "imageryEvidence": [
+          {
+            "file": "research/wyoming-short-native-20261119/imagery/sanger-course-1.jpg",
+            "sha256": "7bda416a40349cd79c6bbbce966d2ba808ff58b39f682b83862711c57887e50a"
+          },
+          {
+            "file": "research/wyoming-short-native-20261119/imagery/sanger-course-2.jpg",
+            "sha256": "78f1a1ba8135d890c6161cdc4b4eb9ab6177876555f69e4851655c9cea2a125e"
+          },
+          {
+            "file": "research/wyoming-short-native-20261119/imagery/sanger-course-3.jpg",
+            "sha256": "f4dd01cca51467dc719c68503186cba77587e8d2cdd74d255e21acecb90d199f"
+          },
+          {
+            "file": "research/wyoming-short-native-20261119/imagery/sanger-course-4.jpg",
+            "sha256": "f25c02fe90b3f27fd3fb5c69eb7604dd1a67d246b1613c68bc208408f59bfc98"
+          },
+          {
+            "file": "research/wyoming-short-native-20261119/imagery/sanger-putIn.jpg",
+            "sha256": "f0426c6e0b6173daf02a9930a3bd9ac695e7418d6f03d551e4b7ef5958304851"
+          },
+          {
+            "file": "research/wyoming-short-native-20261119/imagery/sanger-takeOut.jpg",
+            "sha256": "5215fd52f1851ab091d5feb3582fb87128ebf574033e44a05aa56dcce346a95d"
+          },
+          {
+            "file": "research/wyoming-short-native-20261119/imagery/naip-sanger-course-1.jpg",
+            "sha256": "d7085528147011feb4cde4c5c428968f221c0dc9cac859a4bace3ddda1488f75"
+          },
+          {
+            "file": "research/wyoming-short-native-20261119/imagery/naip-sanger-course-2.jpg",
+            "sha256": "6b30d1d6cb1670fe67cd46790c00509807134dca9b2246bee637ce8bf6934dc3"
+          },
+          {
+            "file": "research/wyoming-short-native-20261119/imagery/naip-sanger-course-3.jpg",
+            "sha256": "9755b31303fc1085439f2b2999be6c7345e6990137025219b004de946869b6f9"
+          },
+          {
+            "file": "research/wyoming-short-native-20261119/imagery/naip-sanger-course-4.jpg",
+            "sha256": "7b61fdd0794206c65b681ad4aae5de527c5127a0be1d5d9029000dcd28519c8b"
+          },
+          {
+            "file": "research/wyoming-short-native-20261119/imagery/naip-sanger-putIn.jpg",
+            "sha256": "12585479c82ed3ea784f581040657058eec304773668bfe61fc1da6d59a25839"
+          },
+          {
+            "file": "research/wyoming-short-native-20261119/imagery/naip-sanger-takeOut.jpg",
+            "sha256": "a47291212853de15844a5d29dc1cb399300597aacd96a838c491d541d5d1698c"
+          }
+        ]
+      }
+    ],
+    "fullCourse": {
+      "file": "research/wyoming-short-native-20261119/sanger-full-course-review.json",
+      "sha256": "9c48120e066945277da986408f3bdb4bac7acbedb82cb7f091c0bceca679371f"
+    }
+  },
+  "review": {
+    "checkedOn": "2026-11-19",
+    "reviewer": "Float ETA full native river and agency context review",
+    "evidenceFile": "research/wyoming-short-native-20261119/decisions.json",
+    "fullCourse": {
+      "file": "research/wyoming-short-native-20261119/sanger-full-course-review.json",
+      "sha256": "9c48120e066945277da986408f3bdb4bac7acbedb82cb7f091c0bceca679371f"
+    },
+    "note": "Source-only display overview; all existing access/planning/timing data retained."
+  },
+  "overviewReview": {
+    "signature": "cc35be08f88bd0032fcb10734f86c6a89f73c20e0c9bac1ca511f950266f033c",
+    "acceptedIssues": {},
+    "routeReview": null,
+    "note": "Approximate North Platte River overview between the Sanger access areas, from original OpenStreetMap river-way nodes. Banks, bars and channels are generalized and may change; this is not a safe-navigation or usable-depth track. Use signed public easements; WGFD notes that roads and parking are not plowed in winter. Existing marker precision is retained and exact shoreline, driving and carry connections are not mapped. Planning mileage and float-time guidance remain separate.",
+    "connections": {
+      "putIn": {
+        "status": "not-mapped",
+        "note": "Existing agency access marker retained. Exact shoreline, walking, driving and carry connections are not mapped."
+      },
+      "takeOut": {
+        "status": "not-mapped",
+        "note": "Existing agency access marker retained. Exact shoreline, walking, driving and carry connections are not mapped."
+      }
+    }
+  }
+}

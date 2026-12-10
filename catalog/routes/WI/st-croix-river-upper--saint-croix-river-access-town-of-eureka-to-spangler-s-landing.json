@@ -1,0 +1,312 @@
+{
+  "version": 1,
+  "state": "WI",
+  "riverId": "st-croix-river-upper",
+  "sectionId": "saint-croix-river-access-town-of-eureka-to-spangler-s-landing",
+  "status": "reviewed",
+  "scope": "river-course-overview",
+  "source": {
+    "name": "OpenStreetMap original river ways",
+    "url": "https://api.openstreetmap.org/api/0.6/map?bbox=-92.75,45.415,-92.63,45.55",
+    "checkedOn": "2026-11-18",
+    "streamId": "St. Croix River — Upper",
+    "evidenceFile": "research/st-croix-flowage-osm-courses-20261118/sources/eureka-lions.xml",
+    "sha256": "c8a8dce07967ccfc4e9b3c67d97ba2d022fbe1ae3a92c86176b0e13e9c2573b1"
+  },
+  "license": {
+    "name": "ODbL 1.0",
+    "url": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "attribution": "© OpenStreetMap contributors",
+    "attributionUrl": "https://www.openstreetmap.org/copyright"
+  },
+  "putIn": {
+    "name": "Saint Croix River Access — Town of Eureka",
+    "lat": 45.53626661599758,
+    "lon": -92.72352334433872
+  },
+  "takeOut": {
+    "name": "Spangler's Landing",
+    "lat": 45.49720575167341,
+    "lon": -92.70482869804162
+  },
+  "catalogMiles": 3.2,
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        -92.72496810513154,
+        45.53642415481818
+      ],
+      [
+        -92.7251404,
+        45.5356489
+      ],
+      [
+        -92.7261403,
+        45.5345711
+      ],
+      [
+        -92.7264055,
+        45.5335738
+      ],
+      [
+        -92.7264263,
+        45.5326138
+      ],
+      [
+        -92.7262424,
+        45.5311238
+      ],
+      [
+        -92.7263465,
+        45.5300359
+      ],
+      [
+        -92.7269798,
+        45.5283219
+      ],
+      [
+        -92.7275077,
+        45.5274362
+      ],
+      [
+        -92.7277584,
+        45.5261404
+      ],
+      [
+        -92.7278686,
+        45.5257668
+      ],
+      [
+        -92.7278684,
+        45.5253621
+      ],
+      [
+        -92.7278681,
+        45.5247063
+      ],
+      [
+        -92.7276794,
+        45.5212658
+      ],
+      [
+        -92.7277208,
+        45.5205019
+      ],
+      [
+        -92.7277185,
+        45.5198987
+      ],
+      [
+        -92.727717,
+        45.5194953
+      ],
+      [
+        -92.7277763,
+        45.5184085
+      ],
+      [
+        -92.7277179,
+        45.5181267
+      ],
+      [
+        -92.7275825,
+        45.5176948
+      ],
+      [
+        -92.7275196,
+        45.5174944
+      ],
+      [
+        -92.7267348,
+        45.5146816
+      ],
+      [
+        -92.7260945,
+        45.5134699
+      ],
+      [
+        -92.7255747,
+        45.5129003
+      ],
+      [
+        -92.7243707,
+        45.5121319
+      ],
+      [
+        -92.7239472,
+        45.5118616
+      ],
+      [
+        -92.7221332,
+        45.5108981
+      ],
+      [
+        -92.7195374,
+        45.509497
+      ],
+      [
+        -92.7174357,
+        45.5081313
+      ],
+      [
+        -92.7155352,
+        45.5067608
+      ],
+      [
+        -92.7142746,
+        45.505902
+      ],
+      [
+        -92.7127413,
+        45.5042552
+      ],
+      [
+        -92.7112214,
+        45.5024194
+      ],
+      [
+        -92.7095698,
+        45.5006339
+      ],
+      [
+        -92.708763,
+        45.4999666
+      ],
+      [
+        -92.7082209,
+        45.4995923
+      ],
+      [
+        -92.7070008,
+        45.4985252
+      ],
+      [
+        -92.7058136,
+        45.4972045
+      ]
+    ]
+  },
+  "direction": {
+    "method": "osm-original-river-way-order",
+    "parts": [
+      {
+        "wayId": "661914917",
+        "wayVersion": 5,
+        "fromNodeIndex": 18,
+        "toNodeIndex": 55
+      }
+    ],
+    "clip": {
+      "start": {
+        "segment": 0,
+        "fraction": 0.27910096877778523
+      },
+      "end": {
+        "segment": 36,
+        "fraction": 1.0
+      }
+    }
+  },
+  "features": {
+    "display": true,
+    "landOverlay": false,
+    "distanceEstimate": false,
+    "remainingTime": false
+  },
+  "note": "Approximate St. Croix River course from original OpenStreetMap nodes. Banks and small bends are generalized. The line does not identify the navigable channel, hazards or shoreline connections. Planning distance and timing are unchanged. The Eureka access marker is about 114 m from the trace end; its shoreline connection is not mapped.",
+  "checks": {
+    "metrics": {
+      "routeMiles": 3.1311,
+      "endpointOffsetsMeters": [
+        113.9,
+        76.8
+      ],
+      "mileageDifferencePercent": 2.15,
+      "maxSegmentMeters": 382.8,
+      "vertices": 38
+    },
+    "issues": [
+      "endpoint-offset-over-100m"
+    ]
+  },
+  "osmReview": {
+    "fullCourse": {
+      "file": "research/st-croix-flowage-osm-courses-20261118/saint-croix-river-access-town-of-eureka-to-spangler-s-landing-candidate/full-course-review.json",
+      "sha256": "f7295b7c50babb5129d5532fe5e5ad6d086a8fabc393b89c8ab8ba351702a8fd"
+    },
+    "parts": [
+      {
+        "part": {
+          "wayId": "661914917",
+          "wayVersion": 5,
+          "fromNodeIndex": 18,
+          "toNodeIndex": 55
+        },
+        "reason": "Original Saint Croix River source node order and native joins retained; full selected water corridor and both existing access contexts inspected.",
+        "imageryEvidence": [
+          {
+            "file": "research/st-croix-flowage-osm-courses-20261118/imagery/saint-croix-river-access-town-of-eureka-to-spangler-s-landing-course-1.jpg",
+            "sha256": "994d2b41f56a33aed67e604050947eae6678c6af06faec0b69b51f0268a849ae"
+          },
+          {
+            "file": "research/st-croix-flowage-osm-courses-20261118/imagery/saint-croix-river-access-town-of-eureka-to-spangler-s-landing-course-2.jpg",
+            "sha256": "e2da29bbe77478d8eb778544448881174dd22217c029c49b054948569b7e0c47"
+          },
+          {
+            "file": "research/st-croix-flowage-osm-courses-20261118/imagery/saint-croix-river-access-town-of-eureka-to-spangler-s-landing-course-3.jpg",
+            "sha256": "77cf23e402030dcf52de04862b30cf55b7e196f31a19866956c63ac1eeab9026"
+          },
+          {
+            "file": "research/st-croix-flowage-osm-courses-20261118/imagery/saint-croix-river-access-town-of-eureka-to-spangler-s-landing-course-4.jpg",
+            "sha256": "6f797cc6f84efb3fb8c465c83ef3a7e89aecc64bf136405147cc1b2bde10a057"
+          },
+          {
+            "file": "research/st-croix-flowage-osm-courses-20261118/imagery/saint-croix-river-access-town-of-eureka-to-spangler-s-landing-course-5.jpg",
+            "sha256": "050e569d10521e29b07aa46ffc723f44669311739ad60004c2874acc17d0dfef"
+          },
+          {
+            "file": "research/st-croix-flowage-osm-courses-20261118/imagery/saint-croix-river-access-town-of-eureka-to-spangler-s-landing-course-6.jpg",
+            "sha256": "ce220c21835196dd63a6dc377d4efabec35dca3987c4ac4db20dfbbe183570f6"
+          },
+          {
+            "file": "research/st-croix-flowage-osm-courses-20261118/imagery/saint-croix-river-access-town-of-eureka-to-spangler-s-landing-course-7.jpg",
+            "sha256": "6143e7db73df186f02b48c58c18bdfa3902dc50da8fb3e88b382d961c37fef7a"
+          },
+          {
+            "file": "research/st-croix-flowage-osm-courses-20261118/imagery/saint-croix-river-access-town-of-eureka-to-spangler-s-landing-putIn.jpg",
+            "sha256": "3334b90b8761537cf4319bf874f5fef086ba20c787eb1755d3c19eeedd5cb790"
+          },
+          {
+            "file": "research/st-croix-flowage-osm-courses-20261118/imagery/saint-croix-river-access-town-of-eureka-to-spangler-s-landing-takeOut.jpg",
+            "sha256": "ebe465ccb6e465443f020b7b5fc4482cdd03548bf48268c5b6868a7cec4ac2a2"
+          }
+        ]
+      }
+    ]
+  },
+  "review": {
+    "checkedOn": "2026-11-18",
+    "reviewer": "Float ETA native-source/full imagery and WI DNR access-record review",
+    "evidenceFile": "research/st-croix-flowage-osm-courses-20261118/decisions.json",
+    "note": "Full selected water corridor and both endpoint contexts inspected; display overview only."
+  },
+  "overviewReview": {
+    "signature": "f749d666a35ea6d653b5f1edfabf17e292a66d01d5f48e55f5af1cbb76f8d0c9",
+    "acceptedIssues": {
+      "endpoint-offset-over-100m": "Retained agency Eureka facility marker is about114m from the original river trace within this broad water corridor. Both endpoint contexts were inspected. Keep existing coordinates, statuses and dates; no shoreline connector, exact channel or timing approval."
+    },
+    "routeReview": null,
+    "note": "Approximate St. Croix River course from original OpenStreetMap nodes. Banks and small bends are generalized. The line does not identify the navigable channel, hazards or shoreline connections. Planning distance and timing are unchanged. The Eureka access marker is about 114 m from the trace end; its shoreline connection is not mapped.",
+    "connections": {
+      "putIn": {
+        "status": "not-mapped",
+        "note": "Existing agency access coordinate retained; no exact shoreline, parking, driving or carry connection is mapped."
+      },
+      "takeOut": {
+        "status": "not-mapped",
+        "note": "Existing agency access coordinate retained; no exact shoreline, parking, driving or carry connection is mapped."
+      }
+    }
+  }
+}

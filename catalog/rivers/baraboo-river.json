@@ -49,11 +49,48 @@
       "id": "giese-park-to-glenville-access",
       "putIn": "Giese Park",
       "takeOut": "Glenville Access",
-      "miles": 7.5,
-      "difficulty": "Not rated (no agency rating found)",
-      "notes": "Markers identify agency-listed access; the map states whether a landing or an approximate facility area has been reviewed. Mileage is preliminary, measured along USGS river geometry; it is not a surveyed paddling route. Difficulty has not been independently rated for every section. Check current conditions, hazards and access with the managing agency before paddling.",
+      "miles": 8,
+      "difficulty": "Class II rapids at high water (agency guide)",
+      "notes": "The municipal-hosted paddling guide lists this as an approximately 8-mile trip, taking about 2–3 hours. It describes riffles and some small Class II rapids in high water through Baraboo, with exposed rocks at low flows. Conditions and channels can change; scout hazards and confirm access before launching. Map markers identify the reviewed facility areas, without an exact shoreline connection.",
       "putInAccessId": "acc-cc565f81ee0f59b0b1a7",
-      "takeOutAccessId": "acc-6479f08182215050a839"
+      "takeOutAccessId": "acc-6479f08182215050a839",
+      "distanceEvidence": {
+        "method": "published-trip-length",
+        "miles": 8,
+        "sourceName": "City of Baraboo — Paddle the Baraboo River map, Giese Park to Glenville Landing panel",
+        "sourceUrl": "https://baraboowi.gov/vertical/Sites/%7BD06131C5-F452-44C7-954E-97BD998BCA20%7D/uploads/Baraboo_River_Map.pdf",
+        "checkedOn": "2026-11-19",
+        "streamId": "Baraboo River",
+        "putIn": {
+          "name": "Giese Park",
+          "sourceLocation": "Giese Park to Glenville Landing panel: Giese Park on Hatchery Road."
+        },
+        "takeOut": {
+          "name": "Glenville Access",
+          "sourceLocation": "Same panel: Glenville Landing off Highway113, southeast Baraboo."
+        },
+        "note": "Approximate published trip distance from the municipal-hosted paddling map. The document is historical; the checked date is source review, not a new survey. Source geometry length remains separate."
+      },
+      "guideTimes": [
+        {
+          "unit": "hours",
+          "min": 2,
+          "max": 3,
+          "sourceName": "City of Baraboo — Paddle the Baraboo River map, Giese Park to Glenville Landing panel",
+          "sourceUrl": "https://baraboowi.gov/vertical/Sites/%7BD06131C5-F452-44C7-954E-97BD998BCA20%7D/uploads/Baraboo_River_Map.pdf",
+          "checkedOn": "2026-11-19",
+          "conditions": "Historical agency-published approximate paddling time; not adjusted for current flow, craft, stops or carries. Conditions and channels can change."
+        }
+      ],
+      "notices": [
+        {
+          "title": "Rapids and exposed rocks through Baraboo",
+          "text": "The published paddling guide describes riffles and small Class II rapids in high water on this stretch. Low flows can expose rocks and make passage difficult. Scout before committing; a gauge reading does not confirm that the channel is clear.",
+          "sourceName": "City of Baraboo — Paddle the Baraboo River map, Giese Park to Glenville Landing panel",
+          "sourceUrl": "https://baraboowi.gov/vertical/Sites/%7BD06131C5-F452-44C7-954E-97BD998BCA20%7D/uploads/Baraboo_River_Map.pdf",
+          "checkedOn": "2026-11-19"
+        }
+      ]
     },
     {
       "id": "glenville-access-to-luebke-public-access",
@@ -64,6 +101,133 @@
       "notes": "Markers identify agency-listed access; the map states whether a landing or an approximate facility area has been reviewed. Mileage is preliminary, measured along USGS river geometry; it is not a surveyed paddling route. Difficulty has not been independently rated for every section. Check current conditions, hazards and access with the managing agency before paddling.",
       "putInAccessId": "acc-6479f08182215050a839",
       "takeOutAccessId": "acc-190652f5c2485fb7ab38"
+    },
+    {
+      "id": "granite-to-rock-springs",
+      "putIn": "Granite Avenue Ramp",
+      "putInAccessId": "acc-1aabe865c0f853e2884a",
+      "takeOut": "Rock Springs River Street Canoe Landing",
+      "takeOutAccessId": "acc-e387dacb56d15afc8990",
+      "miles": 15.7,
+      "difficulty": "Not rated",
+      "notes": "Follow the river bends from Reedsburg through Ableman’s Gorge. The take-out is across River Street from Firemen’s Park in Rock Springs.",
+      "notices": [
+        {
+          "title": "Scout the Rock Springs bank during your shuttle",
+          "text": "The carry-in is on a steep, muddy bank. A paddler who visited July 5, 2025 found it unusable at that water level. Check the bank and choose another access if conditions warrant.",
+          "sourceName": "Wisconsin River Trips · paddler visit, July 5, 2025",
+          "sourceUrl": "https://www.wisconsinrivertrips.com/segments/baraboo-river/rock-springs",
+          "checkedOn": "2026-11-28"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "sourceName": "Float ETA · reviewed Baraboo River main channel",
+        "sourceUrl": "https://geodiscovery.uwm.edu/catalog/71435c9f-b19d-4448-bfa0-81d1341f6307",
+        "checkedOn": "2026-11-28",
+        "streamId": "Baraboo River",
+        "note": "Approximate distance along the reviewed main channel. Shore approaches and any carries add distance and time.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "granite-avenue-ramp-to-north-freedom-boat-launch",
+          "parentSha256": "da89be3d339a4f42fed2bd5fff43f1d4dd7d5c62039585b9166422f339e1e437",
+          "interval": {
+            "start": {
+              "segment": 0,
+              "fraction": 3.3779370365412223e-08
+            },
+            "end": {
+              "segment": 944,
+              "fraction": 0.7016281955844165
+            }
+          },
+          "measuredMiles": 15.675305230919168,
+          "reviewNote": "Reused the exact main-channel interval at the Rock Springs facility. The access-area marker stays on land.",
+          "corroboration": {
+            "file": "research/baraboo-granite-freedom-20261128/rock-springs/local-maps/landing-review.json",
+            "sha256": "d2ca1a8a948856c9a3b700c33b87f2750ac6ff73d81e0b373035794892891de8"
+          }
+        },
+        "putIn": {
+          "name": "Granite Avenue Ramp",
+          "sourceLocation": "Wisconsin DNR facility 5280 on Granite Avenue",
+          "lat": 43.530874291991914,
+          "lon": -90.0122291499069
+        },
+        "takeOut": {
+          "name": "Rock Springs River Street Canoe Landing",
+          "sourceLocation": "County DD across from Firemen’s Park in Rock Springs",
+          "lat": 43.4767736,
+          "lon": -89.9163049
+        }
+      }
+    },
+    {
+      "id": "rock-springs-to-north-freedom",
+      "putIn": "Rock Springs River Street Canoe Landing",
+      "putInAccessId": "acc-e387dacb56d15afc8990",
+      "takeOut": "North Freedom Boat Launch",
+      "takeOutAccessId": "acc-896ce89323a953148ec4",
+      "miles": 6.5,
+      "difficulty": "Not rated",
+      "notes": "Launch on the river side of County DD in Rock Springs. The North Freedom landing is in the village park off Walnut Street. Allow extra time for possible carries.",
+      "notices": [
+        {
+          "title": "Scout the Rock Springs bank during your shuttle",
+          "text": "The carry-in is on a steep, muddy bank. A paddler who visited July 5, 2025 found it unusable at that water level. Check the bank and choose another access if conditions warrant.",
+          "sourceName": "Wisconsin River Trips · paddler visit, July 5, 2025",
+          "sourceUrl": "https://www.wisconsinrivertrips.com/segments/baraboo-river/rock-springs",
+          "checkedOn": "2026-11-28"
+        },
+        {
+          "title": "Logjams upstream of North Freedom",
+          "text": "On October 11, 2026, a paddler reported eight portages on the longer trip from Ableman’s Gorge to North Freedom. Obstructions change after floods. Check current conditions before launch.",
+          "sourceUrl": "https://www.wisconsinrivertrips.com/segments/baraboo-river/rock-springs#comment-2920",
+          "sourceName": "Wisconsin River Trips · firsthand trip report",
+          "checkedOn": "2026-11-28"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "sourceName": "Float ETA · reviewed Baraboo River main channel",
+        "sourceUrl": "https://geodiscovery.uwm.edu/catalog/71435c9f-b19d-4448-bfa0-81d1341f6307",
+        "checkedOn": "2026-11-28",
+        "streamId": "Baraboo River",
+        "note": "Approximate distance along the reviewed main channel. Shore approaches and any carries add distance and time.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "granite-avenue-ramp-to-north-freedom-boat-launch",
+          "parentSha256": "da89be3d339a4f42fed2bd5fff43f1d4dd7d5c62039585b9166422f339e1e437",
+          "interval": {
+            "start": {
+              "segment": 944,
+              "fraction": 0.7016281955844165
+            },
+            "end": {
+              "segment": 1312,
+              "fraction": 1.0
+            }
+          },
+          "measuredMiles": 6.529538363102301,
+          "reviewNote": "Reused the exact main-channel interval at the Rock Springs facility. The access-area marker stays on land.",
+          "corroboration": {
+            "file": "research/baraboo-granite-freedom-20261128/rock-springs/local-maps/landing-review.json",
+            "sha256": "d2ca1a8a948856c9a3b700c33b87f2750ac6ff73d81e0b373035794892891de8"
+          }
+        },
+        "putIn": {
+          "name": "Rock Springs River Street Canoe Landing",
+          "sourceLocation": "County DD across from Firemen’s Park in Rock Springs",
+          "lat": 43.4767736,
+          "lon": -89.9163049
+        },
+        "takeOut": {
+          "name": "North Freedom Boat Launch",
+          "sourceLocation": "Wisconsin DNR facility 509 at North Freedom",
+          "lat": 43.45689714679449,
+          "lon": -89.86320489189913
+        }
+      }
     }
   ],
   "gaugeRelationship": "representative"

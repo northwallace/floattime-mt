@@ -1,0 +1,292 @@
+{
+  "version": 1,
+  "state": "PA",
+  "riverId": "allegheny-river-pa",
+  "sectionId": "starbrick-to-buckaloons",
+  "status": "reviewed",
+  "scope": "river-course-overview",
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        -79.21566298110037,
+        41.83791518644963
+      ],
+      [
+        -79.216091804,
+        41.83817449999999
+      ],
+      [
+        -79.217243105,
+        41.83850750039944
+      ],
+      [
+        -79.218394406,
+        41.838840499066116
+      ],
+      [
+        -79.219545707,
+        41.83917349599998
+      ],
+      [
+        -79.220550805,
+        41.84012519600001
+      ],
+      [
+        -79.2212578055,
+        41.84063954856716
+      ],
+      [
+        -79.22196480599999,
+        41.84115389700003
+      ],
+      [
+        -79.222949304,
+        41.841589994999985
+      ],
+      [
+        -79.224296801,
+        41.842000893999995
+      ],
+      [
+        -79.22531285150002,
+        41.84226589704875
+      ],
+      [
+        -79.226328902,
+        41.84253089899999
+      ],
+      [
+        -79.227500003,
+        41.84293314976439
+      ],
+      [
+        -79.22867110400001,
+        41.84333539800001
+      ],
+      [
+        -79.22946002381629,
+        41.84391152094479
+      ],
+      [
+        -79.23024894363256,
+        41.84448763870207
+      ],
+      [
+        -79.23127306414605,
+        41.84473177487986
+      ],
+      [
+        -79.23229718465956,
+        41.84512849418193
+      ],
+      [
+        -79.23340323481413,
+        41.845342111248776
+      ],
+      [
+        -79.23446832014818,
+        41.84552521102416
+      ],
+      [
+        -79.23549244066169,
+        41.84573882676639
+      ],
+      [
+        -79.23668042045736,
+        41.846013474529904
+      ],
+      [
+        -79.23782743543246,
+        41.846166056111294
+      ],
+      [
+        -79.2389744504076,
+        41.84628812111438
+      ],
+      [
+        -79.24012146538271,
+        41.84622708864194
+      ],
+      [
+        -79.2412275155373,
+        41.846013474529904
+      ],
+      [
+        -79.2422516360508,
+        41.84576934324279
+      ],
+      [
+        -79.24327575656433,
+        41.84555572760242
+      ],
+      [
+        -79.2445047011805,
+        41.84537262791438
+      ],
+      [
+        -79.2457336457967,
+        41.845159010949466
+      ],
+      [
+        -79.24696259041292,
+        41.84482332570636
+      ],
+      [
+        -79.24794574610588,
+        41.84442660451209
+      ],
+      [
+        -79.24925662036317,
+        41.8439993635518
+      ],
+      [
+        -79.25060845944098,
+        41.84341953197113
+      ],
+      [
+        -79.25116280500002,
+        41.842918597000015
+      ],
+      [
+        -79.25228155400002,
+        41.84211215108199
+      ],
+      [
+        -79.25340030300002,
+        41.84130569499999
+      ],
+      [
+        -79.25392206966667,
+        41.84042094089965
+      ],
+      [
+        -79.25444383633335,
+        41.839536174566284
+      ],
+      [
+        -79.254965603,
+        41.838651396
+      ]
+    ]
+  },
+  "catalogMiles": 2.4,
+  "putIn": {
+    "name": "Starbrick",
+    "lat": 41.838532,
+    "lon": -79.214996
+  },
+  "takeOut": {
+    "name": "Buckaloons",
+    "lat": 41.838904,
+    "lon": -79.256294
+  },
+  "source": {
+    "kind": "imagery-traced-river-course-v1",
+    "name": "Float ETA · Allegheny River 2022 NAIP imagery",
+    "url": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox",
+    "streamId": "Allegheny River",
+    "checkedOn": "2026-12-03",
+    "evidenceFile": "research/allegheny-river-pa-20261203/warren-to-tidioute/starbrick-to-buckaloons/dated/source.json",
+    "sha256": "4c679bf0aa0b99944b48cd0f579440ec5adce3125141210e8592dd31b965bec9"
+  },
+  "direction": {
+    "method": "reviewed-imagery-pixel-order",
+    "providerId": "usda-naip-stac-v1",
+    "fragmentIds": [
+      "fragment-1",
+      "fragment-2",
+      "fragment-3"
+    ],
+    "orientation": "interpreted-downstream"
+  },
+  "features": {
+    "display": true,
+    "landOverlay": true,
+    "distanceEstimate": false,
+    "remainingTime": false
+  },
+  "note": "The dotted line follows the river visible in 2022 aerial imagery. Use the designated launches. Shading shows selected public land. Check the site rules before landing. USDA NAIP, distributed by Microsoft Planetary Computer.",
+  "landEvidence": {
+    "kind": "riverfront-areas",
+    "sourceName": "PFBC, City of Warren and USDA Forest Service · public access grounds and wilderness",
+    "url": "https://fbweb.pa.gov/arcgis/rest/services/PFBC_Map_Services/Watertrails/MapServer/1",
+    "corridorMeters": 280,
+    "checkedOn": "2026-12-03",
+    "routeSha256": "9953f42ab1d2633e16c06f5a6c84324fce9254345ba6d1d813e669766cc3413f",
+    "inputs": [
+      {
+        "file": "research/allegheny-river-pa-20261203/warren-to-tidioute/pfbc-water-trail.json",
+        "sha256": "a6f907e86d85c62a69ba417432dc2fdc5b5f868cea6275bd84e798637c823f4f"
+      },
+      {
+        "file": "research/allegheny-river-pa-20261203/warren-to-tidioute/pfbc-facilities.json",
+        "sha256": "56c2e72b0e267e93e272c1d734478c87f0e0206f685d50d6d49115d1f72f8495"
+      },
+      {
+        "file": "research/allegheny-river-pa-20261203/warren-to-tidioute/usfs-wilderness-source.json",
+        "sha256": "fb26789e70addd122dbc82ff323e959f044190ad5a6e9ca518b8ae5f4c087fef"
+      },
+      {
+        "file": "research/allegheny-river-pa-20261203/warren-to-tidioute/usfs-wilderness.geojson",
+        "sha256": "eca7a92ee3a0d35cba13f80b70938168d39962419597df99ab6efbc30ec600f6"
+      },
+      {
+        "file": "research/allegheny-river-pa-20261203/warren-to-tidioute/local-catalog/manager-and-mileage.json",
+        "sha256": "9c8540a98026e42b68517dc25479744b6211e41eb816d4a28828505a90b670fd"
+      }
+    ],
+    "file": "research/allegheny-river-pa-20261203/warren-to-tidioute/starbrick-to-buckaloons/riverfront.geojson",
+    "sha256": "f573ba5243e1ad63ec5c89ae11bbae8e95dae979a6c8c06bbe7103208077512b",
+    "reviewFile": "research/allegheny-river-pa-20261203/warren-to-tidioute/starbrick-to-buckaloons/bank-review.json",
+    "reviewSha256": "aeed97c2075dde5b8ad83721611ebc1536d2f541b9c629cd3faa041e9ce75e98"
+  },
+  "review": {
+    "fullCourse": {
+      "file": "research/allegheny-river-pa-20261203/warren-to-tidioute/starbrick-to-buckaloons/course-review.json",
+      "sha256": "0d1bf68224ac3e98690db7c7a04c4ebc18780ad45656efd4ce471cc9be12e286"
+    },
+    "checkedOn": "2026-12-03",
+    "reviewer": "Float ETA · Allegheny imagery and access review",
+    "note": "The dotted line follows the river visible in 2022 aerial imagery. Use the designated launches. Shading shows selected public land. Check the site rules before landing. USDA NAIP, distributed by Microsoft Planetary Computer."
+  },
+  "imageryTraceReview": {
+    "fullCourse": {
+      "file": "research/allegheny-river-pa-20261203/warren-to-tidioute/starbrick-to-buckaloons/course-review.json",
+      "sha256": "0d1bf68224ac3e98690db7c7a04c4ebc18780ad45656efd4ce471cc9be12e286"
+    }
+  },
+  "checks": {
+    "metrics": {
+      "routeMiles": 2.4058,
+      "endpointOffsetsMeters": [
+        88.1,
+        113.6
+      ],
+      "mileageDifferencePercent": 0.24,
+      "maxSegmentMeters": 134.7,
+      "vertices": 40
+    },
+    "issues": [
+      "endpoint-offset-over-100m"
+    ]
+  },
+  "overviewReview": {
+    "signature": "c03e16d76847a21e8348d1f551e67d647abb57b4f76f72afa888e50b0b53f313",
+    "routeReview": null,
+    "acceptedIssues": {
+      "endpoint-offset-over-100m": "The route shows the reviewed main channel. Approximate riverbank access areas are on a wide channel or beside a gravel bar, and no exact connection is drawn."
+    },
+    "note": "The dotted line follows the river visible in 2022 aerial imagery. Use the designated launches. Shading shows selected public land. Check the site rules before landing. USDA NAIP, distributed by Microsoft Planetary Computer.",
+    "connections": {
+      "putIn": {
+        "status": "not-mapped",
+        "note": "Use the signed approach to the named boating facility."
+      },
+      "takeOut": {
+        "status": "not-mapped",
+        "note": "Use the signed approach to the named boating facility."
+      }
+    }
+  }
+}

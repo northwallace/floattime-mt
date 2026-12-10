@@ -43,8 +43,9 @@ test('actual primary USGS path progresses to the user-confirmed ramp',()=>{
   }
   assert.equal(G.locate(route,{longitude:data.takeOut.lon,latitude:data.takeOut.lat,accuracy:10,timestamp:now},now).status,'near-takeout');
   // Facility centroid must not accidentally become the field-test destination.
-  assert.equal(G.locate(route,{longitude:section.takeOutCoords.lon,latitude:section.takeOutCoords.lat,accuracy:10,timestamp:now},now).status,'off-route');
-  assert.equal(section.miles,4); assert.notDeepEqual(data.takeOut,section.takeOutCoords);
+  assert.equal(G.locate(route,{longitude:data.catalogSnapshot.takeOut.lon,latitude:data.catalogSnapshot.takeOut.lat,accuracy:10,timestamp:now},now).status,'off-route');
+  assert.equal(section.miles,4); assert.deepEqual(section.takeOutCoords,{lat:data.takeOut.lat,lon:data.takeOut.lon});
+  assert.doesNotThrow(()=>F.prepare(data,river,{...section,takeOutCoords:data.catalogSnapshot.takeOut}));
 });
 test('GPS failures cannot produce remaining distance; stale flow cannot produce live timing',()=>{
   for(const [input,status] of [[null,'missing'],[fix(.5,{accuracy:100}),'inaccurate'],[fix(.5,{timestamp:now-31000}),'stale'],[fix(.5,{longitude:-111.3}),'off-route']]){

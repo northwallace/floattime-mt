@@ -1,0 +1,520 @@
+{
+  "id": "kankakee-river-in",
+  "state": "IN",
+  "name": "Kankakee River",
+  "lat": 41.31748,
+  "lon": -86.745912,
+  "timezone": "America/Chicago",
+  "gauge": "05515500",
+  "gaugeName": "Kankakee River at Davis, IN",
+  "gaugeRelationship": "same-river-reference",
+  "refFlowCfs": null,
+  "refSpeedMph": null,
+  "timing": {
+    "mode": "unavailable",
+    "note": "River speed has not been calibrated for these sections."
+  },
+  "gaugeContext": {
+    "status": "context-only",
+    "note": "The Davis gauge measures the Kankakee upstream of the Yellow River confluence. Flow changes below English Lake.",
+    "sourceName": "U.S. Geological Survey",
+    "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-05515500/",
+    "checkedOn": "2026-11-25"
+  },
+  "blurb": "Follow the Kankakee through northwest Indiana from Kingsbury to the county park at Dunn’s Bridge. State Road 8 and English Lake offer shorter floats along the water trail.",
+  "sections": [
+    {
+      "id": "kingsbury-to-state-road-8",
+      "putIn": "Kingsbury Fish & Wildlife Area",
+      "putInAccessId": "acc-8ec0dcb9a9b2538d9e83",
+      "takeOut": "State Road 8 boat ramp",
+      "takeOutAccessId": "acc-e89ca17bdf5b589b9a55",
+      "miles": 15.5,
+      "difficulty": "Not rated",
+      "notes": "The ramp is on the north side of State Road 8, about half a mile west of its junction with State Road 39.",
+      "distanceEvidence": {
+        "method": "published-guide-miles",
+        "measureDirection": "increases-downstream",
+        "streamId": "Kankakee River",
+        "sourceName": "Kankakee River Basin and Yellow River Basin Development Commission, water trail access table",
+        "sourceUrl": "https://kankakeeandyellowrivers.org/wp-content/uploads/2024/10/3-22-24-MINUTES.pdf",
+        "checkedOn": "2026-11-25",
+        "note": "Difference between cumulative river miles in Table 1.",
+        "putIn": {
+          "name": "Kingsbury Fish & Wildlife Area",
+          "sourceLocation": "Kingsbury Fish & Wildlife Area",
+          "riverMile": 12.4
+        },
+        "takeOut": {
+          "name": "State Road 8 boat ramp",
+          "sourceLocation": "State Road 8 boat ramp",
+          "riverMile": 27.9
+        }
+      }
+    },
+    {
+      "id": "state-road-8-to-english-lake",
+      "putIn": "State Road 8 boat ramp",
+      "putInAccessId": "acc-e89ca17bdf5b589b9a55",
+      "takeOut": "English Lake boat ramp",
+      "takeOutAccessId": "acc-6f0ec3e034b059ccb108",
+      "miles": 5.4,
+      "difficulty": "Not rated",
+      "notes": "Use County Road 650 West north of English Lake. The access is near the Yellow River confluence.",
+      "distanceEvidence": {
+        "method": "published-guide-miles",
+        "measureDirection": "increases-downstream",
+        "streamId": "Kankakee River",
+        "sourceName": "Kankakee River Basin and Yellow River Basin Development Commission, water trail access table",
+        "sourceUrl": "https://kankakeeandyellowrivers.org/wp-content/uploads/2024/10/3-22-24-MINUTES.pdf",
+        "checkedOn": "2026-11-25",
+        "note": "Difference between cumulative river miles in Table 1.",
+        "putIn": {
+          "name": "State Road 8 boat ramp",
+          "sourceLocation": "State Road 8 boat ramp",
+          "riverMile": 27.9
+        },
+        "takeOut": {
+          "name": "English Lake boat ramp",
+          "sourceLocation": "English Lake boat ramp",
+          "riverMile": 33.3
+        }
+      }
+    },
+    {
+      "id": "english-lake-to-dunns-bridge",
+      "putIn": "English Lake boat ramp",
+      "putInAccessId": "acc-6f0ec3e034b059ccb108",
+      "takeOut": "Dunn’s Bridge",
+      "takeOutAccessId": "acc-c2b49c0d83ba544f9abb",
+      "miles": 8.6,
+      "difficulty": "Not rated",
+      "notes": "Reach the county park on the north bank from County Road 500 East.",
+      "distanceEvidence": {
+        "method": "published-guide-miles",
+        "measureDirection": "increases-downstream",
+        "streamId": "Kankakee River",
+        "sourceName": "Kankakee River Basin and Yellow River Basin Development Commission, water trail access table",
+        "sourceUrl": "https://kankakeeandyellowrivers.org/wp-content/uploads/2024/10/3-22-24-MINUTES.pdf",
+        "checkedOn": "2026-11-25",
+        "note": "Difference between cumulative river miles in Table 1.",
+        "putIn": {
+          "name": "English Lake boat ramp",
+          "sourceLocation": "English Lake boat ramp",
+          "riverMile": 33.3
+        },
+        "takeOut": {
+          "name": "Dunn’s Bridge",
+          "sourceLocation": "Dunn’s Bridge",
+          "riverMile": 41.9
+        }
+      }
+    },
+    {
+      "id": "kingsbury-to-english-lake",
+      "putIn": "Kingsbury Fish & Wildlife Area",
+      "putInAccessId": "acc-8ec0dcb9a9b2538d9e83",
+      "takeOut": "English Lake boat ramp",
+      "takeOutAccessId": "acc-6f0ec3e034b059ccb108",
+      "miles": 20.9,
+      "difficulty": "Not rated",
+      "notes": "Use County Road 650 West north of English Lake. The access is near the Yellow River confluence.",
+      "distanceEvidence": {
+        "method": "published-guide-miles",
+        "measureDirection": "increases-downstream",
+        "streamId": "Kankakee River",
+        "sourceName": "Kankakee River Basin and Yellow River Basin Development Commission, water trail access table",
+        "sourceUrl": "https://kankakeeandyellowrivers.org/wp-content/uploads/2024/10/3-22-24-MINUTES.pdf",
+        "checkedOn": "2026-11-25",
+        "note": "Difference between cumulative river miles in Table 1.",
+        "putIn": {
+          "name": "Kingsbury Fish & Wildlife Area",
+          "sourceLocation": "Kingsbury Fish & Wildlife Area",
+          "riverMile": 12.4
+        },
+        "takeOut": {
+          "name": "English Lake boat ramp",
+          "sourceLocation": "English Lake boat ramp",
+          "riverMile": 33.3
+        }
+      }
+    },
+    {
+      "id": "state-road-8-to-dunns-bridge",
+      "putIn": "State Road 8 boat ramp",
+      "putInAccessId": "acc-e89ca17bdf5b589b9a55",
+      "takeOut": "Dunn’s Bridge",
+      "takeOutAccessId": "acc-c2b49c0d83ba544f9abb",
+      "miles": 14.0,
+      "difficulty": "Not rated",
+      "notes": "Reach the county park on the north bank from County Road 500 East.",
+      "distanceEvidence": {
+        "method": "published-guide-miles",
+        "measureDirection": "increases-downstream",
+        "streamId": "Kankakee River",
+        "sourceName": "Kankakee River Basin and Yellow River Basin Development Commission, water trail access table",
+        "sourceUrl": "https://kankakeeandyellowrivers.org/wp-content/uploads/2024/10/3-22-24-MINUTES.pdf",
+        "checkedOn": "2026-11-25",
+        "note": "Difference between cumulative river miles in Table 1.",
+        "putIn": {
+          "name": "State Road 8 boat ramp",
+          "sourceLocation": "State Road 8 boat ramp",
+          "riverMile": 27.9
+        },
+        "takeOut": {
+          "name": "Dunn’s Bridge",
+          "sourceLocation": "Dunn’s Bridge",
+          "riverMile": 41.9
+        }
+      }
+    },
+    {
+      "id": "kingsbury-to-dunns-bridge",
+      "putIn": "Kingsbury Fish & Wildlife Area",
+      "putInAccessId": "acc-8ec0dcb9a9b2538d9e83",
+      "takeOut": "Dunn’s Bridge",
+      "takeOutAccessId": "acc-c2b49c0d83ba544f9abb",
+      "miles": 29.5,
+      "difficulty": "Not rated",
+      "notes": "Reach the county park on the north bank from County Road 500 East.",
+      "distanceEvidence": {
+        "method": "published-guide-miles",
+        "measureDirection": "increases-downstream",
+        "streamId": "Kankakee River",
+        "sourceName": "Kankakee River Basin and Yellow River Basin Development Commission, water trail access table",
+        "sourceUrl": "https://kankakeeandyellowrivers.org/wp-content/uploads/2024/10/3-22-24-MINUTES.pdf",
+        "checkedOn": "2026-11-25",
+        "note": "Difference between cumulative river miles in Table 1.",
+        "putIn": {
+          "name": "Kingsbury Fish & Wildlife Area",
+          "sourceLocation": "Kingsbury Fish & Wildlife Area",
+          "riverMile": 12.4
+        },
+        "takeOut": {
+          "name": "Dunn’s Bridge",
+          "sourceLocation": "Dunn’s Bridge",
+          "riverMile": 41.9
+        }
+      }
+    },
+    {
+      "id": "grand-kankakee-marsh-to-shelby",
+      "putIn": "Grand Kankakee Marsh",
+      "takeOut": "Shelby Boat Ramp",
+      "putInAccessId": "acc-55ed6260dfdc5637a2dd",
+      "takeOutAccessId": "acc-61ad756730b45d1b83c7",
+      "miles": 4.4,
+      "difficulty": "Not rated",
+      "notes": "Use the north-bank ramp on the east side of the State Road 55 bridge in Shelby.",
+      "distanceEvidence": {
+        "method": "published-guide-miles",
+        "measureDirection": "increases-downstream",
+        "streamId": "Kankakee River",
+        "sourceName": "Basin commission water-trail access table",
+        "sourceUrl": "https://kankakeeandyellowrivers.org/wp-content/uploads/2024/10/3-22-24-MINUTES.pdf",
+        "checkedOn": "2026-11-25",
+        "note": "Difference between the two named cumulative miles in Table 1.",
+        "putIn": {
+          "name": "Grand Kankakee Marsh",
+          "sourceLocation": "Grand Kankakee Marsh",
+          "riverMile": 60.7
+        },
+        "takeOut": {
+          "name": "Shelby Boat Ramp",
+          "sourceLocation": "Shelby Boat Ramp",
+          "riverMile": 65.1
+        }
+      }
+    },
+    {
+      "id": "shelby-to-white-oak-bayou",
+      "putIn": "Shelby Boat Ramp",
+      "takeOut": "White Oak Bayou",
+      "putInAccessId": "acc-61ad756730b45d1b83c7",
+      "takeOutAccessId": "acc-02b74c2f26fc57a0b90b",
+      "miles": 6.8,
+      "difficulty": "Not rated",
+      "notes": "Use the White Oak Bayou boat ramp on the south bank of the Kankakee at LaSalle Fish & Wildlife Area.",
+      "distanceEvidence": {
+        "method": "published-guide-miles",
+        "measureDirection": "increases-downstream",
+        "streamId": "Kankakee River",
+        "sourceName": "Basin commission water-trail access table",
+        "sourceUrl": "https://kankakeeandyellowrivers.org/wp-content/uploads/2024/10/3-22-24-MINUTES.pdf",
+        "checkedOn": "2026-11-25",
+        "note": "Difference between the two named cumulative miles in Table 1.",
+        "putIn": {
+          "name": "Shelby Boat Ramp",
+          "sourceLocation": "Shelby Boat Ramp",
+          "riverMile": 65.1
+        },
+        "takeOut": {
+          "name": "White Oak Bayou",
+          "sourceLocation": "White Oak Bayou",
+          "riverMile": 71.9
+        }
+      }
+    },
+    {
+      "id": "grand-kankakee-marsh-to-white-oak-bayou",
+      "putIn": "Grand Kankakee Marsh",
+      "takeOut": "White Oak Bayou",
+      "putInAccessId": "acc-55ed6260dfdc5637a2dd",
+      "takeOutAccessId": "acc-02b74c2f26fc57a0b90b",
+      "miles": 11.2,
+      "difficulty": "Not rated",
+      "notes": "Use the White Oak Bayou boat ramp on the south bank of the Kankakee at LaSalle Fish & Wildlife Area.",
+      "distanceEvidence": {
+        "method": "published-guide-miles",
+        "measureDirection": "increases-downstream",
+        "streamId": "Kankakee River",
+        "sourceName": "Basin commission water-trail access table",
+        "sourceUrl": "https://kankakeeandyellowrivers.org/wp-content/uploads/2024/10/3-22-24-MINUTES.pdf",
+        "checkedOn": "2026-11-25",
+        "note": "Difference between the two named cumulative miles in Table 1.",
+        "putIn": {
+          "name": "Grand Kankakee Marsh",
+          "sourceLocation": "Grand Kankakee Marsh",
+          "riverMile": 60.7
+        },
+        "takeOut": {
+          "name": "White Oak Bayou",
+          "sourceLocation": "White Oak Bayou",
+          "riverMile": 71.9
+        }
+      }
+    },
+    {
+      "id": "dunns-bridge-to-grand-kankakee-marsh",
+      "putIn": "Dunn’s Bridge",
+      "takeOut": "Grand Kankakee Marsh",
+      "putInAccessId": "acc-c2b49c0d83ba544f9abb",
+      "takeOutAccessId": "acc-55ed6260dfdc5637a2dd",
+      "miles": 18.8,
+      "difficulty": "Not rated",
+      "notes": "Use the county park entrance at 21690 Range Line Road and follow the boat-launch signs to the north bank.",
+      "distanceEvidence": {
+        "method": "published-guide-miles",
+        "measureDirection": "increases-downstream",
+        "streamId": "Kankakee River",
+        "sourceName": "Basin commission water-trail access table",
+        "sourceUrl": "https://kankakeeandyellowrivers.org/wp-content/uploads/2024/10/3-22-24-MINUTES.pdf",
+        "checkedOn": "2026-11-25",
+        "note": "Difference between the named access points’ cumulative river miles in Table 1.",
+        "putIn": {
+          "name": "Dunn’s Bridge",
+          "sourceLocation": "Dunn’s Bridge",
+          "riverMile": 41.9
+        },
+        "takeOut": {
+          "name": "Grand Kankakee Marsh",
+          "sourceLocation": "Grand Kankakee Marsh",
+          "riverMile": 60.7
+        }
+      }
+    },
+    {
+      "id": "english-lake-to-grand-kankakee-marsh",
+      "putIn": "English Lake boat ramp",
+      "takeOut": "Grand Kankakee Marsh",
+      "putInAccessId": "acc-6f0ec3e034b059ccb108",
+      "takeOutAccessId": "acc-55ed6260dfdc5637a2dd",
+      "miles": 27.4,
+      "difficulty": "Not rated",
+      "notes": "Use the county park entrance at 21690 Range Line Road and follow the boat-launch signs to the north bank. This is a long through-float. Check daylight and arrange the shuttle before launching.",
+      "distanceEvidence": {
+        "method": "published-guide-miles",
+        "measureDirection": "increases-downstream",
+        "streamId": "Kankakee River",
+        "sourceName": "Basin commission water-trail access table",
+        "sourceUrl": "https://kankakeeandyellowrivers.org/wp-content/uploads/2024/10/3-22-24-MINUTES.pdf",
+        "checkedOn": "2026-11-25",
+        "note": "Difference between the named access points’ cumulative river miles in Table 1.",
+        "putIn": {
+          "name": "English Lake boat ramp",
+          "sourceLocation": "English Lake boat ramp",
+          "riverMile": 33.3
+        },
+        "takeOut": {
+          "name": "Grand Kankakee Marsh",
+          "sourceLocation": "Grand Kankakee Marsh",
+          "riverMile": 60.7
+        }
+      }
+    },
+    {
+      "id": "dunns-bridge-to-shelby",
+      "putIn": "Dunn’s Bridge",
+      "takeOut": "Shelby Boat Ramp",
+      "putInAccessId": "acc-c2b49c0d83ba544f9abb",
+      "takeOutAccessId": "acc-61ad756730b45d1b83c7",
+      "miles": 23.2,
+      "difficulty": "Not rated",
+      "notes": "Use the north-bank ramp on the east side of the State Road 55 bridge in Shelby. This is a long through-float. Check daylight and arrange the shuttle before launching.",
+      "distanceEvidence": {
+        "method": "published-guide-miles",
+        "measureDirection": "increases-downstream",
+        "streamId": "Kankakee River",
+        "sourceName": "Basin commission water-trail access table",
+        "sourceUrl": "https://kankakeeandyellowrivers.org/wp-content/uploads/2024/10/3-22-24-MINUTES.pdf",
+        "checkedOn": "2026-11-25",
+        "note": "Difference between the named access points’ cumulative river miles in Table 1.",
+        "putIn": {
+          "name": "Dunn’s Bridge",
+          "sourceLocation": "Dunn’s Bridge",
+          "riverMile": 41.9
+        },
+        "takeOut": {
+          "name": "Shelby Boat Ramp",
+          "sourceLocation": "Shelby Boat Ramp",
+          "riverMile": 65.1
+        }
+      }
+    },
+    {
+      "id": "dunns-bridge-to-white-oak-bayou",
+      "putIn": "Dunn’s Bridge",
+      "takeOut": "White Oak Bayou",
+      "putInAccessId": "acc-c2b49c0d83ba544f9abb",
+      "takeOutAccessId": "acc-02b74c2f26fc57a0b90b",
+      "miles": 30.0,
+      "difficulty": "Not rated",
+      "notes": "Use the White Oak Bayou boat ramp on the south bank of the Kankakee at LaSalle Fish & Wildlife Area. This is a long through-float. Check daylight and arrange the shuttle before launching.",
+      "distanceEvidence": {
+        "method": "published-guide-miles",
+        "measureDirection": "increases-downstream",
+        "streamId": "Kankakee River",
+        "sourceName": "Basin commission water-trail access table",
+        "sourceUrl": "https://kankakeeandyellowrivers.org/wp-content/uploads/2024/10/3-22-24-MINUTES.pdf",
+        "checkedOn": "2026-11-25",
+        "note": "Difference between the named access points’ cumulative river miles in Table 1.",
+        "putIn": {
+          "name": "Dunn’s Bridge",
+          "sourceLocation": "Dunn’s Bridge",
+          "riverMile": 41.9
+        },
+        "takeOut": {
+          "name": "White Oak Bayou",
+          "sourceLocation": "White Oak Bayou",
+          "riverMile": 71.9
+        }
+      }
+    },
+    {
+      "id": "kingsbury-to-route-35",
+      "putIn": "Kingsbury Fish & Wildlife Area",
+      "takeOut": "Kankakee Meanderlands hand launch (US 35)",
+      "putInAccessId": "acc-8ec0dcb9a9b2538d9e83",
+      "takeOutAccessId": "acc-7300ce3705cd58a0879f",
+      "miles": 3.8,
+      "difficulty": "Not rated",
+      "notes": "Use the small lot on the east side of US 35, just south of the Kankakee River. Carry a canoe or kayak to the river. The site has no trailer ramp or trailer parking.",
+      "distanceEvidence": {
+        "method": "published-guide-miles",
+        "measureDirection": "increases-downstream",
+        "streamId": "Kankakee River",
+        "sourceName": "Basin commission water-trail access table",
+        "sourceUrl": "https://kankakeeandyellowrivers.org/wp-content/uploads/2024/10/3-22-24-MINUTES.pdf",
+        "checkedOn": "2026-11-25",
+        "note": "Difference between cumulative water trail miles at the two named sites.",
+        "putIn": {
+          "name": "Kingsbury Fish & Wildlife Area",
+          "sourceLocation": "Kingsbury Fish & Wildlife Area",
+          "riverMile": 12.4
+        },
+        "takeOut": {
+          "name": "Kankakee Meanderlands hand launch (US 35)",
+          "sourceLocation": "Route 35 – Kankakee Meanderlands",
+          "riverMile": 16.2
+        }
+      }
+    },
+    {
+      "id": "route-35-to-state-road-8",
+      "putIn": "Kankakee Meanderlands hand launch (US 35)",
+      "takeOut": "State Road 8 boat ramp",
+      "putInAccessId": "acc-7300ce3705cd58a0879f",
+      "takeOutAccessId": "acc-e89ca17bdf5b589b9a55",
+      "miles": 11.7,
+      "difficulty": "Not rated",
+      "notes": "Use the small lot on the east side of US 35, just south of the Kankakee River. Carry a canoe or kayak to the river. The site has no trailer ramp or trailer parking.",
+      "distanceEvidence": {
+        "method": "published-guide-miles",
+        "measureDirection": "increases-downstream",
+        "streamId": "Kankakee River",
+        "sourceName": "Basin commission water-trail access table",
+        "sourceUrl": "https://kankakeeandyellowrivers.org/wp-content/uploads/2024/10/3-22-24-MINUTES.pdf",
+        "checkedOn": "2026-11-25",
+        "note": "Difference between cumulative water trail miles at the two named sites.",
+        "putIn": {
+          "name": "Kankakee Meanderlands hand launch (US 35)",
+          "sourceLocation": "Route 35 – Kankakee Meanderlands",
+          "riverMile": 16.2
+        },
+        "takeOut": {
+          "name": "State Road 8 boat ramp",
+          "sourceLocation": "State Road 8 boat ramp",
+          "riverMile": 27.9
+        }
+      }
+    },
+    {
+      "id": "route-35-to-english-lake",
+      "putIn": "Kankakee Meanderlands hand launch (US 35)",
+      "takeOut": "English Lake boat ramp",
+      "putInAccessId": "acc-7300ce3705cd58a0879f",
+      "takeOutAccessId": "acc-6f0ec3e034b059ccb108",
+      "miles": 17.1,
+      "difficulty": "Not rated",
+      "notes": "Use the small lot on the east side of US 35, just south of the Kankakee River. Carry a canoe or kayak to the river. The site has no trailer ramp or trailer parking.",
+      "distanceEvidence": {
+        "method": "published-guide-miles",
+        "measureDirection": "increases-downstream",
+        "streamId": "Kankakee River",
+        "sourceName": "Basin commission water-trail access table",
+        "sourceUrl": "https://kankakeeandyellowrivers.org/wp-content/uploads/2024/10/3-22-24-MINUTES.pdf",
+        "checkedOn": "2026-11-25",
+        "note": "Difference between cumulative water trail miles at the two named sites.",
+        "putIn": {
+          "name": "Kankakee Meanderlands hand launch (US 35)",
+          "sourceLocation": "Route 35 – Kankakee Meanderlands",
+          "riverMile": 16.2
+        },
+        "takeOut": {
+          "name": "English Lake boat ramp",
+          "sourceLocation": "English Lake boat ramp",
+          "riverMile": 33.3
+        }
+      }
+    },
+    {
+      "id": "route-35-to-dunns-bridge",
+      "putIn": "Kankakee Meanderlands hand launch (US 35)",
+      "takeOut": "Dunn’s Bridge",
+      "putInAccessId": "acc-7300ce3705cd58a0879f",
+      "takeOutAccessId": "acc-c2b49c0d83ba544f9abb",
+      "miles": 25.7,
+      "difficulty": "Not rated",
+      "notes": "Use the small lot on the east side of US 35, just south of the Kankakee River. Carry a canoe or kayak to the river. The site has no trailer ramp or trailer parking. Allow enough daylight for this long through-float.",
+      "distanceEvidence": {
+        "method": "published-guide-miles",
+        "measureDirection": "increases-downstream",
+        "streamId": "Kankakee River",
+        "sourceName": "Basin commission water-trail access table",
+        "sourceUrl": "https://kankakeeandyellowrivers.org/wp-content/uploads/2024/10/3-22-24-MINUTES.pdf",
+        "checkedOn": "2026-11-25",
+        "note": "Difference between cumulative water trail miles at the two named sites.",
+        "putIn": {
+          "name": "Kankakee Meanderlands hand launch (US 35)",
+          "sourceLocation": "Route 35 – Kankakee Meanderlands",
+          "riverMile": 16.2
+        },
+        "takeOut": {
+          "name": "Dunn’s Bridge",
+          "sourceLocation": "Dunn’s Bridge",
+          "riverMile": 41.9
+        }
+      }
+    }
+  ]
+}

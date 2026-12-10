@@ -7,9 +7,9 @@ import json
 from pathlib import Path
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from tools.build_catalog import build, ROOT
+from tools.build_catalog import build_with_routes, ROOT
 from tools.catalog_assets import write_or_check
-from tools.route_catalog import write_or_check as check_routes
+from tools.route_catalog import write_route_outputs
 from tools.flow_sources import gauge_relationship, supports_live_timing
 
 
@@ -22,12 +22,16 @@ def check_public_preview_files(root=ROOT):
 
 def review(root=ROOT):
     check_public_preview_files(root)
-    catalog = build(root)
+    catalog, outputs = build_with_routes(root)
     expected = json.dumps(catalog, indent=2, ensure_ascii=False) + '\n'
     if (root/'public/catalog.json').read_text() != expected:
         raise ValueError('Public catalog is stale; run tools/build_catalog.py')
     write_or_check(root, catalog, check=True)
-    check_routes(root, catalog, check=True)
+    write_route_outputs(root, outputs, check=True)
+    route_index = json.loads(outputs['public/routes/index.json'])
+    displayed = {(row['riverId'], row['sectionId']) for row in route_index['routes']
+                 if row['features']['display']}
+    held_courses = []
     states = {}; held = []; inspection = []
     for state in catalog['states']:
         rivers = [r for r in catalog['rivers'] if r['state'] == state['id']]
@@ -35,6 +39,8 @@ def review(root=ROOT):
         states[state['id']] = {'rivers': len(rivers), 'sections': len(sections),
             'accessMaps': sum(bool(s.get('mapReleased')) for _, s in sections),
             'inspectionOnlyMaps': sum(bool(s.get('mapReleased') and s.get('distanceReview')) for _, s in sections),
+            'dottedPaths': sum(bool(s.get('mapReleased')) and (r['id'], s['id']) in displayed
+                               for r, s in sections),
             'heldMaps': sum(not s.get('mapReleased') for _, s in sections),
             'sectionsWithPublishedGuideTimes': sum(bool(s.get('guideTimes') and not s.get('accessReview') and not s.get('distanceReview')) for _, s in sections)}
         for river, section in sections:
@@ -47,13 +53,16 @@ def review(root=ROOT):
                 if section.get('distanceReview'):
                     inspection.append({**row,'reason':section['distanceReview']})
             else:
-                held.append({**row,'reason':section.get('mapPendingReason') or section.get('mapReleaseNote') or section.get('accessReview') or 'No reviewed map yet'})
+                item = {**row,'reason':section.get('mapPendingReason') or section.get('mapReleaseNote') or section.get('accessReview') or 'No reviewed map yet'}
+                held.append(item)
+                if (river['id'], section['id']) in displayed:
+                    held_courses.append(item)
     return {'checkedAt':datetime.now(timezone.utc).isoformat(), 'localOnly':True,
         'catalogRivers':len(catalog['rivers']), 'states':states,
         'gaugeRelationships':dict(Counter(gauge_relationship(r) for r in catalog['rivers'])),
         'riversWithTimingModel':sum(supports_live_timing(r) for r in catalog['rivers']),
         'note':'Map availability, current discharge and timing-model support are separate. This check makes no network requests and does not certify current access conditions.',
-        'inspectionOnlyMaps':inspection,'heldMaps':held,
+        'inspectionOnlyMaps':inspection,'heldMaps':held,'dottedPathsOnHeldMaps':held_courses,
         'deploymentChecksStillRequired':['Confirm Render production basemap credential and persistent data mount without changing the hosting plan.','After an authorized deployment, verify both HTTPS domains, a satellite map, a current gauge, a withheld map, and a private correction submission.','Ordinary GPS time remaining stays disabled; the existing Greycliff pilot is unchanged and still needs a phone field test.']}
 
 

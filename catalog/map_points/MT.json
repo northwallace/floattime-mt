@@ -15,8 +15,8 @@
       "note": "Reviewed 2026-11-17. Documented boating facilities remain usable as approximate map areas. Published agency coordinates at Warm Springs, Palisades, McAtee, Lyons and Varney identify facility or parking/bridge areas; exact ramp-edge and bank claims are removed without moving coordinates."
     },
     "yellowstone-paradise": {
-      "status": "verified",
-      "note": "All section endpoints checked against Montana FWP's managed fishing-access layer on 2026-10-23. Takeout banks were checked using the downstream hydrography line and satellite imagery."
+      "status": "pending",
+      "note": "FWP documents the boating facilities. Carter’s Bridge, Pine Creek, Sheep Mountain, Springdale and Grey Bear retain agency facility-area coordinates with approximate markers. Exact shoreline landings and approach connections remain pending; individually sourced access maps stay available."
     },
     "big-hole": {
       "status": "pending",
@@ -31,20 +31,20 @@
       "note": "Sourced access areas are available. Silver Star’s agency coordinate is retained but now labelled approximate after imagery review showed that it is set back from the channel. River-course and diversion approaches are reviewed separately."
     },
     "jefferson-canyon": {
-      "status": "verified",
-      "note": "All section endpoints checked against current Montana FWP access records and the official Missouri Headwaters State Park map on 2026-10-23. Takeout banks were checked against the FWP access guide, downstream flow, and satellite imagery."
+      "status": "pending",
+      "note": "FWP documents the public boating facilities. Drouillard is an approximate inland facility marker; Missouri Headwaters is an approximate northern boat-launch vicinity corroborated by the official park map, community mapping and imagery. Individually reviewed access maps remain available; exact landing and bank verification are pending."
     },
     "gallatin-lower": {
       "status": "pending",
-      "note": "Audited 2026-10-23. Axtell Bridge is verified, but Shedd’s Bridge is absent from the current FWP managed-access inventory and the official access guide marks it closed for public safety due to an unstable river bank. The map stays hidden until the section is replaced or the access is officially reopened."
+      "note": "Axtell Bridge is verified. FWP’s Shed’s Bridge detail page describes a partial northwest-bank closure and southeast/east-side walk-in access. The usable boat take-out and carry remain unconfirmed, so Gateway–Shed’s Bridge stays pending. Other reviewed Gallatin sections retain their existing status."
     },
     "gallatin-canyon": {
       "status": "pending",
-      "note": "Reviewed 2026-10-28. The access survey distinguishes two Greek Creek points and two Storm Castle points. Greek Creek was restored in 2024–2025; current raft access must be reconciled. Survey mileage also contradicts the old 9-mile figure. Map and timing remain held."
+      "note": "Approximate access areas reviewed2026-11-18 from stable USFS boating-site records and two full imagery contexts. River-wide exact shoreline verification remains pending. Greek Creek Pull-out and HWY191 Storm Castle Boater Takeout are distinct from the campground terrace and upstream river-access site. Legacy9mi distance and trip timing remain withheld."
     },
     "clark-fork-gorge": {
-      "status": "verified",
-      "note": "Both endpoints checked against the current Montana FWP managed-access layer on 2026-10-24. Tarkio bank side was checked against the official FWP access guide, downstream flow, and satellite imagery."
+      "status": "pending",
+      "note": "FWP confirms both public boating facilities. The original agency coordinates are inland facility locations, not verified landing edges. Approximate access areas and a display-only course remain available; exact landings, bank instructions and shore connectors are unconfirmed."
     },
     "bitterroot-upper": {
       "status": "verified",
@@ -55,8 +55,8 @@
       "note": "All endpoints checked against the current Montana FWP managed-access layer on 2026-10-24. Takeout banks were checked against the official FWP access guide, downstream flow, and satellite imagery."
     },
     "blackfoot": {
-      "status": "verified",
-      "note": "All section endpoints checked against the current Montana FWP managed-access layer on 2026-10-24. Takeout banks were checked against the official FWP access guide, downstream flow, and satellite imagery."
+      "status": "pending",
+      "note": "Public boating facilities documented by FWP. Russell Gates and Roundup source coordinates are facility-area locations, so exact landing verification remains pending. Individually reviewed approximate access maps remain available."
     },
     "missouri-craig": {
       "status": "pending",
@@ -68,7 +68,7 @@
     },
     "clark-fork": {
       "status": "pending",
-      "note": "Audited 2026-10-24. Sha-Ron and Kelly Island are current FWP ramps, but Caras Park is a municipal riverfront park and an exact public boat launch or take-out there has not been confirmed. Maps stay hidden until the downtown endpoint is verified or replaced."
+      "note": "Sha-Ron is an FWP public boating facility shown as an approximate access area; Caras Terrace is a city-confirmed completed walk-in river-access project, not a trailer ramp. Exact landings and shore connections remain unconfirmed. Sha-Ron–Caras access map and display-only river overview are available; the separate Caras–Kelly Island section remains held because of the downstream Grass Valley diversion dam."
     },
     "clarks-fork-yst": {
       "status": "pending",
@@ -137,17 +137,22 @@
       "aliases": []
     },
     "Madison Powerhouse (Bear Trap)": {
-      "status": "verified",
-      "lat": 45.486578,
-      "lon": -111.633465,
+      "status": "access-verified",
       "accessType": "Wilderness boat launch",
       "operator": "U.S. Bureau of Land Management",
       "sourceName": "BLM Lee Metcalf Wilderness",
       "sourceUrl": "https://www.blm.gov/visit/lee-metcalf-wilderness",
-      "verifiedOn": "2026-10-23",
-      "note": "River-side Wilderness Boat Launch above Bear Trap Canyon; checked against the BLM recreation description and satellite imagery.",
+      "verifiedOn": "2026-11-20",
+      "note": "BLM explicitly identifies the Wilderness Boat Launch as the canyon’s floater access. The retained location identifies the launch facility generally and was checked against the source and endpoint imagery; it is not a surveyed ramp edge or a mapped shore connection. Neither an open road today nor safe passage through the canyon is established by this map.",
       "id": "acc-a0696d7050ea546a9d98",
-      "aliases": []
+      "aliases": [],
+      "areaCenter": {
+        "lat": 45.486578,
+        "lon": -111.633465,
+        "feature": "Existing imagery-reviewed Wilderness Boat Launch facility area; not a surveyed ramp coordinate"
+      },
+      "directions": "BLM directs floaters to the Wilderness Boat Launch at the south end of Bear Trap Canyon. Turn east off US Highway 287 at McAllister and follow Ennis Lake Road to the signed launch. Check BLM road and site notices before your shuttle; follow posted directions around the operating powerhouse.",
+      "coordinateSourceUrl": "https://www.blm.gov/visit/lee-metcalf-wilderness"
     },
     "Warm Springs": {
       "status": "access-verified",
@@ -186,16 +191,16 @@
     "Greycliff": {
       "status": "access-verified",
       "areaCenter": {
-        "lat": 45.70191940418235,
-        "lon": -111.5141910418269,
-        "feature": "FWP managed fishing access site location"
+        "lat": 45.7045,
+        "lon": -111.51613888888889,
+        "feature": "Community-supplied Greycliff gravel-ramp facility vicinity checked against imagery; approximate, not a surveyed landing"
       },
-      "directions": "Use the signed Greycliff FAS off Madison River Road and follow the internal road to the designated gravel boat ramp.",
+      "directions": "Use the signed Greycliff Fishing Access Site off Madison River Road and follow the internal road to the designated gravel ramp. The marker identifies the ramp vicinity approximately; inspect the usable water entry and current posted conditions before your shuttle.",
       "sourceName": "Montana FWP Fishing Access Site 39753468",
       "sourceUrl": "https://myfwp.mt.gov/fishMT/fas/39753468",
-      "coordinateSourceUrl": "https://fwp-gis.mt.gov/arcgis/rest/services/fwplnd/fwpLands/MapServer/1",
-      "verifiedOn": "2026-10-27",
-      "note": "Boat facility confirmed by current FWP inventory. This agency feature locates the access site, not the ramp edge; it is offset from the river in the agency hydrography. Kept as an approximate facility marker, with no exact take-out bank claim, until ramp-specific coordinates are established.",
+      "coordinateSourceUrl": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-12414600.34837197%2C5732407.305041532%2C-12413538.349890893%2C5733203.80390234&bboxSR=3857&imageSR=3857&size=1024%2C768&format=jpg&f=image",
+      "verifiedOn": "2026-11-20",
+      "note": "Montana FWP confirms a gravel ramp and boating at Greycliff. This approximate marker uses a community-supplied ramp location checked against imagery, rather than the agency’s broader property-center coordinate. FWP has not verified this coordinate as an exact landing. No surveyed ramp edge, bank-side instruction or shore connection is established.",
       "id": "acc-14f57529ead35fe18cfd",
       "aliases": []
     },
@@ -272,22 +277,22 @@
       "coordinateSourceUrl": "https://fwp-gis.mt.gov/arcgis/rest/services/fwplnd/fwpLands/MapServer/1"
     },
     "Ennis FAS": {
-      "status": "verified",
-      "lat": 45.34443015723558,
-      "lon": -111.72309914259415,
+      "status": "access-verified",
       "accessType": "Gravel ramp",
       "operator": "Montana Fish, Wildlife & Parks",
       "sourceName": "Montana FWP Ennis Fishing Access Site 39753534",
       "sourceUrl": "https://myfwp.mt.gov/fishMT/fas/39753534",
-      "verifiedOn": "2026-10-23",
-      "note": "Coordinate and ramp type from the official Montana FWP managed-access layer.",
-      "riverBank": "river-right",
-      "bankVerifiedOn": "2026-10-23",
-      "bankSourceName": "USGS NHDPlus HR flow direction and satellite inspection",
-      "bankSourceUrl": "https://hydro.nationalmap.gov/arcgis/rest/services/NHDPlus_HR/MapServer/3",
-      "bankNote": "Bank is stated while facing downstream and checked against the mapped launch position and downstream flow direction.",
+      "verifiedOn": "2026-11-20",
+      "note": "FWP confirms a gravel ramp and boating at Ennis. Its unchanged agency coordinate is inland within the facility and does not identify a surveyed ramp edge. This marker is an approximate access area; exact landing, bank-side instruction and shore connections are not verified. FWP specifies day use only December 1–April 1. Its yearless seasonal Open entry is not treated as a blanket winter boating closure or permission for overnight use.",
       "id": "acc-6b8439ac25685855b8fd",
-      "aliases": []
+      "aliases": [],
+      "areaCenter": {
+        "lat": 45.34443015723558,
+        "lon": -111.72309914259415,
+        "feature": "Original Montana FWP Ennis access-facility coordinate inland of the river; not a surveyed ramp edge"
+      },
+      "coordinateSourceUrl": "https://fwp-gis.mt.gov/arcgis/rest/services/fwplnd/fwpLands/MapServer/1",
+      "directions": "Use the signed Ennis Fishing Access Site, about half a mile southeast of Ennis on Secondary Highway 287, and follow the internal road to its designated gravel ramp. The marker identifies the facility area inland of the water, not the exact landing. Check posted access conditions; FWP specifies day use only December 1–April 1."
     },
     "Emigrant": {
       "status": "verified",
@@ -321,46 +326,51 @@
       "aliases": []
     },
     "Pine Creek": {
-      "status": "verified",
-      "lat": 45.5118286492125,
-      "lon": -110.583426552503,
+      "status": "access-verified",
       "accessType": "Concrete ramp",
       "operator": "Montana Fish, Wildlife & Parks",
       "sourceName": "Montana FWP Fishing Access Site 39753434",
       "sourceUrl": "https://myfwp.mt.gov/fishMT/fas/39753434",
-      "verifiedOn": "2026-10-23",
-      "note": "Coordinate and ramp type from the official Montana FWP managed-access layer.",
+      "verifiedOn": "2026-11-18",
+      "note": "FWP independently documents boating and a concrete ramp. The original agency coordinate and stable access ID are retained. Satellite context places the marker in the facility/parking area inland of the river, so it is explicitly approximate. No exact landing, bank-side instruction, carry, shoreline connector, current channel depth or navigability is certified.",
       "id": "acc-eb07c58f12bc5194b647",
-      "aliases": []
+      "aliases": [],
+      "areaCenter": {
+        "lat": 45.5118286492125,
+        "lon": -110.583426552503,
+        "feature": "Original Montana FWP Pine Creek facility coordinate inland of the river; not a surveyed shoreline landing"
+      },
+      "coordinateSourceUrl": "https://myfwp.mt.gov/fishMT/fas/39753434",
+      "directions": "Use the signed Pine Creek fishing access site and its designated concrete ramp. This marker identifies the facility area; confirm the actual landing, river approach and posted conditions during your shuttle."
     },
     "Carter's Bridge": {
-      "status": "verified",
-      "lat": 45.59700760048187,
-      "lon": -110.56504212417497,
+      "status": "access-verified",
       "accessType": "Gravel ramp",
       "operator": "Montana Fish, Wildlife & Parks",
       "sourceName": "Montana FWP Fishing Access Site 39753508",
       "sourceUrl": "https://myfwp.mt.gov/fishMT/fas/39753508",
-      "verifiedOn": "2026-10-23",
-      "note": "Coordinate and ramp type from the official Montana FWP managed-access layer.",
-      "riverBank": "river-right",
-      "bankVerifiedOn": "2026-10-23",
-      "bankSourceName": "USGS NHDPlus HR flow direction and satellite inspection",
-      "bankSourceUrl": "https://hydro.nationalmap.gov/arcgis/rest/services/NHDPlus_HR/MapServer/3",
-      "bankNote": "Bank is stated while facing downstream and checked against the mapped launch position and downstream flow direction.",
+      "verifiedOn": "2026-11-18",
+      "note": "FWP independently documents boating and a gravel ramp. The original agency coordinate and access ID are retained as an approximate facility-area marker. The retained facility point is inland of the river near the road approach. Exact landing, bank-side instruction, carry and navigable channel are not certified. The old annual Open dates on the agency detail page are not used as present-day opening or closure evidence.",
       "id": "acc-3393ddd639255498a469",
-      "aliases": []
+      "aliases": [],
+      "areaCenter": {
+        "lat": 45.59700760048187,
+        "lon": -110.56504212417497,
+        "feature": "Original Montana FWP Carter's Bridge facility coordinate; not a surveyed shoreline landing"
+      },
+      "coordinateSourceUrl": "https://myfwp.mt.gov/fishMT/fas/39753508",
+      "directions": "Use the signed Carter's Bridge Fishing Access Site and designated gravel ramp. This marker identifies the facility area; confirm the actual river approach and posted conditions before launching or arranging a shuttle."
     },
     "Mayor's Landing": {
       "status": "verified",
       "lat": 45.66608812486865,
       "lon": -110.5396293058101,
       "accessType": "Concrete ramp",
-      "operator": "Montana Fish, Wildlife & Parks",
+      "operator": "City of Livingston",
       "sourceName": "Montana FWP Fishing Access Site 39753600",
       "sourceUrl": "https://myfwp.mt.gov/fishMT/fas/39753600",
       "verifiedOn": "2026-10-23",
-      "note": "Coordinate and ramp type from the official Montana FWP managed-access layer.",
+      "note": "Coordinate and ramp type from the official Montana FWP managed-access layer. FWP facility page checked2026-11-18 explicitly identifies the City of Livingston as manager and lists a concrete ramp and boating. Original coordinate, precision, bank metadata and original review date are retained; this operator correction is not a new shoreline review.",
       "riverBank": "river-left",
       "bankVerifiedOn": "2026-10-23",
       "bankSourceName": "USGS NHDPlus HR flow direction and satellite inspection",
@@ -370,58 +380,58 @@
       "aliases": []
     },
     "Sheep Mountain": {
-      "status": "verified",
-      "lat": 45.730570632431615,
-      "lon": -110.40706095327062,
+      "status": "access-verified",
       "accessType": "Gravel ramp",
       "operator": "Montana Fish, Wildlife & Parks",
       "sourceName": "Montana FWP Fishing Access Site 39753470",
       "sourceUrl": "https://myfwp.mt.gov/fishMT/fas/39753470",
-      "verifiedOn": "2026-10-23",
-      "note": "Coordinate and ramp type from the official Montana FWP managed-access layer.",
-      "riverBank": "river-left",
-      "bankVerifiedOn": "2026-10-23",
-      "bankSourceName": "USGS NHDPlus HR flow direction and satellite inspection",
-      "bankSourceUrl": "https://hydro.nationalmap.gov/arcgis/rest/services/NHDPlus_HR/MapServer/3",
-      "bankNote": "Bank is stated while facing downstream and checked against the mapped launch position and downstream flow direction.",
+      "verifiedOn": "2026-11-18",
+      "note": "FWP independently documents boating and a gravel ramp. The original agency coordinate and access ID are retained as an approximate facility-area marker. The retained facility point is beside a side-channel access area, about395m from the selected main-river source line. The main-channel approach to the actual landing is not drawn. Exact landing, bank-side instruction, carry and navigable channel are not certified. The old annual Open dates on the agency detail page are not used as present-day opening or closure evidence.",
       "id": "acc-992629297d315d44a72b",
-      "aliases": []
+      "aliases": [],
+      "areaCenter": {
+        "lat": 45.730570632431615,
+        "lon": -110.40706095327062,
+        "feature": "Original Montana FWP Sheep Mountain facility coordinate; not a surveyed shoreline landing"
+      },
+      "coordinateSourceUrl": "https://myfwp.mt.gov/fishMT/fas/39753470",
+      "directions": "Use the signed Sheep Mountain Fishing Access Site and designated gravel ramp. This marker identifies the facility area; confirm the actual river approach and posted conditions before launching or arranging a shuttle."
     },
     "Springdale": {
-      "status": "verified",
-      "lat": 45.74353847894661,
-      "lon": -110.23136329187614,
+      "status": "access-verified",
       "accessType": "Gravel ramp",
       "operator": "Montana Fish, Wildlife & Parks",
       "sourceName": "Montana FWP Springdale Bridge Fishing Access Site 39753416",
       "sourceUrl": "https://myfwp.mt.gov/fishMT/fas/39753416",
-      "verifiedOn": "2026-10-23",
-      "note": "The catalog label is Springdale; the official site name is Springdale Bridge.",
-      "riverBank": "river-right",
-      "bankVerifiedOn": "2026-10-23",
-      "bankSourceName": "USGS NHDPlus HR flow direction and satellite inspection",
-      "bankSourceUrl": "https://hydro.nationalmap.gov/arcgis/rest/services/NHDPlus_HR/MapServer/3",
-      "bankNote": "Bank is stated while facing downstream and checked against the mapped launch position and downstream flow direction.",
+      "verifiedOn": "2026-11-18",
+      "note": "FWP independently documents boating and a gravel ramp. The original agency coordinate and stable access ID are retained. Satellite context places the marker in the facility/parking area inland of the river, so it is explicitly approximate. No exact landing, bank-side instruction, carry, shoreline connector, current channel depth or navigability is certified. The FWP detail page still displays a 2022 fire-area advisory. Its old dates are not a new closure claim; check current site postings and avoid restricted areas.",
       "id": "acc-5881fd8ad39357cfbe95",
-      "aliases": []
+      "aliases": [],
+      "areaCenter": {
+        "lat": 45.74353847894661,
+        "lon": -110.23136329187614,
+        "feature": "Original Montana FWP Springdale facility coordinate inland of the river; not a surveyed shoreline landing"
+      },
+      "coordinateSourceUrl": "https://myfwp.mt.gov/fishMT/fas/39753416",
+      "directions": "Use the signed Springdale fishing access site and its designated gravel ramp. This marker identifies the facility area; confirm the actual landing, river approach and posted conditions during your shuttle."
     },
     "Grey Bear": {
-      "status": "verified",
-      "lat": 45.78641153793275,
-      "lon": -110.06636460863467,
+      "status": "access-verified",
       "accessType": "Gravel ramp",
       "operator": "Montana Fish, Wildlife & Parks",
       "sourceName": "Montana FWP Fishing Access Site 39753844",
       "sourceUrl": "https://myfwp.mt.gov/fishMT/fas/39753844",
-      "verifiedOn": "2026-10-23",
-      "note": "Coordinate and ramp type from the official Montana FWP managed-access layer.",
-      "riverBank": "river-right",
-      "bankVerifiedOn": "2026-10-23",
-      "bankSourceName": "USGS NHDPlus HR flow direction and satellite inspection",
-      "bankSourceUrl": "https://hydro.nationalmap.gov/arcgis/rest/services/NHDPlus_HR/MapServer/3",
-      "bankNote": "Bank is stated while facing downstream and checked against the mapped launch position and downstream flow direction.",
+      "verifiedOn": "2026-11-18",
+      "note": "FWP independently documents boating and a gravel ramp. The original agency coordinate and stable access ID are retained. Satellite context places the marker in the facility/parking area inland of the river, so it is explicitly approximate. No exact landing, bank-side instruction, carry, shoreline connector, current channel depth or navigability is certified.",
       "id": "acc-142bb3e3ee7f5ef5be20",
-      "aliases": []
+      "aliases": [],
+      "areaCenter": {
+        "lat": 45.78641153793275,
+        "lon": -110.06636460863467,
+        "feature": "Original Montana FWP Grey Bear facility coordinate inland of the river; not a surveyed shoreline landing"
+      },
+      "coordinateSourceUrl": "https://myfwp.mt.gov/fishMT/fas/39753844",
+      "directions": "Use the signed Grey Bear fishing access site and its designated gravel ramp. This marker identifies the facility area; confirm the actual landing, river approach and posted conditions during your shuttle."
     },
     "Divide Bridge": {
       "status": "access-verified",
@@ -598,40 +608,40 @@
       "aliases": []
     },
     "Drouillard FAS": {
-      "status": "verified",
-      "lat": 45.897642523920254,
-      "lon": -111.59402837073192,
+      "status": "access-verified",
       "accessType": "Gravel ramp",
       "operator": "Montana Fish, Wildlife & Parks",
       "sourceName": "Montana FWP Fishing Access Site 39753526",
       "sourceUrl": "https://myfwp.mt.gov/fishMT/fas/39753526",
-      "verifiedOn": "2026-10-23",
-      "note": "Exact river-side access coordinate and ramp type from the current Montana FWP managed-access layer.",
-      "riverBank": "river-right",
-      "bankVerifiedOn": "2026-10-23",
-      "bankSourceName": "Montana FWP Fishing Access Guide and satellite inspection",
-      "bankSourceUrl": "https://fwp.mt.gov/binaries/content/assets/fwp/fish/misc/fas-guide---2017---fullversion.pdf",
-      "bankNote": "Bank is stated while facing downstream and checked against the official access guide, mapped ramp position, and downstream flow direction.",
+      "verifiedOn": "2026-11-20",
+      "note": "FWP confirms boating and a gravel ramp. Its retained agency coordinate identifies the access facility inland of the water, as shown by the endpoint imagery. This is an approximate facility marker, not a surveyed ramp edge or verified bank-side instruction; no shore connector is mapped.",
       "id": "acc-13cb7f7f37a15000bc08",
-      "aliases": []
+      "aliases": [],
+      "areaCenter": {
+        "lat": 45.897642523920254,
+        "lon": -111.59402837073192,
+        "feature": "Original FWP Drouillard access-facility coordinate inland of the ramp; approximate facility area"
+      },
+      "coordinateSourceUrl": "https://fwp-gis.mt.gov/arcgis/rest/services/fwplnd/fwpLands/MapServer/1",
+      "directions": "Use the signed Drouillard Fishing Access Site two miles west of Three Forks on Highway 2. Follow the internal approach to the designated gravel ramp. The marker locates the public facility area inland of the water, not the exact landing."
     },
     "Missouri Headwaters State Park": {
-      "status": "verified",
-      "lat": 45.926071,
-      "lon": -111.503142,
+      "status": "access-verified",
       "accessType": "Boat launch",
       "operator": "Montana Fish, Wildlife & Parks",
       "sourceName": "Montana FWP Missouri Headwaters State Park map",
       "sourceUrl": "https://fwp.mt.gov/binaries/content/assets/fwp/stateparks/maps/missouri-headwaters-park-map.pdf",
-      "verifiedOn": "2026-10-23",
-      "note": "Exact launch at the far north end of the park, downstream of the confluence; matched between the official park map and satellite imagery.",
-      "riverBank": "river-right",
-      "bankVerifiedOn": "2026-10-23",
-      "bankSourceName": "Montana FWP Missouri Headwaters State Park map and satellite inspection",
-      "bankSourceUrl": "https://fwp.mt.gov/binaries/content/assets/fwp/stateparks/maps/missouri-headwaters-park-map.pdf",
-      "bankNote": "The official park map places the launch on river right facing downstream; the ramp and road were matched to satellite imagery.",
+      "verifiedOn": "2026-11-20",
+      "note": "The official FWP park map places the public boat launch at the northern road loop, downstream of the Gallatin confluence. This approximate facility marker uses a community-mapped slipway location checked against imagery and the agency map. FWP has not verified this coordinate as an exact landing. No surveyed ramp edge, bank-side instruction or shore connection is established.",
       "id": "acc-b69cb041093d503392bc",
-      "aliases": []
+      "aliases": [],
+      "areaCenter": {
+        "lon": -111.4906561,
+        "lat": 45.9400622,
+        "feature": "Northern Missouri Headwaters boat-launch vicinity from community mapping and imagery, corroborated by the official FWP park map; approximate facility only"
+      },
+      "coordinateSourceUrl": "https://www.openstreetmap.org/node/12416643229",
+      "directions": "Use the designated boat launch at the north end of Missouri Headwaters State Park, beyond the Gallatin River confluence. Follow the park road toward Trident and the signed northern launch access. The marker identifies the launch vicinity approximately; inspect the usable ramp and current posted conditions."
     },
     "Gallatin Gateway (Axtell Bridge)": {
       "status": "verified",
@@ -648,21 +658,49 @@
     },
     "Shedd's Bridge": {
       "status": "pending",
-      "note": "The official FWP access guide marks this site closed for public safety due to an unstable river bank, and it is absent from the current managed-access inventory. Do not use it as a take-out without current agency confirmation.",
+      "note": "FWP’s current site detail lists a partial closure: the northwest corner is permanently closed due to an unstable bank, with walk-in access from the southeast/east side. No boat facilities are listed. The agency site coordinate does not establish the usable shoreline landing or boat-carry route. Keep this point pending until those are confirmed.",
       "id": "acc-47b98e7c553f52d88431",
       "aliases": []
     },
     "Greek Creek": {
-      "status": "pending",
-      "note": "The Forest Service recreation area is documented, but an exact legal river-side rafting launch coordinate has not been confirmed from a current agency access record.",
+      "status": "access-verified",
+      "note": "The Forest Service lists this as an existing boating site. The marker shows the facility area, not a confirmed shoreline landing. Confirm the signed approach and current conditions. This is Greek Creek Pull-out, separate from Greek Creek Campground and its restored terrace.",
       "id": "acc-e560e1249b865791950a",
-      "aliases": []
+      "aliases": [
+        "Greek Creek Pull-out"
+      ],
+      "areaCenter": {
+        "lat": 45.379588249640136,
+        "lon": -111.17925732551832,
+        "feature": "HWY191-49 MM58.1 GREEK CK PULLOUT — USFS boating facility area"
+      },
+      "directions": "Use the signed USFS Greek Creek Pull-out access off US 191. The Area marker identifies the agency-listed facility, not the exact shoreline. Find the designated boat access on arrival; no walking or driving connection is mapped.",
+      "sourceName": "USDA Forest Service — Recreation Infrastructure boating-site inventory",
+      "sourceUrl": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_RecInfraRecreationSites_02/MapServer/0/query?where=site_cn%3D%274797617010602%27&outFields=%2A&outSR=4326&f=json",
+      "coordinateSourceUrl": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_RecInfraRecreationSites_02/MapServer/0/query?where=site_cn%3D%274797617010602%27&outFields=%2A&outSR=4326&f=json",
+      "verifiedOn": "2026-11-18",
+      "accessType": "Boating site — approximate facility area (USFS inventory)",
+      "operator": "USDA Forest Service — Custer Gallatin National Forest"
     },
     "Storm Castle": {
-      "status": "pending",
-      "note": "The Forest Service recreation area is documented, but an exact legal river-side rafting take-out and its downstream bank have not been confirmed from a current agency access record.",
+      "status": "access-verified",
+      "note": "The Forest Service lists this as an existing boating site. The marker shows the facility area, not a confirmed shoreline landing. Confirm the signed approach and current conditions. This is Storm Castle Boater Takeout, separate from the upstream Storm Castle River Access.",
       "id": "acc-0e1736c5d6d95b68b087",
-      "aliases": []
+      "aliases": [
+        "Storm Castle Boater Takeout"
+      ],
+      "areaCenter": {
+        "lat": 45.45690658097014,
+        "lon": -111.24541235409588,
+        "feature": "HWY 191 STORM CASTLE BOATER TAKEOUT — USFS boating facility area"
+      },
+      "directions": "Use the signed USFS Storm Castle Boater Takeout access off US 191. The Area marker identifies the agency-listed facility, not the exact shoreline. Find the designated boat access on arrival; no walking or driving connection is mapped.",
+      "sourceName": "USDA Forest Service — Recreation Infrastructure boating-site inventory",
+      "sourceUrl": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_RecInfraRecreationSites_02/MapServer/0/query?where=site_cn%3D%275855.000681%27&outFields=%2A&outSR=4326&f=json",
+      "coordinateSourceUrl": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_RecInfraRecreationSites_02/MapServer/0/query?where=site_cn%3D%275855.000681%27&outFields=%2A&outSR=4326&f=json",
+      "verifiedOn": "2026-11-18",
+      "accessType": "Boating site — approximate facility area (USFS inventory)",
+      "operator": "USDA Forest Service — Custer Gallatin National Forest"
     },
     "Parrot Castle FAS": {
       "status": "access-verified",
@@ -683,35 +721,40 @@
       "directions": "Follow Parrot Castle Road to Daly Road and the parking area described by FWP. Access to the river is difficult and involves a slough. Confirm a suitable landing for your craft."
     },
     "Cyr Bridge FAS": {
-      "status": "verified",
-      "lat": 47.005287332032054,
-      "lon": -114.5791518727528,
+      "status": "access-verified",
       "accessType": "Raft slide launch",
       "operator": "Montana Fish, Wildlife & Parks",
       "sourceName": "Montana FWP Cyr Bridge Fishing Access Site 39754149",
       "sourceUrl": "https://myfwp.mt.gov/fishMT/fas/39754149",
-      "verifiedOn": "2026-10-24",
-      "note": "The catalog label includes FAS; exact river-side coordinate and launch type are from the current Montana FWP managed-access layer.",
+      "verifiedOn": "2026-11-20",
+      "note": "FWP confirms boating and a raft slide launch. Its unchanged agency coordinate locates the access facility inland of the water, not a surveyed landing edge. This is an approximate facility marker; exact landing, bank-side instruction and shore connections are not verified. Follow the signed designated access and inspect current conditions.",
       "id": "acc-6520e687a34e5440ac92",
-      "aliases": []
+      "aliases": [],
+      "areaCenter": {
+        "lat": 47.005287332032054,
+        "lon": -114.5791518727528,
+        "feature": "Original Montana FWP Cyr Bridge FAS access-facility coordinate inland of the water; not a surveyed landing edge"
+      },
+      "coordinateSourceUrl": "https://fwp-gis.mt.gov/arcgis/rest/services/fwplnd/fwpLands/MapServer/1",
+      "directions": "Use the signed Cyr Bridge Fishing Access Site. From I-90 Exit 70, follow the frontage road across the bridge and turn left after the bridge toward the designated raft-slide access. The marker identifies the facility area, not the slide-water edge. FWP notes westbound I-90 access requires continuing four miles west on the frontage road."
     },
     "Tarkio": {
-      "status": "verified",
-      "lat": 47.013776077060456,
-      "lon": -114.73736449818338,
+      "status": "access-verified",
       "accessType": "Concrete ramp",
       "operator": "Montana Fish, Wildlife & Parks",
       "sourceName": "Montana FWP Tarkio Fishing Access Site 39754209",
       "sourceUrl": "https://myfwp.mt.gov/fishMT/fas/39754209",
-      "verifiedOn": "2026-10-24",
-      "note": "Exact river-side access coordinate and launch type from the current Montana FWP managed-access layer.",
-      "riverBank": "river-right",
-      "bankVerifiedOn": "2026-10-24",
-      "bankSourceName": "Montana FWP Fishing Access Guide and satellite inspection",
-      "bankSourceUrl": "https://fwp.mt.gov/binaries/content/assets/fwp/fish/misc/fas-guide---2017---fullversion.pdf",
-      "bankNote": "Bank is stated while facing downstream and checked against the official access guide, mapped launch position, and downstream flow direction.",
+      "verifiedOn": "2026-11-20",
+      "note": "FWP confirms boating and a concrete ramp. Its unchanged agency coordinate locates the access facility inland of the water, not a surveyed landing edge. This is an approximate facility marker; exact landing, bank-side instruction and shore connections are not verified. Follow the signed designated access and inspect current conditions.",
       "id": "acc-6fd90bcdcecc53ce9bbc",
-      "aliases": []
+      "aliases": [],
+      "areaCenter": {
+        "lat": 47.013776077060456,
+        "lon": -114.73736449818338,
+        "feature": "Original Montana FWP Tarkio access-facility coordinate inland of the water; not a surveyed landing edge"
+      },
+      "coordinateSourceUrl": "https://fwp-gis.mt.gov/arcgis/rest/services/fwplnd/fwpLands/MapServer/1",
+      "directions": "Use the signed Tarkio Fishing Access Site. From I-90 Exit 61, follow the signed approach southeast for one mile and the internal access to the designated concrete ramp. The marker identifies the facility area inland of the water, not the exact landing."
     },
     "Darby": {
       "status": "verified",
@@ -794,35 +837,40 @@
       "aliases": []
     },
     "Russell Gates FAS": {
-      "status": "verified",
-      "lat": 47.02344262685744,
-      "lon": -113.30603653697402,
+      "status": "access-verified",
       "accessType": "Gravel ramp",
       "operator": "Montana Fish, Wildlife & Parks",
       "sourceName": "Montana FWP Russell Gates Memorial Fishing Access Site 39754195",
       "sourceUrl": "https://myfwp.mt.gov/fishMT/fas/39754195",
-      "verifiedOn": "2026-10-24",
-      "note": "Coordinate and boat-access type from the current Montana FWP managed-access layer.",
+      "verifiedOn": "2026-11-18",
+      "note": "FWP documents a gravel ramp at this public access site. Its original agency facility coordinate is retained; current agency page coordinates differ by about one metre. Satellite context places the retained marker inland of the shoreline, so it is now an approximate facility-area marker. The page’s old annual Open dates are not used as a current closure or opening notice. No exact landing, bank-side instruction, carry, shoreline connector or channel navigability is certified.",
       "id": "acc-8de1438f8b905466ab3d",
-      "aliases": []
+      "aliases": [],
+      "areaCenter": {
+        "lat": 47.02344262685744,
+        "lon": -113.30603653697402,
+        "feature": "Original Montana FWP Russell Gates FAS facility coordinate inland of the river; not a surveyed shoreline landing"
+      },
+      "coordinateSourceUrl": "https://myfwp.mt.gov/fishMT/fas/39754195",
+      "directions": "Use the signed Russell Gates FAS fishing access site and its designated gravel ramp. This marker identifies the public facility area inland of the river, not the exact water entry. Confirm the usable landing and posted conditions before arranging your shuttle."
     },
     "Roundup Bridge": {
-      "status": "verified",
-      "lat": 46.9459918608496,
-      "lon": -113.43312040341276,
+      "status": "access-verified",
       "accessType": "Raft slide launch",
       "operator": "Montana Fish, Wildlife & Parks",
       "sourceName": "Montana FWP Roundup Fishing Access Site 39753898",
       "sourceUrl": "https://myfwp.mt.gov/fishMT/fas/39753898",
-      "verifiedOn": "2026-10-24",
-      "note": "Coordinate and boat-access type from the current Montana FWP managed-access layer.",
-      "riverBank": "river-right",
-      "bankVerifiedOn": "2026-10-24",
-      "bankSourceName": "Montana FWP Fishing Access Guide and satellite inspection",
-      "bankSourceUrl": "https://fwp.mt.gov/binaries/content/assets/fwp/fish/misc/fas-guide---2017---fullversion.pdf",
-      "bankNote": "Bank is stated while facing downstream and checked against the official access guide and satellite imagery.",
+      "verifiedOn": "2026-11-18",
+      "note": "FWP documents a raft slide launch at this public access site. Its original agency facility coordinate is retained; current agency page coordinates differ by about one metre. Satellite context places the retained marker inland of the shoreline, so it is now an approximate facility-area marker. The page’s old annual Open dates are not used as a current closure or opening notice. No exact landing, bank-side instruction, carry, shoreline connector or channel navigability is certified.",
       "id": "acc-c9c0d69766c0540fb063",
-      "aliases": []
+      "aliases": [],
+      "areaCenter": {
+        "lat": 46.9459918608496,
+        "lon": -113.43312040341276,
+        "feature": "Original Montana FWP Roundup Bridge facility coordinate inland of the river; not a surveyed shoreline landing"
+      },
+      "coordinateSourceUrl": "https://myfwp.mt.gov/fishMT/fas/39753898",
+      "directions": "Use the signed Roundup Bridge fishing access site and its designated raft slide launch. This marker identifies the public facility area inland of the river, not the exact water entry. Confirm the usable landing and posted conditions before arranging your shuttle."
     },
     "Johnsrud Park": {
       "status": "verified",
@@ -915,17 +963,22 @@
       "aliases": []
     },
     "Bell Crossing": {
-      "status": "verified",
-      "lat": 46.4443416261623,
-      "lon": -114.12630602302092,
+      "status": "access-verified",
       "accessType": "Gravel ramp",
       "operator": "Montana Fish, Wildlife & Parks",
       "sourceName": "Montana FWP Bell Crossing Fishing Access Site 39754137",
       "sourceUrl": "https://myfwp.mt.gov/fishMT/fas/39754137",
-      "verifiedOn": "2026-10-24",
-      "note": "Coordinate and boat-access type from the current Montana FWP managed-access layer.",
+      "verifiedOn": "2026-11-18",
+      "note": "FWP documents boating and a gravel ramp at Bell Crossing. Its original site coordinate is retained. The agency parcel map and satellite context place this coordinate in the access-facility area inland of the river, rather than at a surveyed shoreline ramp. It is now explicitly an approximate area marker; no bank side, shore connector, carry distance, current landing condition or navigable channel is certified. The parcel map is dated2019; its date is not a present-day river survey.",
       "id": "acc-8159554652a05cec9286",
-      "aliases": []
+      "aliases": [],
+      "areaCenter": {
+        "lat": 46.4443416261623,
+        "lon": -114.12630602302092,
+        "feature": "Original Montana FWP Bell Crossing facility coordinate within the public access area; not a surveyed river-edge ramp"
+      },
+      "coordinateSourceUrl": "https://myfwp.mt.gov/fishMT/fas/39754137",
+      "directions": "Use the signed Bell Crossing Fishing Access Site off Bell Crossing Road (Route 370). FWP directs visitors 1.5 miles north of Victor on Highway93, then half a mile east on Route370. Use the designated gravel ramp and check the river approach and posted conditions before launching. This marker identifies the facility area, not the exact shoreline landing."
     },
     "Florence Bridge": {
       "status": "verified",
@@ -952,17 +1005,22 @@
       "aliases": []
     },
     "Sha-Ron (East Missoula)": {
-      "status": "verified",
-      "lat": 46.88136426519026,
-      "lon": -113.93466268232673,
+      "status": "access-verified",
       "accessType": "Gravel ramp",
       "operator": "Montana Fish, Wildlife & Parks",
       "sourceName": "Montana FWP Sha-Ron Fishing Access Site 39754199",
       "sourceUrl": "https://myfwp.mt.gov/fishMT/fas/39754199",
-      "verifiedOn": "2026-10-24",
-      "note": "Coordinate and boat-access type from the current Montana FWP managed-access layer.",
+      "verifiedOn": "2026-11-20",
+      "note": "FWP confirms Sha-Ron public boating access and a gravel ramp. Its unchanged agency coordinate identifies the facility area inland of the water, not a surveyed landing edge. The marker is approximate; exact landing and shore connections are not mapped. Follow the signed designated access and inspect current conditions.",
       "id": "acc-f2bc24b7c2ce59eb9584",
-      "aliases": []
+      "aliases": [],
+      "areaCenter": {
+        "lat": 46.88136426519026,
+        "lon": -113.93466268232673,
+        "feature": "Original Montana FWP Sha-Ron access-facility coordinate; not a surveyed landing edge"
+      },
+      "directions": "Use the signed Sha-Ron Fishing Access Site in East Missoula and its designated gravel-ramp access. The marker locates the facility area, not the exact ramp-water edge; inspect conditions and follow posted access instructions.",
+      "coordinateSourceUrl": "https://fwp-gis.mt.gov/arcgis/rest/services/fwplnd/fwpLands/MapServer/1"
     },
     "Kelly Island": {
       "status": "verified",
@@ -1158,10 +1216,24 @@
       "aliases": []
     },
     "Bigfork (above the Wild Mile)": {
-      "status": "pending",
-      "note": "The current FWP Bigfork ramp is not the same as a take-out above the Wild Mile; an exact upstream take-out needs agency or field verification.",
+      "status": "access-verified",
+      "note": "The operator identifies separate above-dam car-top and below-dam whitewater access. The area coordinate was interpreted from the reservoir-access leader on the operator’s georeferenced recreation map dated 2021-08-23 and checked against imagery; it is not agency-published landing GPS or a field survey. The current operator page lists the access open but warns of occasional project restrictions. This is not the Bigfork ramp near Flathead Lake.",
       "id": "acc-7554c88dd3f55ad19e79",
-      "aliases": []
+      "aliases": [
+        "South Shore Reservoir Access — above Bigfork Dam"
+      ],
+      "areaCenter": {
+        "lat": 48.06144,
+        "lon": -114.05212,
+        "feature": "PacifiCorp South Shore Reservoir Access — approximate above-dam car-top access area"
+      },
+      "accessType": "Public car-top boat access — approximate facility area",
+      "operator": "PacifiCorp — Bigfork Hydroelectric Project",
+      "sourceName": "PacifiCorp Montana recreation facilities and Bigfork Recreation Map",
+      "sourceUrl": "https://www.pacificorp.com/community/recreation/montana.html",
+      "coordinateSourceUrl": "https://www.pacificorp.com/content/dam/pcorp/documents/en/pacificorp/recreation/Bigfork%20Recreation%20Map.pdf",
+      "verifiedOn": "2026-11-18",
+      "directions": "Use the signed South Shore River and Reservoir Access off MT 209. Choose the reservoir access above Bigfork Dam, not the below-dam whitewater launch. Use the designated car-top access and check posted restrictions before approaching the dam; no driving, walking or shoreline connection is mapped."
     },
     "Gardiner (Queen of the Waters)": {
       "status": "pending",
@@ -1483,6 +1555,136 @@
       "verifiedOn": "2026-11-06",
       "directions": "From I-15 about 11 miles south of Dillon, take the Grasshopper exit and follow the boat-ramp signs. The ramp is on the west side of the river beside the interstate bridge. Identify the shoreline approach during your shuttle.",
       "note": "FWP confirms a public concrete ramp. Its general-site coordinate falls in the parking area. The OpenStreetMap slipway point matches the visible shoreline approach in imagery; exact water-edge coordinates remain approximate pending operator confirmation."
+    },
+    "Jacobs Island walk-in": {
+      "id": "acc-163225cfeb7155fdad00",
+      "aliases": [
+        "Jacobs Island Park"
+      ],
+      "status": "access-verified",
+      "areaCenter": {
+        "lon": -113.98368049064405,
+        "lat": 46.86701022645369,
+        "feature": "Walk-in access area at the University footbridge"
+      },
+      "accessType": "Walk-in river access",
+      "operator": "City of Missoula Parks and Recreation",
+      "sourceName": "Three Rivers Collaborative · Missoula river guide",
+      "sourceUrl": "https://destinationmissoula.org/files/downtown-river-map.pdf",
+      "coordinateSourceUrl": "https://services.arcgis.com/HfwHS0BxZBQ1E5DY/arcgis/rest/services/Trails_and_Trailheads_mso/FeatureServer/1/221",
+      "verifiedOn": "2026-11-28",
+      "directions": "Use the signed walk-in access near the University footbridge. The marker identifies the park access area. Check the approach before carrying your boat.",
+      "note": "The joint river guide identifies this walk-in access. City bridge and park records locate the approximate area."
+    },
+    "Silver Park Boat Landing": {
+      "id": "acc-b50d8f270127570fac00",
+      "aliases": [
+        "Silver Park boat ramp"
+      ],
+      "status": "access-verified",
+      "areaCenter": {
+        "lon": -114.008614047745,
+        "lat": 46.8745470026921,
+        "feature": "City boat ramp area at Silver Park"
+      },
+      "accessType": "Boat ramp · take-out only",
+      "operator": "City of Missoula Parks and Recreation",
+      "sourceName": "City of Missoula Parks and Recreation",
+      "sourceUrl": "https://www.missoula.gov/1227/Silver-Park-Boat-Landing",
+      "coordinateSourceUrl": "https://services.arcgis.com/HfwHS0BxZBQ1E5DY/arcgis/rest/services/Park%20Amenities_mso/FeatureServer/0/308",
+      "verifiedOn": "2026-11-28",
+      "directions": "Take out at the city ramp west of the baseball stadium. The ramp is for unloading and loading boats. Check parking restrictions on game days.",
+      "note": "The city maps the ramp facility. The water-edge position varies with level. Take-out only."
+    },
+    "Stickney Creek": {
+      "status": "access-verified",
+      "id": "acc-1c6309b913275a24a2f3",
+      "aliases": [],
+      "areaCenter": {
+        "lon": -111.94577301599547,
+        "lat": 47.11625593372664,
+        "feature": "Fishing access site reference point"
+      },
+      "accessType": "Concrete ramp",
+      "operator": "Montana Fish, Wildlife & Parks",
+      "sourceName": "Montana Fish, Wildlife & Parks",
+      "sourceUrl": "https://myfwp.mt.gov/fishMT/fas/39753722",
+      "coordinateSourceUrl": "https://fwp-gis.mt.gov/arcgis/rest/services/fwplnd/fwpLands/MapServer/1/19",
+      "directions": "From Craig, cross the Missouri and follow Recreation Road north about 4.5 miles. FWP lists a concrete ramp and a 20-foot trailer limit.",
+      "verifiedOn": "2026-11-29",
+      "note": "FWP identifies the boat facility. The pin marks the approximate fishing access area."
+    },
+    "Spite Hill": {
+      "status": "access-verified",
+      "id": "acc-a46b68ad2bbf51269228",
+      "aliases": [],
+      "areaCenter": {
+        "lon": -111.93735789485788,
+        "lat": 47.12112993713589,
+        "feature": "Fishing access site reference point"
+      },
+      "accessType": "Gravel ramp",
+      "operator": "Montana Fish, Wildlife & Parks",
+      "sourceName": "Montana Fish, Wildlife & Parks",
+      "sourceUrl": "https://myfwp.mt.gov/fishMT/fas/39753720",
+      "coordinateSourceUrl": "https://fwp-gis.mt.gov/arcgis/rest/services/fwplnd/fwpLands/MapServer/1/194",
+      "directions": "From Craig, cross the Missouri and follow Recreation Road north about 5 miles. Access to the gravel ramp is limited for trailers and RVs.",
+      "verifiedOn": "2026-11-29",
+      "note": "FWP identifies the boat facility. The pin marks the approximate fishing access area."
+    },
+    "Dearborn": {
+      "status": "access-verified",
+      "id": "acc-da43409fbf435b429e09",
+      "aliases": [],
+      "areaCenter": {
+        "lon": -111.90670458180655,
+        "lat": 47.12590748190259,
+        "feature": "Fishing access site reference point"
+      },
+      "accessType": "Hand launch",
+      "operator": "Montana Fish, Wildlife & Parks",
+      "sourceName": "Montana Fish, Wildlife & Parks",
+      "sourceUrl": "https://myfwp.mt.gov/fishMT/fas/39753706",
+      "coordinateSourceUrl": "https://fwp-gis.mt.gov/arcgis/rest/services/fwplnd/fwpLands/MapServer/1/18",
+      "directions": "From I-15 exit 244, follow Recreation Road south about 6 miles. The carry to the water is very steep. Plan for a hand-carried boat.",
+      "verifiedOn": "2026-11-29",
+      "note": "FWP identifies the boat facility. The pin marks the approximate fishing access area."
+    },
+    "Mid Canon": {
+      "status": "access-verified",
+      "id": "acc-400fe4b500fb563e9c4a",
+      "aliases": [],
+      "areaCenter": {
+        "lon": -111.88509596607486,
+        "lat": 47.12548411608166,
+        "feature": "Fishing access site reference point"
+      },
+      "accessType": "Gravel ramp",
+      "operator": "Montana Fish, Wildlife & Parks",
+      "sourceName": "Montana Fish, Wildlife & Parks",
+      "sourceUrl": "https://myfwp.mt.gov/fishMT/fas/39753694",
+      "coordinateSourceUrl": "https://fwp-gis.mt.gov/arcgis/rest/services/fwplnd/fwpLands/MapServer/1/277",
+      "directions": "From I-15 exit 240, take Bald Eagle Drive south to Golden Eagle Drive. FWP lists a gravel ramp and a 20-foot trailer limit.",
+      "verifiedOn": "2026-11-29",
+      "note": "FWP identifies the boat facility. The pin marks the approximate fishing access area."
+    },
+    "Devils Kitchen": {
+      "status": "access-verified",
+      "id": "acc-68be35c3df655838be95",
+      "aliases": [],
+      "areaCenter": {
+        "lon": -111.85195249700482,
+        "lat": 47.13872050737433,
+        "feature": "Fishing access site reference point"
+      },
+      "accessType": "Hand launch",
+      "operator": "Montana Fish, Wildlife & Parks",
+      "sourceName": "Montana Fish, Wildlife & Parks",
+      "sourceUrl": "https://myfwp.mt.gov/fishMT/fas/39753676",
+      "coordinateSourceUrl": "https://fwp-gis.mt.gov/arcgis/rest/services/fwplnd/fwpLands/MapServer/1/113",
+      "directions": "From I-15 exit 244, follow Recreation Road south about 1.75 miles. Scout this unsigned, undeveloped hand launch during your shuttle.",
+      "verifiedOn": "2026-11-29",
+      "note": "FWP identifies the boat facility. The pin marks the approximate fishing access area."
     }
   }
 }

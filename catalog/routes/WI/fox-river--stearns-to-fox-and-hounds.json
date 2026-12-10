@@ -1,0 +1,229 @@
+{
+  "version": 1,
+  "state": "WI",
+  "riverId": "fox-river",
+  "status": "reviewed",
+  "scope": "river-course-overview",
+  "sectionId": "stearns-to-fox-and-hounds",
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        -88.74964250183143,
+        44.04029129713037
+      ],
+      [
+        -88.74957823537619,
+        44.04027585708066
+      ],
+      [
+        -88.74937304105804,
+        44.04026116630054
+      ],
+      [
+        -88.74927322804406,
+        44.04027519775305
+      ],
+      [
+        -88.74907985697855,
+        44.04033976591845
+      ],
+      [
+        -88.74853647563485,
+        44.04063186145892
+      ],
+      [
+        -88.74826399588483,
+        44.0407523485319
+      ],
+      [
+        -88.74734782015491,
+        44.04094151524201
+      ],
+      [
+        -88.7470275158601,
+        44.04094560896142
+      ],
+      [
+        -88.7466330049236,
+        44.0409150390315
+      ],
+      [
+        -88.74588461334689,
+        44.04077720317613
+      ],
+      [
+        -88.74568072196102,
+        44.040780977295746
+      ],
+      [
+        -88.74526726394073,
+        44.040850807943265
+      ],
+      [
+        -88.74506596318373,
+        44.04085765364028
+      ],
+      [
+        -88.74417526230647,
+        44.04077356723713
+      ],
+      [
+        -88.74319379667398,
+        44.04064293111252
+      ],
+      [
+        -88.74300795464809,
+        44.0406088201148
+      ],
+      [
+        -88.74283851239599,
+        44.04054867017909
+      ],
+      [
+        -88.74237877562872,
+        44.04027585034038
+      ],
+      [
+        -88.74219379527715,
+        44.04021814908523
+      ],
+      [
+        -88.74199377161372,
+        44.04019127832268
+      ],
+      [
+        -88.74068829086927,
+        44.0401722781861
+      ],
+      [
+        -88.73959147974905,
+        44.040208342494154
+      ],
+      [
+        -88.73900632081117,
+        44.040287432667824
+      ],
+      [
+        -88.73853138811218,
+        44.04038638134437
+      ],
+      [
+        -88.73851374708244,
+        44.04039085667543
+      ]
+    ]
+  },
+  "direction": {
+    "method": "reviewed-section-interval",
+    "clip": {
+      "start": {
+        "segment": 174,
+        "fraction": 0.8507373164916455
+      },
+      "end": {
+        "segment": 198,
+        "fraction": 0.027003685755369374
+      }
+    }
+  },
+  "source": {
+    "kind": "reviewed-section-interval",
+    "name": "Float ETA · reviewed Eureka to Yost Road course",
+    "streamId": "Upper Fox River — Eureka to Yost Road",
+    "url": "https://dnr.wisconsin.gov/topic/Lands/FisheriesAreas/2700UpperFoxPA",
+    "checkedOn": "2026-11-28",
+    "evidenceFile": "research/upper-fox-eureka-intake-20261128/stearns-to-fox-and-hounds/parent-source.json",
+    "sha256": "8a59c82e6735f1934a9170d20a9d463a54ca1f50ef3037b68bdbcab4f03ca706"
+  },
+  "catalogMiles": 0.6,
+  "putIn": {
+    "name": "Stearns Park Boat Ramp",
+    "lon": -88.75002123752316,
+    "lat": 44.03947666460561
+  },
+  "takeOut": {
+    "name": "Fox and Hounds Park Boat Ramp",
+    "lon": -88.7387122778404,
+    "lat": 44.04079524359034
+  },
+  "features": {
+    "display": true,
+    "landOverlay": true,
+    "distanceEstimate": false,
+    "remainingTime": false
+  },
+  "review": {
+    "checkedOn": "2026-11-28",
+    "reviewer": "Float ETA · Eureka to Yost Road",
+    "fullCourse": {
+      "file": "research/upper-fox-eureka-intake-20261128/stearns-to-fox-and-hounds/course-review.json",
+      "sha256": "ebfc8d24c32bfda28125386a663fae91686fd364e7cc63f9cdd67117a18f044e"
+    },
+    "note": "Reviewed with the 2024 NAIP summer flight, county leaf-off imagery, Wisconsin DNR hydrography and the DNR boat access inventory."
+  },
+  "note": "Pins mark the access areas. The dotted path follows the main channel as seen in aerial imagery. The route follows the river bends. Launch basins and vegetated approaches can sit away from the line. Shading shows public ownership along the bank. Check posted rules before landing. Imagery: Wisconsin Department of Natural Resources and county imagery partners.",
+  "landEvidence": {
+    "kind": "riverfront-areas",
+    "file": "research/upper-fox-eureka-intake-20261128/stearns-to-fox-and-hounds/bank-frontage.geojson",
+    "sha256": "41c8534d61b2049fce79a1dd486a70538af2d78062918b24feb3377236338018",
+    "sourceName": "Wisconsin Statewide Parcel Initiative",
+    "url": "https://services3.arcgis.com/n6uYoouQZW75n5WI/arcgis/rest/services/Wisconsin_Statewide_Parcels_DB/FeatureServer/0",
+    "checkedOn": "2026-11-28",
+    "routeSha256": "ceaca8acacca8cfacaa0ea93de8b0465d933687cf040e63081e24be7099cc52b",
+    "corridorMeters": 125,
+    "inputs": [
+      {
+        "file": "research/upper-fox-eureka-intake-20261128/sources/public-statewide-parcels.geojson",
+        "sha256": "f032c2c6a04053d6237c82dc0787e2edaa7a2c3563b2a2225cd550f18ad7aa7d"
+      },
+      {
+        "file": "research/upper-fox-eureka-intake-20261128/sources/statewide-parcel-source.json",
+        "sha256": "b1a81197dda306029bb5304bd0e78c7ef37a6642ada1b98440cc104876585ff5"
+      },
+      {
+        "file": "research/upper-fox-eureka-intake-20261128/sources/boat-access.geojson",
+        "sha256": "9344eb40d30964556dbbbf6db3813eee2a6f68da4c1528f72b5369213c8cbbee"
+      },
+      {
+        "file": "research/upper-fox-eureka-intake-20261128/sources/agency-gis.json",
+        "sha256": "c55854ea845e3e01334f8facc899840b93e5cdb8fe339898e5994af1a7adce4b"
+      },
+      {
+        "file": "research/upper-fox-eureka-intake-20261128/sources/state-river-banks.geojson",
+        "sha256": "edd3577167bf28c324951c388508ef090c609fff86f87d4661572e4043b8c98b"
+      }
+    ],
+    "reviewFile": "research/upper-fox-eureka-intake-20261128/stearns-to-fox-and-hounds/riverfront-review.json",
+    "reviewSha256": "b8dfce429f73c158273f3d73efcdce4e8da6549d41cbc5a5c02d4e46ac9a52b9"
+  },
+  "checks": {
+    "metrics": {
+      "routeMiles": 0.5787,
+      "endpointOffsetsMeters": [
+        95.5,
+        47.7
+      ],
+      "mileageDifferencePercent": 3.55,
+      "maxSegmentMeters": 104.4,
+      "vertices": 26
+    },
+    "issues": []
+  },
+  "overviewReview": {
+    "signature": "a9d3822d77117201186acfdad92597c095dd65c59a295377bedc738aeb8895b4",
+    "routeReview": null,
+    "acceptedIssues": {},
+    "connections": {
+      "putIn": {
+        "status": "not-mapped",
+        "note": "The exact path between the access area and water is approximate."
+      },
+      "takeOut": {
+        "status": "not-mapped",
+        "note": "The exact path between the access area and water is approximate."
+      }
+    },
+    "note": "Pins mark the access areas. The dotted path follows the main channel as seen in aerial imagery. The route follows the river bends. Launch basins and vegetated approaches can sit away from the line. Shading shows public ownership along the bank. Check posted rules before landing. Imagery: Wisconsin Department of Natural Resources and county imagery partners."
+  }
+}

@@ -286,6 +286,12 @@ For measured ArcGIS sources, configure a state source record like `catalog/route
 
 Only a reviewed record may enable route display. Land shading requires separate sourced polygon data and a corridor tied to the route geometry checksum. Never infer public landing rights from ownership or proximity. Keep `distanceEstimate` and `remainingTime` false: automatically replacing published miles and live GPS ETA are deferred. The original Blackfoot GPS experiment remains archived separately.
 
+### Out-and-back paddling sections
+
+Use the same stable access ID for `putInAccessId` and `takeOutAccessId`. Add an `outAndBack` object with the name and reviewed coordinates of the on-water turnaround (`name`, `lat`, and `lon`). Record the full round-trip planning distance and published guide time. Keep the turnaround out of the access registry unless it separately provides documented shore access.
+
+The imagery-reviewed overview stores one downstream-oriented corridor from the turnaround to the shared dock. Its map distance counts both directions. Review the water turnaround in the upstream endpoint frame and the dock approach in the downstream endpoint frame. These sections use published planning guidance and a display-only line.
+
 ### River-course overviews when exact landing connections are uncertain
 
 Precision is the first choice; an approximate area is the fallback. Preserve a
@@ -433,9 +439,9 @@ When the planning distance itself is disputed, keep a nonempty section
 may use `distanceDiscrepancyReview`, as in
 the held-distance record in `tests/fixtures/distance-review-overview.json`.
 The Beaverhead distance has since been corrected from FWP mile markers.
-This exception requires an
-ordered high-resolution USGS downstream source chain, reconstruction from its
-original vertices (only endpoint clipping is allowed), saved imagery files with
+This exception requires an ordered high-resolution USGS downstream source chain
+or original native OSM river ways, reconstruction from the original vertices
+(only endpoint clipping is allowed), saved imagery files with
 SHA-256 hashes, an explanation, and the exact current `planningDistanceReview`
 text. Bind this evidence into `overviewReview.signature`. Endpoint, gap, flow
 direction, source, access and barrier checks still apply. The client labels the
@@ -443,6 +449,13 @@ planning distance as under review and rejects a mismatch with the section.
 Display is the only allowed feature; this does not adopt the mapped length as
 the trip distance or enable timing. Changing the planning-distance hold requires
 a new course review. Do not add this exception merely to make a candidate pass.
+For OSM, the native source hash, versioned way parts, exact shared-node joins,
+full-course imagery review and per-part image evidence must also pass
+`validate_osm_course`. The Rogue Hog Creek–Galice record illustrates keeping an
+access map visible while the unmatched eight-mile planning value and its ETA
+remain withheld. Its pending guide legs and endpoint mismatch are stored in
+`research/oregon-middle-courses-20261118/pending-distance-evidence.json`; neither
+their summed distance nor their summed times are published as a matching trip.
 
 
 ## Published river-mile guides and facility coordinates (October 27 follow-up)
@@ -687,6 +700,21 @@ known road closures, carry distances, bridge/dam/portage questions and access
 restrictions. Published float times must match the exact endpoint pair; NPS Tyler
 Bend's two launches demonstrate why a familiar place name is not enough.
 
+Check the current facility detail page as well as its GIS record. Record the
+requested URL, final response URL, page title, retrieval date and snapshot hash.
+A legacy URL can redirect to a general recreation directory; follow the named
+facility link before treating that response as a facility-condition check. A
+generic `Site Open` label or GIS `openstatus` does not override a specific warning
+that a ramp, access road or intended landing is unusable. Bay Nothing's current
+Forest Service page reported an inaccessible ramp despite both generic open
+labels in the November 19 review. Preserve conflicting evidence and apply the
+specific condition to every dependent section; retain any independent holds.
+
+Keep reviewed river geometry in research with its capabilities disabled when
+current access conditions prevent release. An existing facility coordinate can
+remain correctly identified while the trip is withheld. Do not infer reopening
+from an old guide, directory label, GIS flag or absence of a general alert.
+
 A state package is research evidence, not an automatic map or ETA release.
 `catalog/map_reviews/<ST>.json` holds explicit section approvals; changing a
 section or either normalized access record invalidates its fingerprint. Live
@@ -847,6 +875,8 @@ Mazomanie–Arena trip. Separate east/west landings retain separate stable IDs.
 ### Separate an access listing from a coordinate anchor
 
 A current agency guide may establish that a public landing exists while a second agency dataset only locates a nearby bridge. Keep those claims separate: use the access guide as `sourceUrl`, the bridge record as `coordinateSourceUrl`, and an `areaCenter` with `status: access-verified`. A monitoring station is not a boat-ramp survey. Describe the landmark, required carry and remaining uncertainty; retain the exact-landing correction link. Never promote the station to a precise landing merely because it sits near the water. See Landing 18 in `research/kickapoo-review-20261106/decisions.json`.
+
+A georeferenced agency PDF can also locate a documented public facility approximately. Preserve the original PDF and its hash, page number, viewport/control-point metadata, the interpreted map landmark or symbol, the coordinate calculation, and a rendered page showing the context. Check the resulting vicinity against imagery and distinguish nearby facilities before review. Printed symbols may be offset from their actual features; neither PDF georeferencing nor apparent agreement with a river line establishes a surveyed landing, bank side, public carry, or current opening. Keep an `areaCenter` and an exact-landing correction link. The Lower Main Payette example in `research/payette-lower-main-access-20261118/decisions.json` distinguishes BLM's separate Parnell and Boat Ramp accesses, retains the stable access ID, and derives planning miles from printed mile markers independently of the dotted overview.
 
 When a later imagery review contradicts an existing river line, preserve its source and geometry in the research/catalog record, disable its public feature flags and remove the generated public route. Retain independently supported access markers and guide times. Record the dated withdrawal explicitly so historical preservation checks do not silently restore the older approval. A current blockage notice is a separate fact from whether a line follows the river; do not turn a lack of later reports into proof that passage has reopened.
 
@@ -1119,6 +1149,17 @@ python3 tools/build_catalog.py --check
 python3 -m unittest discover -s tests -p 'test_mapped_distance.py'
 ```
 
+### Mileage for a shorter float on a reviewed river channel
+
+Use `reviewed-course-length` when the full stretch lies on a registered,
+imagery-reviewed course on the same river. See the Fort Niobrara to Smith Falls
+section in `catalog/rivers/niobrara-scenic.json`. Record the parent section ID,
+the SHA-256 of its route file, the start and end segment indices and fractions,
+and the unrounded measured miles. Use the algorithm and named endpoint evidence
+described above. Check each landing and the downstream interval against imagery.
+The planner shows approximate channel mileage. Access precision, bank ownership,
+guide times, and current-flow estimates each retain their own evidence.
+
 ### A takeout confirmation does not authorize a launch
 
 Check each endpoint's role against the current managing-agency restrictions,
@@ -1175,3 +1216,95 @@ The local Plover review (`research/plover-access-courses-20261116`) includes a c
 Use `tools/stage_osm_course.py --help` for the source-independent staging command. Save the native OpenStreetMap API 0.6 XML snapshot under `research/`, with the exact bounded map-query URL. Supply an explicit JSON list of `wayId`, `wayVersion`, `fromNodeIndex` and `toNodeIndex` parts. Original river-way order and shared node IDs are required; the adapter does not infer branches or invent connectors. Review the entire course against imagery before approving it.
 
 OSM geometry is a river-course source, not proof of public landings. These records must remain `river-course-overview`, retain ODbL attribution and link, and cannot enable land overlays, calculator distance or GPS remaining time. Approval binds each source part and every saved imagery frame to hashes. Changed source geometry, access snapshots, review evidence or license withdraws that approval. Leidl–Icehouse is the first reviewed pilot; its local bank-point simplifications are disclosed on the map.
+
+### Facility row IDs can change after agency refreshes
+
+Retain Float ETA’s stable access ID when an agency renumbers its GIS rows. An empty query for a historical `OBJECTID` proves only that the old row no longer resolves; it does not prove a closure. Prefer a documented GlobalID. If the layer has no persistent ID, use an exact facility-name, facility-type and public-status filter, then require one matching feature and compare its identity, geometry and restrictions with the saved evidence before changing a citation. Never substitute the nearest parking lot or accept multiple matches automatically. Preserve the previous record and query response under research.
+
+The November 2026 WGFD facility refresh renumbered Salt River A/G Lane’s boat ramp from 23929 to 24498 with matching coordinates. Its repaired query uses `PAA_Name='Salt River-A/G Lane' AND FacilityType='Boat Ramp' AND PublicView='Public'`. See `research/salt-upper-osm-courses-20261118/decisions.json`. Clark’s Barn and Upper Burton parking features also persist under new row IDs, but their facility pages conflict with the river inventory about boating use. Finding a matching parking feature does not resolve that separate permission question.
+
+The complete WGFD citation-only audit is saved in `research/wyoming-facility-citations-20261118/audit.json`. It compares the hash-verified October 27 source snapshot with all 569 features returned by the current layer, then fetches every proposed replacement query to confirm one identical public feature. Its 56 accepted repairs change citations only; the original access-review dates, coordinates, statuses and map decisions remain unchanged. The two duplicate-identity records (Baggot Rocks parking and Foote ramps) require separate review and were not replaced automatically. Closed reviews freeze their source snapshots; use a new batch for another refresh.
+
+### Documented portage versus a continuous river route
+
+Access-map availability is separate from approval of a through trip. A primary guide can establish a public carry and relaunch while the exact carry geometry, current passage conditions, trip distance or duration remain unresolved. In that case, retain independent endpoint coordinates, display the mandatory carry warning and the guide’s actual age, keep the continuous course disabled, and use a distance review to withhold trip estimates until reviewed. Never draw a continuous river line over the dam. Indianford is the bounded example in `research/indianford-portage-access-20261118/decisions.json`: the full district-hosted historical guide was rendered and inspected; an inaccessible 2026 county document and its search excerpt were not used as approval evidence.
+
+
+### Agency geometry and coordinate attributes can disagree
+
+An agency feature can return a map geometry and separate latitude/longitude attributes that disagree. Preserve both, their field names, the requested spatial reference, source snapshot and stable facility ID. Calculate and record the separation rather than silently overwriting a reviewed marker with the other pair. Neither field is automatically the newer survey or the exact shoreline landing. Keep existing approximate precision unless independent evidence supports a more precise change.
+
+The lower Wolf River review is a concrete example: DNR records3243 and3245 return geometry matching the existing facility-area markers, while their latitude/longitude attributes differ by about370m and116m. `research/wolf-lower-osm-courses-20261118/source-coordinate-findings.json` records both pairs and the comparison. The source discrepancy does not authorize a coordinate move, access promotion or new bank-side instruction.
+
+
+### Cross-check cloud-covered course segments
+
+Clouds, haze and canopy can hide a bend even when a river-line candidate passes its geometry checks. Keep the candidate disabled until the obscured part can be assessed. An independent public state or county orthoimagery service can supply a second view. Save the service metadata, exact image request, extent, raw pixels, overlay, attribution and hashes; inspect the affected course and endpoint views. Do not infer an acquisition date from a mosaic name such as “Latest”, or treat a clear image as current navigability or access permission.
+
+`research/wolf-lower-osm-courses-20261118/imagery/dnr-crosscheck-receipts.json` is the bounded example: eight WI DNR leaf-off views cross-check bends obscured in the standard imagery. The site’s basemap provider and account are unchanged; these images are research evidence only.
+
+
+### A valid facility can be the wrong starting point for a trip
+
+Keep facility validity separate from an itinerary’s access and barrier review. A public reservoir ramp is not a downstream river launch just because it shares the dam’s name. Preserve its stable ID and independently sourced location; hold the affected itinerary until a documented downstream launch or authorized carry is established. Do not move the ramp pin across the dam or downgrade an otherwise valid reservoir facility to solve a section problem.
+
+`research/chippewa-winter-access-recheck-20261118/decisions.json` is the example: DNR landing1569 serves the reservoir above Chippewa Reservoir (Winter) Dam. The existing long downstream itinerary stays held, with its original distance metadata, while the explanation now identifies the side-of-dam mismatch. A bounded landing query’s lack of another feature is not proof that no access exists outside the query or inventory.
+
+### Historic dam removal is not present-day crossing clearance
+
+Resolve the named structure, river and location before applying a removal statement. Germania’s nineteenth-century dam was removed in 1902, but the agency describes a separate current Lower Dike dam built in 1959. The former Grand River Lock and Dam on the Upper Fox is different from Grand River Marsh Dam. Archive the primary page and map together; keep any exact-trip access hold when the current barrier or authorized carry remains unresolved. Seasonal refuge exclusions are separate from public ownership or a landing symbol. The bounded local example is `research/marsh-dam-access-recheck-20261118/triage.json`.
+
+### Forest Service boating-site identities and approximate markers
+
+The public USFS Recreation Infrastructure service can identify boating facilities that are absent from the more selective Recreation Opportunities layer. Save the layer metadata, bounded discovery query and a fresh identity-filtered response using `site_cn`; do not cite mutable `objectid` values. Match the facility name and `site_type`, not just the nearest recreation point. A campground, fishing site, trailhead and boating site can be separate records at the same river bend.
+
+The local Greek Creek review uses `site_cn=4797617010602` (Greek Creek Pull-out) and `site_cn=5855.000681` (HWY191 Storm Castle Boater Takeout), each explicitly a `BOATING SITE`. The campground terrace and upstream Storm Castle River Access are different sites. Original agency facility geometry supports an `access-verified` Area marker, without claiming an exact water-edge landing, bank side or trailer ramp. A river-wide `verified` audit still requires exact endpoints; leave it pending when only approximate facilities are supported. Inventory `OPEN` is not a current field-condition guarantee. Preserve unreviewed mileage under `distanceReview`, which continues to block trip-time estimates even when an endpoint map and separately reviewed dotted overview are available.
+
+Evidence and the complete local review are in `research/gallatin-canyon-access-recheck-20261118/`. The public source is `https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_RecInfraRecreationSites_02/MapServer/0`.
+
+### A GIS status flag does not override a current facility closure
+
+Cross-check the recreation inventory against the managing agency's current site page and closure orders. The local Rock Creek recheck found the USFS infrastructure inventory saying `OPEN` for Harry's Flat and Dalles, while their current Forest Service pages explicitly say `Site Closed` after the 2026 season. Harry's Flat's documented hardened river ramp does not remove that availability conflict. Bitterroot Flat is a separate campground with different off-season conditions; its availability cannot clear Harry's Flat. The Valley of the Moon row is a `FISHING SITE`, which cannot alone certify a boat landing. Preserve conflicting source values and keep the affected trip held while the exact landing, seasonal boat access or carry remains unresolved. A road-motor restriction also must not be restated as closure of the whole river.
+
+Saved source responses and bounded findings: `research/rock-creek-usfs-access-recheck-20261118/triage.json`.
+
+### Refresh the local review exports after catalog changes
+
+After the normal catalog and route build, refresh and check the local work inventory:
+
+```sh
+python3 tools/build_review_queue.py
+python3 tools/build_review_queue.py --check
+```
+
+This produces `research/national-review.json`, the per-state files in `research/readiness/`, and `research/held-access-review.json`. The last file separates held sections with documented endpoint records from sections needing endpoint evidence, grouping the latter by stable access ID across all affected sections and states. Preserve each section's actual blocker: a documented endpoint does not establish a usable portage, clear a closure, approve distance or release a float.
+
+The export records route file/scope and explicit review requirements. Its timing-model label uses the same gauge-relationship rules as the app: reference-only and missing gauges cannot become live timing models. An `existing-model` label indicates model support, not a current discharge reading or a verified trip duration.
+
+This command reads local catalog and research files and compares archived agency snapshots. It does not refresh agency data, verify current access, change pins, approve evidence or publish. Run it again after adding states, correcting access records or adding paths so the research assistant receives the current work list. The private review screen remains loopback-only and separate from the public website.
+
+### Riverfront site boundaries
+
+A reviewed course can carry a separate administrative-area overlay. Use
+`landEvidence.kind = "riverfront-areas"` for agency-mapped site boundaries.
+Keep Montana trust-land access classifications in their existing format.
+For each new source, save the public layer metadata, exact query, original
+polygons and area-specific rules links. Screen out sites several kilometres
+inland. Clip the remaining polygons to the float corridor and compare every
+included site's river frontage against imagery. The corridor width is a display
+crop. A polygon inside it still needs evidence that it reaches the river.
+
+Save the source and geometry hashes, corridor width in metres, reviewed site
+IDs and review images with the route. A site has a name, source ID and HTTPS
+area rules link. The separate put-in and take-out markers identify documented
+facilities. An administrative-area polygon provides context about the site,
+with no inferred permission to land, camp or cross private property.
+
+For a documented public riverfront facility, start with a small spatial parcel
+query around the facility and riverbank. Review the recorded owner on the
+returned parcels. Owner-name searches can miss local and state agencies filed
+under other names, as happened at Alderson Mini Park and Watoga State Park.
+Save the query and selected public parcel IDs with the evidence. Compare the
+parcel against the managing agency's site map and dated imagery, then show only
+the portion of the dry riverfront you can document. Look up access permission
+separately.

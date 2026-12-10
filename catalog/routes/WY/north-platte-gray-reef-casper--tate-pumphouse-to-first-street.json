@@ -1,0 +1,192 @@
+{
+  "version": 1,
+  "state": "WY",
+  "riverId": "north-platte-gray-reef-casper",
+  "sectionId": "tate-pumphouse-to-first-street",
+  "status": "reviewed",
+  "scope": "river-course-overview",
+  "source": {
+    "name": "OpenStreetMap original river ways",
+    "url": "https://api.openstreetmap.org/api/0.6/map?bbox=-106.355,42.842,-106.31,42.867",
+    "checkedOn": "2026-11-18",
+    "streamId": "North Platte River — Gray Reef to Casper and Glenrock",
+    "evidenceFile": "research/north-platte-casper-osm-courses-20261118/sources/osm.xml",
+    "sha256": "d4f6c0b235f344e08655ab7ba9a5e7b08d7c8104c3c6e783cc50c76402c5c196"
+  },
+  "license": {
+    "name": "ODbL 1.0",
+    "url": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "attribution": "© OpenStreetMap contributors",
+    "attributionUrl": "https://www.openstreetmap.org/copyright"
+  },
+  "putIn": {
+    "name": "Tate Pumphouse (North Platte)",
+    "lat": 42.845155,
+    "lon": -106.349991
+  },
+  "takeOut": {
+    "name": "First Street (North Platte)",
+    "lat": 42.85282485170826,
+    "lon": -106.33112159862392
+  },
+  "catalogMiles": 1.2,
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        -106.35000110733093,
+        42.84478487094833
+      ],
+      [
+        -106.3480344,
+        42.844756
+      ],
+      [
+        -106.3447943,
+        42.8454168
+      ],
+      [
+        -106.3414469,
+        42.8459202
+      ],
+      [
+        -106.3400951,
+        42.8460932
+      ],
+      [
+        -106.3380137,
+        42.8466753
+      ],
+      [
+        -106.3357821,
+        42.8474619
+      ],
+      [
+        -106.3342371,
+        42.8482957
+      ],
+      [
+        -106.3332501,
+        42.8491295
+      ],
+      [
+        -106.3326493,
+        42.8502465
+      ],
+      [
+        -106.3323274,
+        42.8515993
+      ],
+      [
+        -106.3316408,
+        42.8529522
+      ],
+      [
+        -106.33156679172124,
+        42.853036045219
+      ]
+    ]
+  },
+  "direction": {
+    "method": "osm-original-river-way-order",
+    "parts": [
+      {
+        "wayId": "407208029",
+        "wayVersion": 7,
+        "fromNodeIndex": 0,
+        "toNodeIndex": 185
+      }
+    ],
+    "clip": {
+      "start": {
+        "segment": 12,
+        "fraction": 0.08346195780918826
+      },
+      "end": {
+        "segment": 23,
+        "fraction": 0.07838199401814867
+      }
+    }
+  },
+  "features": {
+    "display": true,
+    "landOverlay": false,
+    "distanceEstimate": false,
+    "remainingTime": false
+  },
+  "note": "Approximate North Platte River course from original OpenStreetMap nodes. Bars, banks and channels may differ. Access markers identify facility areas; exact shoreline connections are not drawn. Planning distance and timing are unchanged. Tate Pumphouse is beside Casper Whitewater Park; the dashed line does not show how to run its in-river structures.",
+  "checks": {
+    "metrics": {
+      "routeMiles": 1.2089,
+      "endpointOffsetsMeters": [
+        41.2,
+        43.2
+      ],
+      "mileageDifferencePercent": 0.74,
+      "maxSegmentMeters": 278.6,
+      "vertices": 13
+    },
+    "issues": []
+  },
+  "osmReview": {
+    "fullCourse": {
+      "file": "research/north-platte-casper-osm-courses-20261118/tate-pumphouse-to-first-street-candidate/full-course-review.json",
+      "sha256": "aeb94d3419a222f40fa382d2dc11274aa947fece87afca2cd42674648e42e738"
+    },
+    "parts": [
+      {
+        "part": {
+          "wayId": "407208029",
+          "wayVersion": 7,
+          "fromNodeIndex": 0,
+          "toNodeIndex": 185
+        },
+        "reason": "Original North Platte main-channel node order retained; all overlapping panels and endpoint contexts reviewed. No fabricated shoreline connection or side-channel substitution.",
+        "imageryEvidence": [
+          {
+            "file": "research/north-platte-casper-osm-courses-20261118/imagery/tate-pumphouse-to-first-street-course-1.jpg",
+            "sha256": "35640a2400635897019358a70c8a9e2305317ad7021525e13976e894eed2cb8f"
+          },
+          {
+            "file": "research/north-platte-casper-osm-courses-20261118/imagery/tate-pumphouse-to-first-street-course-2.jpg",
+            "sha256": "4f0d8125baf8300ff78d7b6899ea6733bb8b7fbb1919e9411aa6608005853c72"
+          },
+          {
+            "file": "research/north-platte-casper-osm-courses-20261118/imagery/tate-pumphouse-to-first-street-course-3.jpg",
+            "sha256": "0e1a61b67e3ff94f69ccdf5553dd5d2c0249a4b7335e9af1635c919f2f374806"
+          },
+          {
+            "file": "research/north-platte-casper-osm-courses-20261118/imagery/tate-pumphouse-to-first-street-putIn.jpg",
+            "sha256": "9b3b5b46b836e9e6b3c469d683ac00f47203c551c178aa6bed8616a586d075f2"
+          },
+          {
+            "file": "research/north-platte-casper-osm-courses-20261118/imagery/tate-pumphouse-to-first-street-takeOut.jpg",
+            "sha256": "ddceb2711bfd6a8871963c90ebf016e8f1d42183ed4dc38f08c25b478dd9b82d"
+          }
+        ]
+      }
+    ]
+  },
+  "review": {
+    "checkedOn": "2026-11-18",
+    "reviewer": "Float ETA full imagery and WGFD facility-source review",
+    "evidenceFile": "research/north-platte-casper-osm-courses-20261118/decisions.json",
+    "note": "All course and endpoint panels inspected. Approximate overview only; no field verification or timing approval."
+  },
+  "overviewReview": {
+    "signature": "6d6b52910c1e13a5aa42c3484433c5e4b8a1e517c4520c4deb9d2ba0e23519cb",
+    "acceptedIssues": {},
+    "routeReview": null,
+    "note": "Approximate North Platte River course from original OpenStreetMap nodes. Bars, banks and channels may differ. Access markers identify facility areas; exact shoreline connections are not drawn. Planning distance and timing are unchanged. Tate Pumphouse is beside Casper Whitewater Park; the dashed line does not show how to run its in-river structures.",
+    "connections": {
+      "putIn": {
+        "status": "not-mapped",
+        "note": "Existing facility area retained; exact shoreline, walking and driving connections are not mapped."
+      },
+      "takeOut": {
+        "status": "not-mapped",
+        "note": "Existing facility area retained; exact shoreline, walking and driving connections are not mapped."
+      }
+    }
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "version": 1,
+  "state": "WI",
+  "riverId": "wisconsin-river-middle",
+  "status": "reviewed",
+  "scope": "river-course-overview",
+  "sectionId": "merrill-dam-to-riverside",
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        -89.68390826131278,
+        45.17855972502066
+      ],
+      [
+        -89.68335130583662,
+        45.17817979045696
+      ],
+      [
+        -89.68256977153942,
+        45.177989822224426
+      ],
+      [
+        -89.68094831245162,
+        45.17792966548534
+      ],
+      [
+        -89.67932685336378,
+        45.17786950868266
+      ],
+      [
+        -89.67835667285692,
+        45.17773653026182
+      ],
+      [
+        -89.67746734072563,
+        45.17750223419331
+      ],
+      [
+        -89.67609740991735,
+        45.17689116018124
+      ],
+      [
+        -89.67472747910907,
+        45.17628007961149
+      ]
+    ]
+  },
+  "direction": {
+    "method": "reviewed-section-interval",
+    "clip": {
+      "start": {
+        "segment": 0,
+        "fraction": 0.0
+      },
+      "end": {
+        "segment": 8,
+        "fraction": 0.0
+      }
+    }
+  },
+  "source": {
+    "kind": "reviewed-section-interval",
+    "name": "Float ETA · reviewed Merrill to Brokaw course",
+    "streamId": "Wisconsin River — Merrill to Brokaw",
+    "url": "https://wvic.com/wisconsin-river-canoe-trail",
+    "checkedOn": "2026-11-28",
+    "evidenceFile": "research/wisconsin-middle-intake-20261128/merrill-dam-to-riverside/parent-source.json",
+    "sha256": "63b8b40732819986de7745793dd0c51151a56ef35857c813077e3d0f9d5d9bba"
+  },
+  "catalogMiles": 0.5,
+  "putIn": {
+    "name": "Merrill Dam downstream carry-in",
+    "lon": -89.683888,
+    "lat": 45.178587
+  },
+  "takeOut": {
+    "name": "Riverside Park boat ramp in Merrill",
+    "lon": -89.675105,
+    "lat": 45.175744
+  },
+  "features": {
+    "display": true,
+    "landOverlay": true,
+    "distanceEstimate": false,
+    "remainingTime": false
+  },
+  "review": {
+    "checkedOn": "2026-11-28",
+    "reviewer": "Float ETA · Merrill to Brokaw",
+    "fullCourse": {
+      "file": "research/wisconsin-middle-intake-20261128/merrill-dam-to-riverside/course-review.json",
+      "sha256": "606fe3fb5a738ed00e520d348166ea0631e158abda4230622010b81ac4257967"
+    },
+    "note": "Reviewed with the 2024 NAIP summer flight, county leaf-off imagery, two water-trail guides and local access records."
+  },
+  "note": "Pins mark the access areas. The dotted path follows the main channel as seen in aerial imagery. The line shows a planning route around islands. Channels and exposed rocks vary with water level. Shading shows public ownership along the bank. Check posted rules before landing. Imagery: Wisconsin Department of Natural Resources and county imagery partners.",
+  "landEvidence": {
+    "kind": "riverfront-areas",
+    "file": "research/wisconsin-middle-intake-20261128/merrill-dam-to-riverside/bank-frontage.geojson",
+    "sha256": "f5eb1540f5b2246d230a4760370169f601abea116aead3f0f5692a3a95ffec78",
+    "sourceName": "Wisconsin Statewide Parcel Initiative and Marathon County Land Information",
+    "url": "https://services3.arcgis.com/n6uYoouQZW75n5WI/arcgis/rest/services/Wisconsin_Statewide_Parcels_DB/FeatureServer/0",
+    "checkedOn": "2026-11-28",
+    "routeSha256": "739809bf5cac79e4c1ee216e74d1030fc661d676024c145b231c8ddf45894abf",
+    "corridorMeters": 115,
+    "inputs": [
+      {
+        "file": "research/wisconsin-middle-intake-20261128/sources/public-statewide-parcels.geojson",
+        "sha256": "4e3941bb04bdbe91b078c284559bdd1a7bb3811e43cf39262eaed06c8a819eef"
+      },
+      {
+        "file": "research/wisconsin-middle-intake-20261128/sources/statewide-parcel-source.json",
+        "sha256": "6e98e5b2a3953140f8fb46011b77a760435f724c0b42731b893d5dbfc6a2d045"
+      },
+      {
+        "file": "research/wisconsin-middle-intake-20261128/sources/public-parcels.geojson",
+        "sha256": "a296267751f76c5ea972c43bd24c3d3dbc5fae66244aa46f2a00e9ecd96a81fd"
+      },
+      {
+        "file": "research/wisconsin-middle-intake-20261128/sources/county-parcel-source.json",
+        "sha256": "985ea9c5e11fee9b7ca62b8d7b09606defd80662c1e8ea7a74567c45f013a617"
+      },
+      {
+        "file": "research/wisconsin-middle-intake-20261128/sources/state-river-banks.geojson",
+        "sha256": "1b4eb755525805ce4df1ab2b42b26117db0f15fce3616b2451117505365caa62"
+      }
+    ],
+    "reviewFile": "research/wisconsin-middle-intake-20261128/merrill-dam-to-riverside/riverfront-review.json",
+    "reviewSha256": "71305f5eb6844934949d172381fc35bacbf6dfb417b2f3d310debf5d9fabe5c9"
+  },
+  "checks": {
+    "metrics": {
+      "routeMiles": 0.4885,
+      "endpointOffsetsMeters": [
+        3.4,
+        66.6
+      ],
+      "mileageDifferencePercent": 2.31,
+      "maxSegmentMeters": 127.3,
+      "vertices": 9
+    },
+    "issues": []
+  },
+  "overviewReview": {
+    "signature": "e57af862322485434dc0d5f1a7705bb169bba14c14a6642c939c0a3701d2c947",
+    "routeReview": null,
+    "acceptedIssues": {},
+    "connections": {
+      "putIn": {
+        "status": "not-mapped",
+        "note": "The exact path between the access area and water is approximate."
+      },
+      "takeOut": {
+        "status": "not-mapped",
+        "note": "The exact path between the access area and water is approximate."
+      }
+    },
+    "note": "Pins mark the access areas. The dotted path follows the main channel as seen in aerial imagery. The line shows a planning route around islands. Channels and exposed rocks vary with water level. Shading shows public ownership along the bank. Check posted rules before landing. Imagery: Wisconsin Department of Natural Resources and county imagery partners."
+  }
+}

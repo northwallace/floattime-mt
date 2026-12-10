@@ -5,6 +5,7 @@ River copy is read from public/catalog.json so the calculator and Google
 see the same catalog. No extra dependencies.
 """
 
+from functools import lru_cache
 import json
 import os
 import re
@@ -16,22 +17,32 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 PUBLIC = os.path.join(ROOT, "public")
 SITE = os.environ.get("SITE_URL", "https://www.floateta.com").rstrip("/")
 
-_catalog_cache = None
-_catalog_stamp = None
+@lru_cache(maxsize=2)
+def _load_snapshot(path, stamp):
+    with open(path, encoding="utf-8") as source:
+        data = json.load(source)
+    states = _state_records(data)
+    return data, states, {meta["slug"]: code for code, meta in states.items()}
+
+
+def _snapshot():
+    path = os.path.join(PUBLIC, "catalog.json")
+    return _load_snapshot(path, os.stat(path).st_mtime_ns)
 
 
 def catalog():
-    global _catalog_cache, _catalog_stamp
-    path = os.path.join(PUBLIC, "catalog.json")
-    stamp = os.stat(path).st_mtime_ns
-    if _catalog_cache is None or stamp != _catalog_stamp:
-        with open(path, encoding="utf-8") as f:
-            _catalog_cache = json.load(f)
-        _catalog_stamp = stamp
-    return _catalog_cache
+    return _snapshot()[0]
 
 
-def _state_records():
+def state_records():
+    return _snapshot()[1]
+
+
+def state_for_slug(slug):
+    return _snapshot()[2].get(slug)
+
+
+def _state_records(data):
     copy = {
         "MT": {
             "intro": "Plan classic Madison and Yellowstone day floats, Missouri and Bitterroot fishing runs, and remote Smith River trips across Montana.",
@@ -60,7 +71,7 @@ def _state_records():
     }
     def default_intro(state):
         names = list(dict.fromkeys(r['name'].split(' — ', 1)[0].split(' (', 1)[0]
-                                  for r in catalog()['rivers'] if r['state'] == state['id']))[:6]
+                                  for r in data['rivers'] if r['state'] == state['id']))[:6]
         examples = ', '.join(names)
         return f"Explore {examples} in {state['name']}, with access sources, agency gauges and available planning guidance." if examples else f"Find your next stretch in {state['name']}. Check access and local conditions before launching."
 
@@ -70,15 +81,11 @@ def _state_records():
         "dirDesc": s.get('description') or copy.get(s["id"], {}).get("desc", default_intro(s)),
         "h1": f'{s["name"]} rivers to float',
         "intro": s.get('intro') or copy.get(s["id"], {}).get("intro", default_intro(s))
-    } for s in catalog()["states"]}
-
-
-STATES = _state_records()
-STATE_BY_SLUG = {meta["slug"]: code for code, meta in STATES.items()}
+    } for s in data["states"]}
 
 
 def _state_names():
-    names = [m["name"] for m in STATES.values()]
+    names = [m["name"] for m in state_records().values()]
     return ", ".join(names[:-1]) + ", and " + names[-1] if len(names) > 2 else " and ".join(names)
 
 
@@ -165,12 +172,19 @@ def _notice_html(notice, notice_id=''):
             f'<small>Source checked {esc(notice["checkedOn"])}</small></div>')
 
 
+def _section_label(section, separator=' to '):
+    turnaround = section.get('outAndBack')
+    if turnaround:
+        return f"{section['putIn']} to {turnaround['name']} and back"
+    return section['putIn'] + separator + section['takeOut']
+
+
 def _shared_notices_html(groups, sections):
     if not groups:
         return ''
     cards = []
     for group in groups:
-        links = ''.join(f'<li><a href="#access-{esc(section["id"])}">{esc(section["putIn"])} → {esc(section["takeOut"])}</a></li>'
+        links = ''.join(f'<li><a href="#access-{esc(section["id"])}">{esc(_section_label(section, " → "))}</a></li>'
                         for section in sections if section['id'] in group['sectionIds'])
         cards.append(f'<div>{_notice_html(group["notice"], group["id"])}'
                      f'<details class="advisory-stretches"><summary>Applies to {len(group["sectionIds"])} stretches</summary><ul>{links}</ul></details></div>')
@@ -225,14 +239,15 @@ def _guide_html(section):
 
 
 def _state_meta(river):
-    return STATES.get(river.get("state") or "MT", STATES["MT"])
+    return state_records().get(river.get("state") or "MT", state_records()["MT"])
 
 
 def _distance_html(section):
     e = section.get('distanceEvidence')
     if not e:
         return ''
-    distance = (f'Measured from published map: approximately {section["miles"]:g} mi' if e['method'] == 'mapped-course-length'
+    distance = (f'Approximately {section["miles"]:g} mi along the reviewed river channel' if e['method'] == 'reviewed-course-length'
+                else f'Measured from published map: approximately {section["miles"]:g} mi' if e['method'] == 'mapped-course-length'
                 else f'Published trip length: {e["miles"]:g} mi' if e['method'] == 'published-trip-length'
                 else f'River mile {e["putIn"]["riverMile"]:g} to {e["takeOut"]["riverMile"]:g}')
     return (f'<details class="distance-source"><summary>How this distance was checked</summary>'
@@ -259,7 +274,7 @@ def _lastmod():
 def _head(title, description, path, extra="", json_ld=None, geo=None):
     url = SITE + path
     image = SITE + "/float-eta-share.png"
-    geo = geo or STATES["MT"]
+    geo = geo or state_records()["MT"]
     blocks = []
     if json_ld:
         payload = json_ld if isinstance(json_ld, list) else [json_ld]
@@ -318,8 +333,8 @@ def _nav(active=""):
         cls = ' class="is-active"' if active == key else ""
         return f'<a href="{href}"{cls}>{label}</a>'
 
-    state_links = "\n          ".join(item(f"/?state={m['code']}#calculator", m["name"], m["slug"]) for m in STATES.values())
-    rivers_cls = ' class="is-active"' if active in STATE_BY_SLUG else ""
+    state_links = "\n          ".join(item(f"/?state={m['code']}#calculator", m["name"], m["slug"]) for m in state_records().values())
+    rivers_cls = ' class="is-active"' if state_for_slug(active) else ""
     return f"""  <a class="skip-link" href="#main">Skip to content</a>
   <header class="hero hero-legal">
     <nav class="nav" aria-label="Primary">
@@ -341,7 +356,7 @@ def _nav(active=""):
 
 def _footer():
     year = time.strftime("%Y")
-    states = " ·\n        ".join(f'<a href="/{m["slug"]}">{m["name"]}</a>' for m in STATES.values())
+    states = " ·\n        ".join(f'<a href="/{m["slug"]}">{m["name"]}</a>' for m in state_records().values())
     return f"""  <footer class="footer">
     <div class="footer-inner">
       <a class="brand" href="/"><svg class="brand-wave" viewBox="0 0 32 32" aria-hidden="true"><path d="M3 12c5-5 8 5 13 0s8 5 13 0M3 20c5-5 8 5 13 0s8 5 13 0" fill="none" stroke="currentColor" stroke-width="2.5"/></svg>Float <span>ETA</span></a>
@@ -370,7 +385,7 @@ def _org_schema():
         "url": SITE + "/",
         "logo": SITE + "/icon-512.png",
         "description": f"Live river float-time estimates from USGS streamflow for {_state_names()}, with more states coming.",
-        "areaServed": [{"@type": "State", "name": m["name"]} for m in STATES.values()],
+        "areaServed": [{"@type": "State", "name": m["name"]} for m in state_records().values()],
     }
 
 
@@ -378,7 +393,7 @@ def sitemap_xml():
     lastmod = _lastmod()
     rivers = load_rivers()
     urls = [("/", "1.0", "daily"), ("/directory.html", "0.9", "weekly")]
-    urls += [(f"/{m['slug']}", "0.9", "weekly") for m in STATES.values()]
+    urls += [(f"/{m['slug']}", "0.9", "weekly") for m in state_records().values()]
     urls += [
         ("/about.html", "0.5", "monthly"),
         ("/privacy.html", "0.3", "yearly"),
@@ -413,7 +428,7 @@ def directory_html():
         )
     options = "".join(
         f'<option value="{esc(meta["code"])}">{esc(meta["name"])}</option>'
-        for meta in STATES.values()
+        for meta in state_records().values()
     )
     desc = "Browse every Float ETA river by state, name, put-in, or take-out."
     return (
@@ -437,7 +452,7 @@ def directory_html():
 
 
 def state_html(code):
-    meta = STATES[code]
+    meta = state_records()[code]
     rivers = [r for r in load_rivers() if r.get("state") == code]
     sections = sum(len(r["sections"]) for r in rivers)
     path = f"/{meta['slug']}"
@@ -488,7 +503,7 @@ def state_html(code):
 
     others = ", ".join(
         f'<a href="/{m["slug"]}">{esc(m["name"])} rivers</a>'
-        for c, m in STATES.items() if c != code
+        for c, m in state_records().items() if c != code
     )
     permit = ""
     if meta.get("permitNotice"):
@@ -504,7 +519,7 @@ def state_html(code):
     <div class="hero-content">
       <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / {esc(meta['name'])} rivers</nav>
       <h1>{esc(meta['h1'])}</h1>
-      <p class="hero-sub">{len(rivers)} rivers and {sections} stretches with agency gauge information —
+      <p class="hero-sub">{len(rivers)} river{'s' if len(rivers) != 1 else ''} and {sections} stretch{'es' if sections != 1 else ''}.
         {esc(meta['intro'])}</p>
     </div>
     <div class="hero-wave" aria-hidden="true">
@@ -565,18 +580,18 @@ def river_html(river):
     access_cards = []
     faq_entities = []
     for sec in river["sections"]:
-        hours = None if sec.get("distanceReview") or sec.get("accessReview") else _typical_hours(river, sec["miles"])
+        hours = None if sec.get("distanceReview") or sec.get("accessReview") or sec.get("outAndBack") else _typical_hours(river, sec["miles"])
         time_cell = '~' + _fmt_hours(hours) if hours is not None else 'Live estimate not available'
         time_answer = (
             f"About {_fmt_hours(hours)} in a raft at a reference {int(river['refFlowCfs'])} cfs. The fishing option adds 25 minutes per river mile."
             if hours is not None else 'A live float-time estimate is not available for this stretch. Published guide times, where shown, are separate planning guidance and are not adjusted for current flow, craft or stops.'
         )
-        label = f"{sec['putIn']} to {sec['takeOut']}"
+        label = _section_label(sec)
         distance_cell = ('Distance under review' if sec.get('distanceReview') else
                          f"{'≈ ' if sec.get('distanceEvidence') else ''}{sec['miles']:g} mi{' · unverified' if sec.get('accessReview') else ''}")
         rows.append(f"""
         <tr>
-          <td>{esc(sec['putIn'])} → {esc(sec['takeOut'])}</td>
+          <td>{esc(_section_label(sec, ' → '))}</td>
           <td>{esc(distance_cell)}</td>
           <td>{'Route under review' if sec.get('accessReview') else esc(sec['difficulty'])}</td>
           <td>{esc(time_cell)}{_guide_html(sec)}</td>
@@ -636,10 +651,20 @@ def river_html(river):
                 for side, name in (('putInAccess', 'Put-in'), ('takeOutAccess', 'Take-out')):
                     if sec[side].get('directions'):
                         access_links += f'<br><strong>{name}:</strong> {esc(sec[side]["directions"])}'
+            if sec.get('outAndBack'):
+                access = sec['putInAccess']
+                access_links = (
+                    f'<strong>Launch and return at the same access.</strong> '
+                    f'Turn around on the water at {esc(sec["outAndBack"]["name"])}.<br>'
+                    f'{esc(access.get("directions", ""))} '
+                    f'<a href="{esc(access["sourceUrl"])}" target="_blank" rel="noopener">Launch and return access source</a>'
+                )
             map_url = '/?' + urlencode({'river':river['id'], 'state':river['state'], 'section':sec['id'], 'map':'1'}) + '#calculator'
             map_html = (
                 f'<a class="section-map-link" href="{esc(map_url)}"><span aria-hidden="true">⌖</span>'
-                '<strong>Open this section’s access map</strong><span>Labelled put-in and take-out, satellite imagery and access sources.</span></a>'
+                '<strong>Open this section’s access map</strong>'
+                + ('<span>Launch and return access, water turnaround and satellite imagery.</span>' if sec.get('outAndBack')
+                   else '<span>Labelled put-in and take-out, satellite imagery and access sources.</span>') + '</a>'
             )
         access_cards.append(f"""
         <article class="access-guide" id="access-{esc(sec['id'])}">
@@ -861,7 +886,7 @@ def not_found_html():
   </header>
   <main id="main" class="section">
     <p><a class="btn-primary" href="/#calculator">Open the float calculator</a>
-      &nbsp; {" · ".join(f'<a href="/{m["slug"]}">{m["name"]}</a>' for m in STATES.values())}</p>
+      &nbsp; {" · ".join(f'<a href="/{m["slug"]}">{m["name"]}</a>' for m in state_records().values())}</p>
     <ul class="related-rivers">{links}</ul>
   </main>
 """

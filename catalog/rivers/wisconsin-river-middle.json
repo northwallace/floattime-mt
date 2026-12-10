@@ -1,0 +1,566 @@
+{
+  "id": "wisconsin-river-middle",
+  "name": "Wisconsin River — Merrill to Brokaw",
+  "state": "WI",
+  "timezone": "America/Chicago",
+  "lat": 45.1107082674,
+  "lon": -89.6284081387,
+  "blurb": "Follow the Wisconsin River from below Merrill Dam through wooded islands and the county forest. Five access areas offer floats ending upstream of the old Brokaw Dam.",
+  "gauge": "05395000",
+  "gaugeName": "Wisconsin River at Merrill",
+  "gaugeRelationship": "same-river-reference",
+  "refFlowCfs": null,
+  "refSpeedMph": null,
+  "timing": {
+    "mode": "unavailable",
+    "note": "The Merrill gauge provides flow context. The Great Pinery guide publishes paddling times for selected trips."
+  },
+  "gaugeContext": {
+    "status": "context-only",
+    "sourceName": "USGS · Wisconsin River at Merrill",
+    "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-05395000/",
+    "checkedOn": "2026-11-28",
+    "note": "The trail operator lists this upstream gauge for the reach. No calibrated speed model is available."
+  },
+  "sections": [
+    {
+      "id": "merrill-dam-to-brokaw",
+      "putIn": "Merrill Dam downstream carry-in",
+      "takeOut": "Brokaw Mill boat landing",
+      "putInAccessId": "acc-185cc18e3be65b5eb88e",
+      "takeOutAccessId": "acc-ffe2c01a50a65866b5a1",
+      "miles": 14.2,
+      "difficulty": "Moving water",
+      "notes": "Use the downstream carry-in below Merrill Dam. The portage has a separate upstream take-out. Use the signed Brokaw Mill boat landing. The landing and the road sign have separate locations. Check posted road access when arranging your shuttle.",
+      "notices": [
+        {
+          "title": "Rapids below Merrill Dam",
+          "text": "The carry-in is downstream of Merrill Dam. The canoe trail guide describes rapids immediately below the dam.",
+          "sourceName": "Wisconsin Valley Improvement Company",
+          "sourceUrl": "https://wvic.com/wisconsin-river-canoe-trail",
+          "checkedOn": "2026-11-28"
+        },
+        {
+          "title": "Take out before the old Brokaw Dam",
+          "text": "The river narrows near Granite Heights and the current picks up through Trappe Rapids. The former Brokaw Dam has hazardous remains downstream of this take-out.",
+          "sourceName": "Centennial Canoe Trail · Merrill Dam to Gilbert Park",
+          "sourceUrl": "https://wvic.com/wisconsin-river-canoe-trail",
+          "checkedOn": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "id": "merrill-dam-to-riverside",
+      "putIn": "Merrill Dam downstream carry-in",
+      "takeOut": "Riverside Park boat ramp in Merrill",
+      "putInAccessId": "acc-185cc18e3be65b5eb88e",
+      "takeOutAccessId": "acc-69d9027e17ff53e8990d",
+      "miles": 0.5,
+      "difficulty": "Moving water",
+      "notes": "Use the downstream carry-in below Merrill Dam. The portage has a separate upstream take-out. Use the Riverside Park boat ramp in Merrill.",
+      "notices": [
+        {
+          "title": "Rapids below Merrill Dam",
+          "text": "The carry-in is downstream of Merrill Dam. The canoe trail guide describes rapids immediately below the dam.",
+          "sourceName": "Wisconsin Valley Improvement Company",
+          "sourceUrl": "https://wvic.com/wisconsin-river-canoe-trail",
+          "checkedOn": "2026-11-28"
+        }
+      ],
+      "guideTimes": [
+        {
+          "min": 0.35,
+          "max": 0.35,
+          "unit": "hours",
+          "conditions": "Published paddling time for these two landings. The guide gives no water level or allowance for stops.",
+          "sourceName": "Great Pinery Heritage Waterway",
+          "sourceUrl": "https://wmcpf.org/great-pinery-heritage-waterway/l15-merrill-dam-portage/",
+          "checkedOn": "2026-11-28"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "sourceName": "Float ETA · Wisconsin River main-channel trace",
+        "sourceUrl": "https://wvic.com/wisconsin-river-canoe-trail",
+        "streamId": "Wisconsin River — Merrill to Brokaw",
+        "checkedOn": "2026-11-28",
+        "note": "Mileage follows the mapped river between access areas. Ramp approaches vary with water level.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "merrill-dam-to-brokaw",
+          "parentSha256": "a17df0721812500d818db0efc980faf47cc3c6148d768cacb650d9e30b7cbd43",
+          "interval": {
+            "start": {
+              "segment": 0,
+              "fraction": 0.0
+            },
+            "end": {
+              "segment": 8,
+              "fraction": 0.0
+            }
+          },
+          "measuredMiles": 0.4884722526715933,
+          "reviewNote": "Sliced the imagery-reviewed Merrill to Brokaw course at the documented access areas."
+        },
+        "putIn": {
+          "name": "Merrill Dam downstream carry-in",
+          "lon": -89.683888,
+          "lat": 45.178587,
+          "sourceLocation": "Merrill Dam downstream carry-in"
+        },
+        "takeOut": {
+          "name": "Riverside Park boat ramp in Merrill",
+          "lon": -89.675105,
+          "lat": 45.175744,
+          "sourceLocation": "Riverside Park boat ramp in Merrill"
+        }
+      }
+    },
+    {
+      "id": "merrill-dam-to-playground-lane",
+      "putIn": "Merrill Dam downstream carry-in",
+      "takeOut": "Playground Lane kayak access",
+      "putInAccessId": "acc-185cc18e3be65b5eb88e",
+      "takeOutAccessId": "acc-38b0987be74d5768be3a",
+      "miles": 7.0,
+      "difficulty": "Moving water",
+      "notes": "Use the downstream carry-in below Merrill Dam. The portage has a separate upstream take-out. Use the kayak access at the river end of Playground Lane in the Village of Maine.",
+      "notices": [
+        {
+          "title": "Rapids below Merrill Dam",
+          "text": "The carry-in is downstream of Merrill Dam. The canoe trail guide describes rapids immediately below the dam.",
+          "sourceName": "Wisconsin Valley Improvement Company",
+          "sourceUrl": "https://wvic.com/wisconsin-river-canoe-trail",
+          "checkedOn": "2026-11-28"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "sourceName": "Float ETA · Wisconsin River main-channel trace",
+        "sourceUrl": "https://wvic.com/wisconsin-river-canoe-trail",
+        "streamId": "Wisconsin River — Merrill to Brokaw",
+        "checkedOn": "2026-11-28",
+        "note": "Mileage follows the mapped river between access areas. Ramp approaches vary with water level.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "merrill-dam-to-brokaw",
+          "parentSha256": "a17df0721812500d818db0efc980faf47cc3c6148d768cacb650d9e30b7cbd43",
+          "interval": {
+            "start": {
+              "segment": 0,
+              "fraction": 0.0
+            },
+            "end": {
+              "segment": 118,
+              "fraction": 0.32610796779123596
+            }
+          },
+          "measuredMiles": 7.030120576780403,
+          "reviewNote": "Sliced the imagery-reviewed Merrill to Brokaw course at the documented access areas."
+        },
+        "putIn": {
+          "name": "Merrill Dam downstream carry-in",
+          "lon": -89.683888,
+          "lat": 45.178587,
+          "sourceLocation": "Merrill Dam downstream carry-in"
+        },
+        "takeOut": {
+          "name": "Playground Lane kayak access",
+          "lon": -89.6284081387,
+          "lat": 45.1107082674,
+          "sourceLocation": "Playground Lane kayak access"
+        }
+      }
+    },
+    {
+      "id": "merrill-dam-to-pine-bluff",
+      "putIn": "Merrill Dam downstream carry-in",
+      "takeOut": "Pine Bluff Road county forest landing",
+      "putInAccessId": "acc-185cc18e3be65b5eb88e",
+      "takeOutAccessId": "acc-d41b5bb3067758c38d68",
+      "miles": 8.7,
+      "difficulty": "Moving water",
+      "notes": "Use the downstream carry-in below Merrill Dam. The portage has a separate upstream take-out. Follow Pine Bluff Road to the unimproved county forest landing.",
+      "notices": [
+        {
+          "title": "Rapids below Merrill Dam",
+          "text": "The carry-in is downstream of Merrill Dam. The canoe trail guide describes rapids immediately below the dam.",
+          "sourceName": "Wisconsin Valley Improvement Company",
+          "sourceUrl": "https://wvic.com/wisconsin-river-canoe-trail",
+          "checkedOn": "2026-11-28"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "sourceName": "Float ETA · Wisconsin River main-channel trace",
+        "sourceUrl": "https://wvic.com/wisconsin-river-canoe-trail",
+        "streamId": "Wisconsin River — Merrill to Brokaw",
+        "checkedOn": "2026-11-28",
+        "note": "Mileage follows the mapped river between access areas. Ramp approaches vary with water level.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "merrill-dam-to-brokaw",
+          "parentSha256": "a17df0721812500d818db0efc980faf47cc3c6148d768cacb650d9e30b7cbd43",
+          "interval": {
+            "start": {
+              "segment": 0,
+              "fraction": 0.0
+            },
+            "end": {
+              "segment": 141,
+              "fraction": 0.448923985525938
+            }
+          },
+          "measuredMiles": 8.689594286781112,
+          "reviewNote": "Sliced the imagery-reviewed Merrill to Brokaw course at the documented access areas."
+        },
+        "putIn": {
+          "name": "Merrill Dam downstream carry-in",
+          "lon": -89.683888,
+          "lat": 45.178587,
+          "sourceLocation": "Merrill Dam downstream carry-in"
+        },
+        "takeOut": {
+          "name": "Pine Bluff Road county forest landing",
+          "lon": -89.637823,
+          "lat": 45.08966,
+          "sourceLocation": "Pine Bluff Road county forest landing"
+        }
+      }
+    },
+    {
+      "id": "riverside-to-playground-lane",
+      "putIn": "Riverside Park boat ramp in Merrill",
+      "takeOut": "Playground Lane kayak access",
+      "putInAccessId": "acc-69d9027e17ff53e8990d",
+      "takeOutAccessId": "acc-38b0987be74d5768be3a",
+      "miles": 6.5,
+      "difficulty": "Moving water",
+      "notes": "Use the Riverside Park boat ramp in Merrill. Use the kayak access at the river end of Playground Lane in the Village of Maine.",
+      "notices": [],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "sourceName": "Float ETA · Wisconsin River main-channel trace",
+        "sourceUrl": "https://wvic.com/wisconsin-river-canoe-trail",
+        "streamId": "Wisconsin River — Merrill to Brokaw",
+        "checkedOn": "2026-11-28",
+        "note": "Mileage follows the mapped river between access areas. Ramp approaches vary with water level.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "merrill-dam-to-brokaw",
+          "parentSha256": "a17df0721812500d818db0efc980faf47cc3c6148d768cacb650d9e30b7cbd43",
+          "interval": {
+            "start": {
+              "segment": 8,
+              "fraction": 0.0
+            },
+            "end": {
+              "segment": 118,
+              "fraction": 0.32610796779123596
+            }
+          },
+          "measuredMiles": 6.54164832410881,
+          "reviewNote": "Sliced the imagery-reviewed Merrill to Brokaw course at the documented access areas."
+        },
+        "putIn": {
+          "name": "Riverside Park boat ramp in Merrill",
+          "lon": -89.675105,
+          "lat": 45.175744,
+          "sourceLocation": "Riverside Park boat ramp in Merrill"
+        },
+        "takeOut": {
+          "name": "Playground Lane kayak access",
+          "lon": -89.6284081387,
+          "lat": 45.1107082674,
+          "sourceLocation": "Playground Lane kayak access"
+        }
+      }
+    },
+    {
+      "id": "riverside-to-pine-bluff",
+      "putIn": "Riverside Park boat ramp in Merrill",
+      "takeOut": "Pine Bluff Road county forest landing",
+      "putInAccessId": "acc-69d9027e17ff53e8990d",
+      "takeOutAccessId": "acc-d41b5bb3067758c38d68",
+      "miles": 8.2,
+      "difficulty": "Moving water",
+      "notes": "Use the Riverside Park boat ramp in Merrill. Follow Pine Bluff Road to the unimproved county forest landing.",
+      "notices": [],
+      "guideTimes": [
+        {
+          "min": 4.25,
+          "max": 4.25,
+          "unit": "hours",
+          "conditions": "Published paddling time for these two landings. The guide gives no water level or allowance for stops.",
+          "sourceName": "Great Pinery Heritage Waterway",
+          "sourceUrl": "https://wmcpf.org/great-pinery-heritage-waterway/l16-riverside-park/",
+          "checkedOn": "2026-11-28"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "sourceName": "Float ETA · Wisconsin River main-channel trace",
+        "sourceUrl": "https://wvic.com/wisconsin-river-canoe-trail",
+        "streamId": "Wisconsin River — Merrill to Brokaw",
+        "checkedOn": "2026-11-28",
+        "note": "Mileage follows the mapped river between access areas. Ramp approaches vary with water level.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "merrill-dam-to-brokaw",
+          "parentSha256": "a17df0721812500d818db0efc980faf47cc3c6148d768cacb650d9e30b7cbd43",
+          "interval": {
+            "start": {
+              "segment": 8,
+              "fraction": 0.0
+            },
+            "end": {
+              "segment": 141,
+              "fraction": 0.448923985525938
+            }
+          },
+          "measuredMiles": 8.201122034109519,
+          "reviewNote": "Sliced the imagery-reviewed Merrill to Brokaw course at the documented access areas."
+        },
+        "putIn": {
+          "name": "Riverside Park boat ramp in Merrill",
+          "lon": -89.675105,
+          "lat": 45.175744,
+          "sourceLocation": "Riverside Park boat ramp in Merrill"
+        },
+        "takeOut": {
+          "name": "Pine Bluff Road county forest landing",
+          "lon": -89.637823,
+          "lat": 45.08966,
+          "sourceLocation": "Pine Bluff Road county forest landing"
+        }
+      }
+    },
+    {
+      "id": "riverside-to-brokaw",
+      "putIn": "Riverside Park boat ramp in Merrill",
+      "takeOut": "Brokaw Mill boat landing",
+      "putInAccessId": "acc-69d9027e17ff53e8990d",
+      "takeOutAccessId": "acc-ffe2c01a50a65866b5a1",
+      "miles": 13.7,
+      "difficulty": "Moving water",
+      "notes": "Use the Riverside Park boat ramp in Merrill. Use the signed Brokaw Mill boat landing. The landing and the road sign have separate locations. Check posted road access when arranging your shuttle.",
+      "notices": [
+        {
+          "title": "Take out before the old Brokaw Dam",
+          "text": "The river narrows near Granite Heights and the current picks up through Trappe Rapids. The former Brokaw Dam has hazardous remains downstream of this take-out.",
+          "sourceName": "Centennial Canoe Trail · Merrill Dam to Gilbert Park",
+          "sourceUrl": "https://wvic.com/wisconsin-river-canoe-trail",
+          "checkedOn": "2026-11-28"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "sourceName": "Float ETA · Wisconsin River main-channel trace",
+        "sourceUrl": "https://wvic.com/wisconsin-river-canoe-trail",
+        "streamId": "Wisconsin River — Merrill to Brokaw",
+        "checkedOn": "2026-11-28",
+        "note": "Mileage follows the mapped river between access areas. Ramp approaches vary with water level.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "merrill-dam-to-brokaw",
+          "parentSha256": "a17df0721812500d818db0efc980faf47cc3c6148d768cacb650d9e30b7cbd43",
+          "interval": {
+            "start": {
+              "segment": 8,
+              "fraction": 0.0
+            },
+            "end": {
+              "segment": 237,
+              "fraction": 1.0
+            }
+          },
+          "measuredMiles": 13.693940018057447,
+          "reviewNote": "Sliced the imagery-reviewed Merrill to Brokaw course at the documented access areas."
+        },
+        "putIn": {
+          "name": "Riverside Park boat ramp in Merrill",
+          "lon": -89.675105,
+          "lat": 45.175744,
+          "sourceLocation": "Riverside Park boat ramp in Merrill"
+        },
+        "takeOut": {
+          "name": "Brokaw Mill boat landing",
+          "lon": -89.660277,
+          "lat": 45.033575,
+          "sourceLocation": "Brokaw Mill boat landing"
+        }
+      }
+    },
+    {
+      "id": "playground-lane-to-pine-bluff",
+      "putIn": "Playground Lane kayak access",
+      "takeOut": "Pine Bluff Road county forest landing",
+      "putInAccessId": "acc-38b0987be74d5768be3a",
+      "takeOutAccessId": "acc-d41b5bb3067758c38d68",
+      "miles": 1.7,
+      "difficulty": "Moving water",
+      "notes": "Use the kayak access at the river end of Playground Lane in the Village of Maine. Follow Pine Bluff Road to the unimproved county forest landing.",
+      "notices": [],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "sourceName": "Float ETA · Wisconsin River main-channel trace",
+        "sourceUrl": "https://wvic.com/wisconsin-river-canoe-trail",
+        "streamId": "Wisconsin River — Merrill to Brokaw",
+        "checkedOn": "2026-11-28",
+        "note": "Mileage follows the mapped river between access areas. Ramp approaches vary with water level.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "merrill-dam-to-brokaw",
+          "parentSha256": "a17df0721812500d818db0efc980faf47cc3c6148d768cacb650d9e30b7cbd43",
+          "interval": {
+            "start": {
+              "segment": 118,
+              "fraction": 0.32610796779123596
+            },
+            "end": {
+              "segment": 141,
+              "fraction": 0.448923985525938
+            }
+          },
+          "measuredMiles": 1.6594737100007433,
+          "reviewNote": "Sliced the imagery-reviewed Merrill to Brokaw course at the documented access areas."
+        },
+        "putIn": {
+          "name": "Playground Lane kayak access",
+          "lon": -89.6284081387,
+          "lat": 45.1107082674,
+          "sourceLocation": "Playground Lane kayak access"
+        },
+        "takeOut": {
+          "name": "Pine Bluff Road county forest landing",
+          "lon": -89.637823,
+          "lat": 45.08966,
+          "sourceLocation": "Pine Bluff Road county forest landing"
+        }
+      }
+    },
+    {
+      "id": "playground-lane-to-brokaw",
+      "putIn": "Playground Lane kayak access",
+      "takeOut": "Brokaw Mill boat landing",
+      "putInAccessId": "acc-38b0987be74d5768be3a",
+      "takeOutAccessId": "acc-ffe2c01a50a65866b5a1",
+      "miles": 7.2,
+      "difficulty": "Moving water",
+      "notes": "Use the kayak access at the river end of Playground Lane in the Village of Maine. Use the signed Brokaw Mill boat landing. The landing and the road sign have separate locations. Check posted road access when arranging your shuttle.",
+      "notices": [
+        {
+          "title": "Take out before the old Brokaw Dam",
+          "text": "The river narrows near Granite Heights and the current picks up through Trappe Rapids. The former Brokaw Dam has hazardous remains downstream of this take-out.",
+          "sourceName": "Centennial Canoe Trail · Merrill Dam to Gilbert Park",
+          "sourceUrl": "https://wvic.com/wisconsin-river-canoe-trail",
+          "checkedOn": "2026-11-28"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "sourceName": "Float ETA · Wisconsin River main-channel trace",
+        "sourceUrl": "https://wvic.com/wisconsin-river-canoe-trail",
+        "streamId": "Wisconsin River — Merrill to Brokaw",
+        "checkedOn": "2026-11-28",
+        "note": "Mileage follows the mapped river between access areas. Ramp approaches vary with water level.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "merrill-dam-to-brokaw",
+          "parentSha256": "a17df0721812500d818db0efc980faf47cc3c6148d768cacb650d9e30b7cbd43",
+          "interval": {
+            "start": {
+              "segment": 118,
+              "fraction": 0.32610796779123596
+            },
+            "end": {
+              "segment": 237,
+              "fraction": 1.0
+            }
+          },
+          "measuredMiles": 7.152291693948663,
+          "reviewNote": "Sliced the imagery-reviewed Merrill to Brokaw course at the documented access areas."
+        },
+        "putIn": {
+          "name": "Playground Lane kayak access",
+          "lon": -89.6284081387,
+          "lat": 45.1107082674,
+          "sourceLocation": "Playground Lane kayak access"
+        },
+        "takeOut": {
+          "name": "Brokaw Mill boat landing",
+          "lon": -89.660277,
+          "lat": 45.033575,
+          "sourceLocation": "Brokaw Mill boat landing"
+        }
+      }
+    },
+    {
+      "id": "pine-bluff-to-brokaw",
+      "putIn": "Pine Bluff Road county forest landing",
+      "takeOut": "Brokaw Mill boat landing",
+      "putInAccessId": "acc-d41b5bb3067758c38d68",
+      "takeOutAccessId": "acc-ffe2c01a50a65866b5a1",
+      "miles": 5.5,
+      "difficulty": "Moving water",
+      "notes": "Follow Pine Bluff Road to the unimproved county forest landing. Use the signed Brokaw Mill boat landing. The landing and the road sign have separate locations. Check posted road access when arranging your shuttle.",
+      "notices": [
+        {
+          "title": "Take out before the old Brokaw Dam",
+          "text": "The river narrows near Granite Heights and the current picks up through Trappe Rapids. The former Brokaw Dam has hazardous remains downstream of this take-out.",
+          "sourceName": "Centennial Canoe Trail · Merrill Dam to Gilbert Park",
+          "sourceUrl": "https://wvic.com/wisconsin-river-canoe-trail",
+          "checkedOn": "2026-11-28"
+        }
+      ],
+      "guideTimes": [
+        {
+          "min": 2.75,
+          "max": 2.75,
+          "unit": "hours",
+          "conditions": "Published paddling time for these two landings. The guide gives no water level or allowance for stops.",
+          "sourceName": "Great Pinery Heritage Waterway",
+          "sourceUrl": "https://wmcpf.org/great-pinery-heritage-waterway/l17-wisconsin-county-forest/",
+          "checkedOn": "2026-11-28"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "sourceName": "Float ETA · Wisconsin River main-channel trace",
+        "sourceUrl": "https://wvic.com/wisconsin-river-canoe-trail",
+        "streamId": "Wisconsin River — Merrill to Brokaw",
+        "checkedOn": "2026-11-28",
+        "note": "Mileage follows the mapped river between access areas. Ramp approaches vary with water level.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "merrill-dam-to-brokaw",
+          "parentSha256": "a17df0721812500d818db0efc980faf47cc3c6148d768cacb650d9e30b7cbd43",
+          "interval": {
+            "start": {
+              "segment": 141,
+              "fraction": 0.448923985525938
+            },
+            "end": {
+              "segment": 237,
+              "fraction": 1.0
+            }
+          },
+          "measuredMiles": 5.4928179839481,
+          "reviewNote": "Sliced the imagery-reviewed Merrill to Brokaw course at the documented access areas."
+        },
+        "putIn": {
+          "name": "Pine Bluff Road county forest landing",
+          "lon": -89.637823,
+          "lat": 45.08966,
+          "sourceLocation": "Pine Bluff Road county forest landing"
+        },
+        "takeOut": {
+          "name": "Brokaw Mill boat landing",
+          "lon": -89.660277,
+          "lat": 45.033575,
+          "sourceLocation": "Brokaw Mill boat landing"
+        }
+      }
+    }
+  ]
+}

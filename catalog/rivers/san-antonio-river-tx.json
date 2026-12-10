@@ -1,0 +1,384 @@
+{
+  "id": "san-antonio-river-tx",
+  "name": "San Antonio River — Roosevelt Park to Goliad State Park",
+  "gauge": "08183500",
+  "gaugeName": "San Antonio Rv nr Falls City, TX (USGS 08183500)",
+  "lat": 29.40149,
+  "lon": -98.48832,
+  "refFlowCfs": null,
+  "refSpeedMph": null,
+  "blurb": "San Antonio River: official TPWD paddling-trail accesses, Texas. Official public river-access sites listed by the Texas Parks and Wildlife Department (paddling trails, RACA leases, state-park canoe/kayak launches, and public boat ramps) and, where they apply, the Lower Colorado River Authority, the National Park Service, and the City of New Braunfels.",
+  "state": "TX",
+  "timezone": "America/Chicago",
+  "timing": {
+    "mode": "unavailable",
+    "note": "A reviewed speed and flow calibration is still needed for a live float estimate."
+  },
+  "sections": [
+    {
+      "id": "roosevelt-park-to-concepci-n-park",
+      "putIn": "Roosevelt Park",
+      "takeOut": "Concepción Park",
+      "miles": 1.1,
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "Use the signed canoe and kayak access points. The map shows shoreline access areas and an overview of the river course.",
+      "putInAccessId": "acc-7e2f2dc7bf4f50f297fb",
+      "takeOutAccessId": "acc-34ff269893a9555ea02c",
+      "notices": [
+        {
+          "title": "Put-in",
+          "text": "Use the marked paddler access near Lone Star Boulevard at Roosevelt Park. Look for the blue access marker.",
+          "sourceUrl": "https://www.sariverauthority.org/parks-trails/mission-reach-paddling-trail/",
+          "sourceName": "San Antonio River Authority",
+          "checkedOn": "2026-12-06"
+        },
+        {
+          "title": "Take-out",
+          "text": "Use the designated paddler approach near the end of Theo Parkway if it is open. Check the River Authority’s trail notice before relying on this landing.",
+          "sourceUrl": "https://www.sariverauthority.org/parks-trails/mission-reach-paddling-trail/",
+          "sourceName": "San Antonio River Authority",
+          "checkedOn": "2026-12-06"
+        },
+        {
+          "title": "Temporary trail closures",
+          "text": "Trail work may affect approaches near Concepción Park, Mission San Juan or Mission Espada. Check the River Authority’s current notice and obey posted closures.",
+          "sourceUrl": "https://www.sariverauthority.org/alerts/stem-density-efforts/",
+          "sourceName": "San Antonio River Authority",
+          "checkedOn": "2026-12-06"
+        },
+        {
+          "title": "Paddling chutes",
+          "text": "Scout the marked chutes, check conditions after rain and follow River Authority guidance.",
+          "sourceUrl": "https://www.sariverauthority.org/parks-trails/current-conditions/",
+          "sourceName": "San Antonio River Authority",
+          "checkedOn": "2026-12-06"
+        },
+        {
+          "title": "Allowed watercraft and hours",
+          "text": "The city allows nonmotorized, noninflatable craft in posted areas from sunrise to sunset. Canoe chutes are for kayaks and canoes. Stand-up paddleboards are limited to the city’s designated zones.",
+          "sourceUrl": "https://www.sanantonio.gov/ParksAndRec/Programs-Classes-Fun/Fun-On-Your-Own/Paddling",
+          "sourceName": "City of San Antonio",
+          "checkedOn": "2026-12-06"
+        }
+      ],
+      "routeReview": "The dotted line follows the Mission Reach from Roosevelt Park to Concepción Park.",
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "streamId": "San Antonio River",
+        "sourceName": "Float ETA · imagery-reviewed Mission Reach course",
+        "sourceUrl": "https://www.sariverauthority.org/parks-trails/mission-reach-paddling-trail/",
+        "checkedOn": "2026-12-06",
+        "note": "Planning mileage is rounded from the imagery-reviewed water-point-to-water-point route.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "sectionRouteSha256": "788d42d21e9be38cb21f134f9498c8c9364e79064fa897702a586697560d2413",
+          "measuredMiles": 1.055660819036657,
+          "reviewNote": "Used the same independently labelled launch areas and shared water points across the Mission Reach sections."
+        },
+        "putIn": {
+          "sourceLocation": "Roosevelt Park approximate public paddling access",
+          "name": "Roosevelt Park",
+          "lon": -98.48830707966619,
+          "lat": 29.40147690871909
+        },
+        "takeOut": {
+          "sourceLocation": "Concepción Park approximate public paddling access",
+          "name": "Concepción Park",
+          "lon": -98.49820948752077,
+          "lat": 29.390752692580946
+        }
+      }
+    },
+    {
+      "id": "concepci-n-park-to-padre-park",
+      "putIn": "Concepción Park",
+      "takeOut": "Padre Park",
+      "miles": 2.8,
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "Use the signed canoe and kayak access points. The map shows shoreline access areas and an overview of the river course.",
+      "putInAccessId": "acc-34ff269893a9555ea02c",
+      "takeOutAccessId": "acc-77d32eeffe7f561495bc",
+      "notices": [
+        {
+          "title": "Put-in",
+          "text": "Use the designated paddler approach near the end of Theo Parkway if it is open. Check the River Authority’s trail notice before relying on this landing.",
+          "sourceUrl": "https://www.sariverauthority.org/parks-trails/mission-reach-paddling-trail/",
+          "sourceName": "San Antonio River Authority",
+          "checkedOn": "2026-12-06"
+        },
+        {
+          "title": "Take-out",
+          "text": "Follow the signed park path to the west-bank launch area upstream of the nearby chute. Look for the blue access marker.",
+          "sourceUrl": "https://www.sariverauthority.org/parks-trails/mission-reach-paddling-trail/",
+          "sourceName": "San Antonio River Authority",
+          "checkedOn": "2026-12-06"
+        },
+        {
+          "title": "Temporary trail closures",
+          "text": "Trail work may affect approaches near Concepción Park, Mission San Juan or Mission Espada. Check the River Authority’s current notice and obey posted closures.",
+          "sourceUrl": "https://www.sariverauthority.org/alerts/stem-density-efforts/",
+          "sourceName": "San Antonio River Authority",
+          "checkedOn": "2026-12-06"
+        },
+        {
+          "title": "Paddling chutes",
+          "text": "Scout the marked chutes, check conditions after rain and follow River Authority guidance.",
+          "sourceUrl": "https://www.sariverauthority.org/parks-trails/current-conditions/",
+          "sourceName": "San Antonio River Authority",
+          "checkedOn": "2026-12-06"
+        },
+        {
+          "title": "Allowed watercraft and hours",
+          "text": "The city allows nonmotorized, noninflatable craft in posted areas from sunrise to sunset. Canoe chutes are for kayaks and canoes. Stand-up paddleboards are limited to the city’s designated zones.",
+          "sourceUrl": "https://www.sanantonio.gov/ParksAndRec/Programs-Classes-Fun/Fun-On-Your-Own/Paddling",
+          "sourceName": "City of San Antonio",
+          "checkedOn": "2026-12-06"
+        }
+      ],
+      "routeReview": "The dotted line follows the Mission Reach from Concepción Park to Padre Park.",
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "streamId": "San Antonio River",
+        "sourceName": "Float ETA · imagery-reviewed Mission Reach course",
+        "sourceUrl": "https://www.sariverauthority.org/parks-trails/mission-reach-paddling-trail/",
+        "checkedOn": "2026-12-06",
+        "note": "Planning mileage is rounded from the imagery-reviewed water-point-to-water-point route.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "sectionRouteSha256": "408831c9ed438de8cb514ca4fa3a7fe8c983621f46fcbd4a99b145380632c7f6",
+          "measuredMiles": 2.828530732916409,
+          "reviewNote": "Used the same independently labelled launch areas and shared water points across the Mission Reach sections."
+        },
+        "putIn": {
+          "sourceLocation": "Concepción Park approximate public paddling access",
+          "name": "Concepción Park",
+          "lon": -98.49820948752077,
+          "lat": 29.390752692580946
+        },
+        "takeOut": {
+          "sourceLocation": "Padre Park approximate public paddling access",
+          "name": "Padre Park",
+          "lon": -98.47049909633591,
+          "lat": 29.362819570464243
+        }
+      }
+    },
+    {
+      "id": "padre-park-to-espada-park",
+      "putIn": "Padre Park",
+      "takeOut": "Espada Park",
+      "miles": 1.1,
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "Use the signed canoe and kayak access points. The map shows shoreline access areas and an overview of the river course.",
+      "putInAccessId": "acc-77d32eeffe7f561495bc",
+      "takeOutAccessId": "acc-2aa2585de1fe51559e86",
+      "notices": [
+        {
+          "title": "Put-in",
+          "text": "Follow the signed park path to the west-bank launch area upstream of the nearby chute. Look for the blue access marker.",
+          "sourceUrl": "https://www.sariverauthority.org/parks-trails/mission-reach-paddling-trail/",
+          "sourceName": "San Antonio River Authority",
+          "checkedOn": "2026-12-06"
+        },
+        {
+          "title": "Take-out",
+          "text": "Use the marked Espada Park approach off Mission Parkway, upstream of Espada Dam. Follow posted closures and take out before the dam.",
+          "sourceUrl": "https://www.sariverauthority.org/parks-trails/mission-reach-paddling-trail/",
+          "sourceName": "San Antonio River Authority",
+          "checkedOn": "2026-12-06"
+        },
+        {
+          "title": "Temporary trail closures",
+          "text": "Trail work may affect approaches near Concepción Park, Mission San Juan or Mission Espada. Check the River Authority’s current notice and obey posted closures.",
+          "sourceUrl": "https://www.sariverauthority.org/alerts/stem-density-efforts/",
+          "sourceName": "San Antonio River Authority",
+          "checkedOn": "2026-12-06"
+        },
+        {
+          "title": "Paddling chutes",
+          "text": "Scout the marked chutes, check conditions after rain and follow River Authority guidance.",
+          "sourceUrl": "https://www.sariverauthority.org/parks-trails/current-conditions/",
+          "sourceName": "San Antonio River Authority",
+          "checkedOn": "2026-12-06"
+        },
+        {
+          "title": "Allowed watercraft and hours",
+          "text": "The city allows nonmotorized, noninflatable craft in posted areas from sunrise to sunset. Canoe chutes are for kayaks and canoes. Stand-up paddleboards are limited to the city’s designated zones.",
+          "sourceUrl": "https://www.sanantonio.gov/ParksAndRec/Programs-Classes-Fun/Fun-On-Your-Own/Paddling",
+          "sourceName": "City of San Antonio",
+          "checkedOn": "2026-12-06"
+        }
+      ],
+      "routeReview": "The dotted line follows the Mission Reach from Padre Park to Espada Park.",
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "streamId": "San Antonio River",
+        "sourceName": "Float ETA · imagery-reviewed Mission Reach course",
+        "sourceUrl": "https://www.sariverauthority.org/parks-trails/mission-reach-paddling-trail/",
+        "checkedOn": "2026-12-06",
+        "note": "Planning mileage is rounded from the imagery-reviewed water-point-to-water-point route.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "sectionRouteSha256": "99a45b838331e232a2621db1eb92d5e0708564ab5991b2988c543b315c341bd1",
+          "measuredMiles": 1.0954315861839967,
+          "reviewNote": "Used the same independently labelled launch areas and shared water points across the Mission Reach sections."
+        },
+        "putIn": {
+          "sourceLocation": "Padre Park approximate public paddling access",
+          "name": "Padre Park",
+          "lon": -98.47049909633591,
+          "lat": 29.362819570464243
+        },
+        "takeOut": {
+          "sourceLocation": "Espada Park approximate public paddling access",
+          "name": "Espada Park",
+          "lon": -98.46627455528117,
+          "lat": 29.347687019585216
+        }
+      }
+    },
+    {
+      "id": "espada-park-to-camino-coahuilteca",
+      "putIn": "Espada Park",
+      "takeOut": "Camino Coahuilteca",
+      "miles": 2.4,
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "A Mission Reach itinerary with a required carry around Espada Dam. The full river-course distance includes the gap at the dam.",
+      "putInAccessId": "acc-2aa2585de1fe51559e86",
+      "takeOutAccessId": "acc-3b852ff59cdd59d395b3",
+      "notices": [
+        {
+          "title": "Espada Park put-in",
+          "text": "Use the marked Espada Park approach off Mission Parkway, upstream of Espada Dam. Follow posted closures and take out before the dam.",
+          "sourceUrl": "https://www.sariverauthority.org/parks-trails/mission-reach-paddling-trail/",
+          "sourceName": "San Antonio River Authority",
+          "checkedOn": "2026-12-06"
+        },
+        {
+          "title": "Required portage at Espada Dam",
+          "text": "Exit at the signed access above Espada Dam. The River Authority directs paddlers to carry around the dam and re-enter below Mission Parkway. Check the posted access and carry before launching.",
+          "sourceUrl": "https://www.sariverauthority.org/parks-trails/mission-reach-paddling-trail/",
+          "sourceName": "San Antonio River Authority",
+          "checkedOn": "2026-12-06"
+        },
+        {
+          "title": "Camino Coahuilteca take-out",
+          "text": "Use the marked Camino Coahuilteca take-out south of Loop 410 near Mission Espada. Check the signed approach before launch.",
+          "sourceUrl": "https://tpwd.texas.gov/boating/paddling-trails/south-texas-plains/mission-reach/",
+          "sourceName": "Texas Parks and Wildlife Department",
+          "checkedOn": "2026-12-06"
+        },
+        {
+          "title": "Temporary trail closures",
+          "text": "Trail work near San Juan and Mission Espada may affect access or the carry. Check the River Authority’s notice and obey posted closures.",
+          "sourceUrl": "https://www.sariverauthority.org/alerts/stem-density-efforts/",
+          "sourceName": "San Antonio River Authority",
+          "checkedOn": "2026-12-06"
+        },
+        {
+          "title": "Allowed watercraft and hours",
+          "text": "The city allows nonmotorized, noninflatable craft in posted areas from sunrise to sunset. Canoe chutes are for kayaks and canoes. Stand-up paddleboards are limited to designated zones.",
+          "sourceUrl": "https://www.sanantonio.gov/ParksAndRec/Programs-Classes-Fun/Fun-On-Your-Own/Paddling",
+          "sourceName": "City of San Antonio",
+          "checkedOn": "2026-12-06"
+        }
+      ],
+      "routeReview": "The dotted line stops above Espada Dam and resumes downstream of Mission Parkway.",
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "streamId": "San Antonio River",
+        "sourceName": "Float ETA · imagery-reviewed Mission Reach course",
+        "sourceUrl": "https://www.sariverauthority.org/parks-trails/mission-reach-paddling-trail/",
+        "checkedOn": "2026-12-06",
+        "note": "Planning mileage is rounded from the imagery-reviewed water-point-to-water-point route.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "sectionRouteSha256": "b5043c0044c59ad07e9ecfff4aee6da533c4ef8dc41fa4df1ffeacbae85aa35d",
+          "measuredMiles": 2.389976887189136,
+          "reviewNote": "Used the same independently labelled launch areas and shared water points across the Mission Reach sections."
+        },
+        "putIn": {
+          "sourceLocation": "Espada Park approximate public paddling access",
+          "name": "Espada Park",
+          "lon": -98.46627455528117,
+          "lat": 29.347687019585216
+        },
+        "takeOut": {
+          "sourceLocation": "Camino Coahuilteca approximate public paddling access",
+          "name": "Camino Coahuilteca",
+          "lon": -98.4489684969185,
+          "lat": 29.319568708939663
+        }
+      }
+    },
+    {
+      "id": "camino-coahuilteca-to-loop-1604-river-access-site",
+      "putIn": "Camino Coahuilteca",
+      "takeOut": "Loop 1604 River Access Site",
+      "miles": 16.8,
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "Put-in Camino Coahuilteca: approximate public access area. Take-out Loop 1604 River Access Site: exact agency access pin. Texas: a stream may be public if it is navigable in fact or meets the statutory 30-foot test; the public may use the bed of a navigable stream, but crossing private land to reach it still requires permission. Launch and land only at public accesses. Do not boat over dams or weirs; scout and carry around them. Check current TPWD boating rules, including life-jacket requirements, before you go. Mileage: preliminary, measured along USGS river geometry (no agency mileage for this pair).",
+      "putInAccessId": "acc-3b852ff59cdd59d395b3",
+      "takeOutAccessId": "acc-f7e5c674e05c50de8900"
+    },
+    {
+      "id": "loop-1604-river-access-site-to-cr-125-river-access-site",
+      "putIn": "Loop 1604 River Access Site",
+      "takeOut": "CR 125 River Access Site",
+      "miles": 6.1,
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "Put-in Loop 1604 River Access Site: exact agency access pin. Take-out CR 125 River Access Site: exact agency access pin. Texas: a stream may be public if it is navigable in fact or meets the statutory 30-foot test; the public may use the bed of a navigable stream, but crossing private land to reach it still requires permission. Launch and land only at public accesses. Do not boat over dams or weirs; scout and carry around them. Check current TPWD boating rules, including life-jacket requirements, before you go. Mileage: preliminary, measured along USGS river geometry (no agency mileage for this pair).",
+      "putInAccessId": "acc-f7e5c674e05c50de8900",
+      "takeOutAccessId": "acc-fdd4b932b1bc5b6f90a5"
+    },
+    {
+      "id": "cr-125-river-access-site-to-helton-san-antonio-river-nature-center",
+      "putIn": "CR 125 River Access Site",
+      "takeOut": "Helton - San Antonio River Nature Center",
+      "miles": 5.4,
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "Put-in CR 125 River Access Site: exact agency access pin. Take-out Helton - San Antonio River Nature Center: exact agency access pin. Texas: a stream may be public if it is navigable in fact or meets the statutory 30-foot test; the public may use the bed of a navigable stream, but crossing private land to reach it still requires permission. Launch and land only at public accesses. Do not boat over dams or weirs; scout and carry around them. Check current TPWD boating rules, including life-jacket requirements, before you go. Mileage: preliminary, measured along USGS river geometry (no agency mileage for this pair).",
+      "putInAccessId": "acc-fdd4b932b1bc5b6f90a5",
+      "takeOutAccessId": "acc-44580c3d09a05497986a"
+    },
+    {
+      "id": "helton-san-antonio-river-nature-center-to-highway-59",
+      "putIn": "Helton - San Antonio River Nature Center",
+      "takeOut": "Highway 59",
+      "miles": 120.6,
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "Put-in Helton - San Antonio River Nature Center: exact agency access pin. Take-out Highway 59: approximate area only. Texas: a stream may be public if it is navigable in fact or meets the statutory 30-foot test; the public may use the bed of a navigable stream, but crossing private land to reach it still requires permission. Launch and land only at public accesses. Do not boat over dams or weirs; scout and carry around them. Check current TPWD boating rules, including life-jacket requirements, before you go. Mileage: preliminary, measured along USGS river geometry (no agency mileage for this pair).",
+      "putInAccessId": "acc-44580c3d09a05497986a",
+      "takeOutAccessId": "acc-3116bfadc408581d97c6"
+    },
+    {
+      "id": "highway-59-to-ferry-street",
+      "putIn": "Highway 59",
+      "takeOut": "Ferry Street",
+      "miles": 5.0,
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "Put-in Highway 59: approximate area only. Take-out Ferry Street: exact agency access pin. Texas: a stream may be public if it is navigable in fact or meets the statutory 30-foot test; the public may use the bed of a navigable stream, but crossing private land to reach it still requires permission. Launch and land only at public accesses. Do not boat over dams or weirs; scout and carry around them. Check current TPWD boating rules, including life-jacket requirements, before you go. Mileage: preliminary, measured along USGS river geometry (no agency mileage for this pair).",
+      "putInAccessId": "acc-3116bfadc408581d97c6",
+      "takeOutAccessId": "acc-36848abb375a59cbbfd0"
+    },
+    {
+      "id": "ferry-street-to-goliad-state-park",
+      "putIn": "Ferry Street",
+      "takeOut": "Goliad State Park",
+      "miles": 1.7,
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "Put-in Ferry Street: exact agency access pin. Take-out Goliad State Park: exact agency access pin. Texas: a stream may be public if it is navigable in fact or meets the statutory 30-foot test; the public may use the bed of a navigable stream, but crossing private land to reach it still requires permission. Launch and land only at public accesses. Do not boat over dams or weirs; scout and carry around them. Check current TPWD boating rules, including life-jacket requirements, before you go. Mileage: preliminary, measured along USGS river geometry (no agency mileage for this pair).",
+      "putInAccessId": "acc-36848abb375a59cbbfd0",
+      "takeOutAccessId": "acc-58c77a280c3859c18240"
+    }
+  ],
+  "overviewHazardAreas": [
+    {
+      "name": "Espada Dam and Mission Parkway portage",
+      "lon": -98.46416244665788,
+      "lat": 29.34669506870674,
+      "radiusMeters": 122,
+      "sourceUrl": "https://www.sariverauthority.org/parks-trails/mission-reach-paddling-trail/"
+    }
+  ]
+}

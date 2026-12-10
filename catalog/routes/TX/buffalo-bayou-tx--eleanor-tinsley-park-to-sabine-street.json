@@ -1,0 +1,170 @@
+{
+  "version": 1,
+  "state": "TX",
+  "riverId": "buffalo-bayou-tx",
+  "sectionId": "eleanor-tinsley-park-to-sabine-street",
+  "scope": "river-course-overview",
+  "status": "reviewed",
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        -95.37795394264488,
+        29.761980572995448
+      ],
+      [
+        -95.37773250222803,
+        29.761777621826873
+      ],
+      [
+        -95.37750797229873,
+        29.761552387937225
+      ],
+      [
+        -95.37730340058533,
+        29.76136180501978
+      ],
+      [
+        -95.37710381842598,
+        29.76122753047395
+      ],
+      [
+        -95.37683438251084,
+        29.76112357586321
+      ],
+      [
+        -95.37657991525762,
+        29.761097587193692
+      ],
+      [
+        -95.37632544800441,
+        29.76111924441876
+      ],
+      [
+        -95.37606599119718,
+        29.7611842160659
+      ],
+      [
+        -95.37580154483602,
+        29.761266513425134
+      ],
+      [
+        -95.3755520671368,
+        29.761327153541288
+      ],
+      [
+        -95.3753574745314,
+        29.76136180501978
+      ],
+      [
+        -95.37509302817021,
+        29.761374799321118
+      ],
+      [
+        -95.37481468890721,
+        29.76141045988155
+      ]
+    ]
+  },
+  "catalogMiles": 0.2,
+  "note": "The dotted line follows the reviewed Buffalo Bayou channel from Eleanor Tinsley Park to Sabine Street Access. USDA NAIP, distributed by Microsoft Planetary Computer.",
+  "source": {
+    "kind": "imagery-traced-river-course-v1",
+    "name": "Float ETA · Buffalo Bayou USDA NAIP aerial imagery",
+    "url": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox",
+    "streamId": "Buffalo Bayou",
+    "checkedOn": "2026-12-05",
+    "evidenceFile": "research/buffalo-bayou-downtown-tx-intake-20261204/eleanor-tinsley-park-to-sabine-street/source.json",
+    "sha256": "da580800a69fe2472812327186f83d89c67129eb210d94cd8ea5144f31994a67"
+  },
+  "direction": {
+    "method": "reviewed-imagery-pixel-order",
+    "providerId": "usda-naip-stac-v1",
+    "fragmentIds": [
+      "fragment-1"
+    ],
+    "orientation": "interpreted-downstream"
+  },
+  "features": {
+    "display": true,
+    "landOverlay": true,
+    "distanceEstimate": false,
+    "remainingTime": false
+  },
+  "review": {
+    "fullCourse": {
+      "file": "research/buffalo-bayou-downtown-tx-intake-20261204/local-maps/eleanor-tinsley-park-to-sabine-street-recentered-course-review.json",
+      "sha256": "c53ffd74f1d994e8071bf21bf7abf49c058dc80b21200217b1583d4c7988dc92"
+    },
+    "checkedOn": "2026-12-05",
+    "reviewer": "Float ETA imagery and access review",
+    "note": "The dotted line follows the reviewed Buffalo Bayou channel from Eleanor Tinsley Park to Sabine Street Access. USDA NAIP, distributed by Microsoft Planetary Computer."
+  },
+  "imageryTraceReview": {
+    "fullCourse": {
+      "file": "research/buffalo-bayou-downtown-tx-intake-20261204/local-maps/eleanor-tinsley-park-to-sabine-street-recentered-course-review.json",
+      "sha256": "c53ffd74f1d994e8071bf21bf7abf49c058dc80b21200217b1583d4c7988dc92"
+    }
+  },
+  "landEvidence": {
+    "file": "research/buffalo-bayou-downtown-tx-intake-20261204/eleanor-tinsley-park-to-sabine-street/dry-public-bank.geojson",
+    "sha256": "61e87e4346cb699aaa5caf2c8952f6c01ca094101fbd2de28bbe07b30e1aba9a",
+    "kind": "riverfront-areas",
+    "sourceName": "Houston Parks and Recreation · city park boundaries",
+    "url": "https://services.arcgis.com/NummVBqZSIJKUeVR/ArcGIS/rest/services/Clip_COHGIS_PRD_Park_Boundaries/FeatureServer/0",
+    "corridorMeters": 60,
+    "checkedOn": "2026-12-05",
+    "routeSha256": "8837391f9c75de16786f60578d7881136e60777c1374b97e179cb2b8e976b26c",
+    "inputs": [
+      {
+        "file": "research/buffalo-bayou-downtown-tx-intake-20261204/houston-park-candidates.geojson",
+        "sha256": "2cc8e9de74246756eca31b7dc6fd0c127d3c689f5e8c2f5a7b97eac97e196606"
+      }
+    ],
+    "reviewFile": "research/buffalo-bayou-downtown-tx-intake-20261204/eleanor-tinsley-park-to-sabine-street/bank-review.json",
+    "reviewSha256": "bfba76127c9a851af6aebf58cc5e732282acfa0cf9c4110d3deaa1539255a1cf"
+  },
+  "putIn": {
+    "name": "Eleanor Tinsley Park",
+    "lat": 29.7617,
+    "lon": -95.3783
+  },
+  "takeOut": {
+    "name": "Sabine Street Access",
+    "lat": 29.761537,
+    "lon": -95.374833
+  },
+  "checks": {
+    "metrics": {
+      "routeMiles": 0.2147,
+      "endpointOffsetsMeters": [
+        45.7,
+        14.2
+      ],
+      "mileageDifferencePercent": 7.35,
+      "maxSegmentMeters": 33.1,
+      "vertices": 14
+    },
+    "issues": [
+      "mileage-difference-over-5-percent"
+    ]
+  },
+  "overviewReview": {
+    "signature": "049de474ba17e0bb398f2f7deda3ae20b2ced0e05d532c1279d3cd09d3812a99",
+    "routeReview": "The dotted line follows the reviewed Buffalo Bayou channel from Eleanor Tinsley Park to Sabine Street Access.",
+    "note": "The dotted line follows the reviewed Buffalo Bayou channel from Eleanor Tinsley Park to Sabine Street Access. USDA NAIP, distributed by Microsoft Planetary Computer.",
+    "acceptedIssues": {
+      "mileage-difference-over-5-percent": "Map mileage is rounded to one decimal place. The underlying imagery trace is retained for the overview."
+    },
+    "connections": {
+      "putIn": {
+        "status": "not-mapped",
+        "note": "The dotted route uses a river water point. Follow the designated path from the approximate facility."
+      },
+      "takeOut": {
+        "status": "not-mapped",
+        "note": "The dotted route uses a river water point. Follow the designated path from the approximate facility."
+      }
+    }
+  }
+}

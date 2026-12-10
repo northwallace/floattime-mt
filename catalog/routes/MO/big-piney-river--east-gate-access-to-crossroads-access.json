@@ -1,0 +1,312 @@
+{
+  "version": 1,
+  "state": "MO",
+  "riverId": "big-piney-river",
+  "sectionId": "east-gate-access-to-crossroads-access",
+  "status": "reviewed",
+  "scope": "river-course-overview",
+  "source": {
+    "name": "OpenStreetMap original river ways",
+    "url": "https://api.openstreetmap.org/api/0.6/map?bbox=-92.085,37.75,-92.015,37.80",
+    "checkedOn": "2026-11-18",
+    "streamId": "Big Piney River — Simmons Ford Access to Crossroads Access",
+    "evidenceFile": "research/big-piney-east-crossroads-osm-20261118/sources/osm.xml",
+    "sha256": "d7cd11588b97efd81b337bcc0b3fdeae107d6ea90296877473a31457682e4c40"
+  },
+  "license": {
+    "name": "ODbL 1.0",
+    "url": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "attribution": "© OpenStreetMap contributors",
+    "attributionUrl": "https://www.openstreetmap.org/copyright"
+  },
+  "putIn": {
+    "name": "East Gate Access (USFS)",
+    "lat": 37.764515,
+    "lon": -92.058539
+  },
+  "takeOut": {
+    "name": "Crossroads Access (USFS)",
+    "lat": 37.766662,
+    "lon": -92.017622
+  },
+  "catalogMiles": 3,
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        -92.05883359945634,
+        37.76517811099483
+      ],
+      [
+        -92.0583809,
+        37.7653038
+      ],
+      [
+        -92.0573938,
+        37.7656261
+      ],
+      [
+        -92.0560742,
+        37.7659823
+      ],
+      [
+        -92.053746,
+        37.7666269
+      ],
+      [
+        -92.0517719,
+        37.7671273
+      ],
+      [
+        -92.0501733,
+        37.7674835
+      ],
+      [
+        -92.0493847,
+        37.7679754
+      ],
+      [
+        -92.0491433,
+        37.768357
+      ],
+      [
+        -92.0488483,
+        37.7686581
+      ],
+      [
+        -92.0484138,
+        37.768815
+      ],
+      [
+        -92.0478559,
+        37.7688532
+      ],
+      [
+        -92.0474374,
+        37.7688277
+      ],
+      [
+        -92.0466703,
+        37.7690101
+      ],
+      [
+        -92.0455277,
+        37.7691246
+      ],
+      [
+        -92.0428884,
+        37.7691627
+      ],
+      [
+        -92.0410538,
+        37.7693832
+      ],
+      [
+        -92.0374811,
+        37.769731
+      ],
+      [
+        -92.0353353,
+        37.769714
+      ],
+      [
+        -92.0333505,
+        37.7696801
+      ],
+      [
+        -92.0304322,
+        37.7696631
+      ],
+      [
+        -92.0286834,
+        37.7698497
+      ],
+      [
+        -92.0271063,
+        37.7697479
+      ],
+      [
+        -92.0256257,
+        37.7695189
+      ],
+      [
+        -92.0237696,
+        37.7693663
+      ],
+      [
+        -92.0230508,
+        37.7691627
+      ],
+      [
+        -92.0215595,
+        37.7687726
+      ],
+      [
+        -92.0200253,
+        37.7684249
+      ],
+      [
+        -92.0188665,
+        37.768391
+      ],
+      [
+        -92.0185942,
+        37.7684714
+      ],
+      [
+        -92.01849127272908,
+        37.768501790271706
+      ]
+    ]
+  },
+  "direction": {
+    "method": "osm-original-river-way-order",
+    "parts": [
+      {
+        "wayId": "50219119",
+        "wayVersion": 11,
+        "fromNodeIndex": 0,
+        "toNodeIndex": 543
+      }
+    ],
+    "clip": {
+      "start": {
+        "segment": 181,
+        "fraction": 0.35577137279028437
+      },
+      "end": {
+        "segment": 210,
+        "fraction": 0.16652203675031668
+      }
+    }
+  },
+  "features": {
+    "display": true,
+    "landOverlay": false,
+    "distanceEstimate": false,
+    "remainingTime": false
+  },
+  "note": "Approximate Big Piney River course from original OpenStreetMap nodes. Banks and channels may differ; this is not navigation or a hazard guide. Both markers remain approximate facility areas; shoreline and carry connections are not mapped. Forest Service describes 3 mi while this overview shows 2.29 mi: exact trip mileage is under review. Planning distance is retained and timing remains unavailable.",
+  "checks": {
+    "metrics": {
+      "routeMiles": 2.2905,
+      "endpointOffsetsMeters": [
+        78.1,
+        218.4
+      ],
+      "mileageDifferencePercent": 23.65,
+      "maxSegmentMeters": 316.4,
+      "vertices": 31
+    },
+    "issues": [
+      "endpoint-offset-over-100m",
+      "mileage-difference-over-5-percent"
+    ]
+  },
+  "osmReview": {
+    "fullCourse": {
+      "file": "research/big-piney-east-crossroads-osm-20261118/east-gate-access-to-crossroads-access-candidate/full-course-review.json",
+      "sha256": "e5f971d5e4d5e45cc23df0516fcb7490a83324f0d9d73a041359caa84ecb9028"
+    },
+    "parts": [
+      {
+        "part": {
+          "wayId": "50219119",
+          "wayVersion": 11,
+          "fromNodeIndex": 0,
+          "toNodeIndex": 543
+        },
+        "reason": "Original Big Piney main-river nodes; complete selected course and both approximate access contexts inspected. Shoreline and carry connections remain unmapped.",
+        "imageryEvidence": [
+          {
+            "file": "research/big-piney-east-crossroads-osm-20261118/imagery/east-gate-access-to-crossroads-access-course-1.jpg",
+            "sha256": "a688ea8354479a51ce181b5485481fbaaf33ac8fdb0e67ec5fec1012d82a6e62"
+          },
+          {
+            "file": "research/big-piney-east-crossroads-osm-20261118/imagery/east-gate-access-to-crossroads-access-course-2.jpg",
+            "sha256": "08efd0c17265343c6ab93fc5f2bfb30c00492ab615762d027fade8abc9802a7c"
+          },
+          {
+            "file": "research/big-piney-east-crossroads-osm-20261118/imagery/east-gate-access-to-crossroads-access-course-3.jpg",
+            "sha256": "73ad28b10d712dbd635c92e50252be47f08d80baef0d336817e48d8e07be7e7f"
+          },
+          {
+            "file": "research/big-piney-east-crossroads-osm-20261118/imagery/east-gate-access-to-crossroads-access-course-4.jpg",
+            "sha256": "1adb17412350385c418ba477b8bd8ef24809fec51690aabf124edf441c0e217b"
+          },
+          {
+            "file": "research/big-piney-east-crossroads-osm-20261118/imagery/east-gate-access-to-crossroads-access-course-5.jpg",
+            "sha256": "6a689932fe813f1b918b4051c6d45d80dbec5f2c6360e77febf8be787bec709b"
+          },
+          {
+            "file": "research/big-piney-east-crossroads-osm-20261118/imagery/east-gate-access-to-crossroads-access-putIn.jpg",
+            "sha256": "a30012ec07a3a6a5e18320d697634ea0896e72adbad978cc68e17a00e09bfcda"
+          },
+          {
+            "file": "research/big-piney-east-crossroads-osm-20261118/imagery/east-gate-access-to-crossroads-access-takeOut.jpg",
+            "sha256": "a0e608653698b75c52e6add429c5a6c56342691129405f67673231960bd9c9eb"
+          }
+        ]
+      }
+    ]
+  },
+  "distanceDiscrepancyReview": {
+    "planningDistanceReview": "The Forest Service describes East Gate–Crossroads as a 3-mile paddle. The reviewed original river-line overview near the retained approximate facility markers measures about 2.29 miles. The Crossroads marker is inland and exact shoreline/carry connections are not mapped. Exact trip mileage remains unresolved; the 3-mile planning value is retained as agency guidance, not replaced by the line length. Trip-time estimates remain unavailable for this section.",
+    "note": "Complete original-source course and both endpoints reviewed. Preserve the actual23.65percent discrepancy with the Forest Service3mi trip, rather than adjusting source vertices, moving inland area markers or silently replacing planning miles. Exact landing-to-landing distance is unresolved; display only.",
+    "imageryEvidence": [
+      {
+        "file": "research/big-piney-east-crossroads-osm-20261118/imagery/east-gate-access-to-crossroads-access-course-1.jpg",
+        "sha256": "a688ea8354479a51ce181b5485481fbaaf33ac8fdb0e67ec5fec1012d82a6e62"
+      },
+      {
+        "file": "research/big-piney-east-crossroads-osm-20261118/imagery/east-gate-access-to-crossroads-access-course-2.jpg",
+        "sha256": "08efd0c17265343c6ab93fc5f2bfb30c00492ab615762d027fade8abc9802a7c"
+      },
+      {
+        "file": "research/big-piney-east-crossroads-osm-20261118/imagery/east-gate-access-to-crossroads-access-course-3.jpg",
+        "sha256": "73ad28b10d712dbd635c92e50252be47f08d80baef0d336817e48d8e07be7e7f"
+      },
+      {
+        "file": "research/big-piney-east-crossroads-osm-20261118/imagery/east-gate-access-to-crossroads-access-course-4.jpg",
+        "sha256": "1adb17412350385c418ba477b8bd8ef24809fec51690aabf124edf441c0e217b"
+      },
+      {
+        "file": "research/big-piney-east-crossroads-osm-20261118/imagery/east-gate-access-to-crossroads-access-course-5.jpg",
+        "sha256": "6a689932fe813f1b918b4051c6d45d80dbec5f2c6360e77febf8be787bec709b"
+      },
+      {
+        "file": "research/big-piney-east-crossroads-osm-20261118/imagery/east-gate-access-to-crossroads-access-putIn.jpg",
+        "sha256": "a30012ec07a3a6a5e18320d697634ea0896e72adbad978cc68e17a00e09bfcda"
+      },
+      {
+        "file": "research/big-piney-east-crossroads-osm-20261118/imagery/east-gate-access-to-crossroads-access-takeOut.jpg",
+        "sha256": "a0e608653698b75c52e6add429c5a6c56342691129405f67673231960bd9c9eb"
+      }
+    ]
+  },
+  "review": {
+    "checkedOn": "2026-11-18",
+    "reviewer": "Float ETA original-source/full imagery and Forest Service facility review",
+    "evidenceFile": "research/big-piney-east-crossroads-osm-20261118/decisions.json",
+    "note": "Full course and endpoint context inspected; display-only river overview with explicit unresolved planning distance."
+  },
+  "overviewReview": {
+    "signature": "1c7829f0409afc73a187d4d979f6301ea5af6dd4e8dec4ff50e8868644233aac",
+    "acceptedIssues": {
+      "endpoint-offset-over-100m": "Crossroads is an inland approximate facility center218.4m from this native river overview. Agency describes carry-in foot-trail access; exact shoreline and walking connection are not mapped.",
+      "mileage-difference-over-5-percent": "Forest Service3mi trip and2.2905mi native river overview differ23.65percent. Bound planning-distance review keeps the discrepancy visible and timing held."
+    },
+    "routeReview": null,
+    "note": "Approximate Big Piney River course from original OpenStreetMap nodes. Banks and channels may differ; this is not navigation or a hazard guide. Both markers remain approximate facility areas; shoreline and carry connections are not mapped. Forest Service describes 3 mi while this overview shows 2.29 mi: exact trip mileage is under review. Planning distance is retained and timing remains unavailable.",
+    "connections": {
+      "putIn": {
+        "status": "not-mapped",
+        "note": "Existing approximate facility marker retained; no exact shoreline, driving or carry connection is mapped."
+      },
+      "takeOut": {
+        "status": "not-mapped",
+        "note": "Existing approximate facility marker retained; no exact shoreline, driving or carry connection is mapped."
+      }
+    }
+  }
+}

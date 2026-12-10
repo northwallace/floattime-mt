@@ -1,0 +1,310 @@
+{
+  "version": 1,
+  "state": "WY",
+  "riverId": "north-platte-gray-reef-casper",
+  "sectionId": "hartnett-to-bessemer-bend",
+  "status": "reviewed",
+  "scope": "river-course-overview",
+  "source": {
+    "name": "OpenStreetMap original river ways",
+    "url": "https://api.openstreetmap.org/api/0.6/map?bbox=-106.585,42.70,-106.50,42.78",
+    "checkedOn": "2026-11-18",
+    "streamId": "North Platte River — Gray Reef to Casper and Glenrock",
+    "evidenceFile": "research/north-platte-sechrist-osm-courses-20261118/sources/osm.xml",
+    "sha256": "f58340de6ca7a75c942fa0944d65aa29deca623606fdac84fb7bda46180fe4cf"
+  },
+  "license": {
+    "name": "ODbL 1.0",
+    "url": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "attribution": "© OpenStreetMap contributors",
+    "attributionUrl": "https://www.openstreetmap.org/copyright"
+  },
+  "putIn": {
+    "name": "Hartnett (North Platte)",
+    "lat": 42.750421,
+    "lon": -106.520716
+  },
+  "takeOut": {
+    "name": "Bessemer Bend (North Platte)",
+    "lat": 42.771865,
+    "lon": -106.531141
+  },
+  "catalogMiles": 2.2,
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        -106.52080102487275,
+        42.750423229103205
+      ],
+      [
+        -106.5207195,
+        42.7521
+      ],
+      [
+        -106.5226507,
+        42.7535937
+      ],
+      [
+        -106.5257234,
+        42.7543815
+      ],
+      [
+        -106.5273542,
+        42.7549487
+      ],
+      [
+        -106.5292596,
+        42.7553079
+      ],
+      [
+        -106.5322894,
+        42.755623
+      ],
+      [
+        -106.5352935,
+        42.7567952
+      ],
+      [
+        -106.5377225,
+        42.7583329
+      ],
+      [
+        -106.5395078,
+        42.7609229
+      ],
+      [
+        -106.5392503,
+        42.7626558
+      ],
+      [
+        -106.5382032,
+        42.7645462
+      ],
+      [
+        -106.537156,
+        42.7662728
+      ],
+      [
+        -106.5365552,
+        42.7679488
+      ],
+      [
+        -106.5354566,
+        42.7691586
+      ],
+      [
+        -106.5339288,
+        42.7701415
+      ],
+      [
+        -106.5314655,
+        42.7711622
+      ],
+      [
+        -106.53084612103063,
+        42.771671921109615
+      ]
+    ]
+  },
+  "direction": {
+    "method": "osm-original-river-way-order",
+    "parts": [
+      {
+        "wayId": "28270787",
+        "wayVersion": 10,
+        "fromNodeIndex": 0,
+        "toNodeIndex": 217
+      },
+      {
+        "wayId": "284352907",
+        "wayVersion": 5,
+        "fromNodeIndex": 0,
+        "toNodeIndex": 52
+      },
+      {
+        "wayId": "284352912",
+        "wayVersion": 9,
+        "fromNodeIndex": 0,
+        "toNodeIndex": 145
+      }
+    ],
+    "clip": {
+      "start": {
+        "segment": 252,
+        "fraction": 0.04982665790160156
+      },
+      "end": {
+        "segment": 268,
+        "fraction": 0.8171226508746876
+      }
+    }
+  },
+  "features": {
+    "display": true,
+    "landOverlay": false,
+    "distanceEstimate": false,
+    "remainingTime": false
+  },
+  "note": "Approximate North Platte River course from original OpenStreetMap nodes. Bars, banks and channels may differ. Access markers identify facility areas; exact shoreline connections are not drawn. Planning distance and timing are unchanged.",
+  "checks": {
+    "metrics": {
+      "routeMiles": 2.2117,
+      "endpointOffsetsMeters": [
+        6.9,
+        32.3
+      ],
+      "mileageDifferencePercent": 0.53,
+      "maxSegmentMeters": 322.8,
+      "vertices": 18
+    },
+    "issues": []
+  },
+  "osmReview": {
+    "fullCourse": {
+      "file": "research/north-platte-sechrist-osm-courses-20261118/hartnett-to-bessemer-bend-candidate/full-course-review.json",
+      "sha256": "50487cb2fb9f3d8637d8a5a49296b78459c9e886eae1bba5a8cf2487c523287c"
+    },
+    "parts": [
+      {
+        "part": {
+          "wayId": "28270787",
+          "wayVersion": 10,
+          "fromNodeIndex": 0,
+          "toNodeIndex": 217
+        },
+        "reason": "Original North Platte main-channel node order retained; all overlapping panels and endpoint contexts reviewed. No fabricated shoreline connection or side-channel substitution.",
+        "imageryEvidence": [
+          {
+            "file": "research/north-platte-sechrist-osm-courses-20261118/imagery/hartnett-to-bessemer-bend-course-1.jpg",
+            "sha256": "731f89d217835bd8823a7c3e143dfe37252c0e03823572df8477be6c3cea42f3"
+          },
+          {
+            "file": "research/north-platte-sechrist-osm-courses-20261118/imagery/hartnett-to-bessemer-bend-course-2.jpg",
+            "sha256": "fea888abbb7f9780eee3a7b85200a8602d8d9fec709c1b99f69b659300dfed61"
+          },
+          {
+            "file": "research/north-platte-sechrist-osm-courses-20261118/imagery/hartnett-to-bessemer-bend-course-3.jpg",
+            "sha256": "2735bf09a636f263153fb1e1a59ce2eccc0d3f0528d06f4caa3f4c0da4ad6fa2"
+          },
+          {
+            "file": "research/north-platte-sechrist-osm-courses-20261118/imagery/hartnett-to-bessemer-bend-course-4.jpg",
+            "sha256": "fe10e0053acb111a99623773566d37d1f1620ca2f3805a3b3411317d380c3aa3"
+          },
+          {
+            "file": "research/north-platte-sechrist-osm-courses-20261118/imagery/hartnett-to-bessemer-bend-course-5.jpg",
+            "sha256": "617294a9e73c03d36463ce85e8265748c7041d6338836ccbbb76af572b8710be"
+          },
+          {
+            "file": "research/north-platte-sechrist-osm-courses-20261118/imagery/hartnett-to-bessemer-bend-putIn.jpg",
+            "sha256": "b51bbf78f037de674a9d668d2587c2ebc921a5b3c3079cfa336fda7355498b4f"
+          },
+          {
+            "file": "research/north-platte-sechrist-osm-courses-20261118/imagery/hartnett-to-bessemer-bend-takeOut.jpg",
+            "sha256": "58a7e9b63064b86524eb8b61ed95a5219c07e62749aebba37c138cf441997682"
+          }
+        ]
+      },
+      {
+        "part": {
+          "wayId": "284352907",
+          "wayVersion": 5,
+          "fromNodeIndex": 0,
+          "toNodeIndex": 52
+        },
+        "reason": "Original North Platte main-channel node order retained; all overlapping panels and endpoint contexts reviewed. No fabricated shoreline connection or side-channel substitution.",
+        "imageryEvidence": [
+          {
+            "file": "research/north-platte-sechrist-osm-courses-20261118/imagery/hartnett-to-bessemer-bend-course-1.jpg",
+            "sha256": "731f89d217835bd8823a7c3e143dfe37252c0e03823572df8477be6c3cea42f3"
+          },
+          {
+            "file": "research/north-platte-sechrist-osm-courses-20261118/imagery/hartnett-to-bessemer-bend-course-2.jpg",
+            "sha256": "fea888abbb7f9780eee3a7b85200a8602d8d9fec709c1b99f69b659300dfed61"
+          },
+          {
+            "file": "research/north-platte-sechrist-osm-courses-20261118/imagery/hartnett-to-bessemer-bend-course-3.jpg",
+            "sha256": "2735bf09a636f263153fb1e1a59ce2eccc0d3f0528d06f4caa3f4c0da4ad6fa2"
+          },
+          {
+            "file": "research/north-platte-sechrist-osm-courses-20261118/imagery/hartnett-to-bessemer-bend-course-4.jpg",
+            "sha256": "fe10e0053acb111a99623773566d37d1f1620ca2f3805a3b3411317d380c3aa3"
+          },
+          {
+            "file": "research/north-platte-sechrist-osm-courses-20261118/imagery/hartnett-to-bessemer-bend-course-5.jpg",
+            "sha256": "617294a9e73c03d36463ce85e8265748c7041d6338836ccbbb76af572b8710be"
+          },
+          {
+            "file": "research/north-platte-sechrist-osm-courses-20261118/imagery/hartnett-to-bessemer-bend-putIn.jpg",
+            "sha256": "b51bbf78f037de674a9d668d2587c2ebc921a5b3c3079cfa336fda7355498b4f"
+          },
+          {
+            "file": "research/north-platte-sechrist-osm-courses-20261118/imagery/hartnett-to-bessemer-bend-takeOut.jpg",
+            "sha256": "58a7e9b63064b86524eb8b61ed95a5219c07e62749aebba37c138cf441997682"
+          }
+        ]
+      },
+      {
+        "part": {
+          "wayId": "284352912",
+          "wayVersion": 9,
+          "fromNodeIndex": 0,
+          "toNodeIndex": 145
+        },
+        "reason": "Original North Platte main-channel node order retained; all overlapping panels and endpoint contexts reviewed. No fabricated shoreline connection or side-channel substitution.",
+        "imageryEvidence": [
+          {
+            "file": "research/north-platte-sechrist-osm-courses-20261118/imagery/hartnett-to-bessemer-bend-course-1.jpg",
+            "sha256": "731f89d217835bd8823a7c3e143dfe37252c0e03823572df8477be6c3cea42f3"
+          },
+          {
+            "file": "research/north-platte-sechrist-osm-courses-20261118/imagery/hartnett-to-bessemer-bend-course-2.jpg",
+            "sha256": "fea888abbb7f9780eee3a7b85200a8602d8d9fec709c1b99f69b659300dfed61"
+          },
+          {
+            "file": "research/north-platte-sechrist-osm-courses-20261118/imagery/hartnett-to-bessemer-bend-course-3.jpg",
+            "sha256": "2735bf09a636f263153fb1e1a59ce2eccc0d3f0528d06f4caa3f4c0da4ad6fa2"
+          },
+          {
+            "file": "research/north-platte-sechrist-osm-courses-20261118/imagery/hartnett-to-bessemer-bend-course-4.jpg",
+            "sha256": "fe10e0053acb111a99623773566d37d1f1620ca2f3805a3b3411317d380c3aa3"
+          },
+          {
+            "file": "research/north-platte-sechrist-osm-courses-20261118/imagery/hartnett-to-bessemer-bend-course-5.jpg",
+            "sha256": "617294a9e73c03d36463ce85e8265748c7041d6338836ccbbb76af572b8710be"
+          },
+          {
+            "file": "research/north-platte-sechrist-osm-courses-20261118/imagery/hartnett-to-bessemer-bend-putIn.jpg",
+            "sha256": "b51bbf78f037de674a9d668d2587c2ebc921a5b3c3079cfa336fda7355498b4f"
+          },
+          {
+            "file": "research/north-platte-sechrist-osm-courses-20261118/imagery/hartnett-to-bessemer-bend-takeOut.jpg",
+            "sha256": "58a7e9b63064b86524eb8b61ed95a5219c07e62749aebba37c138cf441997682"
+          }
+        ]
+      }
+    ]
+  },
+  "review": {
+    "checkedOn": "2026-11-18",
+    "reviewer": "Float ETA full imagery and WGFD facility-source review",
+    "evidenceFile": "research/north-platte-sechrist-osm-courses-20261118/decisions.json",
+    "note": "All course and endpoint panels inspected. Approximate overview only; no field verification or timing approval."
+  },
+  "overviewReview": {
+    "signature": "fc68267469fe939951cba0b87dc8ef7991511d3a8be5a82197180b4bd2a1a20b",
+    "acceptedIssues": {},
+    "routeReview": null,
+    "note": "Approximate North Platte River course from original OpenStreetMap nodes. Bars, banks and channels may differ. Access markers identify facility areas; exact shoreline connections are not drawn. Planning distance and timing are unchanged.",
+    "connections": {
+      "putIn": {
+        "status": "not-mapped",
+        "note": "Existing facility area retained; exact shoreline, walking and driving connections are not mapped."
+      },
+      "takeOut": {
+        "status": "not-mapped",
+        "note": "Existing facility area retained; exact shoreline, walking and driving connections are not mapped."
+      }
+    }
+  }
+}

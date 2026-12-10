@@ -1,0 +1,276 @@
+{
+  "version": 1,
+  "state": "PA",
+  "riverId": "north-branch-susquehanna-river-pa",
+  "sectionId": "test-track-park-to-mifflinville",
+  "status": "reviewed",
+  "scope": "river-course-overview",
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        -76.26020185593724,
+        41.03907846754247
+      ],
+      [
+        -76.26157082946862,
+        41.03881163231208
+      ],
+      [
+        -76.26293980300001,
+        41.038544796000004
+      ],
+      [
+        -76.26460410249999,
+        41.03842269611323
+      ],
+      [
+        -76.266268402,
+        41.038300596000006
+      ],
+      [
+        -76.26804510100001,
+        41.038387697057644
+      ],
+      [
+        -76.2698218,
+        41.03847479800001
+      ],
+      [
+        -76.27104083433332,
+        41.03841049706283
+      ],
+      [
+        -76.27225986866667,
+        41.03834619606282
+      ],
+      [
+        -76.273478903,
+        41.03828189499998
+      ],
+      [
+        -76.27501350283332,
+        41.03841607951719
+      ],
+      [
+        -76.27654810266667,
+        41.03855026376086
+      ],
+      [
+        -76.2780827025,
+        41.03868444773096
+      ],
+      [
+        -76.27961730233334,
+        41.03881863142753
+      ],
+      [
+        -76.28115190216668,
+        41.038952814850546
+      ],
+      [
+        -76.282686502,
+        41.03908699799999
+      ],
+      [
+        -76.283937268,
+        41.03911272967674
+      ],
+      [
+        -76.285188034,
+        41.03913846134342
+      ],
+      [
+        -76.2864388,
+        41.03916419300002
+      ],
+      [
+        -76.2879215515,
+        41.0390771965575
+      ],
+      [
+        -76.289404303,
+        41.038990200000015
+      ],
+      [
+        -76.290026806,
+        41.039215498
+      ],
+      [
+        -76.291457705,
+        41.03931194557065
+      ],
+      [
+        -76.292888604,
+        41.03940839299999
+      ],
+      [
+        -76.29393035550001,
+        41.03906059741887
+      ],
+      [
+        -76.294972107,
+        41.03871279999997
+      ],
+      [
+        -76.296601806,
+        41.0387125985
+      ],
+      [
+        -76.29823150500002,
+        41.038712397000005
+      ],
+      [
+        -76.29855056225873,
+        41.0386960915026
+      ],
+      [
+        -76.2994412581324,
+        41.03856812530274
+      ],
+      [
+        -76.30096816534446,
+        41.03815223343512
+      ],
+      [
+        -76.30253748664572,
+        41.03783231482572
+      ],
+      [
+        -76.30406439385776,
+        41.037352433996205
+      ],
+      [
+        -76.30567612924825,
+        41.03677657238276
+      ],
+      [
+        -76.30643958285428,
+        41.03642465447228
+      ],
+      [
+        -76.3072030364603,
+        41.03607273468038
+      ],
+      [
+        -76.30856028731544,
+        41.03527290997458
+      ],
+      [
+        -76.30943579775835,
+        41.035100631271234
+      ]
+    ]
+  },
+  "catalogMiles": 2.7,
+  "putIn": {
+    "name": "Test Track Park Municipal Ramp",
+    "lat": 41.040126,
+    "lon": -76.260558
+  },
+  "takeOut": {
+    "name": "Mifflinville Municipal Carry-In",
+    "lat": 41.034332,
+    "lon": -76.309172
+  },
+  "source": {
+    "kind": "imagery-traced-river-course-v1",
+    "name": "Float ETA · North Branch Susquehanna 2022 NAIP imagery",
+    "url": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox",
+    "streamId": "North Branch Susquehanna River",
+    "checkedOn": "2026-12-03",
+    "evidenceFile": "research/north-branch-susquehanna-pa-20261203/shickshinny-to-columbia-park/test-track-park-to-mifflinville/dated/source.json",
+    "sha256": "e46372b7a4a4ff7ec72d0dba5139735c3714d97054fab5894de413d8c54d2670"
+  },
+  "direction": {
+    "method": "reviewed-imagery-pixel-order",
+    "providerId": "usda-naip-stac-v1",
+    "fragmentIds": [
+      "fragment-1",
+      "fragment-2",
+      "fragment-3"
+    ],
+    "orientation": "interpreted-downstream"
+  },
+  "features": {
+    "display": true,
+    "landOverlay": true,
+    "distanceEstimate": false,
+    "remainingTime": false
+  },
+  "note": "The dotted line follows the river visible in 2022 aerial imagery. Use the designated launches. Shading shows selected public land. Check the site rules before landing. USDA NAIP, distributed by Microsoft Planetary Computer.",
+  "landEvidence": {
+    "kind": "riverfront-areas",
+    "sourceName": "Pennsylvania Fish and Boat Commission and North Branch Water Trail · selected public launch grounds",
+    "url": "https://fbweb.pa.gov/arcgis/rest/services/PFBC_Map_Services/Watertrails/MapServer/1",
+    "corridorMeters": 200,
+    "checkedOn": "2026-12-03",
+    "routeSha256": "2cf35e40ac1e2812f4d31d09f3f04e749762f69247efff5ed6c0013780994411",
+    "inputs": [
+      {
+        "file": "research/north-branch-susquehanna-pa-20261203/shickshinny-to-columbia-park/pfbc-water-trail-access.json",
+        "sha256": "f333878c2a5857517cbb0261431530bd8885a17f8531d2b84ef11d62cd9cb63d"
+      },
+      {
+        "file": "research/north-branch-susquehanna-pa-20261203/shickshinny-to-columbia-park/pfbc-water-trail-source.json",
+        "sha256": "3284093b72bc2f6ed0a99b43a7217ed9f86bf953f67749846f96fa4cd12b7149"
+      },
+      {
+        "file": "research/north-branch-susquehanna-pa-20261203/shickshinny-to-columbia-park/local-catalog/manager-and-mileage.json",
+        "sha256": "d83233892be596adb4a87f4755abd4f172625eb27d41ecc51479c71f92345871"
+      }
+    ],
+    "file": "research/north-branch-susquehanna-pa-20261203/shickshinny-to-columbia-park/test-track-park-to-mifflinville/riverfront.geojson",
+    "sha256": "0f39d5d3b5a5ce593aea1b465095a5499220833c232e8d17a6ef455d450fcce6",
+    "reviewFile": "research/north-branch-susquehanna-pa-20261203/shickshinny-to-columbia-park/test-track-park-to-mifflinville/bank-review.json",
+    "reviewSha256": "fa7a0e453d7bad09df157a7cacab3d081759e63a7bc704277b9964ce04013d80"
+  },
+  "review": {
+    "fullCourse": {
+      "file": "research/north-branch-susquehanna-pa-20261203/shickshinny-to-columbia-park/test-track-park-to-mifflinville/course-review.json",
+      "sha256": "a9a1c6d6b6ac8826390248f96a49b20a9cb6fcf260ff3d9567aafedd0e99228e"
+    },
+    "checkedOn": "2026-12-03",
+    "reviewer": "Float ETA · North Branch imagery and access review",
+    "note": "The dotted line follows the river visible in 2022 aerial imagery. Use the designated launches. Shading shows selected public land. Check the site rules before landing. USDA NAIP, distributed by Microsoft Planetary Computer."
+  },
+  "imageryTraceReview": {
+    "fullCourse": {
+      "file": "research/north-branch-susquehanna-pa-20261203/shickshinny-to-columbia-park/test-track-park-to-mifflinville/course-review.json",
+      "sha256": "a9a1c6d6b6ac8826390248f96a49b20a9cb6fcf260ff3d9567aafedd0e99228e"
+    }
+  },
+  "checks": {
+    "metrics": {
+      "routeMiles": 2.6489,
+      "endpointOffsetsMeters": [
+        120.2,
+        88.3
+      ],
+      "mileageDifferencePercent": 1.89,
+      "maxSegmentMeters": 149.6,
+      "vertices": 38
+    },
+    "issues": [
+      "endpoint-offset-over-100m"
+    ]
+  },
+  "overviewReview": {
+    "signature": "ed74328ce7712756a86874f9752b67108aba8d5f07811fdda6dc474153d6faab",
+    "routeReview": null,
+    "acceptedIssues": {
+      "endpoint-offset-over-100m": "The route shows the reviewed main channel. Approximate riverbank access areas are on a wide channel or beside a gravel bar, and no exact connection is drawn."
+    },
+    "note": "The dotted line follows the river visible in 2022 aerial imagery. Use the designated launches. Shading shows selected public land. Check the site rules before landing. USDA NAIP, distributed by Microsoft Planetary Computer.",
+    "connections": {
+      "putIn": {
+        "status": "not-mapped",
+        "note": "Use the signed approach to the named boating facility."
+      },
+      "takeOut": {
+        "status": "not-mapped",
+        "note": "Use the signed approach to the named boating facility."
+      }
+    }
+  }
+}

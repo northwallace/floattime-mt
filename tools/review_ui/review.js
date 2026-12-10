@@ -1,11 +1,20 @@
+function reviewItemUnresolved(item,kind,decision){
+ if(kind==='sections')return !item.released||!item.riverPath||Boolean(item.blocker);
+ return decision?.status!=='reviewed';
+}
+function reviewItemStatus(item,kind,decision){
+ const actual=kind==='sections'?(item.blocker||(!item.released?'Access map pending':!item.riverPath?'River path pending':'Access map and river path available')):String(item.blocker||item.status||item.accessMap||'pending');
+ return decision?.status?`${decision.status} · ${actual}`:actual;
+}
+if(typeof module!=='undefined'&&module.exports)module.exports={reviewItemUnresolved,reviewItemStatus};
 (async function(){
- 'use strict';const $=id=>document.getElementById(id);let data,selected=null,map=null;
+ 'use strict';if(typeof document==='undefined')return;const $=id=>document.getElementById(id);let data,selected=null,map=null;
  try {const response=await fetch('/api/private-review');if(!response.ok)throw Error('Private review could not load');data=await response.json();}catch(e){$('summary').textContent=e.message;return;}
  const states=[...new Set([...data.sections,...data.research,...data.submissions].map(x=>x.state))].sort();states.forEach(s=>$('state').add(new Option(s,s)));
- $('summary').textContent=`${data.sections.length} sections · ${data.research.length} research records · ${data.submissions.length} private submissions. Reviewed in this workspace does not mean published or field-verified.`;
+ $('summary').textContent=`${data.sections.length} sections · ${data.sections.filter(s=>!s.released).length} maps held · ${data.sections.filter(s=>s.riverPath).length} river paths · ${data.research.length} research records · ${data.submissions.length} private submissions. Reviewed in this workspace does not mean published or field-verified.`;
  function node(tag,text,parent){const el=document.createElement(tag);el.textContent=text;if(parent)parent.append(el);return el;}
  function latest(id){return data.decisions.filter(x=>x.id===id).at(-1);}
- function render(){const query=$('search').value.toLowerCase();$('items').replaceChildren();for(const item of data[$('queue').value]){if($('state').value&&item.state!==$('state').value)continue;if(query&&!JSON.stringify(item).toLowerCase().includes(query))continue;if($('blocked').checked&&((latest(item.id)?.status==='reviewed')||($('queue').value==='sections'&&item.accessMap!=='withheld'&&!item.blocker)))continue;const button=node('button',`${item.state} · ${item.label||item.subject||item.riverName||item.id}\n${latest(item.id)?.status||String(item.blocker||item.status||item.accessMap||'pending').slice(0,140)}`,$('items'));button.type='button';button.addEventListener('click',()=>show(item));}}
+ function render(){const query=$('search').value.toLowerCase();$('items').replaceChildren();for(const item of data[$('queue').value]){if($('state').value&&item.state!==$('state').value)continue;if(query&&!JSON.stringify(item).toLowerCase().includes(query))continue;if($('blocked').checked&&!reviewItemUnresolved(item,$('queue').value,latest(item.id)))continue;const button=node('button',`${item.state} · ${item.label||item.subject||item.riverName||item.id}\n${reviewItemStatus(item,$('queue').value,latest(item.id)).slice(0,140)}`,$('items'));button.type='button';button.addEventListener('click',()=>show(item));}}
  async function show(item){selected=item;if(map){map.remove();map=null;}const detail=$('detail');detail.replaceChildren();node('h2',item.label||item.subject||item.riverName||item.id,detail);if (item.accessMap) node('p',`Access map: ${item.accessMap} · Local release: ${item.released?'approved':'held'} · River path: ${item.riverPath?'reviewed':'pending'} · Distance: ${item.distance} · Timing: ${item.timing}`,detail);
   const decision=latest(item.id);node('p',decision?`${decision.status}: ${decision.note}`:'Awaiting review',detail);
   if(item.riverId){const link=node('a','Inspect local section',detail);link.href='/?'+new URLSearchParams({river:item.riverId,state:item.state,section:item.sectionId||'',map:'1'})+'#calculator';link.target='_blank';link.rel='noopener';}

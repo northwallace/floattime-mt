@@ -1,0 +1,71 @@
+{
+  "id": "green-river-hart-ky",
+  "state": "KY",
+  "name": "Green River — Hart County",
+  "timezone": "America/Chicago",
+  "lat": 37.2979,
+  "lon": -85.8506,
+  "gauge": "03308500",
+  "gaugeName": "Green River at Munfordville",
+  "gaugeRelationship": "representative",
+  "refFlowCfs": null,
+  "refSpeedMph": null,
+  "gaugeContext": {
+    "status": "context-only",
+    "sourceName": "USGS · Green River at Munfordville",
+    "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-03308500/",
+    "note": "USGS measures flow at the U.S. 31W bridge on the river near the Stovall take-out. A reviewed flow-to-speed model is unavailable.",
+    "checkedOn": "2026-12-04"
+  },
+  "timing": {
+    "mode": "unavailable",
+    "note": "River discharge is available at Munfordville. No reviewed model converts it into a float time for this reach."
+  },
+  "blurb": "Paddle the Green River through Hart County to Munfordville. KDFWR’s guide describes the bend below Wilson Park and the take-out at Thelma Stovall Park.",
+  "sections": [
+    {
+      "id": "wilson-to-stovall",
+      "putIn": "H. H. Wilson Ramp",
+      "takeOut": "Stovall Park Ramp",
+      "putInAccessId": "acc-64b46436292953df970f",
+      "takeOutAccessId": "acc-d0c3e8f0fb8153c2a8ab",
+      "miles": 3.6,
+      "difficulty": "Not rated (no agency class listed)",
+      "notes": "Distance from the Kentucky Fish and Wildlife Pool 6 access-to-access table. Check current river conditions and posted signs.",
+      "routeReview": "The dotted line follows the main channel in dated aerial imagery. The approximate facility markers are separate from the water points. Shore approaches are omitted.",
+      "notices": [
+        {
+          "title": "Stovall take-out · river right",
+          "text": "KDFWR places the park ramp on the right when facing downstream, just below the U.S. 31W bridge. Follow signs for the concrete park ramp.",
+          "sourceName": "Kentucky Fish and Wildlife · Green River guide",
+          "sourceUrl": "https://fw.ky.gov/Education/Pages/Green-River---Hart-County.aspx",
+          "checkedOn": "2026-12-04"
+        },
+        {
+          "title": "Drop at the ramp ends",
+          "text": "KDFWR reports a drop at the end of the concrete at both Wilson and Stovall. Current water levels affect the approach.",
+          "sourceName": "Kentucky Fish and Wildlife · Green River guide",
+          "sourceUrl": "https://fw.ky.gov/Fish/Pages/Pool-6-%E2%80%93-Green-River.aspx",
+          "checkedOn": "2026-12-04"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "published-trip-length",
+        "streamId": "Green River",
+        "miles": 3.6,
+        "sourceName": "Kentucky Fish and Wildlife · Green River Pool 6",
+        "sourceUrl": "https://fw.ky.gov/Fish/Pages/Pool-6-%E2%80%93-Green-River.aspx",
+        "checkedOn": "2026-12-04",
+        "note": "Agency ramp-to-ramp published mileage.",
+        "putIn": {
+          "name": "H. H. Wilson Ramp",
+          "sourceLocation": "Green River Access Site-to-Site Mileages"
+        },
+        "takeOut": {
+          "name": "Stovall Park Ramp",
+          "sourceLocation": "Green River Access Site-to-Site Mileages"
+        }
+      }
+    }
+  ]
+}

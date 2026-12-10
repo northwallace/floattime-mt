@@ -8,19 +8,21 @@ from pathlib import Path
 from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 import re
 try:
-    from tools.route_catalog import build_outputs, write_or_check
+    from tools.us_states import STATES
+    from tools.route_catalog import build_outputs, write_route_outputs
     from tools.map_review import fingerprint
     from tools.catalog_assets import write_or_check as write_catalog_assets
     from tools.flow_sources import validate_source, validate_gauge
     from tools.source_links import validate_public_source_urls
-    from tools.mapped_distance import METHOD as MAPPED_DISTANCE, validate as validate_mapped_distance
+    from tools.mapped_distance import METHOD as MAPPED_DISTANCE, REVIEWED_METHOD, validate as validate_mapped_distance
 except ModuleNotFoundError:
-    from route_catalog import build_outputs, write_or_check
+    from us_states import STATES
+    from route_catalog import build_outputs, write_route_outputs
     from map_review import fingerprint
     from catalog_assets import write_or_check as write_catalog_assets
     from flow_sources import validate_source, validate_gauge
     from source_links import validate_public_source_urls
-    from mapped_distance import METHOD as MAPPED_DISTANCE, validate as validate_mapped_distance
+    from mapped_distance import METHOD as MAPPED_DISTANCE, REVIEWED_METHOD, validate as validate_mapped_distance
 
 ROOT = Path(__file__).resolve().parents[1]
 SLUG = re.compile(r'^[a-z0-9]+(?:-[a-z0-9]+)*$')
@@ -37,21 +39,24 @@ def straight_line_miles(a, b):
 def distance_conflict(section):
     if not section.get('mapPilot'):
         return False
-    direct = straight_line_miles(section['putInCoords'], section['takeOutCoords'])
+    turnaround = section.get('outAndBack')
+    direct = straight_line_miles(section['putInCoords'], turnaround or section['takeOutCoords'])
+    if turnaround:
+        return direct * 2 > section['miles'] * 1.05 or direct < .02
     return direct > section['miles'] * 1.05 or direct < .02
 
-def validate_distance_evidence(section, prefix, root=ROOT):
+def validate_distance_evidence(section, prefix, root=ROOT, river=None):
     evidence = section.get('distanceEvidence')
     if evidence is None:
         return
-    require(isinstance(evidence, dict) and evidence.get('method') in ('agency-mile-markers', 'published-guide-miles', 'published-trip-length', MAPPED_DISTANCE), prefix + 'Invalid distance evidence method')
+    require(isinstance(evidence, dict) and evidence.get('method') in ('agency-mile-markers', 'published-guide-miles', 'published-trip-length', MAPPED_DISTANCE, REVIEWED_METHOD), prefix + 'Invalid distance evidence method')
     for field in ('sourceName', 'sourceUrl', 'checkedOn', 'streamId', 'note'):
         require(isinstance(evidence.get(field), str) and evidence[field].strip(), prefix + 'Distance evidence ' + field + ' required')
     require(evidence['sourceUrl'].startswith('https://'), prefix + 'Distance source must use HTTPS')
     try: date.fromisoformat(evidence['checkedOn'])
     except ValueError: raise ValueError(prefix + 'Invalid distance evidence date')
-    if evidence['method'] == MAPPED_DISTANCE:
-        try: validate_mapped_distance(section, root)
+    if evidence['method'] in (MAPPED_DISTANCE, REVIEWED_METHOD):
+        try: validate_mapped_distance(section, root, river)
         except ValueError as e: raise ValueError(prefix + str(e)) from e
         return
     if evidence['method'] == 'published-trip-length':
@@ -91,7 +96,8 @@ def validate_distance_evidence(section, prefix, root=ROOT):
     delta = evidence['putIn']['riverMile'] - evidence['takeOut']['riverMile']
     require(delta > 0 and abs(section['miles'] - round(delta, 1)) < .00001, prefix + 'Mileage disagrees with distance evidence')
 
-def build(root=ROOT):
+def build_with_routes(root=ROOT):
+    """Validate the source catalog and produce its matching public map assets."""
     settings = json.loads((root / 'catalog/settings.json').read_text())
     validate_public_source_urls(settings, 'settings')
     states = settings['states']
@@ -135,8 +141,12 @@ def build(root=ROOT):
         payload = json.loads(path.read_text())
         validate_public_source_urls(payload, path.name)
         prefix = path.name + ': '
-        require(path.stem in codes and payload.get('state') == path.stem, prefix + 'State must match filename and settings')
+        require(path.stem in (codes | STATES) and payload.get('state') == path.stem, prefix + 'Unknown access state or state does not match filename')
         require(payload.get('version') == 2 and isinstance(payload.get('points'), dict), prefix + 'Invalid point registry')
+        if path.stem not in codes:
+            # Border landings have physical-state registries before a guide exists there.
+            require(bool(payload['points']) and all(isinstance(point, dict) and point.get('id')
+                    for point in payload['points'].values()), prefix + 'Border access points require stable IDs')
         audits = payload.get('auditedRivers')
         require(isinstance(audits, dict), prefix + 'auditedRivers must be an object')
         for river_id, audit in audits.items():
@@ -323,6 +333,15 @@ def build(root=ROOT):
                 return lookup_reference(ref['state'], ref['name'])
             put_access = endpoint_access('putIn')
             take_access = endpoint_access('takeOut')
+            if 'outAndBack' in sec:
+                turnaround = sec['outAndBack']
+                require(isinstance(turnaround, dict) and set(turnaround) == {'name', 'lat', 'lon'}
+                        and isinstance(turnaround['name'], str) and turnaround['name'].strip()
+                        and type(turnaround['lat']) in (int, float) and abs(turnaround['lat']) <= 85
+                        and type(turnaround['lon']) in (int, float) and abs(turnaround['lon']) <= 180,
+                        prefix + 'Out-and-back requires a named water turnaround')
+                require(put_access and take_access and put_access['id'] == take_access['id'],
+                        prefix + 'Out-and-back must return to its put-in access')
             if 'distanceReview' in sec:
                 require(isinstance(sec['distanceReview'], str) and sec['distanceReview'].strip(), prefix + 'Distance review requires a note')
             if 'accessReview' in sec:
@@ -376,7 +395,7 @@ def build(root=ROOT):
                 for axis, low, high in [('lat', -90, 90), ('lon', -180, 180)]:
                     value = point[axis]
                     require(type(value) in (int, float) and math.isfinite(value) and low <= value <= high, prefix + 'Invalid section ' + key + ' ' + axis)
-            validate_distance_evidence(sec, prefix + sec['id'] + ': ', root)
+            validate_distance_evidence(sec, prefix + sec['id'] + ': ', root, r)
             require(not distance_conflict(sec) or sec.get('distanceReview'), prefix + sec['id'] + ': Impossible mapped mileage; correct it or add distanceReview to block estimates')
         require(isinstance(r.get("multiDay", False), bool), prefix + "multiDay must be true or false")
         r["multiDay"] = r.get("multiDay", False)
@@ -395,21 +414,32 @@ def build(root=ROOT):
                     require(sec.get('mapPrecision') == 'exact', state + ': verified river ' + river_id + ' has an unverified endpoint in ' + sec['id'])
     rivers.sort(key=lambda r: (r['state'], r['name'].casefold()))
     result = {'version': 1, 'states': states, 'craft': settings['craft'], 'mapRelease': release, 'rivers': rivers, 'accessPoints': list(access_by_id.values())}
-    build_outputs(root, result)  # Route review is independent of calculator mileage.
-    return result
+    return result, build_outputs(root, result)
+
+
+def build(root=ROOT):
+    catalog, _ = build_with_routes(root)
+    return catalog
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--check', action='store_true', help='Validate and verify generated output is current')
     args = parser.parse_args()
-    payload = json.dumps(build(), ensure_ascii=False, indent=2) + '\n'
+    if (ROOT / 'release-assets.json').is_file():
+        require(args.check, 'Rebuild release assets in the full research checkout')
+        from verify_release_bundle import verify
+        rivers, routes = verify(ROOT)
+        print(f'Reviewed release bundle valid: {rivers} rivers, {routes} paths')
+        return
+    catalog, routes = build_with_routes()
+    payload = json.dumps(catalog, ensure_ascii=False, indent=2) + '\n'
     target = ROOT / 'public/catalog.json'
     if args.check:
         require(target.exists() and target.read_text() == payload, 'Run python3 tools/build_catalog.py to update public/catalog.json')
     else:
         temp = target.with_suffix('.tmp'); temp.write_text(payload); temp.replace(target)
-    write_or_check(ROOT, json.loads(payload), args.check)
-    write_catalog_assets(ROOT, json.loads(payload), args.check)
-    print(f'Catalog valid: {len(json.loads(payload)["rivers"])} rivers')
+    write_route_outputs(ROOT, routes, check=args.check)
+    write_catalog_assets(ROOT, catalog, args.check)
+    print(f'Catalog valid: {len(catalog["rivers"])} rivers')
 
 if __name__ == '__main__': main()

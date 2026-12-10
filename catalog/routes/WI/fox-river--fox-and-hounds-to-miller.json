@@ -1,0 +1,177 @@
+{
+  "version": 1,
+  "state": "WI",
+  "riverId": "fox-river",
+  "status": "reviewed",
+  "scope": "river-course-overview",
+  "sectionId": "fox-and-hounds-to-miller",
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        -88.73851374708244,
+        44.04039085667543
+      ],
+      [
+        -88.7378781058193,
+        44.04055211172281
+      ],
+      [
+        -88.73732996738845,
+        44.04072726169388
+      ],
+      [
+        -88.73640099548622,
+        44.04098636365049
+      ],
+      [
+        -88.735472023584,
+        44.041245464473974
+      ],
+      [
+        -88.7349094400883,
+        44.041372985424886
+      ],
+      [
+        -88.73444907755172,
+        44.04156359596954
+      ],
+      [
+        -88.73347225369035,
+        44.04190966924318
+      ],
+      [
+        -88.73258115596433,
+        44.0423518101922
+      ],
+      [
+        -88.73239839938957,
+        44.04241000050876
+      ],
+      [
+        -88.73191194911018,
+        44.0425036370303
+      ],
+      [
+        -88.73170328600249,
+        44.04258506745056
+      ]
+    ]
+  },
+  "direction": {
+    "method": "reviewed-section-interval",
+    "clip": {
+      "start": {
+        "segment": 198,
+        "fraction": 0.027003685755369374
+      },
+      "end": {
+        "segment": 208,
+        "fraction": 0.798265465506287
+      }
+    }
+  },
+  "source": {
+    "kind": "reviewed-section-interval",
+    "name": "Float ETA · reviewed Eureka to Yost Road course",
+    "streamId": "Upper Fox River — Eureka to Yost Road",
+    "url": "https://dnr.wisconsin.gov/topic/Lands/FisheriesAreas/2700UpperFoxPA",
+    "checkedOn": "2026-11-28",
+    "evidenceFile": "research/upper-fox-eureka-intake-20261128/fox-and-hounds-to-miller/parent-source.json",
+    "sha256": "569c1b00e645ed820fb97691c9f1bc23099cafd0e5a3950cecfa0a2863f434aa"
+  },
+  "catalogMiles": 0.4,
+  "putIn": {
+    "name": "Fox and Hounds Park Boat Ramp",
+    "lon": -88.7387122778404,
+    "lat": 44.04079524359034
+  },
+  "takeOut": {
+    "name": "Fred C. Miller Park Boat Ramp",
+    "lon": -88.73117136149554,
+    "lat": 44.04188075784881
+  },
+  "features": {
+    "display": true,
+    "landOverlay": true,
+    "distanceEstimate": false,
+    "remainingTime": false
+  },
+  "review": {
+    "checkedOn": "2026-11-28",
+    "reviewer": "Float ETA · Eureka to Yost Road",
+    "fullCourse": {
+      "file": "research/upper-fox-eureka-intake-20261128/fox-and-hounds-to-miller/course-review.json",
+      "sha256": "fe477c8b5f1811b1aae8fee3ad2daa4ca493256831121e2612457782b270cce5"
+    },
+    "note": "Reviewed with the 2024 NAIP summer flight, county leaf-off imagery, Wisconsin DNR hydrography and the DNR boat access inventory."
+  },
+  "note": "Pins mark the access areas. The dotted path follows the main channel as seen in aerial imagery. The route follows the river bends. Launch basins and vegetated approaches can sit away from the line. Shading shows public ownership along the bank. Check posted rules before landing. Imagery: Wisconsin Department of Natural Resources and county imagery partners.",
+  "landEvidence": {
+    "kind": "riverfront-areas",
+    "file": "research/upper-fox-eureka-intake-20261128/fox-and-hounds-to-miller/bank-frontage.geojson",
+    "sha256": "66dd7487d767681ff4f2913501d5a079816b44474a87eb86b6279629a9cc3909",
+    "sourceName": "Wisconsin Statewide Parcel Initiative",
+    "url": "https://services3.arcgis.com/n6uYoouQZW75n5WI/arcgis/rest/services/Wisconsin_Statewide_Parcels_DB/FeatureServer/0",
+    "checkedOn": "2026-11-28",
+    "routeSha256": "54f6d4035cea6d7cb856bf8d8169ebecacb80b0401caa9ac49cc84bf49fdb146",
+    "corridorMeters": 125,
+    "inputs": [
+      {
+        "file": "research/upper-fox-eureka-intake-20261128/sources/public-statewide-parcels.geojson",
+        "sha256": "f032c2c6a04053d6237c82dc0787e2edaa7a2c3563b2a2225cd550f18ad7aa7d"
+      },
+      {
+        "file": "research/upper-fox-eureka-intake-20261128/sources/statewide-parcel-source.json",
+        "sha256": "b1a81197dda306029bb5304bd0e78c7ef37a6642ada1b98440cc104876585ff5"
+      },
+      {
+        "file": "research/upper-fox-eureka-intake-20261128/sources/boat-access.geojson",
+        "sha256": "9344eb40d30964556dbbbf6db3813eee2a6f68da4c1528f72b5369213c8cbbee"
+      },
+      {
+        "file": "research/upper-fox-eureka-intake-20261128/sources/agency-gis.json",
+        "sha256": "c55854ea845e3e01334f8facc899840b93e5cdb8fe339898e5994af1a7adce4b"
+      },
+      {
+        "file": "research/upper-fox-eureka-intake-20261128/sources/state-river-banks.geojson",
+        "sha256": "edd3577167bf28c324951c388508ef090c609fff86f87d4661572e4043b8c98b"
+      }
+    ],
+    "reviewFile": "research/upper-fox-eureka-intake-20261128/fox-and-hounds-to-miller/riverfront-review.json",
+    "reviewSha256": "6b777e64cc72eaa7bf60591af9ce4f2b3e8061c8cc467b69bcf1b4ecd6cdffd3"
+  },
+  "checks": {
+    "metrics": {
+      "routeMiles": 0.3725,
+      "endpointOffsetsMeters": [
+        47.7,
+        89.1
+      ],
+      "mileageDifferencePercent": 6.87,
+      "maxSegmentMeters": 87.0,
+      "vertices": 12
+    },
+    "issues": [
+      "mileage-difference-over-5-percent"
+    ]
+  },
+  "overviewReview": {
+    "signature": "701095d01d90dbc531a468b81bb4ae0438f61b14940a308440431e479d2f0bb4",
+    "routeReview": null,
+    "acceptedIssues": {
+      "mileage-difference-over-5-percent": "The measured interval is 0.372 mile. The catalog displays 0.4 mile after rounding to tenths."
+    },
+    "connections": {
+      "putIn": {
+        "status": "not-mapped",
+        "note": "The exact path between the access area and water is approximate."
+      },
+      "takeOut": {
+        "status": "not-mapped",
+        "note": "The exact path between the access area and water is approximate."
+      }
+    },
+    "note": "Pins mark the access areas. The dotted path follows the main channel as seen in aerial imagery. The route follows the river bends. Launch basins and vegetated approaches can sit away from the line. Shading shows public ownership along the bank. Check posted rules before landing. Imagery: Wisconsin Department of Natural Resources and county imagery partners."
+  }
+}

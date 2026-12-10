@@ -19,21 +19,126 @@
       "id": "little-missouri-hwy-27-boating-access-to-terrell-access-boat-ramp",
       "putIn": "Little Missouri Hwy 27 Boating Access",
       "takeOut": "Terrell Access Boat Ramp",
-      "miles": 5.5,
+      "miles": 5.7,
       "difficulty": "Not rated (no agency rating found)",
-      "notes": "Put-in Little Missouri Hwy 27 Boating Access: exact agency access pin. Take-out Terrell Access Boat Ramp: exact agency access pin. Arkansas law: no glass containers in canoes, kayaks or tubes; keep food and drink in sealed containers, carry a closable trash bag affixed to the boat and use floating drink holders; children 12 and under wear life jackets. Banks and gravel bars beside private land may be private — use public accesses. Mileage: preliminary, measured along USGS river geometry (no agency mileage found).",
+      "notes": "Use the signed Highway 27 and Terrell access facilities. The two markers show approximate areas. Check dam releases and current river conditions before launching.",
       "putInAccessId": "acc-f9b502459ec85ca8af95",
-      "takeOutAccessId": "acc-8c26c374443b54a09e5f"
+      "takeOutAccessId": "acc-8c26c374443b54a09e5f",
+      "notices": [
+        {
+          "title": "Narrows Dam releases",
+          "text": "This reach is downstream of Narrows Dam. Check the U.S. Army Corps of Engineers water information and current conditions before launching.",
+          "sourceName": "U.S. Army Corps of Engineers · Little Rock District",
+          "sourceUrl": "https://www.swl.usace.army.mil/Missions/Water-Management/Real-Time-Data-Reservoir/",
+          "checkedOn": "2026-12-04"
+        },
+        {
+          "title": "Crater of Diamonds State Park",
+          "text": "The map marks a selected dry piece of the park shoreline. Use designated access and follow posted park rules.",
+          "sourceName": "Arkansas State Parks · Crater of Diamonds",
+          "sourceUrl": "https://www.arkansasstateparks.com/parks/crater-diamonds-state-park",
+          "checkedOn": "2026-12-04"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "sourceName": "Float ETA · reviewed Arkansas GIS Office aerial trace",
+        "sourceUrl": "https://gis.arkansas.gov/arcgis/rest/services/ImageServices/IMAGERY_9IN_2023/ImageServer",
+        "checkedOn": "2026-12-04",
+        "streamId": "Little Missouri River",
+        "note": "Approximate planning distance between the two facility areas, following the reviewed channel and river bends.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "measuredMiles": 5.674693841877858,
+          "sectionRouteSha256": "80a84e8f0f261f93f90086a8bfd84d85dbbfe7853e4d8cf1fd3b5773233c693b",
+          "reviewNote": "Replaces the preliminary hydrography distance using the reviewed channel at the wooded island and gravel junction."
+        },
+        "putIn": {
+          "name": "Little Missouri Hwy 27 Boating Access",
+          "lat": 34.048637,
+          "lon": -93.720462,
+          "sourceLocation": "Little Missouri Hwy 27 Boating Access"
+        },
+        "takeOut": {
+          "name": "Terrell Access Boat Ramp",
+          "lat": 34.023238,
+          "lon": -93.669449,
+          "sourceLocation": "Terrell Access Boat Ramp"
+        }
+      }
     },
     {
       "id": "terrell-access-boat-ramp-to-highway-19-boating-access-little-missouri-river",
       "putIn": "Terrell Access Boat Ramp",
       "takeOut": "Highway 19 Boating Access Little Missouri River",
-      "miles": 23.2,
+      "miles": 23.5,
       "difficulty": "Not rated (no agency rating found)",
-      "notes": "Put-in Terrell Access Boat Ramp: exact agency access pin. Take-out Highway 19 Boating Access Little Missouri River: exact agency access pin. Arkansas law: no glass containers in canoes, kayaks or tubes; keep food and drink in sealed containers, carry a closable trash bag affixed to the boat and use floating drink holders; children 12 and under wear life jackets. Banks and gravel bars beside private land may be private — use public accesses. Mileage: preliminary, measured along USGS river geometry (no agency mileage found).",
+      "notes": "Put-in Terrell Access Boat Ramp: approximate agency-listed facility area. Confirm the water entry during your shuttle. Take-out Highway 19 Boating Access Little Missouri River: exact agency access pin. Arkansas law: no glass containers in canoes, kayaks or tubes; keep food and drink in sealed containers, carry a closable trash bag affixed to the boat and use floating drink holders; children 12 and under wear life jackets. Banks and gravel bars beside private land may be private — use public accesses.",
       "putInAccessId": "acc-8c26c374443b54a09e5f",
-      "takeOutAccessId": "acc-73ffce7b9b115534a3d9"
+      "takeOutAccessId": "acc-73ffce7b9b115534a3d9",
+      "notices": [
+        {
+          "title": "Obscured wooded channel",
+          "text": "Wood, canopy and gravel obscure part of the waterway in the reviewed aerials. The dotted line pauses here. Check current conditions before planning this reach.",
+          "sourceName": "Arkansas GIS Office · 2023 leaf-off aerial imagery",
+          "sourceUrl": "https://gis.arkansas.gov/arcgis/rest/services/ImageServices/IMAGERY_9IN_2023/ImageServer/exportImage?bbox=-10420109.245535731%2C4025848.918228805%2C-10419759.245535731%2C4026198.918228805&bboxSR=3857&imageSR=3857&size=770%2C770&format=jpg&f=json",
+          "checkedOn": "2026-12-04"
+        },
+        {
+          "title": "Narrow crossing",
+          "text": "A narrow structure spans the river in the summer aerial. Its ownership, present condition and water clearance are unconfirmed. The dotted line pauses at that crossing.",
+          "sourceName": "USDA NAIP · July 2025 aerial imagery",
+          "sourceUrl": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox/-10418535.3997,4023937.3509,-10416382.5064,4025475.1318/1400x1000.png?collection=naip&item=ar_m_3309304_nw_15_060_20250724&assets=image&asset_bidx=image%7C1%2C2%2C3&coord_crs=EPSG%3A3857&dst_crs=EPSG%3A3857&return_mask=true",
+          "checkedOn": "2026-12-04"
+        },
+        {
+          "title": "Bridge clearance",
+          "text": "Roy Road, Gilmer Bridge Road and Highway 195 cross this stretch. An older aerial also shows the Bowen crossing. Check current conditions and clearance before launching.",
+          "sourceName": "Federal Highway Administration · National Bridge Inventory",
+          "sourceUrl": "https://www.fhwa.dot.gov/bridge/nbi/nbi_data_2026.cfm",
+          "checkedOn": "2026-12-04"
+        },
+        {
+          "title": "Narrows Dam releases",
+          "text": "This reach is downstream of Narrows Dam. Review dam releases and the current river conditions before launching.",
+          "sourceName": "U.S. Army Corps of Engineers · Little Rock District",
+          "sourceUrl": "https://www.swl.usace.army.mil/Missions/Water-Management/Real-Time-Data-Reservoir/",
+          "checkedOn": "2026-12-04"
+        },
+        {
+          "title": "Crater of Diamonds State Park",
+          "text": "The shading marks selected dry park land near Terrell. Use designated access and follow posted park rules.",
+          "sourceName": "Arkansas State Parks · Crater of Diamonds",
+          "sourceUrl": "https://www.arkansasstateparks.com/parks/crater-diamonds-state-park",
+          "checkedOn": "2026-12-04"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "sourceName": "Float ETA · reviewed USDA NAIP aerial trace",
+        "sourceUrl": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox",
+        "checkedOn": "2026-12-04",
+        "streamId": "Little Missouri River",
+        "note": "Approximate planning distance measured along the river bends. The dotted map pauses at two locations where passage is unconfirmed.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "measuredMiles": 23.546008332122764,
+          "sectionRouteSha256": "756326e77c87dd56dfae239fd6a99d14ae2a8b1211002098c0e4cb1f628e53ff",
+          "reviewNote": "Replaces generalized stream mileage with the reviewed aerial trace while retaining the neighboring water points."
+        },
+        "putIn": {
+          "name": "Terrell Access Boat Ramp",
+          "lat": 34.023238,
+          "lon": -93.669449,
+          "sourceLocation": "Terrell Access Boat Ramp"
+        },
+        "takeOut": {
+          "name": "Highway 19 Boating Access Little Missouri River",
+          "lat": 33.955992,
+          "lon": -93.443754,
+          "sourceLocation": "Highway 19 Boating Access Little Missouri River"
+        }
+      }
     },
     {
       "id": "highway-19-boating-access-little-missouri-river-to-nubin-hill-boat-ramp",
@@ -56,14 +161,80 @@
       "takeOutAccessId": "acc-e59cfaffb5ec5104a4d8"
     },
     {
+      "id": "highway-19-to-highway-67",
+      "putIn": "Highway 19 Boating Access Little Missouri River",
+      "takeOut": "Hwy. 67 Boat Ramp",
+      "putInAccessId": "acc-73ffce7b9b115534a3d9",
+      "takeOutAccessId": "acc-e59cfaffb5ec5104a4d8",
+      "miles": 16.4,
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "Pass Nubin Hill on the way from Highway 19 to the Highway 67 ramp. The planning distance measures the dotted main channel in the spring and summer 2023 photographs. Gravel bars and side channels change with the water level."
+    },
+    {
       "id": "hwy-67-boat-ramp-to-reed-barringer-boat-ramp",
       "putIn": "Hwy. 67 Boat Ramp",
       "takeOut": "Reed Barringer Boat Ramp",
-      "miles": 21.3,
+      "miles": 15.7,
       "difficulty": "Not rated (no agency rating found)",
-      "notes": "Put-in Hwy. 67 Boat Ramp: exact agency access pin. Take-out Reed Barringer Boat Ramp: exact agency access pin. Arkansas law: no glass containers in canoes, kayaks or tubes; keep food and drink in sealed containers, carry a closable trash bag affixed to the boat and use floating drink holders; children 12 and under wear life jackets. Banks and gravel bars beside private land may be private — use public accesses. Mileage: preliminary, measured along USGS river geometry (no agency mileage found).",
+      "notes": "Put-in Hwy. 67 Boat Ramp: exact agency access pin. Take-out Reed Barringer Boat Ramp: exact agency access pin. Arkansas law: no glass containers in canoes, kayaks or tubes; keep food and drink in sealed containers, carry a closable trash bag affixed to the boat and use floating drink holders; children 12 and under wear life jackets. Banks and gravel bars beside private land may be private — use public accesses.",
       "putInAccessId": "acc-e59cfaffb5ec5104a4d8",
-      "takeOutAccessId": "acc-409fc6d0621952e39d41"
+      "takeOutAccessId": "acc-409fc6d0621952e39d41",
+      "notices": [
+        {
+          "title": "Union Pacific railroad bridge",
+          "text": "A railroad bridge spans the river downstream of Highway 67. The dotted route pauses there. Check current water and clearance before launching.",
+          "sourceName": "Arkansas GIS Office · leaf-off aerial imagery and federal rail network",
+          "sourceUrl": "https://gis.arkansas.gov/arcgis/rest/services/ImageServices/IMAGERY_9IN_2023/ImageServer/exportImage?bbox=-10386149.7662575%2C4010143.2594129%2C-10385749.7662575%2C4010543.2594129&bboxSR=3857&imageSR=3857&size=850%2C850&format=jpg&f=json",
+          "checkedOn": "2026-12-04"
+        },
+        {
+          "title": "Highway 53 take-out",
+          "text": "The Reed Barringer ramp is on the upstream side of the Highway 53 bridge. Follow posted access signs.",
+          "sourceName": "Arkansas Game and Fish Commission · boating access",
+          "sourceUrl": "https://gisec2.agfc.com/arcgis/rest/services/GIS/AGFC_DATA/FeatureServer/1/query?where=objectid%3D1640&outFields=*&outSR=4326&f=json",
+          "checkedOn": "2026-12-04"
+        },
+        {
+          "title": "Big Timber WMA",
+          "text": "Parts of this river corridor border privately owned land in a leased wildlife management area. Check AGFC rules and use designated public access.",
+          "sourceName": "Arkansas Game and Fish Commission · Big Timber WMA",
+          "sourceUrl": "https://www.agfc.com/wma/big-timber-wma/",
+          "checkedOn": "2026-12-04"
+        },
+        {
+          "title": "Narrows Dam releases",
+          "text": "This reach is downstream of Narrows Dam. Check dam releases and current river conditions before launching.",
+          "sourceName": "U.S. Army Corps of Engineers · Little Rock District",
+          "sourceUrl": "https://www.swl.usace.army.mil/Missions/Water-Management/Real-Time-Data-Reservoir/",
+          "checkedOn": "2026-12-04"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "sourceName": "Float ETA · reviewed USDA NAIP aerial trace",
+        "sourceUrl": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox",
+        "checkedOn": "2026-12-04",
+        "streamId": "Little Missouri River",
+        "note": "Approximate planning distance measured along the river bends. The dotted map pauses at the railroad bridge.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "measuredMiles": 15.731976235361662,
+          "sectionRouteSha256": "a6a109e827cdfbf6767c0a60fd8dac6f450e1c8ebedff8085efb174add08e858",
+          "reviewNote": "The preliminary 21.3-mile source route follows wooded former meanders. The reviewed current river trace stays in the visible channel and measures approximately 15.7 miles."
+        },
+        "putIn": {
+          "name": "Hwy. 67 Boat Ramp",
+          "lat": 33.877855,
+          "lon": -93.304532,
+          "sourceLocation": "Hwy. 67 Boat Ramp"
+        },
+        "takeOut": {
+          "name": "Reed Barringer Boat Ramp",
+          "lat": 33.815728,
+          "lon": -93.139929,
+          "sourceLocation": "Reed Barringer Boat Ramp"
+        }
+      }
     }
   ],
   "gaugeContext": {
@@ -72,5 +243,28 @@
     "sourceName": "USGS Water Data — station record",
     "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-07361000/",
     "checkedOn": "2026-10-30"
-  }
+  },
+  "overviewHazardAreas": [
+    {
+      "name": "Obscured wooded channel",
+      "lat": 33.97931817880165,
+      "lon": -93.603936997228,
+      "radiusMeters": 77,
+      "sourceUrl": "https://gis.arkansas.gov/arcgis/rest/services/ImageServices/IMAGERY_9IN_2023/ImageServer/exportImage?bbox=-10420109.245535731%2C4025848.918228805%2C-10419759.245535731%2C4026198.918228805&bboxSR=3857&imageSR=3857&size=770%2C770&format=jpg&f=json"
+    },
+    {
+      "name": "Narrow crossing",
+      "lon": -93.58320142984765,
+      "lat": 33.97076700567086,
+      "radiusMeters": 34,
+      "sourceUrl": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox/-10418535.3997,4023937.3509,-10416382.5064,4025475.1318/1400x1000.png?collection=naip&item=ar_m_3309304_nw_15_060_20250724&assets=image&asset_bidx=image%7C1%2C2%2C3&coord_crs=EPSG%3A3857&dst_crs=EPSG%3A3857&return_mask=true"
+    },
+    {
+      "name": "Union Pacific railroad bridge",
+      "lon": -93.29857415126683,
+      "lat": 33.86241954778344,
+      "radiusMeters": 40,
+      "sourceUrl": "https://gis.arkansas.gov/arcgis/rest/services/ImageServices/IMAGERY_9IN_2023/ImageServer/exportImage?bbox=-10386149.7662575%2C4010143.2594129%2C-10385749.7662575%2C4010543.2594129&bboxSR=3857&imageSR=3857&size=850%2C850&format=jpg&f=json"
+    }
+  ]
 }

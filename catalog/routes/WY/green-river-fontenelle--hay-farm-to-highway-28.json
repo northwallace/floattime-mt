@@ -926,7 +926,7 @@
   },
   "features": {
     "display": true,
-    "landOverlay": false,
+    "landOverlay": true,
     "distanceEstimate": false,
     "remainingTime": false
   },
@@ -952,5 +952,43 @@
   "resolutionReview": {
     "file": "research/routes/WY/resolution-comparison-0f3e8ba047801d4c.json",
     "sha256": "0f3e8ba047801d4cc3ad48517c68b869ca1a46d21659575f5c7a79026aae8edf"
+  },
+  "landEvidence": {
+    "kind": "riverfront-areas",
+    "file": "research/seedskadee-refuge-corridor-20261124/sections/hay-farm-to-highway-28/refuge-bank.geojson",
+    "sha256": "0bb5e3afc98f92bae31aa7444241b963a428948cb24c3ff32007c9de01fb98f3",
+    "inputs": [
+      {
+        "file": "research/seedskadee-refuge-corridor-20261124/sources.json",
+        "sha256": "47c2c3a2dde977ae986c44e1544778b55c408acf5e53443988f3666775f22d20"
+      },
+      {
+        "file": "research/seedskadee-refuge-corridor-20261124/fws-realty-tracts.geojson",
+        "sha256": "213fed772e51ba4ac2623f4f2425af5efd0459497054d84dc0a824d6a6e425dc"
+      },
+      {
+        "file": "research/seedskadee-refuge-corridor-20261124/realty-layer.json",
+        "sha256": "a01399ab618ced5882f61460ce90d9a1e143f15538387f0f0390f389f88b0196"
+      },
+      {
+        "file": "research/seedskadee-refuge-corridor-20261124/agency-faq.html",
+        "sha256": "eb52caa619160a25ba88e22c871183ed5e6f33b6ccbaa6bc587550dfc1ab3bd4"
+      },
+      {
+        "file": "research/seedskadee-refuge-corridor-20261124/refuge-rules.html",
+        "sha256": "60ceb3c3543e8b11f55816a2df929e22c7929cfbf1f5f2c0210ffa338aa02b17"
+      },
+      {
+        "file": "research/seedskadee-refuge-corridor-20261124/four-bank-selections.geojson",
+        "sha256": "54cecc38b9217dcc5359803250f83ac5e576d33d14abb45b3631942ac8631f94"
+      }
+    ],
+    "sourceName": "U.S. Fish and Wildlife Service",
+    "checkedOn": "2026-11-24",
+    "routeSha256": "dbaad36144372ec1a62ddd1cdd7380c3cd3b22e0ffca6dc4d17c210d1b6ebf4e",
+    "url": "https://services.arcgis.com/QVENGdaPbd4LUkLV/arcgis/rest/services/FWSInterest_Simplified_Authoritative/FeatureServer/0",
+    "corridorMeters": 110,
+    "reviewFile": "research/seedskadee-refuge-corridor-20261124/sections/hay-farm-to-highway-28/bank-review.json",
+    "reviewSha256": "6d4403c76d106d4174d3ada1569c4b291a234eb528f4e8c6e2d1cdaa4e6030dd"
   }
 }

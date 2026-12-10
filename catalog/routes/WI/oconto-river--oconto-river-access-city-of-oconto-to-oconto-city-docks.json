@@ -219,7 +219,7 @@
   },
   "features": {
     "display": true,
-    "landOverlay": false,
+    "landOverlay": true,
     "distanceEstimate": false,
     "remainingTime": false
   },
@@ -242,5 +242,31 @@
     "reviewer": "Float ETA desktop agency, imagery and river-network review",
     "note": "Agency landing features and imagery reviewed individually; a unique downstream USGS NHD High Resolution chain passes the existing endpoint, continuity and mileage checks. All 4,141 on-landscape WDNR records were screened within 150 m. Any nearby record has an explicit, source-backed decision in this review. This approximate planning centerline is not field-verified navigation and does not enable GPS ETA or change catalog mileage.",
     "evidenceFile": "research/WI/local-review-20261031/manifest.json"
+  },
+  "landEvidence": {
+    "kind": "riverfront-areas",
+    "sourceName": "USGS PAD-US 4.1 · public fee ownership",
+    "url": "https://edits.nationalmap.gov/arcgis/rest/services/PAD-US/PAD_US_4_1/MapServer/0",
+    "checkedOn": "2026-12-04",
+    "corridorMeters": 110,
+    "routeSha256": "19e5a124102aff4d35db4f79623e7e27b8813794a71f0089adb5214dc9e5350b",
+    "inputs": [
+      {
+        "file": "research/oconto-lower-native-20261119/dec4-native/pad-fee.geojson",
+        "sha256": "6655c8be742caae5dd677b2f0e5f551651666b314863060a82b66feb25d0e189"
+      },
+      {
+        "file": "research/oconto-lower-native-20261119/dec4-native/holtwood/native.jpg",
+        "sha256": "a92468991bb8a5daf71540b030433f2dd3911577f0705346b988547718fc4819"
+      },
+      {
+        "file": "research/oconto-lower-native-20261119/dec4-native/holtwood/pad-note.json",
+        "sha256": "49bb4ac79e95022576e9d2e3d345bc3e73e2e5be8f6ff1db7f6ed518afed59da"
+      }
+    ],
+    "file": "research/oconto-lower-native-20261119/dec4-native/holtwood/reviewed-riverfront.geojson",
+    "sha256": "8ceb0a00a2b59f7f5a62996d277713b7b93010032089dc4c0384363153f68854",
+    "reviewFile": "research/oconto-lower-native-20261119/dec4-native/holtwood/riverfront-review.json",
+    "reviewSha256": "672c242aeb39dd670a2d74cb503fdb68bc6dfd5f0071d9c7e840ddcddfd893b8"
   }
 }

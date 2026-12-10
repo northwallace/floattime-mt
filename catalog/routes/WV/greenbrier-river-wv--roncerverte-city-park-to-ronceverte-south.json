@@ -1,0 +1,259 @@
+{
+  "version": 1,
+  "state": "WV",
+  "riverId": "greenbrier-river-wv",
+  "sectionId": "roncerverte-city-park-to-ronceverte-south",
+  "scope": "river-course-overview",
+  "status": "reviewed",
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        -80.46628900243093,
+        37.744312295443905
+      ],
+      [
+        -80.467620861931,
+        37.74451342765744
+      ],
+      [
+        -80.46863872931239,
+        37.74453192790764
+      ],
+      [
+        -80.46965659669377,
+        37.74455042815324
+      ],
+      [
+        -80.47102703024082,
+        37.744047962735976
+      ],
+      [
+        -80.47239746378786,
+        37.74354549390759
+      ],
+      [
+        -80.47354986387184,
+        37.74320436101885
+      ],
+      [
+        -80.47470226395583,
+        37.74286322655787
+      ],
+      [
+        -80.47480106472602,
+        37.742834027188145
+      ],
+      [
+        -80.47586657589794,
+        37.74237765227653
+      ],
+      [
+        -80.47693208706986,
+        37.74192127455106
+      ],
+      [
+        -80.47799759824177,
+        37.74146489401171
+      ],
+      [
+        -80.47809979843603,
+        37.74142109371391
+      ],
+      [
+        -80.47928899856046,
+        37.74069136374162
+      ],
+      [
+        -80.48047819868489,
+        37.7399616265755
+      ],
+      [
+        -80.48140086710401,
+        37.739314892593924
+      ],
+      [
+        -80.48184006673067,
+        37.73816751018183
+      ],
+      [
+        -80.48227926635734,
+        37.73702010998635
+      ],
+      [
+        -80.482718465984,
+        37.73587269200764
+      ],
+      [
+        -80.48328776598589,
+        37.73467400133693
+      ],
+      [
+        -80.48385706598779,
+        37.73347529125921
+      ],
+      [
+        -80.48418506618978,
+        37.732784561067945
+      ],
+      [
+        -80.48451306639174,
+        37.73209382443308
+      ],
+      [
+        -80.48523240096955,
+        37.73172709094094
+      ],
+      [
+        -80.48564166686523,
+        37.731287091141255
+      ],
+      [
+        -80.48584266782969,
+        37.73107089105422
+      ],
+      [
+        -80.48614573423924,
+        37.73037816086697
+      ],
+      [
+        -80.48644880064882,
+        37.7296854241993
+      ],
+      [
+        -80.48660320130477,
+        37.72933222320441
+      ],
+      [
+        -80.4873399346491,
+        37.72872795945116
+      ],
+      [
+        -80.48807666799341,
+        37.7281236907673
+      ],
+      [
+        -80.48879540114267,
+        37.727512023006454
+      ],
+      [
+        -80.48947560124235,
+        37.72683422325618
+      ],
+      [
+        -80.4897292677871,
+        37.72631582318722
+      ],
+      [
+        -80.49022905319848,
+        37.72586958065084
+      ]
+    ]
+  },
+  "catalogMiles": 2.0,
+  "note": "The dotted line follows the reviewed Greenbrier River channel from Ronceverte City Park to Ronceverte South. USDA NAIP, distributed by Microsoft Planetary Computer.",
+  "source": {
+    "kind": "imagery-traced-river-course-v1",
+    "name": "Float ETA · Greenbrier River USDA NAIP aerial imagery",
+    "url": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox",
+    "streamId": "Greenbrier River",
+    "checkedOn": "2026-12-04",
+    "evidenceFile": "research/greenbrier-ronceverte-wv-intake-20261204/recentered/roncerverte-city-park-to-ronceverte-south/source.json",
+    "sha256": "7be0c2436b584cbb871463fb6d209ca56608cd30c0f4f20267ded62c86fb2e4e"
+  },
+  "direction": {
+    "method": "reviewed-imagery-pixel-order",
+    "providerId": "usda-naip-stac-v1",
+    "fragmentIds": [
+      "fragment-1",
+      "fragment-2"
+    ],
+    "orientation": "interpreted-downstream"
+  },
+  "features": {
+    "display": true,
+    "landOverlay": true,
+    "distanceEstimate": false,
+    "remainingTime": false
+  },
+  "review": {
+    "fullCourse": {
+      "file": "research/greenbrier-ronceverte-wv-intake-20261204/local-maps/roncerverte-city-park-to-ronceverte-south-course-review.json",
+      "sha256": "9fed2bb0f8ae69033f70c5fab2dda7638325526a76d9d7b9daef682cba308d4d"
+    },
+    "checkedOn": "2026-12-04",
+    "reviewer": "Float ETA imagery and access review",
+    "note": "The dotted line follows the reviewed Greenbrier River channel from Ronceverte City Park to Ronceverte South. USDA NAIP, distributed by Microsoft Planetary Computer."
+  },
+  "imageryTraceReview": {
+    "fullCourse": {
+      "file": "research/greenbrier-ronceverte-wv-intake-20261204/local-maps/roncerverte-city-park-to-ronceverte-south-course-review.json",
+      "sha256": "9fed2bb0f8ae69033f70c5fab2dda7638325526a76d9d7b9daef682cba308d4d"
+    }
+  },
+  "landEvidence": {
+    "kind": "riverfront-areas",
+    "file": "research/greenbrier-ronceverte-wv-intake-20261204/recentered/roncerverte-city-park-to-ronceverte-south/dry-public-bank.geojson",
+    "sha256": "8de72ee34ce5e8e87dd12e6a36d5676ef1b09f3725c7f34c9367bd268f056776",
+    "sourceName": "West Virginia parcel map and WVDNR boating access",
+    "url": "https://services.wvgis.wvu.edu/arcgis/rest/services/Planning_Cadastre/WV_Parcels/MapServer/0",
+    "checkedOn": "2026-12-04",
+    "corridorMeters": 75,
+    "routeSha256": "279dc4a7f7493174b1fc5a22ba965286eaed0c0adba922cf162f8db4d2ba2653",
+    "inputs": [
+      {
+        "file": "research/greenbrier-ronceverte-wv-intake-20261204/surface-public-parcels.geojson",
+        "sha256": "88f6579321be9d5cafd25f004e0e4e53643bfb05ea6341b47d5e9d11477435c8"
+      },
+      {
+        "file": "research/greenbrier-ronceverte-wv-intake-20261204/surface-parcels-source.json",
+        "sha256": "5c9b9b7b82b3ec70f647ff661d50f714d031316369223903860f66dd65eedf43"
+      },
+      {
+        "file": "research/greenbrier-ronceverte-wv-intake-20261204/wvdnr-boating.geojson",
+        "sha256": "e56f233a3e1f16ca935994e9d092220fd41321d807f34bd7d69957f68dd46be1"
+      }
+    ],
+    "reviewFile": "research/greenbrier-ronceverte-wv-intake-20261204/recentered/roncerverte-city-park-to-ronceverte-south/bank-review.json",
+    "reviewSha256": "d52528ad56ccde68d98842983955e5e18cbee6230c793fbfa56aac467237a664"
+  },
+  "putIn": {
+    "name": "Ronceverte City Park",
+    "lat": 37.7447843617641,
+    "lon": -80.466146771498
+  },
+  "takeOut": {
+    "name": "Ronceverte South",
+    "lat": 37.7256706100704,
+    "lon": -80.4895610509771
+  },
+  "checks": {
+    "metrics": {
+      "routeMiles": 1.9981,
+      "endpointOffsetsMeters": [
+        54.0,
+        62.8
+      ],
+      "mileageDifferencePercent": 0.1,
+      "maxSegmentMeters": 142.4,
+      "vertices": 35
+    },
+    "issues": []
+  },
+  "overviewReview": {
+    "signature": "102593cf263f869cc53f2e750accb09f05d96b09b2369f3cdb3a1be6ee499011",
+    "routeReview": "The dotted line follows the reviewed Greenbrier River channel from Ronceverte City Park to Ronceverte South.",
+    "note": "The dotted line follows the reviewed Greenbrier River channel from Ronceverte City Park to Ronceverte South. USDA NAIP, distributed by Microsoft Planetary Computer.",
+    "acceptedIssues": {},
+    "connections": {
+      "putIn": {
+        "status": "not-mapped",
+        "note": "The dotted route uses a river water point. Follow the designated path from the approximate facility."
+      },
+      "takeOut": {
+        "status": "not-mapped",
+        "note": "The dotted route uses a river water point. Follow the designated path from the approximate facility."
+      }
+    }
+  }
+}

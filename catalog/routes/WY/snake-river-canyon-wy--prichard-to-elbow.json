@@ -1,0 +1,368 @@
+{
+  "version": 1,
+  "state": "WY",
+  "riverId": "snake-river-canyon-wy",
+  "sectionId": "prichard-to-elbow",
+  "status": "reviewed",
+  "scope": "river-course-overview",
+  "source": {
+    "name": "OpenStreetMap original river ways",
+    "url": "https://api.openstreetmap.org/api/0.6/map?bbox=-110.84,43.20,-110.75,43.305",
+    "checkedOn": "2026-11-18",
+    "streamId": "Snake River — Astoria to Sheep Gulch (Snake River Canyon)",
+    "evidenceFile": "research/snake-pritchard-elbow-osm-course-20261118/sources/snake.osm",
+    "sha256": "3b6d3e75f3a8f3358674781c2cc50974572d61dc05320eb6094fa26610c2866f"
+  },
+  "license": {
+    "name": "ODbL 1.0",
+    "url": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "attribution": "© OpenStreetMap contributors",
+    "attributionUrl": "https://www.openstreetmap.org/copyright"
+  },
+  "putIn": {
+    "name": "Prichard (Snake)",
+    "lat": 43.291676,
+    "lon": -110.791001
+  },
+  "takeOut": {
+    "name": "Elbow (Snake)",
+    "lat": 43.213228,
+    "lon": -110.789407
+  },
+  "catalogMiles": 6.0,
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        -110.79029265438787,
+        43.29143935123219
+      ],
+      [
+        -110.7912259,
+        43.2899594
+      ],
+      [
+        -110.7924133,
+        43.2885081
+      ],
+      [
+        -110.7930182,
+        43.2866816
+      ],
+      [
+        -110.7929509,
+        43.2856705
+      ],
+      [
+        -110.7925253,
+        43.283893
+      ],
+      [
+        -110.7906814,
+        43.2805382
+      ],
+      [
+        -110.7906968,
+        43.2768902
+      ],
+      [
+        -110.7902008,
+        43.2756128
+      ],
+      [
+        -110.7893842,
+        43.2735089
+      ],
+      [
+        -110.788154,
+        43.2705863
+      ],
+      [
+        -110.7875157,
+        43.2695356
+      ],
+      [
+        -110.7853431,
+        43.2670006
+      ],
+      [
+        -110.7823926,
+        43.2638169
+      ],
+      [
+        -110.7802345,
+        43.2595607
+      ],
+      [
+        -110.7780932,
+        43.2556384
+      ],
+      [
+        -110.7759079,
+        43.2528998
+      ],
+      [
+        -110.7756757,
+        43.2518083
+      ],
+      [
+        -110.7752745,
+        43.2502451
+      ],
+      [
+        -110.7752965,
+        43.2493683
+      ],
+      [
+        -110.7766067,
+        43.2482863
+      ],
+      [
+        -110.7759341,
+        43.2464695
+      ],
+      [
+        -110.7745246,
+        43.2448951
+      ],
+      [
+        -110.773975,
+        43.2440624
+      ],
+      [
+        -110.7733513,
+        43.2427561
+      ],
+      [
+        -110.7733835,
+        43.2422886
+      ],
+      [
+        -110.7736536,
+        43.2416818
+      ],
+      [
+        -110.7743836,
+        43.2411644
+      ],
+      [
+        -110.774689,
+        43.2396412
+      ],
+      [
+        -110.7754787,
+        43.2379157
+      ],
+      [
+        -110.7750648,
+        43.2362107
+      ],
+      [
+        -110.7750079,
+        43.2359762
+      ],
+      [
+        -110.7751119,
+        43.2346094
+      ],
+      [
+        -110.7765919,
+        43.2332744
+      ],
+      [
+        -110.7789412,
+        43.231751
+      ],
+      [
+        -110.7815254,
+        43.2302105
+      ],
+      [
+        -110.7825394,
+        43.2279198
+      ],
+      [
+        -110.7832852,
+        43.2251852
+      ],
+      [
+        -110.7845602,
+        43.2225908
+      ],
+      [
+        -110.7847798,
+        43.2217305
+      ],
+      [
+        -110.7846832,
+        43.221019
+      ],
+      [
+        -110.7841753,
+        43.2191546
+      ],
+      [
+        -110.7837664,
+        43.2177346
+      ],
+      [
+        -110.7839298,
+        43.2151219
+      ],
+      [
+        -110.7854279,
+        43.2133825
+      ],
+      [
+        -110.788041,
+        43.2127858
+      ],
+      [
+        -110.78919862708223,
+        43.212586172296035
+      ]
+    ]
+  },
+  "direction": {
+    "method": "osm-original-river-way-order",
+    "parts": [
+      {
+        "wayId": "184495161",
+        "wayVersion": 44,
+        "fromNodeIndex": 0,
+        "toNodeIndex": 414
+      }
+    ],
+    "clip": {
+      "start": {
+        "segment": 252,
+        "fraction": 0.25608161647249006
+      },
+      "end": {
+        "segment": 297,
+        "fraction": 0.29666771282815213
+      }
+    }
+  },
+  "features": {
+    "display": true,
+    "landOverlay": false,
+    "distanceEstimate": false,
+    "remainingTime": false
+  },
+  "note": "Approximate river-course overview from original OpenStreetMap nodes. The line can cross gravel bars and island tips; usable channels and conditions may differ. Exact shoreline connections are not drawn. Existing planning distance and timing are unchanged.",
+  "checks": {
+    "metrics": {
+      "routeMiles": 6.0968,
+      "endpointOffsetsMeters": [
+        63.1,
+        73.3
+      ],
+      "mileageDifferencePercent": 1.61,
+      "maxSegmentMeters": 504.5,
+      "vertices": 47
+    },
+    "issues": []
+  },
+  "osmReview": {
+    "fullCourse": {
+      "file": "research/snake-pritchard-elbow-osm-course-20261118/prichard-to-elbow-candidate/full-course-review.json",
+      "sha256": "c4d86d4a522f8a793f52d1890d302d6766dcf79578943978f3546364e8758636"
+    },
+    "parts": [
+      {
+        "part": {
+          "wayId": "184495161",
+          "wayVersion": 44,
+          "fromNodeIndex": 0,
+          "toNodeIndex": 414
+        },
+        "reason": "Source-bound original Snake River node order and shared-node joins retained. Full imagery review covers the trimmed course, without inventing shoreline connectors. No fabricated bank connections or routes across wooded meander interiors.",
+        "imageryEvidence": [
+          {
+            "file": "research/snake-pritchard-elbow-osm-course-20261118/imagery/prichard-to-elbow-course-1.jpg",
+            "sha256": "ef8abde0f2fb79a3e2aedb4c733bad3f66479370a788156df4726de6ef7e7a8a"
+          },
+          {
+            "file": "research/snake-pritchard-elbow-osm-course-20261118/imagery/prichard-to-elbow-course-2.jpg",
+            "sha256": "b8e849eb2063202f2ddea38d61e9faa89647873c520ac2dbfb81624947888794"
+          },
+          {
+            "file": "research/snake-pritchard-elbow-osm-course-20261118/imagery/prichard-to-elbow-course-3.jpg",
+            "sha256": "dcd88882454134f923f776af3b5d17b7fbe31619956d9e75fd37a6f6024bf680"
+          },
+          {
+            "file": "research/snake-pritchard-elbow-osm-course-20261118/imagery/prichard-to-elbow-course-4.jpg",
+            "sha256": "183a6ddb3546a5459edfe3978e772d012c32f31a376f68ae9adf1f34f9f86699"
+          },
+          {
+            "file": "research/snake-pritchard-elbow-osm-course-20261118/imagery/prichard-to-elbow-course-5.jpg",
+            "sha256": "0a3f08cbc3bc106cad6e5eed0e3a9cd067e58e280158a14e2aab38f842cef063"
+          },
+          {
+            "file": "research/snake-pritchard-elbow-osm-course-20261118/imagery/prichard-to-elbow-course-6.jpg",
+            "sha256": "e89e82c4f29fa884dce57d8a5c8412b15a4c49bc36769f01cfd4e7dd6b31f14b"
+          },
+          {
+            "file": "research/snake-pritchard-elbow-osm-course-20261118/imagery/prichard-to-elbow-course-7.jpg",
+            "sha256": "7e95f923d25e0d48f6b67b258a4c5222de2545be7198b8f8cb4ade8330bb01c2"
+          },
+          {
+            "file": "research/snake-pritchard-elbow-osm-course-20261118/imagery/prichard-to-elbow-course-8.jpg",
+            "sha256": "5b705aa20db7037b751cc9c8b1a761a0893346ec931b1635926a50a8b15aafb7"
+          },
+          {
+            "file": "research/snake-pritchard-elbow-osm-course-20261118/imagery/prichard-to-elbow-course-9.jpg",
+            "sha256": "7bf41f825bb6e97966da93e9b485d89eb7ce5457cfd18e54ed6c58e2a60b9fae"
+          },
+          {
+            "file": "research/snake-pritchard-elbow-osm-course-20261118/imagery/prichard-to-elbow-course-10.jpg",
+            "sha256": "db03b7006137bb94604acb5d5cc53a4eb28b38f84a9cbee3121a0f7728ed9605"
+          },
+          {
+            "file": "research/snake-pritchard-elbow-osm-course-20261118/imagery/prichard-to-elbow-course-11.jpg",
+            "sha256": "200d1f811073970150a90108152492736aaa46a887470d6b3cfc547d9c6ed871"
+          },
+          {
+            "file": "research/snake-pritchard-elbow-osm-course-20261118/imagery/prichard-to-elbow-course-12.jpg",
+            "sha256": "de39ba2b97f7d946acb1bc5e5b9c2941647fb03471b6424c3fd2a914dfb27e34"
+          },
+          {
+            "file": "research/snake-pritchard-elbow-osm-course-20261118/imagery/prichard-to-elbow-course-13.jpg",
+            "sha256": "3993023670d578e5ead17ec798c9e500f5442c4c1db2c66e7c61e0e8c062e0be"
+          },
+          {
+            "file": "research/snake-pritchard-elbow-osm-course-20261118/imagery/prichard-to-elbow-putIn.jpg",
+            "sha256": "0e16e36391b4996a7b0d9b0b5176b9837923e29cd3bda557876fbd204ac7a5d3"
+          },
+          {
+            "file": "research/snake-pritchard-elbow-osm-course-20261118/imagery/prichard-to-elbow-takeOut.jpg",
+            "sha256": "a38271cfe8e5f2105acafa77dfd9c9b75668d1e28e0647093ccba0acd5c60542"
+          }
+        ]
+      }
+    ]
+  },
+  "review": {
+    "checkedOn": "2026-11-18",
+    "reviewer": "Float ETA original river nodes, complete course imagery, WGFD boat-ramp source review",
+    "evidenceFile": "research/snake-pritchard-elbow-osm-course-20261118/decisions.json",
+    "note": "The full trimmed course and both endpoints inspected. Public facilities and exact source geometry remain independent; no field test or access promotion claimed."
+  },
+  "overviewReview": {
+    "signature": "90a5190140ec71798f232c6c268da26a4858131d015dc6aa7a3c3457d859c6a2",
+    "acceptedIssues": {},
+    "routeReview": null,
+    "note": "Approximate river-course overview from original OpenStreetMap nodes. The line can cross gravel bars and island tips; usable channels and conditions may differ. Exact shoreline connections are not drawn. Existing planning distance and timing are unchanged.",
+    "connections": {
+      "putIn": {
+        "status": "not-mapped",
+        "note": "Retained agency-listed ramp coordinate; no exact shore, walking or driving connection drawn."
+      },
+      "takeOut": {
+        "status": "not-mapped",
+        "note": "Retained agency-listed ramp coordinate; no exact shore, walking or driving connection drawn."
+      }
+    }
+  }
+}

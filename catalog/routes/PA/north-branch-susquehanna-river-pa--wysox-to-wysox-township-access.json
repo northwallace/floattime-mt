@@ -1,0 +1,273 @@
+{
+  "version": 1,
+  "state": "PA",
+  "riverId": "north-branch-susquehanna-river-pa",
+  "sectionId": "wysox-to-wysox-township-access",
+  "status": "reviewed",
+  "scope": "river-course-overview",
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        -76.40999710339717,
+        41.75248293557025
+      ],
+      [
+        -76.40900586300879,
+        41.75271027545067
+      ],
+      [
+        -76.4080696915309,
+        41.753148490840374
+      ],
+      [
+        -76.40713352005301,
+        41.753586703238376
+      ],
+      [
+        -76.40584857880884,
+        41.75443573124591
+      ],
+      [
+        -76.40520610818675,
+        41.755010872870166
+      ],
+      [
+        -76.40456363756468,
+        41.755586009340675
+      ],
+      [
+        -76.40395787954957,
+        41.756256995375814
+      ],
+      [
+        -76.40335212153445,
+        41.75692797439604
+      ],
+      [
+        -76.40294828285772,
+        41.75754417343942
+      ],
+      [
+        -76.40254444418099,
+        41.75816036656641
+      ],
+      [
+        -76.4021773181112,
+        41.75928319216246
+      ],
+      [
+        -76.402164491878,
+        41.75927624285699
+      ],
+      [
+        -76.40207837617157,
+        41.759365349361595
+      ],
+      [
+        -76.40200478825243,
+        41.75947489213012
+      ],
+      [
+        -76.40194600929328,
+        41.75961182032786
+      ],
+      [
+        -76.40189465043149,
+        41.75969397710625
+      ],
+      [
+        -76.40154217061654,
+        41.7604607686326
+      ],
+      [
+        -76.40149081175475,
+        41.760542924324106
+      ],
+      [
+        -76.4014320327956,
+        41.76067985024291
+      ],
+      [
+        -76.40138067393383,
+        41.760762005653966
+      ],
+      [
+        -76.40110161933282,
+        41.76133709058618
+      ],
+      [
+        -76.40105026047105,
+        41.761419245155764
+      ],
+      [
+        -76.4009914815119,
+        41.76155616920469
+      ],
+      [
+        -76.40086669743617,
+        41.76177524707525
+      ],
+      [
+        -76.40069778065607,
+        41.76213124701967
+      ],
+      [
+        -76.40063068792638,
+        41.762234792001856
+      ],
+      [
+        -76.40062582867127,
+        41.76227361799689
+      ],
+      [
+        -76.40040264175643,
+        41.762719991964154
+      ],
+      [
+        -76.40025299984458,
+        41.76294323023888
+      ],
+      [
+        -76.39960142155424,
+        41.76382501383117
+      ],
+      [
+        -76.39894984326386,
+        41.76470678530547
+      ],
+      [
+        -76.39854883456036,
+        41.7652202162778
+      ],
+      [
+        -76.39820163370462,
+        41.765688997490365
+      ],
+      [
+        -76.39742349576301,
+        41.76655958208372
+      ],
+      [
+        -76.39680224154716,
+        41.76720693220024
+      ]
+    ]
+  },
+  "catalogMiles": 1.2,
+  "putIn": {
+    "name": "PFBC Wysox Access",
+    "lat": 41.75357,
+    "lon": -76.410521
+  },
+  "takeOut": {
+    "name": "Wysox Township Park Boat Launch",
+    "lat": 41.767712,
+    "lon": -76.397729
+  },
+  "source": {
+    "kind": "imagery-traced-river-course-v1",
+    "name": "Float ETA · North Branch Susquehanna 2022 NAIP imagery",
+    "url": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox",
+    "streamId": "North Branch Susquehanna River",
+    "checkedOn": "2026-12-03",
+    "evidenceFile": "research/north-branch-susquehanna-pa-20261203/towanda-french-azilum/wysox-to-wysox-township-access/dated/source.json",
+    "sha256": "ae6d1cffb433b04da03e96c4ccda38b513f63c57bf38b834d6e1eda00db1a260"
+  },
+  "direction": {
+    "method": "reviewed-imagery-pixel-order",
+    "providerId": "usda-naip-stac-v1",
+    "fragmentIds": [
+      "fragment-1",
+      "fragment-2"
+    ],
+    "orientation": "interpreted-downstream"
+  },
+  "features": {
+    "display": true,
+    "landOverlay": true,
+    "distanceEstimate": false,
+    "remainingTime": false
+  },
+  "note": "The dotted line follows the river visible in 2022 aerial imagery. Use the designated launches. Shading shows selected public land. Check the site rules before landing. USDA NAIP, distributed by Microsoft Planetary Computer.",
+  "landEvidence": {
+    "kind": "riverfront-areas",
+    "sourceName": "Bradford County parcels and agency launch records · selected public shoreline",
+    "url": "https://mapservices.pasda.psu.edu/server/rest/services/pasda/BradfordCounty/MapServer/5",
+    "corridorMeters": 150,
+    "checkedOn": "2026-12-03",
+    "routeSha256": "a2f7645d52823a2f31d2980d40346e7c47d439a152e2ed310f6b6acd590352e7",
+    "inputs": [
+      {
+        "file": "research/north-branch-susquehanna-pa-20261203/towanda-french-azilum/government-parcels.geojson",
+        "sha256": "93ed683933ee2912a60a145dbecc696dc5677b6209042a3671c39efcf211a047"
+      },
+      {
+        "file": "research/north-branch-susquehanna-pa-20261203/towanda-french-azilum/parcel-source.json",
+        "sha256": "4f3f11faee175c1e9023a010206a51b207a45cf523c11cdac812e56e4066f698"
+      },
+      {
+        "file": "research/north-branch-susquehanna-pa-20261203/towanda-french-azilum/pfbc-watertrail.json",
+        "sha256": "8d300902d7d9d90447fea7482dae9a3462357cfd289f8d66197a504c665932e0"
+      },
+      {
+        "file": "research/north-branch-susquehanna-pa-20261203/towanda-french-azilum/local-catalog/manager-and-mileage.json",
+        "sha256": "f6de369bb29d95248242521cdc10a44355a23357a91c94761ca3d362b4c68a0f"
+      }
+    ],
+    "file": "research/north-branch-susquehanna-pa-20261203/towanda-french-azilum/wysox-to-wysox-township-access/riverfront.geojson",
+    "sha256": "99fc2e1e2120a7599c52c9162ccf60a0f59ca278b4d7c00f6fed48a8ff0101df",
+    "reviewFile": "research/north-branch-susquehanna-pa-20261203/towanda-french-azilum/wysox-to-wysox-township-access/bank-review.json",
+    "reviewSha256": "3cff9b2532b93c3bb6aee6674b19c3a9c71424f355a5909de26973345f2818ae"
+  },
+  "review": {
+    "fullCourse": {
+      "file": "research/north-branch-susquehanna-pa-20261203/towanda-french-azilum/wysox-to-wysox-township-access/course-review.json",
+      "sha256": "1b20ec74bb009a91789679bfc97bb5c45ac973ea21eae6ed4e9461d60d739e8a"
+    },
+    "checkedOn": "2026-12-03",
+    "reviewer": "Float ETA · North Branch imagery and access review",
+    "note": "The dotted line follows the river visible in 2022 aerial imagery. Use the designated launches. Shading shows selected public land. Check the site rules before landing. USDA NAIP, distributed by Microsoft Planetary Computer."
+  },
+  "imageryTraceReview": {
+    "fullCourse": {
+      "file": "research/north-branch-susquehanna-pa-20261203/towanda-french-azilum/wysox-to-wysox-township-access/course-review.json",
+      "sha256": "1b20ec74bb009a91789679bfc97bb5c45ac973ea21eae6ed4e9461d60d739e8a"
+    }
+  },
+  "checks": {
+    "metrics": {
+      "routeMiles": 1.2636,
+      "endpointOffsetsMeters": [
+        128.5,
+        95.2
+      ],
+      "mileageDifferencePercent": 5.3,
+      "maxSegmentMeters": 142.4,
+      "vertices": 36
+    },
+    "issues": [
+      "endpoint-offset-over-100m",
+      "mileage-difference-over-5-percent"
+    ]
+  },
+  "overviewReview": {
+    "signature": "eaf7235a171b740c95a8364cb63e4c8b689a1d2541b06d10c85323e908e92be3",
+    "routeReview": null,
+    "acceptedIssues": {
+      "endpoint-offset-over-100m": "The route shows the reviewed main channel. Approximate riverbank access areas are on a wide channel or beside a gravel bar, and no exact connection is drawn.",
+      "mileage-difference-over-5-percent": "The existing planning distance and the checked channel distance are shown separately."
+    },
+    "note": "The dotted line follows the river visible in 2022 aerial imagery. Use the designated launches. Shading shows selected public land. Check the site rules before landing. USDA NAIP, distributed by Microsoft Planetary Computer.",
+    "connections": {
+      "putIn": {
+        "status": "not-mapped",
+        "note": "Use the signed approach to the named boating facility."
+      },
+      "takeOut": {
+        "status": "not-mapped",
+        "note": "Use the signed approach to the named boating facility."
+      }
+    }
+  }
+}

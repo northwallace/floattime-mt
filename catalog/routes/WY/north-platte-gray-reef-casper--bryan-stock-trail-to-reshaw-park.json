@@ -1,0 +1,236 @@
+{
+  "version": 1,
+  "state": "WY",
+  "riverId": "north-platte-gray-reef-casper",
+  "sectionId": "bryan-stock-trail-to-reshaw-park",
+  "status": "reviewed",
+  "scope": "river-course-overview",
+  "source": {
+    "name": "OpenStreetMap original river ways",
+    "url": "https://api.openstreetmap.org/api/0.6/map?bbox=-106.305,42.86,-106.27,42.877",
+    "checkedOn": "2026-11-18",
+    "streamId": "North Platte River — Gray Reef to Casper and Glenrock",
+    "evidenceFile": "research/north-platte-reshaw-glenrock-osm-courses-20261118/sources/reshaw.xml",
+    "sha256": "6d24ac056864df537140fc65ac00d05efed8c6e6d52e783cf96e37269d267520"
+  },
+  "license": {
+    "name": "ODbL 1.0",
+    "url": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "attribution": "© OpenStreetMap contributors",
+    "attributionUrl": "https://www.openstreetmap.org/copyright"
+  },
+  "putIn": {
+    "name": "Bryan Stock Trail (North Platte)",
+    "lat": 42.865278,
+    "lon": -106.29803
+  },
+  "takeOut": {
+    "name": "Reshaw Park (North Platte)",
+    "lat": 42.87272,
+    "lon": -106.276291
+  },
+  "catalogMiles": 1.5,
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        -106.29804958183017,
+        42.86561755388751
+      ],
+      [
+        -106.2979093,
+        42.8656219
+      ],
+      [
+        -106.2964287,
+        42.8654804
+      ],
+      [
+        -106.2947979,
+        42.8649771
+      ],
+      [
+        -106.2935748,
+        42.8640806
+      ],
+      [
+        -106.2920299,
+        42.8632785
+      ],
+      [
+        -106.2907424,
+        42.8630426
+      ],
+      [
+        -106.2887039,
+        42.8629797
+      ],
+      [
+        -106.28791,
+        42.86331
+      ],
+      [
+        -106.2871805,
+        42.8642851
+      ],
+      [
+        -106.2871375,
+        42.8653546
+      ],
+      [
+        -106.2868586,
+        42.8663297
+      ],
+      [
+        -106.286408,
+        42.8671003
+      ],
+      [
+        -106.2860432,
+        42.8682326
+      ],
+      [
+        -106.2858501,
+        42.8696952
+      ],
+      [
+        -106.285614,
+        42.870513
+      ],
+      [
+        -106.2845626,
+        42.8711892
+      ],
+      [
+        -106.2830391,
+        42.8718182
+      ],
+      [
+        -106.2815585,
+        42.8722114
+      ],
+      [
+        -106.2795282,
+        42.872536
+      ],
+      [
+        -106.2773824,
+        42.872709
+      ],
+      [
+        -106.27640541945121,
+        42.872959591014585
+      ]
+    ]
+  },
+  "direction": {
+    "method": "osm-original-river-way-order",
+    "parts": [
+      {
+        "wayId": "407208029",
+        "wayVersion": 7,
+        "fromNodeIndex": 0,
+        "toNodeIndex": 185
+      }
+    ],
+    "clip": {
+      "start": {
+        "segment": 58,
+        "fraction": 0.9079213454778216
+      },
+      "end": {
+        "segment": 78,
+        "fraction": 0.5691369851929838
+      }
+    }
+  },
+  "features": {
+    "display": true,
+    "landOverlay": false,
+    "distanceEstimate": false,
+    "remainingTime": false
+  },
+  "note": "Approximate North Platte River course from original OpenStreetMap nodes. Bars, banks and channels may differ. Access markers identify facility areas; exact shoreline connections are not drawn. Planning distance and timing are unchanged.",
+  "checks": {
+    "metrics": {
+      "routeMiles": 1.5959,
+      "endpointOffsetsMeters": [
+        37.8,
+        28.2
+      ],
+      "mileageDifferencePercent": 6.39,
+      "maxSegmentMeters": 175.9,
+      "vertices": 22
+    },
+    "issues": [
+      "mileage-difference-over-5-percent"
+    ]
+  },
+  "osmReview": {
+    "fullCourse": {
+      "file": "research/north-platte-reshaw-glenrock-osm-courses-20261118/bryan-stock-trail-to-reshaw-park-candidate/full-course-review.json",
+      "sha256": "f3618fe08c0de136961b737655c15a9598ff905468b93626eb432ecca7bc373c"
+    },
+    "parts": [
+      {
+        "part": {
+          "wayId": "407208029",
+          "wayVersion": 7,
+          "fromNodeIndex": 0,
+          "toNodeIndex": 185
+        },
+        "reason": "Original North Platte main-channel node order retained; all overlapping panels and endpoint contexts reviewed. No fabricated shoreline connection or side-channel substitution.",
+        "imageryEvidence": [
+          {
+            "file": "research/north-platte-reshaw-glenrock-osm-courses-20261118/imagery/bryan-stock-trail-to-reshaw-park-course-1.jpg",
+            "sha256": "fbfbc7f23cad1b8d00affeb9285dd012573a600b3fc6b5bd88c316f251f5e8ab"
+          },
+          {
+            "file": "research/north-platte-reshaw-glenrock-osm-courses-20261118/imagery/bryan-stock-trail-to-reshaw-park-course-2.jpg",
+            "sha256": "38e390018cde219d754b1918db98f1673bf04ee2a024b9c44ed6bfb61514a1f5"
+          },
+          {
+            "file": "research/north-platte-reshaw-glenrock-osm-courses-20261118/imagery/bryan-stock-trail-to-reshaw-park-course-3.jpg",
+            "sha256": "f2c5b58642b9d272f4f7abcffceb2877e9b75dd901627406487f1f8dcdeb5fac"
+          },
+          {
+            "file": "research/north-platte-reshaw-glenrock-osm-courses-20261118/imagery/bryan-stock-trail-to-reshaw-park-course-4.jpg",
+            "sha256": "580e29ff09f77cce0709feeef34018fb018e1b63c073890443dd2fb7e5418207"
+          },
+          {
+            "file": "research/north-platte-reshaw-glenrock-osm-courses-20261118/imagery/bryan-stock-trail-to-reshaw-park-putIn.jpg",
+            "sha256": "f26de434fb915a1281a33f1619e4ae3ac9023335540dc7154e97993455e4cd53"
+          },
+          {
+            "file": "research/north-platte-reshaw-glenrock-osm-courses-20261118/imagery/bryan-stock-trail-to-reshaw-park-takeOut.jpg",
+            "sha256": "a9dbb370f3e7e031c1cee63b013262433cc2fe29931c37b71e4dfe9592fdb329"
+          }
+        ]
+      }
+    ]
+  },
+  "review": {
+    "checkedOn": "2026-11-18",
+    "reviewer": "Float ETA full imagery and WGFD facility-source review",
+    "evidenceFile": "research/north-platte-reshaw-glenrock-osm-courses-20261118/decisions.json",
+    "note": "All course and endpoint panels inspected. Approximate overview only; no field verification or timing approval."
+  },
+  "overviewReview": {
+    "signature": "c4b9996772f56388764816b57367c5ca4c61ac5bf4970b035871bdf4e7f3b829",
+    "acceptedIssues": {
+      "mileage-difference-over-5-percent": "Original OSM source trace1.5959mi is6.39percent above legacy planning1.5mi. All four overlapping course panels and two endpoint contexts support the visible corridor. Only a display overview is approved; the1.5mi planning distance and all timing remain unchanged."
+    },
+    "routeReview": null,
+    "note": "Approximate North Platte River course from original OpenStreetMap nodes. Bars, banks and channels may differ. Access markers identify facility areas; exact shoreline connections are not drawn. Planning distance and timing are unchanged.",
+    "connections": {
+      "putIn": {
+        "status": "not-mapped",
+        "note": "Existing facility area retained; exact shoreline, walking and driving connections are not mapped."
+      },
+      "takeOut": {
+        "status": "not-mapped",
+        "note": "Existing facility area retained; exact shoreline, walking and driving connections are not mapped."
+      }
+    }
+  }
+}

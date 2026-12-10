@@ -1,0 +1,294 @@
+{
+  "version": 1,
+  "state": "MT",
+  "riverId": "clark-fork",
+  "sectionId": "jacobs-island-to-silver-park",
+  "status": "reviewed",
+  "scope": "river-course-overview",
+  "source": {
+    "name": "OpenStreetMap original river ways",
+    "url": "https://api.openstreetmap.org/api/0.6/way/150549179/full",
+    "checkedOn": "2026-11-20",
+    "streamId": "Clark Fork River (Missoula)",
+    "evidenceFile": "research/sharon-caras-native-20261120/way-bundle.json",
+    "sha256": "145ec7f6478630d509d7dc84406702fa1402b9a8d542e1b8e30d071810442b4f",
+    "kind": "osm-native-full-way-bundle-v1"
+  },
+  "direction": {
+    "method": "osm-original-river-way-order",
+    "parts": [
+      {
+        "wayId": "150549179",
+        "wayVersion": 22,
+        "fromNodeIndex": 0,
+        "toNodeIndex": 100
+      }
+    ],
+    "clip": {
+      "start": {
+        "segment": 79,
+        "fraction": 0.6829301056777126
+      },
+      "end": {
+        "segment": 99,
+        "fraction": 0.9056344433725805
+      }
+    }
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        -113.98364346101873,
+        46.867231675994404
+      ],
+      [
+        -113.9841197,
+        46.8672689
+      ],
+      [
+        -113.9852943,
+        46.8671647
+      ],
+      [
+        -113.9854589,
+        46.8671528
+      ],
+      [
+        -113.9860324,
+        46.8670526
+      ],
+      [
+        -113.9890979,
+        46.8668875
+      ],
+      [
+        -113.9922522,
+        46.8669021
+      ],
+      [
+        -113.9944011,
+        46.8670095
+      ],
+      [
+        -113.9956311,
+        46.8673913
+      ],
+      [
+        -113.9960817,
+        46.8676476
+      ],
+      [
+        -113.9976595,
+        46.8685452
+      ],
+      [
+        -113.9982818,
+        46.869132
+      ],
+      [
+        -113.9984211,
+        46.8692865
+      ],
+      [
+        -113.9998696,
+        46.8708924
+      ],
+      [
+        -114.0013931,
+        46.8723006
+      ],
+      [
+        -114.0015794,
+        46.8725694
+      ],
+      [
+        -114.0019725,
+        46.8731367
+      ],
+      [
+        -114.0031097,
+        46.8740902
+      ],
+      [
+        -114.0043972,
+        46.8746329
+      ],
+      [
+        -114.0054486,
+        46.874941
+      ],
+      [
+        -114.0075729,
+        46.8749263
+      ],
+      [
+        -114.00857978437415,
+        46.874964880027285
+      ]
+    ]
+  },
+  "catalogMiles": 1.4,
+  "features": {
+    "display": true,
+    "landOverlay": true,
+    "distanceEstimate": false,
+    "remainingTime": false
+  },
+  "license": {
+    "name": "ODbL 1.0",
+    "url": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "attribution": "© OpenStreetMap contributors",
+    "attributionUrl": "https://www.openstreetmap.org/copyright"
+  },
+  "putIn": {
+    "name": "Jacobs Island walk-in",
+    "lon": -113.98368049064405,
+    "lat": 46.86701022645369
+  },
+  "takeOut": {
+    "name": "Silver Park Boat Landing",
+    "lon": -114.008614047745,
+    "lat": 46.8745470026921
+  },
+  "review": {
+    "checkedOn": "2026-11-28",
+    "reviewer": "Float ETA local aerial review",
+    "fullCourse": {
+      "file": "research/clark-fork-silver-park-20261125/november-28/local-maps/jacobs-island-to-silver-park/full-course-review.json",
+      "sha256": "44eb7e03fef1f0a0188e749928db9d09f9d573974b5ef905e55c4fb674cacb8a"
+    },
+    "note": "Compared the main channel, park ownership and access areas with two imagery dates."
+  },
+  "osmReview": {
+    "fullCourse": {
+      "file": "research/clark-fork-silver-park-20261125/november-28/local-maps/jacobs-island-to-silver-park/full-course-review.json",
+      "sha256": "44eb7e03fef1f0a0188e749928db9d09f9d573974b5ef905e55c4fb674cacb8a"
+    },
+    "parts": [
+      {
+        "part": {
+          "wayId": "150549179",
+          "wayVersion": 22,
+          "fromNodeIndex": 0,
+          "toNodeIndex": 100
+        },
+        "reason": "The original downstream way was reviewed from the University footbridge to Silver Park.",
+        "imageryEvidence": [
+          {
+            "file": "research/clark-fork-silver-park-20261125/november-28/downtown-review/course-01.jpg",
+            "sha256": "f7a11ccbea40b52521b0f9ee4c22e5b5baaf1b6a6a0864d48b6175e5f13c8cba"
+          },
+          {
+            "file": "research/clark-fork-silver-park-20261125/november-28/downtown-review/course-02.jpg",
+            "sha256": "8bf6aea8f16c1fb2f5caca0314927d3637fd747d2fb84d40e42b202c6e9d203c"
+          },
+          {
+            "file": "research/clark-fork-silver-park-20261125/november-28/downtown-review/course-03.jpg",
+            "sha256": "1eabfc9e17cbf8a1ece935cad439df0dcc1b4c941ce74e6593aa851e35fb02d9"
+          },
+          {
+            "file": "research/clark-fork-silver-park-20261125/november-28/downtown-review/course-04.jpg",
+            "sha256": "2caac612662c1306b0ec18bd27215a8b2f36bf6f443137d72f05449409194b85"
+          },
+          {
+            "file": "research/clark-fork-silver-park-20261125/november-28/downtown-review/course-05.jpg",
+            "sha256": "471c5f034607dc3c51deb2c267d46f2f1cde873615ecf2244366ce7ba8e13076"
+          },
+          {
+            "file": "research/clark-fork-silver-park-20261125/november-28/downtown-review/course-06.jpg",
+            "sha256": "ab709c83d167d12a8abe0ff1068c2a86655cf436c874b45e605c642ce4da26cb"
+          },
+          {
+            "file": "research/clark-fork-silver-park-20261125/november-28/downtown-review/course-07.jpg",
+            "sha256": "1a220a4defa76c8a52b65fb57f96c78c81dc165c35478ff8c60819f4bebed5cb"
+          },
+          {
+            "file": "research/clark-fork-silver-park-20261125/november-28/downtown-review/course-08.jpg",
+            "sha256": "3bcd4746c377ca7bf98c97ab330c3825bf54e1ccf33cc59ad0b383c7f55e6205"
+          },
+          {
+            "file": "research/clark-fork-silver-park-20261125/november-28/downtown-review/course-09.jpg",
+            "sha256": "ee304d46a695877a56c38aa2cb7775f612e316e12c17cc716f9d21490852b906"
+          },
+          {
+            "file": "research/clark-fork-silver-park-20261125/november-28/downtown-review/course-10.jpg",
+            "sha256": "28b074b08138505e030ddcc242e578878f60dc7d14d2f91e1e8ecf5aa8e5aea7"
+          },
+          {
+            "file": "research/clark-fork-silver-park-20261125/november-28/downtown-review/jacobs.jpg",
+            "sha256": "2b93cb1cac70190d5320a18d2487a99be0b2e76cbfaf432cabb249381fc384ee"
+          },
+          {
+            "file": "research/clark-fork-silver-park-20261125/november-28/downtown-review/caras.jpg",
+            "sha256": "6ea18e377cbb15ccab79edcd5d0c855113c97f2e661abc7cbc0e4065f77d6aab"
+          },
+          {
+            "file": "research/clark-fork-silver-park-20261125/november-28/downtown-review/silver.jpg",
+            "sha256": "f28d35f414cb225ba81a4f59198c7ee2cf2bcc64fc13cb4fbea646b000b98b87"
+          }
+        ]
+      }
+    ]
+  },
+  "landEvidence": {
+    "kind": "riverfront-areas",
+    "file": "research/clark-fork-silver-park-20261125/november-28/local-maps/jacobs-island-to-silver-park/riverfront.geojson",
+    "sha256": "270f9f7fc3a8d97c3b942c25bb5605a7d2850a750f3c857ae1d583ffdb739c54",
+    "sourceName": "City of Missoula GIS · city-owned parkland",
+    "url": "https://services.arcgis.com/HfwHS0BxZBQ1E5DY/arcgis/rest/services/Parkland_mso/FeatureServer/0",
+    "checkedOn": "2026-11-28",
+    "routeSha256": "39a86535613f6416334d7ca37bb8160f166c36e511964b3dd531eea4ab8ea9f4",
+    "corridorMeters": 100,
+    "inputs": [
+      {
+        "file": "research/clark-fork-silver-park-20261125/parkland-0.geojson",
+        "sha256": "abf290c66f916a2423f8093c609ed0b87815a8eaf8b0b21f44818839bb4e31d1"
+      },
+      {
+        "file": "research/clark-fork-silver-park-20261125/city-gis-inputs.json",
+        "sha256": "329528f61a58faf5975b24b544d4adccd0ec682a4dc3e0c4e7271503184b240b"
+      },
+      {
+        "file": "research/clark-fork-silver-park-20261125/november-28/bank-review/ribbon-candidates.json",
+        "sha256": "566d9aafefb3ac5911a6664940d12bae5df19957cb1d4fbc403d7b4a1fb0f20e"
+      },
+      {
+        "file": "research/clark-fork-silver-park-20261125/november-28/bank-review/candidates.json",
+        "sha256": "c85f49f07e970b0f7e4c5940bd14744f437f225344b70013f0edea471819aa37"
+      }
+    ],
+    "reviewFile": "research/clark-fork-silver-park-20261125/november-28/local-maps/jacobs-island-to-silver-park/bank-review.json",
+    "reviewSha256": "d71818bcc079dfa2386a6000f989c3b12ffca192b2c4fca712268eb24f05aba9"
+  },
+  "note": "The dotted line follows the Clark Fork through downtown. Pins show approximate access areas. Scout Brennan’s Wave and use designated river access. Shading shows city-owned banks. Silver Park is take-out only. © OpenStreetMap contributors.",
+  "checks": {
+    "metrics": {
+      "routeMiles": 1.4353,
+      "endpointOffsetsMeters": [
+        24.8,
+        46.5
+      ],
+      "mileageDifferencePercent": 2.52,
+      "maxSegmentMeters": 239.8,
+      "vertices": 22
+    },
+    "issues": []
+  },
+  "overviewReview": {
+    "signature": "9a7477deb3a427d88adde3d4854db4d5c51792bc880dddb634dcdc2a5e9554af",
+    "acceptedIssues": {},
+    "note": "The dotted line follows the Clark Fork through downtown. Pins show approximate access areas. Scout Brennan’s Wave and use designated river access. Shading shows city-owned banks. Silver Park is take-out only. © OpenStreetMap contributors.",
+    "routeReview": null,
+    "connections": {
+      "putIn": {
+        "status": "not-mapped",
+        "note": "Use the designated park access. The marker identifies the approximate facility area."
+      },
+      "takeOut": {
+        "status": "not-mapped",
+        "note": "Use the designated park access. The marker identifies the approximate facility area."
+      }
+    }
+  }
+}

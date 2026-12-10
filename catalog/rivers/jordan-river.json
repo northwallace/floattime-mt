@@ -1,0 +1,120 @@
+{
+  "id": "jordan-river",
+  "name": "Jordan River (Salt Lake City)",
+  "state": "UT",
+  "timezone": "America/Denver",
+  "lat": 40.732807,
+  "lon": -111.923625,
+  "gauge": "10171000",
+  "gaugeName": "Jordan River at 1700 South, Salt Lake City, UT",
+  "refFlowCfs": null,
+  "refSpeedMph": null,
+  "timing": {
+    "mode": "unavailable",
+    "note": "USGS measures flow at 1700 South. A speed model for these urban paddles has yet to be calibrated."
+  },
+  "blurb": "The Jordan flows north through Salt Lake City. Start at Glendale for Fisher Mansion, or launch below the Gadsby canoe chute for the Rose Park and North Salt Lake stretches.",
+  "sections": [
+    {
+      "id": "glendale-to-fisher",
+      "putIn": "Glendale Park (1700 South)",
+      "takeOut": "Fisher Mansion (200 South)",
+      "putInAccessId": "acc-cdbfea1418c355e1a332",
+      "takeOutAccessId": "acc-dd64b44e9c9c5dd69ab7",
+      "miles": 3.3,
+      "difficulty": "Unrated urban water trail",
+      "notes": "Take out at Fisher Mansion before the downstream Gadsby low-head dam and railroad bridges. Check clearance at the 500 South bridge before committing to the passage.",
+      "guideTimes": [
+        {
+          "min": 1,
+          "max": 1.5,
+          "unit": "hours",
+          "conditions": "Salt Lake City’s planning range for a leisurely paddle. Flow, debris, bridge clearance and stops can change the time.",
+          "sourceName": "Salt Lake City Public Lands paddling guidance",
+          "sourceUrl": "https://www.slc.gov/parks/jordan-river-water-trail-tree-debris-removal/",
+          "checkedOn": "2026-11-24"
+        }
+      ],
+      "notices": [
+        {
+          "title": "Low bridge clearance at 500 South",
+          "text": "The water-trail map reports low clearance at higher flows. Check the 500 South bridge and local conditions before launch.",
+          "sourceName": "Jordan River Commission water-trail map",
+          "sourceUrl": "https://jordanrivercommission.gov/maps-trail-guides/water-trail/",
+          "checkedOn": "2026-11-24"
+        }
+      ]
+    },
+    {
+      "id": "gadsby-to-cornell",
+      "putIn": "Gadsby Trailhead (North Temple)",
+      "takeOut": "Cornell Street Boat Access",
+      "putInAccessId": "acc-5e3a2501746f5ead858b",
+      "takeOutAccessId": "acc-9acc81877d8250fc838e",
+      "miles": 1.9,
+      "difficulty": "Unrated urban water trail",
+      "notes": "Launch below the canoe chute. Finish at the Cornell Street gravel access near the library."
+    },
+    {
+      "id": "cornell-to-riverview",
+      "putIn": "Cornell Street Boat Access",
+      "takeOut": "Riverview / Redwood Trailhead",
+      "putInAccessId": "acc-9acc81877d8250fc838e",
+      "takeOutAccessId": "acc-ac6ff0369db75dd1acaa",
+      "miles": 1.5,
+      "difficulty": "Unrated urban water trail",
+      "notes": "Launch at the Cornell Street gravel access and finish at the improved Riverview ramp."
+    },
+    {
+      "id": "gadsby-to-riverview",
+      "putIn": "Gadsby Trailhead (North Temple)",
+      "takeOut": "Riverview / Redwood Trailhead",
+      "putInAccessId": "acc-5e3a2501746f5ead858b",
+      "takeOutAccessId": "acc-ac6ff0369db75dd1acaa",
+      "miles": 3.4,
+      "difficulty": "Unrated urban water trail",
+      "notes": "This longer paddle joins the two Rose Park stretches at Cornell Street. Arrange a shuttle between North Temple and Riverview.",
+      "guideTimes": [
+        {
+          "min": 1,
+          "max": 1.5,
+          "unit": "hours",
+          "conditions": "Salt Lake City’s planning range for a leisurely paddle. Flow, debris, bridge clearance and stops can change the time.",
+          "sourceName": "Salt Lake City Public Lands paddling guidance",
+          "sourceUrl": "https://www.slc.gov/parks/jordan-river-water-trail-tree-debris-removal/",
+          "checkedOn": "2026-11-24"
+        }
+      ]
+    },
+    {
+      "id": "riverview-to-porters",
+      "putIn": "Riverview / Redwood Trailhead",
+      "takeOut": "Porter’s Landing",
+      "putInAccessId": "acc-ac6ff0369db75dd1acaa",
+      "takeOutAccessId": "acc-a9f81ed701bc5a1a8ebc",
+      "miles": 2.8,
+      "difficulty": "Unrated urban water trail",
+      "notes": "Porter’s Landing is the last downstream public take-out identified on the water-trail map. Arrange a shuttle before launching.",
+      "guideTimes": [
+        {
+          "min": 0.75,
+          "max": 1.5,
+          "unit": "hours",
+          "conditions": "City water-trail map estimate from 1800 North to Center Street. Time varies with flow and paddling effort.",
+          "sourceName": "Salt Lake City Jordan River Water Trail area map",
+          "sourceUrl": "https://www.slcdocs.com/openspace/Jordan%20River%20Water%20Trail%20Improvements%20Project/SLC%20JR%20Water%20Trail%20Area%20Map.pdf",
+          "checkedOn": "2026-11-24"
+        }
+      ],
+      "notices": [
+        {
+          "title": "Last downstream public take-out",
+          "text": "Plan to finish at Porter’s Landing. The water-trail map identifies this as the final public take-out before Burnham Dam.",
+          "sourceName": "Jordan River Commission water-trail map",
+          "sourceUrl": "https://jordanrivercommission.gov/maps-trail-guides/water-trail/",
+          "checkedOn": "2026-11-24"
+        }
+      ]
+    }
+  ]
+}

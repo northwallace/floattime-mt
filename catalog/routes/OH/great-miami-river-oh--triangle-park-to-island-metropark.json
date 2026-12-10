@@ -1,0 +1,182 @@
+{
+  "version": 1,
+  "state": "OH",
+  "riverId": "great-miami-river-oh",
+  "sectionId": "triangle-park-to-island-metropark",
+  "scope": "river-course-overview",
+  "status": "reviewed",
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        -84.19414859647118,
+        39.787638872577176
+      ],
+      [
+        -84.19468488532087,
+        39.78739161413504
+      ],
+      [
+        -84.19522117417056,
+        39.7871443556929
+      ],
+      [
+        -84.19615724198097,
+        39.78661986420417
+      ],
+      [
+        -84.19699580272774,
+        39.786005454803544
+      ],
+      [
+        -84.19760034652197,
+        39.78545098307354
+      ],
+      [
+        -84.19814638607804,
+        39.78486653506148
+      ],
+      [
+        -84.19843890726878,
+        39.78423712395808
+      ],
+      [
+        -84.19869242563408,
+        39.78356274852953
+      ],
+      [
+        -84.19880943411037,
+        39.78303822973785
+      ],
+      [
+        -84.19898494682481,
+        39.782543679786436
+      ],
+      [
+        -84.19916045953927,
+        39.78194422053459
+      ],
+      [
+        -84.19931647084101,
+        39.78129979601446
+      ],
+      [
+        -84.19947248214274,
+        39.78059541812425
+      ],
+      [
+        -84.19953098638088,
+        39.779980954927744
+      ],
+      [
+        -84.19951148496817,
+        39.77939646045414
+      ],
+      [
+        -84.19949198355546,
+        39.77885692268769
+      ]
+    ]
+  },
+  "catalogMiles": 0.7,
+  "note": "The dotted line follows the Great Miami River from Triangle Park to the designated Island MetroPark take-out above Island Dam. USDA NAIP, distributed by Microsoft Planetary Computer.",
+  "source": {
+    "kind": "imagery-traced-river-course-v1",
+    "name": "Float ETA · Great Miami River USDA NAIP aerial imagery",
+    "url": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox",
+    "streamId": "Great Miami River",
+    "checkedOn": "2026-12-05",
+    "evidenceFile": "research/great-miami-shared-corridor-20261203/eintracht-to-island-intake-20261205/triangle-park-to-island-metropark/source-2025.json",
+    "sha256": "3965aafd44aa11f789f82fa1ba77ecbb24afa7477526f384e898268277ef22be"
+  },
+  "direction": {
+    "method": "reviewed-imagery-pixel-order",
+    "providerId": "usda-naip-stac-v1",
+    "fragmentIds": [
+      "fragment-1"
+    ],
+    "orientation": "interpreted-downstream"
+  },
+  "features": {
+    "display": true,
+    "landOverlay": true,
+    "distanceEstimate": false,
+    "remainingTime": false
+  },
+  "landEvidence": {
+    "file": "research/great-miami-shared-corridor-20261203/eintracht-to-island-intake-20261205/triangle-park-to-island-metropark/riverfront.geojson",
+    "sha256": "2379688bbe59d00277919d8ccd1d7c9f81a8e492dc28228f3b9558f9e965b16c",
+    "kind": "riverfront-areas",
+    "sourceName": "Montgomery County Engineer parcels · Dayton and Miami Conservancy District riverfront",
+    "url": "https://engineer.gomvo.org/arcgis/rest/services/WMAS/MCEO_Parcels/MapServer/7",
+    "corridorMeters": 125,
+    "checkedOn": "2026-12-05",
+    "routeSha256": "64d1a97d600230ab3e53890649072105b6c67a0fbc8dfb255babeded0772974f",
+    "inputs": [
+      {
+        "file": "research/great-miami-shared-corridor-20261203/eintracht-to-island-intake-20261205/montgomery-public-parcels.geojson",
+        "sha256": "67ab8335a02d570dd3871ec72e81bb71d41e53c4c098de604bd451ef59fdddfa"
+      },
+      {
+        "file": "research/great-miami-shared-corridor-20261203/eintracht-to-island-intake-20261205/montgomery-parcel-receipt.json",
+        "sha256": "73f2fecf100cdb465271ab1699f58058fb5850b12bcfe875e9dfb398c9069800"
+      }
+    ],
+    "reviewFile": "research/great-miami-shared-corridor-20261203/eintracht-to-island-intake-20261205/triangle-park-to-island-metropark/bank-review.json",
+    "reviewSha256": "762c88f66443fc15e1f44541e9325eb67fff87288cc04a71ccccac2678d5f920"
+  },
+  "review": {
+    "fullCourse": {
+      "file": "research/great-miami-shared-corridor-20261203/eintracht-to-island-intake-20261205/triangle-park-to-island-metropark/course-review.json",
+      "sha256": "3f2dd828671b2cb5b474979a76833c7b1a54888055a5b993b43e1d64367f0dff"
+    },
+    "checkedOn": "2026-12-05",
+    "reviewer": "Float ETA imagery and access review",
+    "note": "The dotted line follows the Great Miami River from Triangle Park to the designated Island MetroPark take-out above Island Dam. USDA NAIP, distributed by Microsoft Planetary Computer."
+  },
+  "imageryTraceReview": {
+    "fullCourse": {
+      "file": "research/great-miami-shared-corridor-20261203/eintracht-to-island-intake-20261205/triangle-park-to-island-metropark/course-review.json",
+      "sha256": "3f2dd828671b2cb5b474979a76833c7b1a54888055a5b993b43e1d64367f0dff"
+    }
+  },
+  "putIn": {
+    "name": "Great Miami River · Triangle Park",
+    "lon": -84.19462172278745,
+    "lat": 39.78801230751579
+  },
+  "takeOut": {
+    "name": "Island MetroPark",
+    "lon": -84.199105,
+    "lat": 39.778774
+  },
+  "checks": {
+    "metrics": {
+      "routeMiles": 0.7134,
+      "endpointOffsetsMeters": [
+        58.0,
+        34.3
+      ],
+      "mileageDifferencePercent": 1.91,
+      "maxSegmentMeters": 99.0,
+      "vertices": 17
+    },
+    "issues": []
+  },
+  "overviewReview": {
+    "signature": "8e2f9d71dfd00d14ab5796f15089ef5224a706018e61eac3c62c5e441a7d7c93",
+    "routeReview": "The dotted line follows the Great Miami River from Triangle Park to the designated Island MetroPark take-out above Island Dam.",
+    "note": "The dotted line follows the Great Miami River from Triangle Park to the designated Island MetroPark take-out above Island Dam. USDA NAIP, distributed by Microsoft Planetary Computer.",
+    "acceptedIssues": {},
+    "connections": {
+      "putIn": {
+        "status": "not-mapped",
+        "note": "The course uses an in-channel water point beside the facility. Use the designated access."
+      },
+      "takeOut": {
+        "status": "not-mapped",
+        "note": "The course uses an in-channel water point beside the facility. Use the designated access."
+      }
+    }
+  }
+}

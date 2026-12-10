@@ -23,6 +23,7 @@
       return {river:r,state,name,normalizedName:normalize(name),base,
         sections:r.sections.map(s=>{
           const names=[s.putIn,s.takeOut,...(s.putInAliases||[]),...(s.takeOutAliases||[])];
+          if (s.outAndBack?.name) names.push(s.outAndBack.name);
           return {section:s,access:words(names.join(' ')),accessPhrases:names.map(normalize)};
         })};
     });
@@ -55,7 +56,7 @@
       // and stable links; aliases do not create another landing or trip.
       const accessMatches=[];
       for(const section of sections){
-        const canonical=entry.base.concat(words(section.putIn+' '+section.takeOut));
+        const canonical=entry.base.concat(words([section.putIn,section.takeOut,section.outAndBack?.name].join(' ')));
         let missing=[...new Set(tokens.filter(t=>!matches([t],canonical)))];
         const aliases=[...(section.putInAliases||[]),...(section.takeOutAliases||[])];
         while(missing.length){

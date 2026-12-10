@@ -1,28 +1,23 @@
 # Float ETA
 
+## December 10 reviewed release
+
+This release includes 32 states, 578 rivers and 3,861 float sections. It includes
+1,766 reviewed dotted river paths and keeps 1,947 unresolved access maps withheld.
+The two Comins Flats source records retain their identifiers and count as one site.
+
+The full research checkout runs the source and geometry validators against the
+native imagery before packaging. This production checkout carries the generated
+catalog, source records and runtime assets with a SHA-256 manifest. Render's
+existing build command verifies their consistency and runs the runtime suite.
+The raw aerial archive and private moderation data stay in the local workspace.
+
 ## November 17 access and course update
 
 This update has **252 rivers, 1,097 sections, 991 access maps and 386 dotted river paths** across 13 states. It adds two Methow access-area maps and one Mullet facility-orientation map, with reviewed courses on the Methow, White Salmon and Klickitat. The downstream Klickitat course has a refreshed source review. There are 106 access maps still withheld.
 
 New courses are display-only overviews. Existing planning miles, gauges and timing models are unchanged. Documented facility-area pins retain approximate labels; missing precise landing evidence does not become an exact shoreline claim. The first original OpenStreetMap river-way pilot includes source-bound geometry, saved imagery review and ODbL attribution. See `catalog/RESEARCH_FORMAT.md` for staging rules.
 
-
-## November 10 release
-
-This release contains **252 rivers, 1,089 sections, 979 access maps and 352
-reviewed dotted paths across 13 states**. Compared with the November 9 release,
-there are 102 more access maps and 93 more dotted paths. **110 access maps remain
-withheld**. Exact landings and approximate facility areas retain their labels.
-
-New river-course overviews remain display-only. They do not change planning
-mileage, enable GPS time remaining or claim navigable channels. Dam crossings
-with documented carries retain explicit portage and condition notices; closures
-and unresolved access remain withheld. The unfinished November 10 Red Cedar
-research is excluded. The existing Greycliff field pilot is unchanged.
-
-The release retains the existing Render plan, commands and persistent data disk.
-The source catalog, reviewed geometry and immutable runtime evidence ship with
-it. Larger historical research remains in the local research workspace.
 
 ## November 8 release
 

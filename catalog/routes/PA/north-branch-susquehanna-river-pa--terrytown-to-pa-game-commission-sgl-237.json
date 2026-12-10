@@ -1,0 +1,282 @@
+{
+  "version": 1,
+  "state": "PA",
+  "riverId": "north-branch-susquehanna-river-pa",
+  "sectionId": "terrytown-to-pa-game-commission-sgl-237",
+  "status": "reviewed",
+  "scope": "river-course-overview",
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        -76.28062213647429,
+        41.69441266564617
+      ],
+      [
+        -76.27912470700001,
+        41.693951197
+      ],
+      [
+        -76.27826955550002,
+        41.69330685172735
+      ],
+      [
+        -76.277414404,
+        41.69266249999998
+      ],
+      [
+        -76.2768908555,
+        41.69206965273197
+      ],
+      [
+        -76.27636730699999,
+        41.6914768
+      ],
+      [
+        -76.2759136035,
+        41.69063915495371
+      ],
+      [
+        -76.2754599,
+        41.68980149899998
+      ],
+      [
+        -76.2751415035,
+        41.688793055904014
+      ],
+      [
+        -76.27482310699999,
+        41.68778459699998
+      ],
+      [
+        -76.27486256982979,
+        41.686593693365495
+      ],
+      [
+        -76.27490203265958,
+        41.6854027676867
+      ],
+      [
+        -76.274936907,
+        41.684350296999995
+      ],
+      [
+        -76.27471000699998,
+        41.68393139500001
+      ],
+      [
+        -76.27493695549998,
+        41.68313565192044
+      ],
+      [
+        -76.275163904,
+        41.682339899000006
+      ],
+      [
+        -76.274937101,
+        41.68192109500001
+      ],
+      [
+        -76.2751465515,
+        41.68118655019241
+      ],
+      [
+        -76.27535600199998,
+        41.680451997000006
+      ],
+      [
+        -76.27523390199998,
+        41.67966589300001
+      ],
+      [
+        -76.275478303,
+        41.67880889799999
+      ],
+      [
+        -76.27528640599999,
+        41.678267694999995
+      ],
+      [
+        -76.27532667653591,
+        41.677375341364204
+      ],
+      [
+        -76.27594152416127,
+        41.67666882950948
+      ],
+      [
+        -76.27712392344083,
+        41.675962309898964
+      ],
+      [
+        -76.2780225468933,
+        41.67504382281038
+      ],
+      [
+        -76.27844821063394,
+        41.67387803186088
+      ],
+      [
+        -76.2784955066051,
+        41.67285353147426
+      ],
+      [
+        -76.27821173077801,
+        41.671970328398054
+      ],
+      [
+        -76.27830632272038,
+        41.67098112656599
+      ],
+      [
+        -76.27821173077801,
+        41.66992125059173
+      ],
+      [
+        -76.2781742929643,
+        41.66966190392047
+      ],
+      [
+        -76.27814285690731,
+        41.66944413300545
+      ],
+      [
+        -76.27816566782732,
+        41.669086300536826
+      ],
+      [
+        -76.27814285690731,
+        41.66872846607921
+      ],
+      [
+        -76.27809723506728,
+        41.66837062963265
+      ],
+      [
+        -76.27801739684726,
+        41.66806391109539
+      ]
+    ]
+  },
+  "catalogMiles": 1.9,
+  "putIn": {
+    "name": "PFBC Terrytown Access",
+    "lat": 41.694192,
+    "lon": -76.281936
+  },
+  "takeOut": {
+    "name": "State Game Lands 237 Carry-in",
+    "lat": 41.668155,
+    "lon": -76.278788
+  },
+  "source": {
+    "kind": "imagery-traced-river-course-v1",
+    "name": "Float ETA · North Branch Susquehanna 2022 NAIP imagery",
+    "url": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox",
+    "streamId": "North Branch Susquehanna River",
+    "checkedOn": "2026-12-03",
+    "evidenceFile": "research/north-branch-susquehanna-pa-20261203/terrytown-to-game-lands/terrytown-to-pa-game-commission-sgl-237/dated/source.json",
+    "sha256": "0b73dfdbcfd3dc35c3d5a778fe3f648b1ef315c30f0a3c2b63d09c626ad4a4d0"
+  },
+  "direction": {
+    "method": "reviewed-imagery-pixel-order",
+    "providerId": "usda-naip-stac-v1",
+    "fragmentIds": [
+      "fragment-1",
+      "fragment-2",
+      "fragment-3"
+    ],
+    "orientation": "interpreted-downstream"
+  },
+  "features": {
+    "display": true,
+    "landOverlay": true,
+    "distanceEstimate": false,
+    "remainingTime": false
+  },
+  "note": "The dotted line follows the river visible in 2022 aerial imagery. Use the designated launches. Shading shows selected public land. Check the site rules before landing. USDA NAIP, distributed by Microsoft Planetary Computer.",
+  "landEvidence": {
+    "kind": "riverfront-areas",
+    "sourceName": "Bradford County parcels and agency launch records · selected public shoreline",
+    "url": "https://mapservices.pasda.psu.edu/server/rest/services/pasda/BradfordCounty/MapServer/5",
+    "corridorMeters": 150,
+    "checkedOn": "2026-12-03",
+    "routeSha256": "31a1dff872e8c5c5b0bc193e6f189710ed93c51b97a5e82b03e3267b8511c75a",
+    "inputs": [
+      {
+        "file": "research/north-branch-susquehanna-pa-20261203/old-mill-to-terrytown/nearby-government-parcels.geojson",
+        "sha256": "07d32c3b705c025ccf41f104e7cef6c66f368f627a6763eb7ffba5a271854c95"
+      },
+      {
+        "file": "research/north-branch-susquehanna-pa-20261203/old-mill-to-terrytown/county-parcel-query.json",
+        "sha256": "41e69e5f9fbdb9b57fe295b42d7e6f223d2747720f0b668aa4af827b0b96259d"
+      },
+      {
+        "file": "research/north-branch-susquehanna-pa-20261203/old-mill-to-terrytown/pgc-game-land-boundaries.geojson",
+        "sha256": "6e280b9eb9260db13446c5a083b1efe7db33e532e846a6f567257bf9485d36f9"
+      },
+      {
+        "file": "research/north-branch-susquehanna-pa-20261203/old-mill-to-terrytown/pgc-query.json",
+        "sha256": "847d386d0a7521ec8d72041bd55695b5772b858d422bb7efe3942c5e6ad8a799"
+      },
+      {
+        "file": "research/north-branch-susquehanna-pa-20261203/terrytown-to-game-lands/local-catalog/manager-and-mileage.json",
+        "sha256": "4373bdf816ce6731b7aec36820b6c4c74a545fcc6b2b1a6416d7a00574b48d54"
+      }
+    ],
+    "file": "research/north-branch-susquehanna-pa-20261203/terrytown-to-game-lands/terrytown-to-pa-game-commission-sgl-237/riverfront.geojson",
+    "sha256": "66ef5f6e112775559cd5f51c170bcc902d67f8bdaff02c89db6e3b60301c8797",
+    "reviewFile": "research/north-branch-susquehanna-pa-20261203/terrytown-to-game-lands/terrytown-to-pa-game-commission-sgl-237/bank-review.json",
+    "reviewSha256": "fc27988f8c70dcee2b42972321dd6173b52cf65b6621d62f7b7240e7184e6d1c"
+  },
+  "review": {
+    "fullCourse": {
+      "file": "research/north-branch-susquehanna-pa-20261203/terrytown-to-game-lands/terrytown-to-pa-game-commission-sgl-237/course-review.json",
+      "sha256": "0103cf3d1bc9549883a95e86e5d0142a8fcb9a4840a31b5c2401923632debae1"
+    },
+    "checkedOn": "2026-12-03",
+    "reviewer": "Float ETA · North Branch imagery and access review",
+    "note": "The dotted line follows the river visible in 2022 aerial imagery. Use the designated launches. Shading shows selected public land. Check the site rules before landing. USDA NAIP, distributed by Microsoft Planetary Computer."
+  },
+  "imageryTraceReview": {
+    "fullCourse": {
+      "file": "research/north-branch-susquehanna-pa-20261203/terrytown-to-game-lands/terrytown-to-pa-game-commission-sgl-237/course-review.json",
+      "sha256": "0103cf3d1bc9549883a95e86e5d0142a8fcb9a4840a31b5c2401923632debae1"
+    }
+  },
+  "checks": {
+    "metrics": {
+      "routeMiles": 2.0097,
+      "endpointOffsetsMeters": [
+        111.8,
+        64.8
+      ],
+      "mileageDifferencePercent": 5.78,
+      "maxSegmentMeters": 134.5,
+      "vertices": 37
+    },
+    "issues": [
+      "endpoint-offset-over-100m",
+      "mileage-difference-over-5-percent"
+    ]
+  },
+  "overviewReview": {
+    "signature": "63b4578a22b25029dd49b9c882e624ec93e8b0db7f019662d3f71928187565c1",
+    "routeReview": null,
+    "acceptedIssues": {
+      "endpoint-offset-over-100m": "The route shows the reviewed main channel. Approximate riverbank access areas are on a wide channel or beside a gravel bar, and no exact connection is drawn.",
+      "mileage-difference-over-5-percent": "The existing planning distance and the checked channel distance are shown separately."
+    },
+    "note": "The dotted line follows the river visible in 2022 aerial imagery. Use the designated launches. Shading shows selected public land. Check the site rules before landing. USDA NAIP, distributed by Microsoft Planetary Computer.",
+    "connections": {
+      "putIn": {
+        "status": "not-mapped",
+        "note": "Use the signed approach to the named boating facility."
+      },
+      "takeOut": {
+        "status": "not-mapped",
+        "note": "Use the signed approach to the named boating facility."
+      }
+    }
+  }
+}

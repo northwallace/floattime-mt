@@ -1,0 +1,344 @@
+{
+  "version": 1,
+  "state": "CO",
+  "riverId": "yampa-river-craig",
+  "sectionId": "golf-course-to-loudy-simpson",
+  "status": "reviewed",
+  "scope": "river-course-overview",
+  "source": {
+    "name": "OpenStreetMap original river ways",
+    "url": "https://api.openstreetmap.org/api/0.6/map?bbox=-107.57649027845193,40.483057028877035,-107.49874,40.51705",
+    "checkedOn": "2026-11-19",
+    "streamId": "Yampa River — Craig and Little Yampa Canyon",
+    "evidenceFile": "research/yampa-craig-osm-discovery-20261119/sources/yampa-craig-native.xml",
+    "sha256": "6e25e2ee27022efdd2e5df4677d5f11fa8714ffaf63a3be58c8aeeb44e2c4078"
+  },
+  "license": {
+    "name": "ODbL 1.0",
+    "url": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "attribution": "© OpenStreetMap contributors",
+    "attributionUrl": "https://www.openstreetmap.org/copyright"
+  },
+  "putIn": {
+    "name": "Yampa Valley Golf Course Boat Ramp",
+    "lat": 40.50205,
+    "lon": -107.51374
+  },
+  "takeOut": {
+    "name": "Loudy Simpson Park",
+    "lat": 40.498057028877035,
+    "lon": -107.56149027845193
+  },
+  "catalogMiles": 3.5,
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        -107.51355055652334,
+        40.50223332840568
+      ],
+      [
+        -107.5138327,
+        40.5024019
+      ],
+      [
+        -107.514981,
+        40.502288
+      ],
+      [
+        -107.5163955,
+        40.5018704
+      ],
+      [
+        -107.5168948,
+        40.5010985
+      ],
+      [
+        -107.5166784,
+        40.5001621
+      ],
+      [
+        -107.5164121,
+        40.4994155
+      ],
+      [
+        -107.5165092,
+        40.4990006
+      ],
+      [
+        -107.5168448,
+        40.4985676
+      ],
+      [
+        -107.5175771,
+        40.4983272
+      ],
+      [
+        -107.5183093,
+        40.4983272
+      ],
+      [
+        -107.5192579,
+        40.498479
+      ],
+      [
+        -107.519936,
+        40.4988361
+      ],
+      [
+        -107.5204443,
+        40.4994067
+      ],
+      [
+        -107.5208249,
+        40.500933
+      ],
+      [
+        -107.5214133,
+        40.5019198
+      ],
+      [
+        -107.5225726,
+        40.5027224
+      ],
+      [
+        -107.5243202,
+        40.5030645
+      ],
+      [
+        -107.5254103,
+        40.5029724
+      ],
+      [
+        -107.5265004,
+        40.5021698
+      ],
+      [
+        -107.5275733,
+        40.5014725
+      ],
+      [
+        -107.5287326,
+        40.5011435
+      ],
+      [
+        -107.5319683,
+        40.5007356
+      ],
+      [
+        -107.5337333,
+        40.5003409
+      ],
+      [
+        -107.5357058,
+        40.4995383
+      ],
+      [
+        -107.5377303,
+        40.4988541
+      ],
+      [
+        -107.5389589,
+        40.4983278
+      ],
+      [
+        -107.5414852,
+        40.4982752
+      ],
+      [
+        -107.5432345,
+        40.4985105
+      ],
+      [
+        -107.5440288,
+        40.4986173
+      ],
+      [
+        -107.5453611,
+        40.4986173
+      ],
+      [
+        -107.5467973,
+        40.4988541
+      ],
+      [
+        -107.5471953,
+        40.4996436
+      ],
+      [
+        -107.5475067,
+        40.5003014
+      ],
+      [
+        -107.5483719,
+        40.5007883
+      ],
+      [
+        -107.5499465,
+        40.5008935
+      ],
+      [
+        -107.5524036,
+        40.500183
+      ],
+      [
+        -107.5562622,
+        40.4993804
+      ],
+      [
+        -107.5564964,
+        40.4993527
+      ],
+      [
+        -107.5618166,
+        40.4987225
+      ],
+      [
+        -107.56202334680077,
+        40.49860652199836
+      ]
+    ]
+  },
+  "direction": {
+    "method": "osm-original-river-way-order",
+    "parts": [
+      {
+        "wayId": "116674794",
+        "wayVersion": 27,
+        "fromNodeIndex": 0,
+        "toNodeIndex": 1193
+      }
+    ],
+    "clip": {
+      "start": {
+        "segment": 370,
+        "fraction": 0.7981661945390095
+      },
+      "end": {
+        "segment": 409,
+        "fraction": 0.19587569944462296
+      }
+    }
+  },
+  "features": {
+    "display": true,
+    "landOverlay": false,
+    "distanceEstimate": false,
+    "remainingTime": false
+  },
+  "note": "Approximate Yampa River course from original OpenStreetMap river-way nodes. Banks, bars and side channels are generalized and may differ with conditions. This reach includes Craig River Park whitewater; scout and follow current local signs. This overview does not map a navigable track, engineered drops, a portage or an exact landing connection. Existing planning distance and timing remain separate.",
+  "checks": {
+    "metrics": {
+      "routeMiles": 3.1561,
+      "endpointOffsetsMeters": [
+        25.9,
+        75.9
+      ],
+      "mileageDifferencePercent": 9.82,
+      "maxSegmentMeters": 455.3,
+      "vertices": 41
+    },
+    "issues": [
+      "mileage-difference-over-5-percent"
+    ]
+  },
+  "osmReview": {
+    "parts": [
+      {
+        "part": {
+          "wayId": "116674794",
+          "wayVersion": 27,
+          "fromNodeIndex": 0,
+          "toNodeIndex": 1193
+        },
+        "reason": "Original named main-river way follows the broad visible river. Full clipped course, both endpoints and two native side-way alternatives reviewed. No added connectors or edited nodes; generalized banks/bars and engineered-feature limits disclosed.",
+        "imageryEvidence": [
+          {
+            "file": "research/yampa-craig-osm-discovery-20261119/imagery/osm-course-1.jpg",
+            "sha256": "732386dcf64a909f87b25341a10b4b178dce3ecc530156016128e1acc74a1ecb"
+          },
+          {
+            "file": "research/yampa-craig-osm-discovery-20261119/imagery/osm-course-2.jpg",
+            "sha256": "db67fcb1ad92f379b2a1e60544b18c3109bc34ab26a55ecb8ddedc70aace219c"
+          },
+          {
+            "file": "research/yampa-craig-osm-discovery-20261119/imagery/osm-course-3.jpg",
+            "sha256": "56e8e90e915fb6d02ac3fa05af0eb2ca8817ba671a95c1f05f64441326d91ac1"
+          },
+          {
+            "file": "research/yampa-craig-osm-discovery-20261119/imagery/osm-course-4.jpg",
+            "sha256": "2950b1b0ae43f1f673be7d569e38b5cdf45f5541f47dbd87496eceeec05d72cd"
+          },
+          {
+            "file": "research/yampa-craig-osm-discovery-20261119/imagery/osm-course-5.jpg",
+            "sha256": "fd8553fdead9cf736ee141efc23e7fbafd8ab6ed1b40063b9c02d32fa83e83e2"
+          },
+          {
+            "file": "research/yampa-craig-osm-discovery-20261119/imagery/osm-course-6.jpg",
+            "sha256": "effccfdc215d8b76a04c65f30cde917495f40cced2fc74aff8d977b57eda98aa"
+          },
+          {
+            "file": "research/yampa-craig-osm-discovery-20261119/imagery/osm-course-7.jpg",
+            "sha256": "96d38d79dca7bb73d9f624e1825090154366f855f9e339ca312c1215f4e00e6e"
+          },
+          {
+            "file": "research/yampa-craig-osm-discovery-20261119/imagery/osm-putIn.jpg",
+            "sha256": "afef3faaf3ce46848ee7331e9b6236a2da151e14ac9a7548bfb4c9f41af1f22f"
+          },
+          {
+            "file": "research/yampa-craig-osm-discovery-20261119/imagery/osm-takeOut.jpg",
+            "sha256": "181361310bd4dea39b43b25d0e192ea0710266b17f123eb5c9426f033f1f5e3d"
+          },
+          {
+            "file": "research/yampa-craig-osm-discovery-20261119/imagery/189641585-named-main.jpg",
+            "sha256": "e65b38d31fdc59e19f52a3886b398a66977c627e1e48978e223003590133c261"
+          },
+          {
+            "file": "research/yampa-craig-osm-discovery-20261119/imagery/189641585-alternative.jpg",
+            "sha256": "68ca92f4bc69bbea3bc7d8d69a9ec262e1b22cfcd496f00479c8c46b55c4defa"
+          },
+          {
+            "file": "research/yampa-craig-osm-discovery-20261119/imagery/261180748-named-main.jpg",
+            "sha256": "c06c91198f6fc75453f76e28a5ff0de3119c13f6bb4381b067bbf74aa9a4fc00"
+          },
+          {
+            "file": "research/yampa-craig-osm-discovery-20261119/imagery/261180748-alternative.jpg",
+            "sha256": "827685f2d506fbf90e74295cbb718ae24485231c1213269357fd10d376532f59"
+          }
+        ]
+      }
+    ],
+    "fullCourse": {
+      "file": "research/yampa-craig-osm-discovery-20261119/full-course-review.json",
+      "sha256": "266227f6960c80749df3f14762c687c3c19eb3de072d374e4544c9bde7ae06e9"
+    }
+  },
+  "review": {
+    "checkedOn": "2026-11-19",
+    "reviewer": "Float ETA complete OSM course, native side-way and agency-source review",
+    "evidenceFile": "research/yampa-craig-osm-discovery-20261119/decisions.json",
+    "fullCourse": {
+      "file": "research/yampa-craig-osm-discovery-20261119/full-course-review.json",
+      "sha256": "266227f6960c80749df3f14762c687c3c19eb3de072d374e4544c9bde7ae06e9"
+    },
+    "note": "Display-only overview. Current engineered features and exact shore connections remain unmapped; access and timing data unchanged."
+  },
+  "overviewReview": {
+    "signature": "a519586c08b616dcc1f5388c079a7bff5dfd25e3e16e1f3781ae42ba6015d833",
+    "acceptedIssues": {
+      "mileage-difference-over-5-percent": "Original OSM overview measures3.1561mi versus the retained approximate3.5miCPWplanningvalue. Full course reviewed for display only. The difference is disclosed, no source nodes edited and no planning-distance/timing adoption or remaining-time capability enabled."
+    },
+    "routeReview": null,
+    "note": "Approximate Yampa River course from original OpenStreetMap river-way nodes. Banks, bars and side channels are generalized and may differ with conditions. This reach includes Craig River Park whitewater; scout and follow current local signs. This overview does not map a navigable track, engineered drops, a portage or an exact landing connection. Existing planning distance and timing remain separate.",
+    "connections": {
+      "putIn": {
+        "status": "not-mapped",
+        "note": "Existing agency-supported access marker retained; exact shoreline, carry, portage and driving connectors are unmapped."
+      },
+      "takeOut": {
+        "status": "not-mapped",
+        "note": "Existing agency-supported access marker retained; exact shoreline, carry, portage and driving connectors are unmapped."
+      }
+    }
+  }
+}

@@ -3,15 +3,21 @@
   "state": "MT",
   "riverId": "yellowstone-paradise",
   "sectionId": "mallards-carters",
-  "status": "candidate",
+  "status": "reviewed",
+  "scope": "river-course-overview",
   "source": {
-    "name": "Montana FWP hydrography (NHD)",
-    "url": "https://fwp-gis.mt.gov/arcgis/rest/services/refrnc/hydrography/MapServer/20",
-    "checkedOn": "2026-10-27",
-    "streamId": "1039825479787",
-    "objectId": 67559,
-    "evidenceFile": "research/routes/MT/sources/fwp-1039825479787-5fef5f9330e59928.json",
-    "sha256": "5fef5f9330e5992838c90c0c794f5c7ac7b6306b83b2515cc443d3c456fb7928"
+    "name": "OpenStreetMap original river ways",
+    "url": "https://api.openstreetmap.org/api/0.6/map?bbox=-110.64,45.475,-110.55,45.605",
+    "checkedOn": "2026-11-18",
+    "streamId": "Yellowstone River (Paradise Valley)",
+    "evidenceFile": "research/yellowstone-valley-osm-courses-20261118/sources/upper.osm",
+    "sha256": "e4ce6e9f80abd6a32a01d205305d01928275af7340d04fdd8ee605bdaaa6653c"
+  },
+  "license": {
+    "name": "ODbL 1.0",
+    "url": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "attribution": "© OpenStreetMap contributors",
+    "attributionUrl": "https://www.openstreetmap.org/copyright"
   },
   "putIn": {
     "name": "Mallard's Rest",
@@ -28,472 +34,653 @@
     "type": "LineString",
     "coordinates": [
       [
-        -110.62086070885218,
-        45.4849163395667
+        -110.62092628920684,
+        45.48495441879795
       ],
       [
-        -110.62096322528349,
-        45.485381241142974
+        -110.6211233,
+        45.4855152
       ],
       [
-        -110.61976972539364,
-        45.48701364206086
+        -110.6200934,
+        45.48717
       ],
       [
-        -110.61869082538121,
-        45.48740444166073
+        -110.6190419,
+        45.4878018
       ],
       [
-        -110.61698432548039,
-        45.48759054211308
+        -110.617218,
+        45.4878469
       ],
       [
-        -110.61654622520116,
-        45.48736524235373
+        -110.6161237,
+        45.487516
       ],
       [
-        -110.61597742453966,
-        45.48742724215125
+        -110.6143427,
+        45.4864028
       ],
       [
-        -110.61313032384112,
-        45.48596224213045
+        -110.6131196,
+        45.4857107
       ],
       [
-        -110.61079612344055,
-        45.48594354289985
+        -110.611167,
+        45.4857709
       ],
       [
-        -110.60589812223596,
-        45.48838924326708
+        -110.6071973,
+        45.4873956
       ],
       [
-        -110.60409002197817,
-        45.48899594336272
+        -110.6024552,
+        45.4899379
       ],
       [
-        -110.60202002149256,
-        45.49017744425897
+        -110.5988932,
+        45.4911262
       ],
       [
-        -110.6008823222532,
-        45.49030134439259
+        -110.5962539,
+        45.4919686
       ],
       [
-        -110.59837422148837,
-        45.49125734353517
+        -110.5947089,
+        45.4930516
       ],
       [
-        -110.59761572089339,
-        45.49133994395998
+        -110.5929923,
+        45.4949017
       ],
       [
-        -110.59581522128123,
-        45.492423644620516
+        -110.5919584,
+        45.4961183
       ],
       [
-        -110.59519572060341,
-        45.49269594529767
+        -110.5899883,
+        45.4984363
       ],
       [
-        -110.59279132135498,
-        45.495006245008824
+        -110.5881,
+        45.4990228
       ],
       [
-        -110.59161052094831,
-        45.49581754551754
+        -110.585568,
+        45.5001809
       ],
       [
-        -110.59104172028681,
-        45.495879545456475
+        -110.5819202,
+        45.5014443
       ],
       [
-        -110.58975921981018,
-        45.49711164580457
+        -110.5793452,
+        45.503264
       ],
       [
-        -110.58971622015247,
-        45.497799145953245
+        -110.5791628,
+        45.50464
       ],
       [
-        -110.58926472060249,
-        45.49839454626501
+        -110.5793023,
+        45.5070687
       ],
       [
-        -110.58716492030393,
-        45.499442446276866
+        -110.5806971,
+        45.5093244
       ],
       [
-        -110.58663082066354,
-        45.49995544617692
+        -110.5819953,
+        45.5116627
       ],
       [
-        -110.58379802024601,
-        45.50267664690206
+        -110.5826712,
+        45.5134746
       ],
       [
-        -110.58422232060586,
-        45.503723046221296
+        -110.5826068,
+        45.5151586
       ],
       [
-        -110.5855363205079,
-        45.504399446591634
+        -110.5817914,
+        45.5166321
       ],
       [
-        -110.58593152174075,
-        45.50531254684517
+        -110.5803967,
+        45.5176094
       ],
       [
-        -110.58368682049193,
-        45.50746864683298
+        -110.5792809,
+        45.5179402
       ],
       [
-        -110.58098812058,
-        45.50844494690052
+        -110.5778861,
+        45.5179702
       ],
       [
-        -110.58082622170794,
-        45.50860054769598
+        -110.5764699,
+        45.51785
       ],
       [
-        -110.58077862087933,
-        45.5086451475331
+        -110.5747104,
+        45.5176846
       ],
       [
-        -110.58074682051827,
-        45.50867674732578
+        -110.573659,
+        45.5179853
       ],
       [
-        -110.58066742112526,
-        45.508753047578764
+        -110.5727148,
+        45.5188723
       ],
       [
-        -110.58065382153016,
-        45.50957394802958
+        -110.5728221,
+        45.5198195
       ],
       [
-        -110.58109182119809,
-        45.50979944726766
+        -110.5736697,
+        45.5211501
       ],
       [
-        -110.58120912141128,
-        45.510332947610365
+        -110.5747426,
+        45.5220296
       ],
       [
-        -110.58164722079216,
-        45.510558447584664
+        -110.5764002,
+        45.5222776
       ],
       [
-        -110.58223202134718,
-        45.511450847871785
+        -110.5789161,
+        45.5232022
       ],
       [
-        -110.58290682231389,
-        45.51451864767007
+        -110.5807185,
+        45.5246304
       ],
       [
-        -110.58222232313538,
-        45.515822248490494
+        -110.5815768,
+        45.5259232
       ],
       [
-        -110.58077902242626,
-        45.51720834885998
+        -110.5821562,
+        45.5273363
       ],
       [
-        -110.57988912255972,
-        45.51757824857534
+        -110.581491,
+        45.5288546
       ],
       [
-        -110.57837122215616,
-        45.51774324871265
+        -110.5801284,
+        45.5303127
       ],
       [
-        -110.57692612212156,
-        45.517354048832544
+        -110.5786371,
+        45.5312597
       ],
       [
-        -110.57445972025386,
-        45.51762214891396
+        -110.5779183,
+        45.5318684
       ],
       [
-        -110.57362842108657,
-        45.51825874938538
+        -110.5783367,
+        45.5333039
       ],
       [
-        -110.57319212103118,
-        45.51980844945374
+        -110.5798602,
+        45.5340254
       ],
       [
-        -110.5736303210234,
-        45.52003394922649
+        -110.5821562,
+        45.5350174
       ],
       [
-        -110.5739960215823,
-        45.52081364922469
+        -110.5843878,
+        45.5361297
       ],
       [
-        -110.57551552188541,
-        45.5224239499477
+        -110.5851174,
+        45.537272
       ],
       [
-        -110.58083172388905,
-        45.52539704944936
+        -110.5853319,
+        45.5382339
       ],
       [
-        -110.58103732490137,
-        45.52633074919726
+        -110.5845165,
+        45.5394513
       ],
       [
-        -110.58054232353543,
-        45.527613749054645
+        -110.5836368,
+        45.5399172
       ],
       [
-        -110.57963862374949,
-        45.52880465026512
+        -110.5817914,
+        45.5400524
       ],
       [
-        -110.57969742477307,
-        45.529071449746134
+        -110.5790234,
+        45.5397068
       ],
       [
-        -110.57825362370231,
-        45.530457550331086
+        -110.5782332,
+        45.5399583
       ],
       [
-        -110.57847462453357,
-        45.53234555005593
+        -110.5780792,
+        45.5400073
       ],
       [
-        -110.57878172439322,
-        45.532858550251376
+        -110.5777359,
+        45.5405334
       ],
       [
-        -110.582944725829,
-        45.535000950241944
+        -110.5778003,
+        45.5411946
       ],
       [
-        -110.5832676270545,
-        45.536468250295336
+        -110.5794633,
+        45.5434414
       ],
       [
-        -110.58214462694815,
-        45.53754644998297
+        -110.5814159,
+        45.5446737
       ],
       [
-        -110.58026262678351,
-        45.53870705107298
+        -110.5824137,
+        45.5462141
       ],
       [
-        -110.57911022661455,
-        45.53965175092329
+        -110.5825502,
+        45.546943
       ],
       [
-        -110.57908282710004,
-        45.541293750728215
+        -110.5821776,
+        45.5480925
       ],
       [
-        -110.58079482828369,
-        45.54465885151902
+        -110.5811852,
+        45.549257
       ],
       [
-        -110.58213132918699,
-        45.55161595200778
+        -110.5803108,
+        45.5505719
       ],
       [
-        -110.58252662923451,
-        45.55252905166143
+        -110.5800104,
+        45.5514734
       ],
       [
-        -110.58296502955105,
-        45.55275465112048
+        -110.5803323,
+        45.5524051
       ],
       [
-        -110.58357942959466,
-        45.55378055184756
+        -110.5821777,
+        45.5533367
       ],
       [
-        -110.58482223082395,
-        45.55501125197349
+        -110.5856538,
+        45.5540579
       ],
       [
-        -110.58518823052184,
-        45.55579105210314
+        -110.5864155,
+        45.5546138
       ],
       [
-        -110.58497113017555,
-        45.55745365247083
+        -110.5867159,
+        45.555951
       ],
       [
-        -110.58441743109229,
-        45.55847005216659
+        -110.5864692,
+        45.5577089
       ],
       [
-        -110.5847539319129,
-        45.55911635271418
+        -110.5857825,
+        45.5594217
       ],
       [
-        -110.5837207318939,
-        45.56237025244023
+        -110.5866838,
+        45.5608339
       ],
       [
-        -110.58375213250467,
-        45.564279053144205
+        -110.5879927,
+        45.5613898
       ],
       [
-        -110.583987131783,
-        45.5653462532008
+        -110.5886364,
+        45.5620959
       ],
       [
-        -110.5847328322835,
-        45.56608475231402
+        -110.5885077,
+        45.5627569
       ],
       [
-        -110.585128232044,
-        45.566997953325135
+        -110.5875206,
+        45.5646799
       ],
       [
-        -110.58478003246346,
-        45.56894805291371
+        -110.5864585,
+        45.5659267
       ],
       [
-        -110.58445913268443,
-        45.56925615302728
+        -110.5854916,
+        45.5675363
       ],
       [
-        -110.58321813257729,
-        45.56980075354931
+        -110.5850959,
+        45.568195
       ],
       [
-        -110.58187543240022,
-        45.57076625312109
+        -110.5842376,
+        45.5698023
       ],
       [
-        -110.57901563221849,
-        45.57367215362224
+        -110.5823493,
+        45.5708388
       ],
       [
-        -110.57790573314223,
-        45.57392935458064
+        -110.5802465,
+        45.57168
       ],
       [
-        -110.57650413222862,
-        45.57462795464837
+        -110.5779505,
+        45.5740382
       ],
       [
-        -110.57570153153969,
-        45.57539815499591
+        -110.5765772,
+        45.5750745
       ],
       [
-        -110.57465033197738,
-        45.57592205411603
+        -110.576331,
+        45.5754529
       ],
       [
-        -110.57179003143405,
-        45.578827955696724
+        -110.5755902,
+        45.5765915
       ],
       [
-        -110.57193673170983,
-        45.579494955580124
+        -110.5734122,
+        45.5783488
       ],
       [
-        -110.57135323191535,
-        45.580377855341084
+        -110.5712047,
+        45.5790283
       ],
       [
-        -110.57131003193332,
-        45.58106555536765
+        -110.5705583,
+        45.5798356
       ],
       [
-        -110.57163293315884,
-        45.58253305504656
+        -110.5711162,
+        45.5817429
       ],
       [
-        -110.57218883311454,
-        45.58329225527699
+        -110.5725753,
+        45.5835
       ],
       [
-        -110.57312453358583,
-        45.584010155556555
+        -110.5736053,
+        45.5844161
       ],
       [
-        -110.57369813304756,
-        45.584913956068355
+        -110.5739379,
+        45.5853959
       ],
       [
-        -110.57369723383397,
-        45.58491485571975
+        -110.5737395,
+        45.5857079
       ],
       [
-        -110.57242533347771,
-        45.58613505647959
+        -110.5730903,
+        45.5867287
       ],
       [
-        -110.57225103336313,
-        45.58711015529126
+        -110.5720067,
+        45.5873894
       ],
       [
-        -110.57128763334002,
-        45.58803435658548
+        -110.5710894,
+        45.5879
       ],
       [
-        -110.56989903374352,
-        45.58952475697943
+        -110.570038,
+        45.5880764
       ],
       [
-        -110.56989313360873,
-        45.58953105653645
+        -110.569405,
+        45.5882228
       ],
       [
-        -110.56987173394204,
-        45.58955395709569
+        -110.5689758,
+        45.5883242
       ],
       [
-        -110.56868903359855,
-        45.59036535718627
+        -110.5688149,
+        45.5885232
       ],
       [
-        -110.56813483325534,
-        45.5913816573757
+        -110.5688256,
+        45.5888085
       ],
       [
-        -110.56883743438516,
-        45.59280795619183
+        -110.5689275,
+        45.5891276
       ],
       [
-        -110.56745083443845,
-        45.594461056883716
+        -110.5687398,
+        45.5894091
       ],
       [
-        -110.56653294490796,
-        45.59724947069611
+        -110.5679083,
+        45.5901336
+      ],
+      [
+        -110.5675006,
+        45.5907643
+      ],
+      [
+        -110.5673075,
+        45.5917591
+      ],
+      [
+        -110.5666852,
+        45.5941465
+      ],
+      [
+        -110.5669642,
+        45.5962935
+      ],
+      [
+        -110.56654188353731,
+        45.5973120427191
       ]
     ]
   },
   "direction": {
-    "method": "agency-measures-increase-upstream",
-    "putInMeasure": 511.0916768914643,
-    "takeOutMeasure": 500.69176568683235
+    "method": "osm-original-river-way-order",
+    "parts": [
+      {
+        "wayId": "716762930",
+        "wayVersion": 11,
+        "fromNodeIndex": 0,
+        "toNodeIndex": 239
+      }
+    ],
+    "clip": {
+      "start": {
+        "segment": 107,
+        "fraction": 0.4598004026049225
+      },
+      "end": {
+        "segment": 220,
+        "fraction": 0.4187570279578329
+      }
+    }
   },
   "features": {
-    "display": false,
+    "display": true,
     "landOverlay": false,
     "distanceEstimate": false,
     "remainingTime": false
   },
-  "note": "Approximate agency centerline. Not a surveyed landing-to-landing or recommended navigable channel. Side channels and current conditions may differ.",
+  "note": "Approximate original OpenStreetMap river-course overview. Channels and gravel bars shift, and generalized lines may cross exposed bars or short bank margins. Access markers retain their independently sourced positions; Area markers identify facilities rather than exact landings. Shore connections, side-channel approaches and navigable passages are not mapped. The river-line length differs from the existing planning distance; both values are shown separately, and the estimate still uses the planning distance.",
   "checks": {
     "metrics": {
-      "routeMiles": 10.3958,
+      "routeMiles": 11.1968,
       "endpointOffsetsMeters": [
-        61.3,
-        119.1
+        57.1,
+        121.5
       ],
-      "mileageDifferencePercent": 3.96,
-      "maxSegmentMeters": 780.6,
-      "vertices": 110
+      "mileageDifferencePercent": 11.97,
+      "maxSegmentMeters": 465.4,
+      "vertices": 115
     },
     "issues": [
-      "endpoint-offset-over-100m"
+      "endpoint-offset-over-100m",
+      "mileage-difference-over-5-percent"
     ]
+  },
+  "osmReview": {
+    "fullCourse": {
+      "file": "research/yellowstone-valley-osm-courses-20261118/mallards-carters-candidate/full-course-review.json",
+      "sha256": "8262990c542e69f4c521cd2f421b2ad74ad0deabb7ba22577535e27c441cf250"
+    },
+    "parts": [
+      {
+        "part": {
+          "wayId": "716762930",
+          "wayVersion": 11,
+          "fromNodeIndex": 0,
+          "toNodeIndex": 239
+        },
+        "reason": "Original Yellowstone source way follows the fully reviewed river corridor with no fabricated vertices or joins. Generalized bars and shore margins remain approximate. This does not establish landing permission, a navigable channel or passage through hazards.",
+        "imageryEvidence": [
+          {
+            "file": "research/yellowstone-valley-osm-courses-20261118/imagery/mallards-carters-course-1.jpg",
+            "sha256": "d277b8212895ebe97dfd475d831a383b6ec50c6dc84023d92e6ead6a33091284"
+          },
+          {
+            "file": "research/yellowstone-valley-osm-courses-20261118/imagery/mallards-carters-course-2.jpg",
+            "sha256": "fe51cd0a563d7dfa21fc84ae0000818971cdb3c56073785097b717589afc6547"
+          },
+          {
+            "file": "research/yellowstone-valley-osm-courses-20261118/imagery/mallards-carters-course-3.jpg",
+            "sha256": "a0dfca4b9226fbd259bd8221c1dab543d3434d96f8c6126659231fc073d3d970"
+          },
+          {
+            "file": "research/yellowstone-valley-osm-courses-20261118/imagery/mallards-carters-course-4.jpg",
+            "sha256": "804f633f83af0228c8a3ca47fee2e9a4ad6d441ad04dfe2b1ca55284dda52d30"
+          },
+          {
+            "file": "research/yellowstone-valley-osm-courses-20261118/imagery/mallards-carters-course-5.jpg",
+            "sha256": "358760d2470a632e27a62001a3f47c531e44f309b632ba2bdc783623683cbfea"
+          },
+          {
+            "file": "research/yellowstone-valley-osm-courses-20261118/imagery/mallards-carters-course-6.jpg",
+            "sha256": "51a6466b833c4b2a00716fd4a0b8bfe7e40b5fc8dc5016ef2b476e4ecb251950"
+          },
+          {
+            "file": "research/yellowstone-valley-osm-courses-20261118/imagery/mallards-carters-course-7.jpg",
+            "sha256": "d3819a04dbc96e9da42574a937968a5fb57e17fa01414619c7f54dc364864ceb"
+          },
+          {
+            "file": "research/yellowstone-valley-osm-courses-20261118/imagery/mallards-carters-course-8.jpg",
+            "sha256": "057b24694d938e7a4ca79241f9a3f67f5037748962054b69d4d7525e02f0773e"
+          },
+          {
+            "file": "research/yellowstone-valley-osm-courses-20261118/imagery/mallards-carters-course-9.jpg",
+            "sha256": "2ffe119696a111f681ac10428ae6d5a43c00727916cf8ef8f8c4ee8cd353589c"
+          },
+          {
+            "file": "research/yellowstone-valley-osm-courses-20261118/imagery/mallards-carters-course-10.jpg",
+            "sha256": "3fe367c9a925c6b37660e08ce29d0adb10e7f8b9ef3a1c11edbdaf1ad5c0d135"
+          },
+          {
+            "file": "research/yellowstone-valley-osm-courses-20261118/imagery/mallards-carters-course-11.jpg",
+            "sha256": "21200ca7c4dcd373e5cb4d3f4fe3d823efb4453c6a37a08e6e2d8068d48a7581"
+          },
+          {
+            "file": "research/yellowstone-valley-osm-courses-20261118/imagery/mallards-carters-course-12.jpg",
+            "sha256": "739eaa67b6d00145ac8c3cd602ce5515e9192a56ad7d46c59658fd8b63959913"
+          },
+          {
+            "file": "research/yellowstone-valley-osm-courses-20261118/imagery/mallards-carters-course-13.jpg",
+            "sha256": "12e03ec3a7bc659fa030d79a9d78a63db4d395d262ce30dd14575e60dea23fa4"
+          },
+          {
+            "file": "research/yellowstone-valley-osm-courses-20261118/imagery/mallards-carters-course-14.jpg",
+            "sha256": "e66cb9a2fd49d90901164347a751f578de5eaa48094eb5a78761292ca90acc22"
+          },
+          {
+            "file": "research/yellowstone-valley-osm-courses-20261118/imagery/mallards-carters-course-15.jpg",
+            "sha256": "263c7c67caab97281405f8b74d4a6410e4a275ae2692bbb2dff77c76b53d8dd4"
+          },
+          {
+            "file": "research/yellowstone-valley-osm-courses-20261118/imagery/mallards-carters-course-16.jpg",
+            "sha256": "8320f39494e32d7a6506d7dff07d0204fba9427107932036b49ee098f71acfb0"
+          },
+          {
+            "file": "research/yellowstone-valley-osm-courses-20261118/imagery/mallards-carters-course-17.jpg",
+            "sha256": "30b6b922755af8cc1aecb9598c4a5dfeeb14e93b5a659aef1158a89ae6f29f87"
+          },
+          {
+            "file": "research/yellowstone-valley-osm-courses-20261118/imagery/mallards-carters-course-18.jpg",
+            "sha256": "34606d412801ee92dda34cd09247b40dbac95d27acc5f959bc7a42e6c82a0deb"
+          },
+          {
+            "file": "research/yellowstone-valley-osm-courses-20261118/imagery/mallards-carters-course-19.jpg",
+            "sha256": "4e221ac10fdb445b6f7ed4ea37575ada91719ffe72bb961d0bed7a52d3d6ed81"
+          },
+          {
+            "file": "research/yellowstone-valley-osm-courses-20261118/imagery/mallards-carters-course-20.jpg",
+            "sha256": "174ce73740c7365ac7dea508928ca4043ddeeb366e7ff3dd184e7ca90aa1b9c8"
+          },
+          {
+            "file": "research/yellowstone-valley-osm-courses-20261118/imagery/mallards-carters-course-21.jpg",
+            "sha256": "07dca5cf3762f9d7823c4cacd62d770f33fd83f964e66cd1988551f458b94a5b"
+          },
+          {
+            "file": "research/yellowstone-valley-osm-courses-20261118/imagery/mallards-carters-course-22.jpg",
+            "sha256": "a0854fbab7f07a66b129ca4a6a8cd6f6bbcfd8ecea80e07cb649ad9b96348893"
+          },
+          {
+            "file": "research/yellowstone-valley-osm-courses-20261118/imagery/mallards-carters-course-23.jpg",
+            "sha256": "0f6a673af21c26e11ed202252ff547eceeb374444db18e9d763527de38890b77"
+          },
+          {
+            "file": "research/yellowstone-valley-osm-courses-20261118/imagery/mallards-carters-putIn.jpg",
+            "sha256": "3584270ea32ed3765f83e7989e95558201f152113455c3236178ce9838c266da"
+          },
+          {
+            "file": "research/yellowstone-valley-osm-courses-20261118/imagery/mallards-carters-takeOut.jpg",
+            "sha256": "036222b64f0b03a0cf3906ebbb06be26113062a3737cc102ea7a0f371b50f591"
+          }
+        ]
+      }
+    ]
+  },
+  "review": {
+    "checkedOn": "2026-11-18",
+    "reviewer": "Float ETA original river nodes, complete overlapping imagery and independent FWP facility-source review",
+    "evidenceFile": "research/yellowstone-valley-osm-courses-20261118/decisions.json",
+    "note": "All25 course/endpoint views inspected. Source nodes retained; no exact landing, new bank-side, hazard-passage or GPS timing approval."
+  },
+  "overviewReview": {
+    "signature": "2ecc82643f441e2692babf25c45377b03e3a9b5126e2c6cea0ab138e6c0a9c52",
+    "acceptedIssues": {
+      "endpoint-offset-over-100m": "Retained agency facility coordinates are [57.1, 121.5]m from the native river trims. Approximate facility markers disclose this separation; exact shore connections are not drawn.",
+      "mileage-difference-over-5-percent": "The complete original source line measures 11.1968mi versus 10mi existing planning distance (11.97% difference). Full imagery review supports the overview corridor. Source mileage is not adopted for estimates."
+    },
+    "routeReview": null,
+    "note": "Approximate original OpenStreetMap river-course overview. Channels and gravel bars shift, and generalized lines may cross exposed bars or short bank margins. Access markers retain their independently sourced positions; Area markers identify facilities rather than exact landings. Shore connections, side-channel approaches and navigable passages are not mapped. The river-line length differs from the existing planning distance; both values are shown separately, and the estimate still uses the planning distance.",
+    "connections": {
+      "putIn": {
+        "status": "not-mapped",
+        "note": "Independently sourced access coordinate retained; no exact shore landing, side-channel approach, carry or driving connector drawn."
+      },
+      "takeOut": {
+        "status": "not-mapped",
+        "note": "Independently sourced access coordinate retained; no exact shore landing, side-channel approach, carry or driving connector drawn."
+      }
+    }
   }
 }

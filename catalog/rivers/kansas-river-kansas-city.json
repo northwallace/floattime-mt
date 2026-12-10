@@ -1,0 +1,53 @@
+{
+  "id": "kansas-river-kansas-city",
+  "state": "KS",
+  "name": "Kansas River — Turner Bridge to Kaw Point",
+  "lat": 39.09396,
+  "lon": -94.71176,
+  "timezone": "America/Chicago",
+  "gauge": "06892350",
+  "gaugeName": "Kansas River at De Soto, KS",
+  "gaugeRelationship": "same-river-reference",
+  "refFlowCfs": null,
+  "refSpeedMph": null,
+  "timing": {
+    "mode": "unavailable",
+    "note": "No reviewed flow-to-speed calibration."
+  },
+  "gaugeContext": {
+    "status": "context-only",
+    "note": "The De Soto gauge is upstream. Use it for flow context and check local conditions at the ramps and bridges.",
+    "sourceName": "U.S. Geological Survey",
+    "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-06892350/",
+    "checkedOn": "2026-12-03"
+  },
+  "blurb": "Follow the final Kansas River reach from Turner Bridge through Kansas City to the public ramp at Kaw Point Park, upstream of the Missouri confluence.",
+  "sections": [
+    {
+      "id": "turner-to-kaw-point",
+      "putIn": "Turner Bridge Access Ramp",
+      "putInAccessId": "acc-e0ceba665d045e838a87",
+      "takeOut": "Kaw Point Park Access Ramp",
+      "takeOutAccessId": "acc-d861479361bd5c908d86",
+      "miles": 9.2,
+      "difficulty": "Urban river paddle · scout bridge openings",
+      "notes": "Launch at Turner Bridge and take out at Kaw Point Park on the Kansas River before the Missouri confluence. Check current access, bridge clearance and park hours.",
+      "notices": [
+        {
+          "title": "Turner Bridge put-in",
+          "text": "Use the signed boat ramp and scout the bridge opening. Posted road directions govern access.",
+          "sourceUrl": "https://kansasriver.org/river-access-map/15861-2/",
+          "sourceName": "Friends of the Kaw",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "title": "Take out before the Missouri River",
+          "text": "Kaw Point is the signed ramp on river left before the Missouri confluence. The park lists normal hours of 7 a.m. to 10 p.m. Check event restrictions.",
+          "sourceUrl": "https://kawpointpark.org/",
+          "sourceName": "Friends of Kaw Point Park",
+          "checkedOn": "2026-12-03"
+        }
+      ]
+    }
+  ]
+}

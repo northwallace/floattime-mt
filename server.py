@@ -453,7 +453,7 @@ class Handler(BaseHTTPRequestHandler):
             self._send_bytes(seo.sitemap_xml(), "application/xml; charset=utf-8", cache="public, max-age=3600")
             return
 
-        state_code = seo.STATE_BY_SLUG.get(path.strip("/").removesuffix(".html"))
+        state_code = seo.state_for_slug(path.strip("/").removesuffix(".html"))
         if state_code:
             self._send_bytes(seo.state_html(state_code), "text/html; charset=utf-8", cache="public, max-age=300")
             return

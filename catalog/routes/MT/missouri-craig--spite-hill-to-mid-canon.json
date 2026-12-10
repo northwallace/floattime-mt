@@ -1,0 +1,235 @@
+{
+  "version": 1,
+  "state": "MT",
+  "riverId": "missouri-craig",
+  "sectionId": "spite-hill-to-mid-canon",
+  "status": "reviewed",
+  "scope": "river-course-overview",
+  "source": {
+    "kind": "reviewed-section-interval",
+    "name": "Float ETA · imagery-reviewed Missouri River course",
+    "url": "https://api.openstreetmap.org/api/0.6/map?bbox=-112.02,47.06,-111.80,47.18",
+    "streamId": "Missouri River (Craig)",
+    "checkedOn": "2026-11-29",
+    "evidenceFile": "research/montana-float-access-screen-20261129/missouri-craig/spite-hill-to-mid-canon/interval.json",
+    "sha256": "467b780a95c23af4a2967086658b94a545f6a4c68374f99ea07a63b93c761f7f"
+  },
+  "direction": {
+    "method": "reviewed-section-interval",
+    "clip": {
+      "start": {
+        "segment": 38,
+        "fraction": 0.11343446071578923
+      },
+      "end": {
+        "segment": 63,
+        "fraction": 0.2775204577951294
+      }
+    }
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        -111.93695699853832,
+        47.12209525844464
+      ],
+      [
+        -111.9333907,
+        47.1214095
+      ],
+      [
+        -111.9317117,
+        47.1213976
+      ],
+      [
+        -111.9274967,
+        47.1218498
+      ],
+      [
+        -111.9255029,
+        47.1225043
+      ],
+      [
+        -111.924506,
+        47.1232422
+      ],
+      [
+        -111.9220749,
+        47.1253961
+      ],
+      [
+        -111.9192941,
+        47.1274428
+      ],
+      [
+        -111.9181748,
+        47.1278355
+      ],
+      [
+        -111.9142222,
+        47.1281448
+      ],
+      [
+        -111.9127705,
+        47.1279902
+      ],
+      [
+        -111.9115144,
+        47.1277091
+      ],
+      [
+        -111.9100858,
+        47.1272747
+      ],
+      [
+        -111.9086255,
+        47.1270858
+      ],
+      [
+        -111.9064918,
+        47.1266693
+      ],
+      [
+        -111.902032,
+        47.126229
+      ],
+      [
+        -111.9000556,
+        47.1256698
+      ],
+      [
+        -111.8959806,
+        47.1236944
+      ],
+      [
+        -111.894488,
+        47.1230356
+      ],
+      [
+        -111.8933921,
+        47.1225519
+      ],
+      [
+        -111.8914683,
+        47.1221354
+      ],
+      [
+        -111.8895969,
+        47.1220164
+      ],
+      [
+        -111.8871659,
+        47.1223258
+      ],
+      [
+        -111.8848747,
+        47.1231232
+      ],
+      [
+        -111.8839828,
+        47.1237539
+      ],
+      [
+        -111.8835281,
+        47.1248963
+      ],
+      [
+        -111.8835281,
+        47.12548411608166
+      ]
+    ]
+  },
+  "catalogMiles": 2.9,
+  "license": {
+    "name": "ODbL 1.0",
+    "url": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "attribution": "© OpenStreetMap contributors",
+    "attributionUrl": "https://www.openstreetmap.org/copyright"
+  },
+  "putIn": {
+    "name": "Spite Hill",
+    "lon": -111.93735789485788,
+    "lat": 47.12112993713589
+  },
+  "takeOut": {
+    "name": "Mid Canon",
+    "lon": -111.88509596607486,
+    "lat": 47.12548411608166
+  },
+  "features": {
+    "display": true,
+    "landOverlay": true,
+    "remainingTime": false,
+    "distanceEstimate": false
+  },
+  "review": {
+    "checkedOn": "2026-11-29",
+    "reviewer": "Float ETA · Missouri River course and FWP site review",
+    "fullCourse": {
+      "file": "research/montana-float-access-screen-20261129/missouri-craig/spite-hill-to-mid-canon/course-review.json",
+      "sha256": "36901a13973c6f35783a320cb0ad8c7093f34986eba7a0336e36c98ef4dcb05f"
+    },
+    "note": "Compared the original river line, FWP facilities and shore imagery."
+  },
+  "note": "The dotted line follows the Missouri main channel. Check the shore approach at each marked access area. Shading shows parts of FWP fishing access sites beside this float. Use the site links to check facilities and access. © OpenStreetMap contributors.",
+  "landEvidence": {
+    "kind": "riverfront-areas",
+    "file": "research/montana-float-access-screen-20261129/missouri-craig/spite-hill-to-mid-canon/riverfront.geojson",
+    "sha256": "623deecfedea125159fe70abdf727bacefc5f362854ded5b007708cc87a5d40b",
+    "sourceName": "Montana FWP fishing access sites and Montana State Library public ownership",
+    "url": "https://gisservice.mt.gov/ArcGIS/rest/services/MSL/msl_base_state_basemap_map_v1/MapServer/44",
+    "corridorMeters": 180,
+    "checkedOn": "2026-11-29",
+    "routeSha256": "3ef5b0b329f3c4ec15804b38ceea7abba097bfc88731b553a498723ac30f5800",
+    "inputs": [
+      {
+        "file": "research/montana-float-access-screen-20261129/boundaries.geojson",
+        "sha256": "93e80b9cdd4d2a27ff11a0c111643c3b70020f58749bcc7ab7e22a82020ca5b4"
+      },
+      {
+        "file": "research/montana-float-access-screen-20261129/missouri-craig/public-lands.geojson",
+        "sha256": "c9e1cec258c5b70d315476849873c3f2962402e96fb2cca77a7a97a80e8fe515"
+      },
+      {
+        "file": "research/montana-float-access-screen-20261129/missouri-craig/selected-shores.geojson",
+        "sha256": "92f53d97b98c0a627274d93956e97b38d74a3edbbbf7de4749db6a9ee9f05fb4"
+      }
+    ],
+    "reviewFile": "research/montana-float-access-screen-20261129/missouri-craig/spite-hill-to-mid-canon/shore-review.json",
+    "reviewSha256": "99ba6f66cde9cf2f9d82239e51a93811a8b2fcb3e5f7c52fb3c8164ab0943a6a"
+  },
+  "checks": {
+    "metrics": {
+      "routeMiles": 2.9287,
+      "endpointOffsetsMeters": [
+        111.5,
+        118.6
+      ],
+      "mileageDifferencePercent": 0.99,
+      "maxSegmentMeters": 378.6,
+      "vertices": 27
+    },
+    "issues": [
+      "endpoint-offset-over-100m"
+    ]
+  },
+  "overviewReview": {
+    "signature": "45e680b83b93256b4044f7cc6351c9407305bb205985780608aa74cb3a3b3233",
+    "acceptedIssues": {
+      "endpoint-offset-over-100m": "FWP locates the access area inland from the reviewed main-channel centerline. No direct shore connection is drawn."
+    },
+    "routeReview": null,
+    "note": "The dotted line follows the Missouri main channel. Check the shore approach at each marked access area. Shading shows parts of FWP fishing access sites beside this float. Use the site links to check facilities and access. © OpenStreetMap contributors.",
+    "connections": {
+      "putIn": {
+        "status": "not-mapped",
+        "note": "Approach the named facility using local signs and conditions."
+      },
+      "takeOut": {
+        "status": "not-mapped",
+        "note": "Approach the named facility using local signs and conditions."
+      }
+    }
+  }
+}

@@ -1,0 +1,215 @@
+{
+  "version": 1,
+  "state": "MT",
+  "riverId": "missouri-craig",
+  "sectionId": "stickney-creek-to-dearborn",
+  "status": "reviewed",
+  "scope": "river-course-overview",
+  "source": {
+    "kind": "reviewed-section-interval",
+    "name": "Float ETA · imagery-reviewed Missouri River course",
+    "url": "https://api.openstreetmap.org/api/0.6/map?bbox=-112.02,47.06,-111.80,47.18",
+    "streamId": "Missouri River (Craig)",
+    "checkedOn": "2026-11-29",
+    "evidenceFile": "research/montana-float-access-screen-20261129/missouri-craig/stickney-creek-to-dearborn/interval.json",
+    "sha256": "a4f3f104b73c6a09b30aeeba4a3d46fc8d482665d0024ce16580fa4b5719f257"
+  },
+  "direction": {
+    "method": "reviewed-section-interval",
+    "clip": {
+      "start": {
+        "segment": 31,
+        "fraction": 0.26702325107355485
+      },
+      "end": {
+        "segment": 51,
+        "fraction": 1.0
+      }
+    }
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        -111.94706294302273,
+        47.11688796156405
+      ],
+      [
+        -111.9449862,
+        47.1188508
+      ],
+      [
+        -111.9430099,
+        47.1201004
+      ],
+      [
+        -111.9407363,
+        47.1207311
+      ],
+      [
+        -111.9398093,
+        47.1212072
+      ],
+      [
+        -111.9388299,
+        47.1220164
+      ],
+      [
+        -111.9382527,
+        47.1221949
+      ],
+      [
+        -111.9374133,
+        47.122183
+      ],
+      [
+        -111.9333907,
+        47.1214095
+      ],
+      [
+        -111.9317117,
+        47.1213976
+      ],
+      [
+        -111.9274967,
+        47.1218498
+      ],
+      [
+        -111.9255029,
+        47.1225043
+      ],
+      [
+        -111.924506,
+        47.1232422
+      ],
+      [
+        -111.9220749,
+        47.1253961
+      ],
+      [
+        -111.9192941,
+        47.1274428
+      ],
+      [
+        -111.9181748,
+        47.1278355
+      ],
+      [
+        -111.9142222,
+        47.1281448
+      ],
+      [
+        -111.9127705,
+        47.1279902
+      ],
+      [
+        -111.9115144,
+        47.1277091
+      ],
+      [
+        -111.9100858,
+        47.1272747
+      ],
+      [
+        -111.9086255,
+        47.1270858
+      ],
+      [
+        -111.9064918,
+        47.1266693
+      ]
+    ]
+  },
+  "catalogMiles": 2.3,
+  "license": {
+    "name": "ODbL 1.0",
+    "url": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "attribution": "© OpenStreetMap contributors",
+    "attributionUrl": "https://www.openstreetmap.org/copyright"
+  },
+  "putIn": {
+    "name": "Stickney Creek",
+    "lon": -111.94577301599547,
+    "lat": 47.11625593372664
+  },
+  "takeOut": {
+    "name": "Dearborn",
+    "lon": -111.90670458180655,
+    "lat": 47.12590748190259
+  },
+  "features": {
+    "display": true,
+    "landOverlay": true,
+    "remainingTime": false,
+    "distanceEstimate": false
+  },
+  "review": {
+    "checkedOn": "2026-11-29",
+    "reviewer": "Float ETA · Missouri River course and FWP site review",
+    "fullCourse": {
+      "file": "research/montana-float-access-screen-20261129/missouri-craig/stickney-creek-to-dearborn/course-review.json",
+      "sha256": "ab3e16ca288552fe32f4ed0fe3b386445b56a86257b5ad64b0d9d2a75a3552a4"
+    },
+    "note": "Compared the original river line, FWP facilities and shore imagery."
+  },
+  "note": "The dotted line follows the Missouri main channel. Check the shore approach at each marked access area. Shading shows parts of FWP fishing access sites beside this float. Use the site links to check facilities and access. © OpenStreetMap contributors.",
+  "landEvidence": {
+    "kind": "riverfront-areas",
+    "file": "research/montana-float-access-screen-20261129/missouri-craig/stickney-creek-to-dearborn/riverfront.geojson",
+    "sha256": "87b424093c6997007687fecb3059b1c104445b783620bfe5aeb8be7aaaf1d0cb",
+    "sourceName": "Montana FWP fishing access sites and Montana State Library public ownership",
+    "url": "https://gisservice.mt.gov/ArcGIS/rest/services/MSL/msl_base_state_basemap_map_v1/MapServer/44",
+    "corridorMeters": 180,
+    "checkedOn": "2026-11-29",
+    "routeSha256": "4684588d4ce30ab1757f7898a69c3f09643209045ea5b5cad3112d25e46a1e1b",
+    "inputs": [
+      {
+        "file": "research/montana-float-access-screen-20261129/boundaries.geojson",
+        "sha256": "93e80b9cdd4d2a27ff11a0c111643c3b70020f58749bcc7ab7e22a82020ca5b4"
+      },
+      {
+        "file": "research/montana-float-access-screen-20261129/missouri-craig/public-lands.geojson",
+        "sha256": "c9e1cec258c5b70d315476849873c3f2962402e96fb2cca77a7a97a80e8fe515"
+      },
+      {
+        "file": "research/montana-float-access-screen-20261129/missouri-craig/selected-shores.geojson",
+        "sha256": "92f53d97b98c0a627274d93956e97b38d74a3edbbbf7de4749db6a9ee9f05fb4"
+      }
+    ],
+    "reviewFile": "research/montana-float-access-screen-20261129/missouri-craig/stickney-creek-to-dearborn/shore-review.json",
+    "reviewSha256": "0a434bb9213fcf71d14129a7d96b5f57cc0e3b9d6766e129de48c912b6c2c142"
+  },
+  "checks": {
+    "metrics": {
+      "routeMiles": 2.2606,
+      "endpointOffsetsMeters": [
+        120.3,
+        86.2
+      ],
+      "mileageDifferencePercent": 1.71,
+      "maxSegmentMeters": 322.9,
+      "vertices": 22
+    },
+    "issues": [
+      "endpoint-offset-over-100m"
+    ]
+  },
+  "overviewReview": {
+    "signature": "9a2578a3e3b02d4be3ea38579229d9233164176e09495860ba3cb697fd898c8f",
+    "acceptedIssues": {
+      "endpoint-offset-over-100m": "FWP locates the access area inland from the reviewed main-channel centerline. No direct shore connection is drawn."
+    },
+    "routeReview": null,
+    "note": "The dotted line follows the Missouri main channel. Check the shore approach at each marked access area. Shading shows parts of FWP fishing access sites beside this float. Use the site links to check facilities and access. © OpenStreetMap contributors.",
+    "connections": {
+      "putIn": {
+        "status": "not-mapped",
+        "note": "Approach the named facility using local signs and conditions."
+      },
+      "takeOut": {
+        "status": "not-mapped",
+        "note": "Approach the named facility using local signs and conditions."
+      }
+    }
+  }
+}

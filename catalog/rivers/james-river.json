@@ -23,7 +23,18 @@
       "difficulty": "Not rated (no agency rating found)",
       "notes": "Put-in Joe Crighton Access: exact agency access pin. Take-out Delaware Town Access: approximate area only. Missouri law: no glass beverage containers on canoes, kayaks or tubes; keep food and drink in a sealed non-glass cooler; carry a closable trash bag affixed to the boat; children under 7 wear life jackets. Banks and gravel bars beside private land may be private — use public accesses. Mileage: preliminary, measured along USGS river geometry (no agency mileage found).",
       "putInAccessId": "acc-7f2a89e739ab595d967d",
-      "takeOutAccessId": "acc-fd61233802b25ea9b2fe"
+      "takeOutAccessId": "acc-fd61233802b25ea9b2fe",
+      "accessReview": "This itinerary crosses Lake Springfield Dam (Kissick Dam). A legal, usable carry around the dam has not been established. Do not plan this as a continuous float; its map and trip estimate are withheld pending a documented portage or a revised trip ending above the dam.",
+      "routeReview": "Joe Crighton is upstream of Lake Springfield; Delaware Town is downstream of its dam. No continuous dotted path or inferred shore connector is approved across this barrier.",
+      "notices": [
+        {
+          "title": "Lake Springfield Dam interrupts this trip",
+          "text": "The two named accesses are on opposite sides of Lake Springfield Dam. Do not paddle over the dam or assume there is a public carry around it. This itinerary remains under review until a legal portage or separate above-dam trip is documented. The downstream Delaware Town, Shelvin Rock and Hooten Town sections are separate trips.",
+          "sourceName": "Missouri Department of Conservation — James River Watershed Inventory and Assessment, pages 19 and 22",
+          "sourceUrl": "https://mdc.mo.gov/sites/default/files/2021-12/170_2021_JamesRiver.pdf",
+          "checkedOn": "2026-11-20"
+        }
+      ]
     },
     {
       "id": "delaware-town-access-to-shelvin-rock-access",
@@ -49,11 +60,153 @@
       "id": "hooten-town-access-to-ralph-cox-memorial-access",
       "putIn": "Hooten Town Access",
       "takeOut": "Ralph Cox Memorial Access",
-      "miles": 21.3,
+      "miles": 21.8,
       "difficulty": "Not rated (no agency rating found)",
-      "notes": "Put-in Hooten Town Access: exact agency access pin. Take-out Ralph Cox Memorial Access: exact agency access pin. Missouri law: no glass beverage containers on canoes, kayaks or tubes; keep food and drink in a sealed non-glass cooler; carry a closable trash bag affixed to the boat; children under 7 wear life jackets. Banks and gravel bars beside private land may be private — use public accesses. Mileage: preliminary, measured along USGS river geometry (no agency mileage found).",
+      "notes": "The 21.8-mile planning distance follows the main James River channel. H. L. Kerr is a signed intermediate access for a shorter float. Missouri law: no glass beverage containers on canoes, kayaks or tubes; keep food and drink in a sealed non-glass cooler; carry a closable trash bag affixed to the boat; children under 7 wear life jackets. Banks and gravel bars beside private land may be private — use public accesses.",
       "putInAccessId": "acc-a1b95c979e8c5c488603",
-      "takeOutAccessId": "acc-eff295f1862e58849164"
+      "takeOutAccessId": "acc-eff295f1862e58849164",
+      "notices": [
+        {
+          "title": "James River fishing rules",
+          "text": "Check current MDC rules for the James River before fishing.",
+          "sourceName": "Missouri Department of Conservation",
+          "sourceUrl": "https://mdc.mo.gov/fishing/regulations/special-waterbody-regulations/james-river",
+          "checkedOn": "2026-12-04"
+        },
+        {
+          "title": "H. L. Kerr day-use access",
+          "text": "MDC lists a public boat ramp and parking. Camping is prohibited at this access.",
+          "sourceName": "Missouri Department of Conservation",
+          "sourceUrl": "https://mdc.mo.gov/discover-nature/places/h-l-kerr-access",
+          "checkedOn": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "hooten-town-access-to-h-l-kerr-access",
+      "putIn": "Hooten Town Access",
+      "takeOut": "H. L. Kerr Access",
+      "miles": 16.9,
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "The 16.9-mile planning distance follows the main James River channel. The H. L. Kerr pin marks the approximate public ramp area. Missouri law: no glass beverage containers on canoes, kayaks or tubes; keep food and drink in a sealed non-glass cooler; carry a closable trash bag affixed to the boat; children under 7 wear life jackets. Banks and gravel bars beside private land may be private — use public accesses.",
+      "putInAccessId": "acc-a1b95c979e8c5c488603",
+      "takeOutAccessId": "acc-43eac204f5915e7d60ab",
+      "notices": [
+        {
+          "title": "James River fishing rules",
+          "text": "Check current MDC rules for the James River before fishing.",
+          "sourceName": "Missouri Department of Conservation",
+          "sourceUrl": "https://mdc.mo.gov/fishing/regulations/special-waterbody-regulations/james-river",
+          "checkedOn": "2026-12-04"
+        },
+        {
+          "title": "H. L. Kerr day-use access",
+          "text": "MDC lists a public boat ramp and parking. Camping is prohibited at this access.",
+          "sourceName": "Missouri Department of Conservation",
+          "sourceUrl": "https://mdc.mo.gov/discover-nature/places/h-l-kerr-access",
+          "checkedOn": "2026-12-04"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "sourceName": "Float ETA · reviewed James River aerials",
+        "sourceUrl": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox",
+        "checkedOn": "2026-12-04",
+        "streamId": "James River",
+        "note": "Measured along the shared main-channel trace between the named accesses.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "hooten-town-access-to-ralph-cox-memorial-access",
+          "parentSha256": "2be105b97a4b08fb3ae9b513ceb61a171c34a8712ad06ef24f0ee04693850dad",
+          "interval": {
+            "start": {
+              "segment": 2,
+              "fraction": 0.05985968289378405
+            },
+            "end": {
+              "segment": 1739,
+              "fraction": 0.4168993248148052
+            }
+          },
+          "measuredMiles": 16.852129702015482,
+          "reviewNote": "Two sets of aerial images support the channel and the shared H. L. Kerr water anchor."
+        },
+        "putIn": {
+          "name": "Hooten Town Access",
+          "lat": 36.939612,
+          "lon": -93.386181,
+          "sourceLocation": "https://gisblue.mdc.mo.gov/arcgis/rest/services/Discover_Nature/Area_Feature_Layers/FeatureServer/17/query?where=OBJECTID%3D15&outFields=*&outSR=4326&f=json"
+        },
+        "takeOut": {
+          "name": "H. L. Kerr Access",
+          "lat": 36.83234045303268,
+          "lon": -93.44664220914356,
+          "sourceLocation": "https://mdc.mo.gov/discover-nature/places/h-l-kerr-access"
+        }
+      }
+    },
+    {
+      "id": "h-l-kerr-access-to-ralph-cox-memorial-access",
+      "putIn": "H. L. Kerr Access",
+      "takeOut": "Ralph Cox Memorial Access",
+      "miles": 4.9,
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "The 4.9-mile planning distance follows the main James River channel. The H. L. Kerr pin marks the approximate public ramp area. Missouri law: no glass beverage containers on canoes, kayaks or tubes; keep food and drink in a sealed non-glass cooler; carry a closable trash bag affixed to the boat; children under 7 wear life jackets. Banks and gravel bars beside private land may be private — use public accesses.",
+      "putInAccessId": "acc-43eac204f5915e7d60ab",
+      "takeOutAccessId": "acc-eff295f1862e58849164",
+      "notices": [
+        {
+          "title": "James River fishing rules",
+          "text": "Check current MDC rules for the James River before fishing.",
+          "sourceName": "Missouri Department of Conservation",
+          "sourceUrl": "https://mdc.mo.gov/fishing/regulations/special-waterbody-regulations/james-river",
+          "checkedOn": "2026-12-04"
+        },
+        {
+          "title": "H. L. Kerr day-use access",
+          "text": "MDC lists a public boat ramp and parking. Camping is prohibited at this access.",
+          "sourceName": "Missouri Department of Conservation",
+          "sourceUrl": "https://mdc.mo.gov/discover-nature/places/h-l-kerr-access",
+          "checkedOn": "2026-12-04"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "sourceName": "Float ETA · reviewed James River aerials",
+        "sourceUrl": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox",
+        "checkedOn": "2026-12-04",
+        "streamId": "James River",
+        "note": "Measured along the shared main-channel trace between the named accesses.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "hooten-town-access-to-ralph-cox-memorial-access",
+          "parentSha256": "2be105b97a4b08fb3ae9b513ceb61a171c34a8712ad06ef24f0ee04693850dad",
+          "interval": {
+            "start": {
+              "segment": 1739,
+              "fraction": 0.4168993248148052
+            },
+            "end": {
+              "segment": 2400,
+              "fraction": 1.0
+            }
+          },
+          "measuredMiles": 4.929014277462074,
+          "reviewNote": "Two sets of aerial images support the channel and the shared H. L. Kerr water anchor."
+        },
+        "putIn": {
+          "name": "H. L. Kerr Access",
+          "lat": 36.83234045303268,
+          "lon": -93.44664220914356,
+          "sourceLocation": "https://mdc.mo.gov/discover-nature/places/h-l-kerr-access"
+        },
+        "takeOut": {
+          "name": "Ralph Cox Memorial Access",
+          "lat": 36.806979,
+          "lon": -93.46171,
+          "sourceLocation": "https://gisblue.mdc.mo.gov/arcgis/rest/services/Discover_Nature/Area_Feature_Layers/FeatureServer/17/query?where=OBJECTID%3D202&outFields=*&outSR=4326&f=json"
+        }
+      }
     }
   ]
 }

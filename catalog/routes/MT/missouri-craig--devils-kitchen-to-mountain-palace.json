@@ -1,0 +1,247 @@
+{
+  "version": 1,
+  "state": "MT",
+  "riverId": "missouri-craig",
+  "sectionId": "devils-kitchen-to-mountain-palace",
+  "status": "reviewed",
+  "scope": "river-course-overview",
+  "source": {
+    "kind": "reviewed-section-interval",
+    "name": "Float ETA · imagery-reviewed Missouri River course",
+    "url": "https://api.openstreetmap.org/api/0.6/map?bbox=-112.02,47.06,-111.80,47.18",
+    "streamId": "Missouri River (Craig)",
+    "checkedOn": "2026-11-29",
+    "evidenceFile": "research/montana-float-access-screen-20261129/missouri-craig/devils-kitchen-to-mountain-palace/interval.json",
+    "sha256": "745e56977ace94be3dd845852c04cfc1eddb6c836a2bb8ceae3f7496b4c22b70"
+  },
+  "direction": {
+    "method": "reviewed-section-interval",
+    "clip": {
+      "start": {
+        "segment": 97,
+        "fraction": 0.8606376963856941
+      },
+      "end": {
+        "segment": 126,
+        "fraction": 0.999999999975913
+      }
+    }
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        -111.85166639297381,
+        47.1393422809317
+      ],
+      [
+        -111.8513471,
+        47.1392743
+      ],
+      [
+        -111.8496331,
+        47.1393695
+      ],
+      [
+        -111.8484788,
+        47.1397621
+      ],
+      [
+        -111.8475693,
+        47.1405711
+      ],
+      [
+        -111.8472195,
+        47.1414395
+      ],
+      [
+        -111.847272,
+        47.1425577
+      ],
+      [
+        -111.8482689,
+        47.143783
+      ],
+      [
+        -111.8519067,
+        47.1476965
+      ],
+      [
+        -111.8525538,
+        47.1494688
+      ],
+      [
+        -111.8525713,
+        47.1513362
+      ],
+      [
+        -111.851452,
+        47.1540004
+      ],
+      [
+        -111.8503152,
+        47.1552135
+      ],
+      [
+        -111.8486887,
+        47.1559271
+      ],
+      [
+        -111.8454181,
+        47.1564504
+      ],
+      [
+        -111.8422,
+        47.1565693
+      ],
+      [
+        -111.8399264,
+        47.156272
+      ],
+      [
+        -111.8363935,
+        47.1553443
+      ],
+      [
+        -111.834732,
+        47.1551541
+      ],
+      [
+        -111.8323185,
+        47.1551897
+      ],
+      [
+        -111.8300623,
+        47.1554038
+      ],
+      [
+        -111.8284183,
+        47.1561055
+      ],
+      [
+        -111.8269119,
+        47.1571754
+      ],
+      [
+        -111.8255235,
+        47.158178
+      ],
+      [
+        -111.8249823,
+        47.1588954
+      ],
+      [
+        -111.8247677,
+        47.1595082
+      ],
+      [
+        -111.8245531,
+        47.1601647
+      ],
+      [
+        -111.8242956,
+        47.1610766
+      ],
+      [
+        -111.8241561,
+        47.1617477
+      ],
+      [
+        -111.8241561,
+        47.1620906
+      ],
+      [
+        -111.82425298516065,
+        47.16238703427995
+      ]
+    ]
+  },
+  "catalogMiles": 2.9,
+  "license": {
+    "name": "ODbL 1.0",
+    "url": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "attribution": "© OpenStreetMap contributors",
+    "attributionUrl": "https://www.openstreetmap.org/copyright"
+  },
+  "putIn": {
+    "name": "Devils Kitchen",
+    "lon": -111.85195249700482,
+    "lat": 47.13872050737433
+  },
+  "takeOut": {
+    "name": "Mountain Palace",
+    "lon": -111.82310700034365,
+    "lat": 47.16256018492719
+  },
+  "features": {
+    "display": true,
+    "landOverlay": true,
+    "remainingTime": false,
+    "distanceEstimate": false
+  },
+  "review": {
+    "checkedOn": "2026-11-29",
+    "reviewer": "Float ETA · Missouri River course and FWP site review",
+    "fullCourse": {
+      "file": "research/montana-float-access-screen-20261129/missouri-craig/devils-kitchen-to-mountain-palace/course-review.json",
+      "sha256": "22198ca9d3190226d80fa785b14f4e8c2bc195f368d4838ef04f116e40d9ff8e"
+    },
+    "note": "Compared the original river line, FWP facilities and shore imagery."
+  },
+  "note": "The dotted line follows the Missouri main channel. Check the shore approach at each marked access area. Shading shows parts of FWP fishing access sites beside this float. Use the site links to check facilities and access. © OpenStreetMap contributors.",
+  "landEvidence": {
+    "kind": "riverfront-areas",
+    "file": "research/montana-float-access-screen-20261129/missouri-craig/devils-kitchen-to-mountain-palace/riverfront.geojson",
+    "sha256": "73d95935c4f7e5cc37433d4dc6388111b179529c873d3625b2119aa1cb1dacfc",
+    "sourceName": "Montana FWP fishing access sites and Montana State Library public ownership",
+    "url": "https://gisservice.mt.gov/ArcGIS/rest/services/MSL/msl_base_state_basemap_map_v1/MapServer/44",
+    "corridorMeters": 180,
+    "checkedOn": "2026-11-29",
+    "routeSha256": "71c914d90c860a877bc58293ae8e736227613937cd44e4e59bacd14e4f473c71",
+    "inputs": [
+      {
+        "file": "research/montana-float-access-screen-20261129/boundaries.geojson",
+        "sha256": "93e80b9cdd4d2a27ff11a0c111643c3b70020f58749bcc7ab7e22a82020ca5b4"
+      },
+      {
+        "file": "research/montana-float-access-screen-20261129/missouri-craig/public-lands.geojson",
+        "sha256": "c9e1cec258c5b70d315476849873c3f2962402e96fb2cca77a7a97a80e8fe515"
+      },
+      {
+        "file": "research/montana-float-access-screen-20261129/missouri-craig/selected-shores.geojson",
+        "sha256": "92f53d97b98c0a627274d93956e97b38d74a3edbbbf7de4749db6a9ee9f05fb4"
+      }
+    ],
+    "reviewFile": "research/montana-float-access-screen-20261129/missouri-craig/devils-kitchen-to-mountain-palace/shore-review.json",
+    "reviewSha256": "fb5e9f8b7fe9d9df52d7dd3a577c369b5a821791955fe728efb3efa17edffe7d"
+  },
+  "checks": {
+    "metrics": {
+      "routeMiles": 2.9064,
+      "endpointOffsetsMeters": [
+        72.4,
+        88.8
+      ],
+      "mileageDifferencePercent": 0.22,
+      "maxSegmentMeters": 514.8,
+      "vertices": 31
+    },
+    "issues": []
+  },
+  "overviewReview": {
+    "signature": "ccbd0e4b84f3a16fd54dba57bac78cb8f8c676dbbf697faa33d64c807fa3816a",
+    "acceptedIssues": {},
+    "routeReview": null,
+    "note": "The dotted line follows the Missouri main channel. Check the shore approach at each marked access area. Shading shows parts of FWP fishing access sites beside this float. Use the site links to check facilities and access. © OpenStreetMap contributors.",
+    "connections": {
+      "putIn": {
+        "status": "not-mapped",
+        "note": "Approach the named facility using local signs and conditions."
+      },
+      "takeOut": {
+        "status": "not-mapped",
+        "note": "Approach the named facility using local signs and conditions."
+      }
+    }
+  }
+}

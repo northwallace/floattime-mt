@@ -15,6 +15,8 @@ def outputs(catalog):
         # Search can find former landing names without loading geometry or
         # evidence. Keep the canonical name and stable ID in the full record.
         for source,section in zip(river['sections'],summary['sections']):
+            if 'outAndBack' in source:
+                section['outAndBack']={'name':source['outAndBack']['name']}
             for side in ('putIn','takeOut'):
                 aliases=access_by_id.get(source.get(side+'AccessId'),{}).get('aliases',[])
                 if aliases:section[side+'Aliases']=aliases
@@ -22,7 +24,9 @@ def outputs(catalog):
     index={k:catalog[k] for k in ('version','states','craft','mapRelease')};index['rivers']=summaries
     access_index = {p['id']:{'file':f"map_points/{p['state']}.json",'name':p['name'],'aliases':p.get('aliases',[])} for p in catalog['accessPoints']}
     assets['catalog/access-index.json']=json.dumps({'version':1,'points':access_index},ensure_ascii=False,indent=2)+'\n'
-    source_index={'version':1,'settings':'settings.json','accessIndex':'access-index.json','routeIndex':'routes/index.json','mapPoints':[f"map_points/{s['id']}.json" for s in catalog['states']],'rivers':[f"rivers/{r['id']}.json" for r in catalog['rivers']]}
+    registry_states = [s['id'] for s in catalog['states']]
+    registry_states.extend(sorted({p['state'] for p in catalog['accessPoints']} - set(registry_states)))
+    source_index={'version':1,'settings':'settings.json','accessIndex':'access-index.json','routeIndex':'routes/index.json','mapPoints':[f"map_points/{code}.json" for code in registry_states],'rivers':[f"rivers/{r['id']}.json" for r in catalog['rivers']]}
     source_index['agencySourceIndex'] = 'agency_sources/index.json'
     assets['catalog/source-index.json']=json.dumps(source_index,indent=2)+'\n'
     assets['public/catalog-index.json']=json.dumps(index,ensure_ascii=False,separators=(',',':'))+'\n'

@@ -13,16 +13,16 @@
     "sha256": "08650ee995abb7d241d925fcaee173cf5c63d8201788974cb77612bdb00edc80"
   },
   "putIn": {
-    "name": "Rush City Ferry Landing",
+    "name": "County Road O Landing (WI)",
     "lat": 45.67900821514175,
     "lon": -92.87582469801424
   },
   "takeOut": {
-    "name": "Sunrise Landing",
+    "name": "Sunrise Ferry Landing (WI)",
     "lat": 45.56819392313035,
     "lon": -92.86478279669454
   },
-  "catalogMiles": 8.7,
+  "catalogMiles": 8.6,
   "geometry": {
     "type": "LineString",
     "coordinates": [
@@ -381,11 +381,11 @@
   },
   "features": {
     "display": true,
-    "landOverlay": false,
+    "landOverlay": true,
     "distanceEstimate": false,
     "remainingTime": false
   },
-  "note": "Approximate mapped river centerline, not a recommended navigation channel. Channels, hazards and conditions change. Does not enable GPS time remaining or replace planning mileage.",
+  "note": "Use County Road O and Sunrise Ferry on the Wisconsin bank. The dotted line follows the main river past wooded islands and mapped rapids. Shallows vary with river level. Both shore approaches are approximate. Shading identifies selected park-owned banks. Use designated access and follow posted rules.",
   "checks": {
     "metrics": {
       "routeMiles": 8.5392,
@@ -393,16 +393,71 @@
         70.7,
         76.8
       ],
-      "mileageDifferencePercent": 1.85,
+      "mileageDifferencePercent": 0.71,
       "maxSegmentMeters": 580.5,
       "vertices": 84
     },
     "issues": []
   },
   "review": {
-    "checkedOn": "2026-11-01",
-    "reviewer": "Float ETA desktop agency, imagery and downstream-network review",
-    "note": "Agency landing features and satellite imagery reviewed individually. The downstream NHD chain follows the visible river; screened against all 4,141 on-landscape Wisconsin dam records within 150 m, with no hit. This is a desktop planning centerline, not a field survey or rapid-navigation track. Geometry, endpoint and mileage checks pass. This does not establish current floatability, enable GPS ETA or change calculator distances.",
-    "evidenceFile": "research/map-path-review-20261101/manifest.json"
+    "checkedOn": "2026-11-28",
+    "reviewer": "Float ETA St. Croix aerial and agency map review",
+    "note": "Full river course, forks and the distinct Wisconsin landings checked against aerial imagery and park map 7.",
+    "evidenceFile": "research/map-path-review-20261101/manifest.json",
+    "fullCourse": {
+      "file": "research/st-croix-rush-sunrise-20261128/local-course/full-course.json",
+      "sha256": "8be25773c09458e9d18430ba6effbefae1bc5cb587cb15baed5b8c3fac5c288f"
+    }
+  },
+  "scope": "river-course-overview",
+  "landEvidence": {
+    "kind": "riverfront-areas",
+    "sourceName": "USGS PAD-US · National Park Service fee lands",
+    "url": "https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/Fee_Managers_PADUS/FeatureServer/0",
+    "checkedOn": "2026-11-28",
+    "corridorMeters": 160,
+    "routeSha256": "e134b654103aca9b9fe08d569ba0822b79fc5cd64f01ce74265bf084cf912e5f",
+    "inputs": [
+      {
+        "file": "research/st-croix-rush-sunrise-20261128/shore-research/fee.geojson",
+        "sha256": "be80785a1303ea2cc3e620af74c54f2a4394f733796912a3764725af835ba5ab"
+      },
+      {
+        "file": "research/st-croix-rush-sunrise-20261128/shore-research/water.geojson",
+        "sha256": "14dc4a4ffd36b981e252fc49115fd93e5e75f9876bec3e862a410156c0326bc5"
+      },
+      {
+        "file": "research/st-croix-rush-sunrise-20261128/shore-research/park-rules.html",
+        "sha256": "4c82934478fc80b8922c985c7b5b9d052590d8bd69f82e5ff4d830ca97b68637"
+      },
+      {
+        "file": "research/st-croix-rush-sunrise-20261128/shore-research/sources.json",
+        "sha256": "7bf6adcfc6630301a9dd668514e483c24fa647f1104be56e2ddd1848c730aa3f"
+      },
+      {
+        "file": "research/st-croix-rush-sunrise-20261128/park-river-map-7.pdf",
+        "sha256": "af1e5f03cddc60720694105fcd3226dc4b015cd7d150908a43d8e776c2d97eaa"
+      }
+    ],
+    "file": "research/st-croix-rush-sunrise-20261128/local-course/riverfront.geojson",
+    "sha256": "9186a1fb986d4f55b501d296c81c41dff4185ceb353cfebc9ed01f562bf90124",
+    "reviewFile": "research/st-croix-rush-sunrise-20261128/local-course/bank-review.json",
+    "reviewSha256": "0b5986a4ebba751d5a7a3894e406c715f3be32fdc408a1cdfbf633b661238ba1"
+  },
+  "overviewReview": {
+    "acceptedIssues": {},
+    "routeReview": null,
+    "note": "Use County Road O and Sunrise Ferry on the Wisconsin bank. The dotted line follows the main river past wooded islands and mapped rapids. Shallows vary with river level. Both shore approaches are approximate. Shading identifies selected park-owned banks. Use designated access and follow posted rules.",
+    "connections": {
+      "putIn": {
+        "status": "not-mapped",
+        "note": "The Wisconsin ramp at County Road O is on river left. The line starts offshore."
+      },
+      "takeOut": {
+        "status": "not-mapped",
+        "note": "Sunrise Ferry is on river left where the river turns east. The line ends offshore."
+      }
+    },
+    "signature": "aa9890586f1fd80a9724178f9da95729d7d18efcc62e583d20fc69d49c57a385"
   }
 }

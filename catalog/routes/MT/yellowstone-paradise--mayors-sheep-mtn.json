@@ -3,15 +3,21 @@
   "state": "MT",
   "riverId": "yellowstone-paradise",
   "sectionId": "mayors-sheep-mtn",
-  "status": "candidate",
+  "status": "reviewed",
+  "scope": "river-course-overview",
   "source": {
-    "name": "Montana FWP hydrography (NHD)",
-    "url": "https://fwp-gis.mt.gov/arcgis/rest/services/refrnc/hydrography/MapServer/20",
-    "checkedOn": "2026-10-27",
-    "streamId": "1039825479787",
-    "objectId": 67559,
-    "evidenceFile": "research/routes/MT/sources/fwp-1039825479787-5fef5f9330e59928.json",
-    "sha256": "5fef5f9330e5992838c90c0c794f5c7ac7b6306b83b2515cc443d3c456fb7928"
+    "name": "OpenStreetMap original river ways",
+    "url": "https://api.openstreetmap.org/api/0.6/map?bbox=-110.58,45.59,-110.395,45.74",
+    "checkedOn": "2026-11-18",
+    "streamId": "Yellowstone River (Paradise Valley)",
+    "evidenceFile": "research/yellowstone-livingston-osm-courses-20261118/sources/yellowstone.osm",
+    "sha256": "ea57503463552b155665437f0412e50a0932897deff1a1b5237448744681b75a"
+  },
+  "license": {
+    "name": "ODbL 1.0",
+    "url": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "attribution": "© OpenStreetMap contributors",
+    "attributionUrl": "https://www.openstreetmap.org/copyright"
   },
   "putIn": {
     "name": "Mayor's Landing",
@@ -28,416 +34,576 @@
     "type": "LineString",
     "coordinates": [
       [
-        -110.53887960964003,
-        45.66599865832298
+        -110.53873011217944,
+        45.666049547874046
       ],
       [
-        -110.5387627414797,
-        45.6664800669881
+        -110.5386615,
+        45.6668306
       ],
       [
-        -110.53874364150012,
-        45.66655856745391
+        -110.5386636,
+        45.6670148
       ],
       [
-        -110.5390511420084,
-        45.667071767045584
+        -110.5387044,
+        45.6705343
       ],
       [
-        -110.53881744259229,
-        45.66778016693756
+        -110.5368591,
+        45.6754372
       ],
       [
-        -110.53933004195466,
-        45.66922746694436
+        -110.5366874,
+        45.6784507
       ],
       [
-        -110.5384530418956,
-        45.67055196688348
+        -110.5373097,
+        45.6801748
       ],
       [
-        -110.53807354231563,
-        45.67236906782954
+        -110.5376315,
+        45.681569
       ],
       [
-        -110.5363334427282,
-        45.67419676790007
+        -110.5372238,
+        45.682311
       ],
       [
-        -110.53718294266147,
-        45.67629076780047
+        -110.5363011,
+        45.6827383
       ],
       [
-        -110.53678834329988,
-        45.6771531677628
+        -110.5351424,
+        45.6830606
       ],
       [
-        -110.53694244299867,
-        45.67829776809386
+        -110.533855,
+        45.6843198
       ],
       [
-        -110.53654024299145,
-        45.678682868212825
+        -110.5327751,
+        45.6857532
       ],
       [
-        -110.53607274354792,
-        45.68009966825963
+        -110.5325675,
+        45.6860287
       ],
       [
-        -110.53597044340337,
-        45.680520568993884
+        -110.5317736,
+        45.686381
       ],
       [
-        -110.53377674310649,
-        45.6829437688569
+        -110.5300355,
+        45.6881873
       ],
       [
-        -110.53377084387003,
-        45.68329476920997
+        -110.5278522,
+        45.6902297
       ],
       [
-        -110.53376254343681,
-        45.683765069052704
+        -110.5253748,
+        45.6908492
       ],
       [
-        -110.53382134356204,
-        45.68403196909476
+        -110.5253363,
+        45.6916422
       ],
       [
-        -110.53333854311427,
-        45.68449396938877
+        -110.5246925,
+        45.6930212
       ],
       [
-        -110.5331633437861,
-        45.68546926912765
+        -110.5231798,
+        45.6942352
       ],
       [
-        -110.52975514278465,
-        45.68857026979751
+        -110.5199504,
+        45.6959063
       ],
       [
-        -110.52818974396045,
-        45.68942266991429
+        -110.5170965,
+        45.6966632
       ],
       [
-        -110.5273852433347,
-        45.69019267043108
+        -110.5140925,
+        45.6992559
       ],
       [
-        -110.52731224353978,
-        45.69074707026344
+        -110.5124617,
+        45.6998104
       ],
       [
-        -110.52522024331287,
-        45.69274927071458
+        -110.509522,
+        45.7001926
       ],
       [
-        -110.52359604346509,
-        45.693334671189916
+        -110.5090458,
+        45.7003394
       ],
       [
-        -110.52276214277674,
-        45.693971271078574
+        -110.5071402,
+        45.7009269
       ],
       [
-        -110.52045034366442,
-        45.69586057198165
+        -110.5049944,
+        45.7023131
       ],
       [
-        -110.51690914259362,
-        45.697472671514554
+        -110.5022049,
+        45.703924
       ],
       [
-        -110.51642624153452,
-        45.69793467247897
+        -110.5004561,
+        45.7042687
       ],
       [
-        -110.51505074296814,
-        45.698766372133925
+        -110.4987609,
+        45.7040889
       ],
       [
-        -110.51352344259341,
-        45.699316572456034
+        -110.4977203,
+        45.7039615
       ],
       [
-        -110.51342624218474,
-        45.69935157222151
+        -110.4968834,
+        45.7042238
       ],
       [
-        -110.51191894190151,
-        45.70047067291899
+        -110.4963684,
+        45.7046134
       ],
       [
-        -110.51079214192151,
-        45.70154877266964
+        -110.49615,
+        45.7051903
       ],
       [
-        -110.50957744179094,
-        45.702226373195614
+        -110.4961217,
+        45.7052652
       ],
       [
-        -110.50751384180174,
-        45.70436177355768
+        -110.4962826,
+        45.7063366
       ],
       [
-        -110.5072503416744,
-        45.70493677284858
+        -110.4977095,
+        45.7085393
       ],
       [
-        -110.50547284252677,
-        45.70640487436513
+        -110.4962504,
+        45.7110566
       ],
       [
-        -110.50477684131934,
-        45.70697977422648
+        -110.4956281,
+        45.7116035
       ],
       [
-        -110.50460114162958,
-        45.707955073940354
+        -110.4936004,
+        45.7118882
       ],
       [
-        -110.50318124113527,
-        45.70947457420455
+        -110.4903174,
+        45.713334
       ],
       [
-        -110.50190784149079,
-        45.70988517467323
+        -110.4871523,
+        45.7151394
       ],
       [
-        -110.49980014050935,
-        45.709156174914035
+        -110.4844165,
+        45.7157687
       ],
       [
-        -110.49832914114677,
-        45.709109874924266
+        -110.4789448,
+        45.7183755
       ],
       [
-        -110.49763374091228,
-        45.709936274637855
+        -110.4760695,
+        45.7195441
       ],
       [
-        -110.49764824061928,
-        45.71089107486276
+        -110.4724002,
+        45.7210721
       ],
       [
-        -110.49719434077083,
-        45.711486475385875
+        -110.4710055,
+        45.7212219
       ],
       [
-        -110.49649174053937,
-        45.7118354750446
+        -110.4701686,
+        45.7206976
       ],
       [
-        -110.49303713975688,
-        45.71207137547963
+        -110.4690099,
+        45.7182107
       ],
       [
-        -110.49239284018732,
-        45.71268727591748
+        -110.4684091,
+        45.717589
       ],
       [
-        -110.49049004043061,
-        45.71289237592519
+        -110.4674222,
+        45.7177687
       ],
       [
-        -110.48968473940594,
-        45.713662275953084
+        -110.4669646,
+        45.7178521
       ],
       [
-        -110.4895821392241,
-        45.71408327601715
+        -110.4666817,
+        45.7179036
       ],
       [
-        -110.48858653908965,
-        45.71487367571566
+        -110.4647613,
+        45.7183456
       ],
       [
-        -110.4853805389772,
-        45.71535577657185
+        -110.4610813,
+        45.7205028
       ],
       [
-        -110.48451673876293,
-        45.71585867687765
+        -110.4584956,
+        45.7216489
       ],
       [
-        -110.48321383844453,
-        45.71613567686636
+        -110.4555881,
+        45.7237836
       ],
       [
-        -110.48154453777961,
-        45.717408476902065
+        -110.4540968,
+        45.7241056
       ],
       [
-        -110.48046103839292,
-        45.71779837739472
+        -110.4510927,
+        45.7246674
       ],
       [
-        -110.47785433764419,
-        45.720128478087766
+        -110.4463935,
+        45.7263001
       ],
       [
-        -110.47557043750963,
-        45.72037437758605
+        -110.4440975,
+        45.7275134
       ],
       [
-        -110.47374063754785,
-        45.72002477773821
+        -110.4423058,
+        45.7280302
       ],
       [
-        -110.47120903685519,
-        45.718247978264
+        -110.4405677,
+        45.7281276
       ],
       [
-        -110.46945283586462,
-        45.717344078297494
+        -110.4325533,
+        45.7279029
       ],
       [
-        -110.46885273610201,
-        45.717271978190084
+        -110.4260302,
+        45.7274386
       ],
       [
-        -110.46817893585852,
-        45.71775437822684
+        -110.4233694,
+        45.7269892
       ],
       [
-        -110.4653825360746,
-        45.7183284789691
+        -110.4215884,
+        45.7270491
       ],
       [
-        -110.46295163472865,
-        45.71968297965726
+        -110.4189706,
+        45.7276033
       ],
       [
-        -110.46163333548967,
-        45.720781079175765
+        -110.4165673,
+        45.7274835
       ],
       [
-        -110.45792813438729,
-        45.72254567979451
+        -110.4109063,
+        45.7263319
       ],
       [
-        -110.4569630347517,
-        45.72346767998793
+        -110.4067466,
+        45.726683
       ],
       [
-        -110.45696123452787,
-        45.723469379520324
+        -110.4051988,
+        45.7271958
       ],
       [
-        -110.45130933300086,
-        45.72435018063557
-      ],
-      [
-        -110.4477941318693,
-        45.72609408069764
-      ],
-      [
-        -110.44611013296971,
-        45.726411681135986
-      ],
-      [
-        -110.44559743209771,
-        45.72673998118008
-      ],
-      [
-        -110.44464563201988,
-        45.7268421815942
-      ],
-      [
-        -110.44301993288391,
-        45.72742668204518
-      ],
-      [
-        -110.44000343148234,
-        45.72788728162522
-      ],
-      [
-        -110.43839313036865,
-        45.72765028157444
-      ],
-      [
-        -110.43572812985629,
-        45.727936382917875
-      ],
-      [
-        -110.43319512958841,
-        45.7279350829736
-      ],
-      [
-        -110.43120412964383,
-        45.72773888259645
-      ],
-      [
-        -110.42865762949386,
-        45.726782583626104
-      ],
-      [
-        -110.42350462802113,
-        45.726379083178266
-      ],
-      [
-        -110.41896512648012,
-        45.72700248399756
-      ],
-      [
-        -110.41551672586974,
-        45.72723588415657
-      ],
-      [
-        -110.41550522563747,
-        45.727244284045796
-      ],
-      [
-        -110.41367732651082,
-        45.728662284504885
-      ],
-      [
-        -110.41205132643923,
-        45.72924638527975
-      ],
-      [
-        -110.41124502469135,
-        45.73001588503379
-      ],
-      [
-        -110.41028792545166,
-        45.730118385459086
-      ],
-      [
-        -110.40972212606152,
-        45.73017908537206
-      ],
-      [
-        -110.40826263632805,
-        45.72942696590082
+        -110.40436247512027,
+        45.72756119338583
       ]
     ]
   },
   "direction": {
-    "method": "agency-measures-increase-upstream",
-    "putInMeasure": 494.6427790525828,
-    "takeOutMeasure": 485.5323023740471
+    "method": "osm-original-river-way-order",
+    "parts": [
+      {
+        "wayId": "1393030185",
+        "wayVersion": 4,
+        "fromNodeIndex": 0,
+        "toNodeIndex": 52
+      },
+      {
+        "wayId": "1393030188",
+        "wayVersion": 5,
+        "fromNodeIndex": 0,
+        "toNodeIndex": 100
+      }
+    ],
+    "clip": {
+      "start": {
+        "segment": 0,
+        "fraction": 0.15916446769697085
+      },
+      "end": {
+        "segment": 73,
+        "fraction": 0.5619707564370954
+      }
+    }
   },
   "features": {
-    "display": false,
+    "display": true,
     "landOverlay": false,
     "distanceEstimate": false,
     "remainingTime": false
   },
-  "note": "Approximate agency centerline. Not a surveyed landing-to-landing or recommended navigable channel. Side channels and current conditions may differ.",
+  "note": "Approximate original OpenStreetMap river-course overview. The Yellowstone braids and shifts; generalized lines may cross gravel bars and short bank margins. Access markers retain their independently sourced locations; facility areas may be approximate. Exact shoreline connections, side-channel approaches and navigable channels are not mapped. Sheep Mountain is reached through a side-channel access area; the dotted main-river overview does not trace that landing approach.",
   "checks": {
     "metrics": {
-      "routeMiles": 9.1005,
+      "routeMiles": 9.3461,
       "endpointOffsetsMeters": [
-        59.1,
-        157.7
+        70.0,
+        394.8
       ],
-      "mileageDifferencePercent": 1.12,
-      "maxSegmentMeters": 449.5,
-      "vertices": 96
+      "mileageDifferencePercent": 3.85,
+      "maxSegmentMeters": 622.6,
+      "vertices": 75
     },
     "issues": [
       "endpoint-offset-over-100m"
     ]
+  },
+  "osmReview": {
+    "fullCourse": {
+      "file": "research/yellowstone-livingston-osm-courses-20261118/mayors-sheep-mtn-candidate/full-course-review.json",
+      "sha256": "494e29574197e91b7eb0f21d857dca3f329f253b90ca35ff7a2bbd318161f994"
+    },
+    "parts": [
+      {
+        "part": {
+          "wayId": "1393030185",
+          "wayVersion": 4,
+          "fromNodeIndex": 0,
+          "toNodeIndex": 52
+        },
+        "reason": "Original Yellowstone river-way order with exact shared-node joins follows the reviewed river corridor. Full overlapping imagery review retains generalized gravel-bar crossings, with no wooded-island shortcut or invented shore connector.",
+        "imageryEvidence": [
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/mayors-sheep-mtn-course-1.jpg",
+            "sha256": "a9313eded9753a869a742ea4c033f69499de6986e179b9fc47caf1aabc93e854"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/mayors-sheep-mtn-course-2.jpg",
+            "sha256": "d4b782ff6d9c4a06375c2a391a6b5cc3d501b4f6909dae00072acbfc13b20d23"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/mayors-sheep-mtn-course-3.jpg",
+            "sha256": "47c8540d6d91c9ec938d8545f3c14210d2f458339312baccfb36bc7cec555c00"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/mayors-sheep-mtn-course-4.jpg",
+            "sha256": "4d505d17362516192e114ba8e377e96c7c76ac3c4ae53bf64692d45cfb29d7fa"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/mayors-sheep-mtn-course-5.jpg",
+            "sha256": "e37f6721d09d91cf6e3320e73d3c67c17941a1dc03f1f2b3c46d2960f87e9972"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/mayors-sheep-mtn-course-6.jpg",
+            "sha256": "b3a446ff1b1d76cf321ad5d2daac532178ed8eacc9842cdab5960247e662008f"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/mayors-sheep-mtn-course-7.jpg",
+            "sha256": "3d461bc36c02b220b6818c542c3fba4b9bd0b552c7ca8d0b5640db94bb83d724"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/mayors-sheep-mtn-course-8.jpg",
+            "sha256": "fe3f8184fc97cdff80d9ad6ab89cde04277f3d9dd46e4c4be3535337dd9eb395"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/mayors-sheep-mtn-course-9.jpg",
+            "sha256": "54823248a9d0bd092e0045f9c9b5205eb1b47a764448ba345d72ee3eb1ed1d24"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/mayors-sheep-mtn-course-10.jpg",
+            "sha256": "b19c80e2055033d4e03cf56c606633f6f88cc36ef38c6d34ae7d9bb0ce132912"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/mayors-sheep-mtn-course-11.jpg",
+            "sha256": "a491770c0f10c927a75c6e83bd911b31d8c5e49781e79c69c943b4029ee21615"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/mayors-sheep-mtn-course-12.jpg",
+            "sha256": "0183f7c072bf3d5e9193883f8f67e48ca6f7fe26ea18b95ad298fafea51494c1"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/mayors-sheep-mtn-course-13.jpg",
+            "sha256": "71e220f9186d2d3f31b0bf18c6e33090fffc93353017a397a34aa51109d0c90b"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/mayors-sheep-mtn-course-14.jpg",
+            "sha256": "03ae0a5ccba44a045e90bda687f564c3bdbcc29e5bb4bb093972c9c5422efe28"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/mayors-sheep-mtn-course-15.jpg",
+            "sha256": "0391f396c10a49d020c37d1129f201113b70f6afe330b2a262c9e89b0bc7124b"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/mayors-sheep-mtn-course-16.jpg",
+            "sha256": "cc0dd191f8bfbe1758e46d70a6db893f9c89f9307003e55f6d72b5d2b015b6b9"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/mayors-sheep-mtn-course-17.jpg",
+            "sha256": "ab1eb4d5c809733c1d233df520f033521b20cb3b5137fc188a0275591668be63"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/mayors-sheep-mtn-course-18.jpg",
+            "sha256": "915d3661dc6cdfeca0f3677e194caa58efdc61cef48ad94f018d86bdf4f4ca5c"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/mayors-sheep-mtn-course-19.jpg",
+            "sha256": "38fbd61ad351b34817c9c48d79328d5de19375531d7e4c7ce5baf5d7a8f38a72"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/mayors-sheep-mtn-putIn.jpg",
+            "sha256": "b82f565193ff85f0dbc1625f0039324b448fca9d9edf738162322ede1fd6915c"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/mayors-sheep-mtn-takeOut.jpg",
+            "sha256": "4a89614397c4e13dd920ed6376f26dc5630fcc2ac0a27a22f8f410096b61f752"
+          }
+        ]
+      },
+      {
+        "part": {
+          "wayId": "1393030188",
+          "wayVersion": 5,
+          "fromNodeIndex": 0,
+          "toNodeIndex": 100
+        },
+        "reason": "Original Yellowstone river-way order with exact shared-node joins follows the reviewed river corridor. Full overlapping imagery review retains generalized gravel-bar crossings, with no wooded-island shortcut or invented shore connector.",
+        "imageryEvidence": [
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/mayors-sheep-mtn-course-1.jpg",
+            "sha256": "a9313eded9753a869a742ea4c033f69499de6986e179b9fc47caf1aabc93e854"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/mayors-sheep-mtn-course-2.jpg",
+            "sha256": "d4b782ff6d9c4a06375c2a391a6b5cc3d501b4f6909dae00072acbfc13b20d23"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/mayors-sheep-mtn-course-3.jpg",
+            "sha256": "47c8540d6d91c9ec938d8545f3c14210d2f458339312baccfb36bc7cec555c00"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/mayors-sheep-mtn-course-4.jpg",
+            "sha256": "4d505d17362516192e114ba8e377e96c7c76ac3c4ae53bf64692d45cfb29d7fa"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/mayors-sheep-mtn-course-5.jpg",
+            "sha256": "e37f6721d09d91cf6e3320e73d3c67c17941a1dc03f1f2b3c46d2960f87e9972"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/mayors-sheep-mtn-course-6.jpg",
+            "sha256": "b3a446ff1b1d76cf321ad5d2daac532178ed8eacc9842cdab5960247e662008f"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/mayors-sheep-mtn-course-7.jpg",
+            "sha256": "3d461bc36c02b220b6818c542c3fba4b9bd0b552c7ca8d0b5640db94bb83d724"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/mayors-sheep-mtn-course-8.jpg",
+            "sha256": "fe3f8184fc97cdff80d9ad6ab89cde04277f3d9dd46e4c4be3535337dd9eb395"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/mayors-sheep-mtn-course-9.jpg",
+            "sha256": "54823248a9d0bd092e0045f9c9b5205eb1b47a764448ba345d72ee3eb1ed1d24"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/mayors-sheep-mtn-course-10.jpg",
+            "sha256": "b19c80e2055033d4e03cf56c606633f6f88cc36ef38c6d34ae7d9bb0ce132912"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/mayors-sheep-mtn-course-11.jpg",
+            "sha256": "a491770c0f10c927a75c6e83bd911b31d8c5e49781e79c69c943b4029ee21615"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/mayors-sheep-mtn-course-12.jpg",
+            "sha256": "0183f7c072bf3d5e9193883f8f67e48ca6f7fe26ea18b95ad298fafea51494c1"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/mayors-sheep-mtn-course-13.jpg",
+            "sha256": "71e220f9186d2d3f31b0bf18c6e33090fffc93353017a397a34aa51109d0c90b"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/mayors-sheep-mtn-course-14.jpg",
+            "sha256": "03ae0a5ccba44a045e90bda687f564c3bdbcc29e5bb4bb093972c9c5422efe28"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/mayors-sheep-mtn-course-15.jpg",
+            "sha256": "0391f396c10a49d020c37d1129f201113b70f6afe330b2a262c9e89b0bc7124b"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/mayors-sheep-mtn-course-16.jpg",
+            "sha256": "cc0dd191f8bfbe1758e46d70a6db893f9c89f9307003e55f6d72b5d2b015b6b9"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/mayors-sheep-mtn-course-17.jpg",
+            "sha256": "ab1eb4d5c809733c1d233df520f033521b20cb3b5137fc188a0275591668be63"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/mayors-sheep-mtn-course-18.jpg",
+            "sha256": "915d3661dc6cdfeca0f3677e194caa58efdc61cef48ad94f018d86bdf4f4ca5c"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/mayors-sheep-mtn-course-19.jpg",
+            "sha256": "38fbd61ad351b34817c9c48d79328d5de19375531d7e4c7ce5baf5d7a8f38a72"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/mayors-sheep-mtn-putIn.jpg",
+            "sha256": "b82f565193ff85f0dbc1625f0039324b448fca9d9edf738162322ede1fd6915c"
+          },
+          {
+            "file": "research/yellowstone-livingston-osm-courses-20261118/imagery/mayors-sheep-mtn-takeOut.jpg",
+            "sha256": "4a89614397c4e13dd920ed6376f26dc5630fcc2ac0a27a22f8f410096b61f752"
+          }
+        ]
+      }
+    ]
+  },
+  "review": {
+    "checkedOn": "2026-11-18",
+    "reviewer": "Float ETA original river nodes, full-course imagery and independent FWP facility-source review",
+    "evidenceFile": "research/yellowstone-livingston-osm-courses-20261118/decisions.json",
+    "note": "All21 course and endpoint frames inspected. Source node order retained. No exact shoreline, new bank-side or navigation approval inferred."
+  },
+  "overviewReview": {
+    "signature": "36737be2c9b17372cbb1f203ad36c68077c48860a499235746eda2d1bbf345b8",
+    "acceptedIssues": {
+      "endpoint-offset-over-100m": "The original Sheep Mountain agency facility-area point is394.8m from the main-river trim beside a side-channel access area. Its position is preserved as approximate; no connector through the island or side channel is invented."
+    },
+    "routeReview": null,
+    "note": "Approximate original OpenStreetMap river-course overview. The Yellowstone braids and shifts; generalized lines may cross gravel bars and short bank margins. Access markers retain their independently sourced locations; facility areas may be approximate. Exact shoreline connections, side-channel approaches and navigable channels are not mapped. Sheep Mountain is reached through a side-channel access area; the dotted main-river overview does not trace that landing approach.",
+    "connections": {
+      "putIn": {
+        "status": "not-mapped",
+        "note": "Sourced access marker retained. Exact landing, side-channel approach and carry connection are not drawn."
+      },
+      "takeOut": {
+        "status": "not-mapped",
+        "note": "Sourced access marker retained. Exact landing, side-channel approach and carry connection are not drawn."
+      }
+    }
   }
 }

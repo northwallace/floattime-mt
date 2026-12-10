@@ -1,0 +1,284 @@
+{
+  "version": 1,
+  "state": "PA",
+  "riverId": "allegheny-river-pa",
+  "sectionId": "bonnie-brae-to-tidioute-borough",
+  "status": "reviewed",
+  "scope": "river-course-overview",
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        -79.37041432299627,
+        41.684475902615326
+      ],
+      [
+        -79.37161951699751,
+        41.68415116938245
+      ],
+      [
+        -79.37282471099876,
+        41.68382643451068
+      ],
+      [
+        -79.374029905,
+        41.68350169800001
+      ],
+      [
+        -79.37529690600002,
+        41.68359899907358
+      ],
+      [
+        -79.376563907,
+        41.68369630000001
+      ],
+      [
+        -79.37752564852846,
+        41.68341530335306
+      ],
+      [
+        -79.37892263301897,
+        41.68300713749117
+      ],
+      [
+        -79.38031961750949,
+        41.68259896904015
+      ],
+      [
+        -79.381716602,
+        41.68219079800001
+      ],
+      [
+        -79.38344231806826,
+        41.682000202439355
+      ],
+      [
+        -79.38516803413651,
+        41.681809606314154
+      ],
+      [
+        -79.38689375020475,
+        41.68161900962443
+      ],
+      [
+        -79.388619466273,
+        41.68142841237016
+      ],
+      [
+        -79.38971422626138,
+        41.68130262369096
+      ],
+      [
+        -79.39080898624972,
+        41.681176834765886
+      ],
+      [
+        -79.39186164008466,
+        41.68098815091721
+      ],
+      [
+        -79.39287218776622,
+        41.680736571591765
+      ],
+      [
+        -79.3936300985274,
+        41.680264857705474
+      ],
+      [
+        -79.39430379698176,
+        41.67976169241553
+      ],
+      [
+        -79.39489328312932,
+        41.679415763996566
+      ],
+      [
+        -79.3957354061973,
+        41.6792899713832
+      ],
+      [
+        -79.39657752926526,
+        41.679415763996545
+      ],
+      [
+        -79.39746175848664,
+        41.67957300441753
+      ],
+      [
+        -79.39859862462839,
+        41.67985603620707
+      ],
+      [
+        -79.39869746204272,
+        41.67987695838689
+      ],
+      [
+        -79.4001095521755,
+        41.68017587282594
+      ],
+      [
+        -79.40152164230827,
+        41.680474785876505
+      ],
+      [
+        -79.40293373244103,
+        41.680773697538626
+      ],
+      [
+        -79.40434582257379,
+        41.68107260781231
+      ],
+      [
+        -79.405138694598,
+        41.68098487993925
+      ],
+      [
+        -79.40593156662221,
+        41.68085328790543
+      ],
+      [
+        -79.4067831699075,
+        41.68076555973335
+      ],
+      [
+        -79.40763477319275,
+        41.68076555973335
+      ],
+      [
+        -79.40848637647802,
+        41.680809423834326
+      ],
+      [
+        -79.40930861413277,
+        41.68089715194659
+      ],
+      [
+        -79.41010148615699,
+        41.68089715194659
+      ],
+      [
+        -79.41032369446634,
+        41.680865237390684
+      ]
+    ]
+  },
+  "catalogMiles": 2.2,
+  "putIn": {
+    "name": "Bonnie Brae",
+    "lat": 41.683618,
+    "lon": -79.370003
+  },
+  "takeOut": {
+    "name": "Tidioute Borough",
+    "lat": 41.682009,
+    "lon": -79.410616
+  },
+  "source": {
+    "kind": "imagery-traced-river-course-v1",
+    "name": "Float ETA · Allegheny River 2022 NAIP imagery",
+    "url": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox",
+    "streamId": "Allegheny River",
+    "checkedOn": "2026-12-03",
+    "evidenceFile": "research/allegheny-river-pa-20261203/warren-to-tidioute/bonnie-brae-to-tidioute-borough/dated/source.json",
+    "sha256": "76d124db8fbae11ca6018ffefb9f70b3a0e0d9bf7d1e991c9be1874df1ace45e"
+  },
+  "direction": {
+    "method": "reviewed-imagery-pixel-order",
+    "providerId": "usda-naip-stac-v1",
+    "fragmentIds": [
+      "fragment-1",
+      "fragment-2",
+      "fragment-3"
+    ],
+    "orientation": "interpreted-downstream"
+  },
+  "features": {
+    "display": true,
+    "landOverlay": true,
+    "distanceEstimate": false,
+    "remainingTime": false
+  },
+  "note": "The dotted line follows the river visible in 2022 aerial imagery. Use the designated launches. Shading shows selected public land. Check the site rules before landing. USDA NAIP, distributed by Microsoft Planetary Computer.",
+  "landEvidence": {
+    "kind": "riverfront-areas",
+    "sourceName": "PFBC, City of Warren and USDA Forest Service · public access grounds and wilderness",
+    "url": "https://apps.fs.usda.gov/ArcX/rest/services/EDW/EDW_WildernessStatus_01/MapServer/0",
+    "corridorMeters": 280,
+    "checkedOn": "2026-12-03",
+    "routeSha256": "5d2e51ea772171b800c752a484ea2e6a6d99440533491e156d4696c8f2d4b827",
+    "inputs": [
+      {
+        "file": "research/allegheny-river-pa-20261203/warren-to-tidioute/pfbc-water-trail.json",
+        "sha256": "a6f907e86d85c62a69ba417432dc2fdc5b5f868cea6275bd84e798637c823f4f"
+      },
+      {
+        "file": "research/allegheny-river-pa-20261203/warren-to-tidioute/pfbc-facilities.json",
+        "sha256": "56c2e72b0e267e93e272c1d734478c87f0e0206f685d50d6d49115d1f72f8495"
+      },
+      {
+        "file": "research/allegheny-river-pa-20261203/warren-to-tidioute/usfs-wilderness-source.json",
+        "sha256": "fb26789e70addd122dbc82ff323e959f044190ad5a6e9ca518b8ae5f4c087fef"
+      },
+      {
+        "file": "research/allegheny-river-pa-20261203/warren-to-tidioute/usfs-wilderness.geojson",
+        "sha256": "eca7a92ee3a0d35cba13f80b70938168d39962419597df99ab6efbc30ec600f6"
+      },
+      {
+        "file": "research/allegheny-river-pa-20261203/warren-to-tidioute/local-catalog/manager-and-mileage.json",
+        "sha256": "9c8540a98026e42b68517dc25479744b6211e41eb816d4a28828505a90b670fd"
+      }
+    ],
+    "file": "research/allegheny-river-pa-20261203/warren-to-tidioute/bonnie-brae-to-tidioute-borough/riverfront.geojson",
+    "sha256": "8de27015ee0e3af490bc460bd55ee0d9226868afc32fd768f6084ade151608ce",
+    "reviewFile": "research/allegheny-river-pa-20261203/warren-to-tidioute/bonnie-brae-to-tidioute-borough/bank-review.json",
+    "reviewSha256": "a0134c23d01bd4279a8db00a3a6e455b2606713a2946b9079eae94c7c3e99acc"
+  },
+  "review": {
+    "fullCourse": {
+      "file": "research/allegheny-river-pa-20261203/warren-to-tidioute/bonnie-brae-to-tidioute-borough/course-review.json",
+      "sha256": "b084967b6858f726aae65f83585ea011b10eb3feace12e58e191804a1a9ff15d"
+    },
+    "checkedOn": "2026-12-03",
+    "reviewer": "Float ETA · Allegheny imagery and access review",
+    "note": "The dotted line follows the river visible in 2022 aerial imagery. Use the designated launches. Shading shows selected public land. Check the site rules before landing. USDA NAIP, distributed by Microsoft Planetary Computer."
+  },
+  "imageryTraceReview": {
+    "fullCourse": {
+      "file": "research/allegheny-river-pa-20261203/warren-to-tidioute/bonnie-brae-to-tidioute-borough/course-review.json",
+      "sha256": "b084967b6858f726aae65f83585ea011b10eb3feace12e58e191804a1a9ff15d"
+    }
+  },
+  "checks": {
+    "metrics": {
+      "routeMiles": 2.156,
+      "endpointOffsetsMeters": [
+        101.3,
+        129.5
+      ],
+      "mileageDifferencePercent": 2.0,
+      "maxSegmentMeters": 144.9,
+      "vertices": 38
+    },
+    "issues": [
+      "endpoint-offset-over-100m"
+    ]
+  },
+  "overviewReview": {
+    "signature": "5fc7583add534f0e4e3cfda7806f3ab87cd5521bd6881d4dfec462b071369703",
+    "routeReview": null,
+    "acceptedIssues": {
+      "endpoint-offset-over-100m": "The route shows the reviewed main channel. Approximate riverbank access areas are on a wide channel or beside a gravel bar, and no exact connection is drawn."
+    },
+    "note": "The dotted line follows the river visible in 2022 aerial imagery. Use the designated launches. Shading shows selected public land. Check the site rules before landing. USDA NAIP, distributed by Microsoft Planetary Computer.",
+    "connections": {
+      "putIn": {
+        "status": "not-mapped",
+        "note": "Use the signed approach to the named boating facility."
+      },
+      "takeOut": {
+        "status": "not-mapped",
+        "note": "Use the signed approach to the named boating facility."
+      }
+    }
+  }
+}

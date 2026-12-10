@@ -1,0 +1,214 @@
+{
+  "version": 1,
+  "state": "TX",
+  "riverId": "colorado-river-tx",
+  "sectionId": "bob-bryant-park-to-bastrop-fisherman-s-park",
+  "scope": "river-course-overview",
+  "status": "reviewed",
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        -97.33786518124587,
+        30.122603939757447
+      ],
+      [
+        -97.3369865033883,
+        30.12218715618071
+      ],
+      [
+        -97.33651882001251,
+        30.12192972981611
+      ],
+      [
+        -97.33605113663671,
+        30.12167230345151
+      ],
+      [
+        -97.33517245877914,
+        30.121181965023418
+      ],
+      [
+        -97.33435046981562,
+        30.120642589940534
+      ],
+      [
+        -97.33388278643983,
+        30.12028709047635
+      ],
+      [
+        -97.33341510306403,
+        30.11993159101219
+      ],
+      [
+        -97.33276318078259,
+        30.11931865679323
+      ],
+      [
+        -97.33238053074784,
+        30.118938634936022
+      ],
+      [
+        -97.33199788071312,
+        30.11855861307879
+      ],
+      [
+        -97.3314593362198,
+        30.117798563515542
+      ],
+      [
+        -97.33103416951451,
+        30.117013990089628
+      ],
+      [
+        -97.33063734725626,
+        30.11620489221692
+      ],
+      [
+        -97.33026886944504,
+        30.115346750867236
+      ],
+      [
+        -97.3300562860924,
+        30.11488089848547
+      ],
+      [
+        -97.32984370273977,
+        30.114415046103705
+      ],
+      [
+        -97.32958860271657,
+        30.113532370326823
+      ],
+      [
+        -97.3291350915643,
+        30.11282132021534
+      ],
+      [
+        -97.32853985817692,
+        30.112306418663835
+      ],
+      [
+        -97.32807217480114,
+        30.112048966546258
+      ],
+      [
+        -97.32760449142533,
+        30.111791514428656
+      ],
+      [
+        -97.32666912467374,
+        30.11144824344763
+      ],
+      [
+        -97.32581879126319,
+        30.111472762842965
+      ],
+      [
+        -97.32513852453476,
+        30.111374685225083
+      ]
+    ]
+  },
+  "catalogMiles": 1.2,
+  "note": "The dotted line follows the Texas Colorado River from Bob Bryant Park to Bastrop Fisherman's Park. USDA NAIP, distributed by Microsoft Planetary Computer.",
+  "source": {
+    "kind": "imagery-traced-river-course-v1",
+    "name": "Float ETA · Texas Colorado River USDA NAIP aerial imagery",
+    "url": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox",
+    "streamId": "Colorado River (Texas)",
+    "checkedOn": "2026-12-05",
+    "evidenceFile": "research/colorado-bastrop-tx-intake-20261205/bob-bryant-park-to-bastrop-fisherman-s-park/source-2024.json",
+    "sha256": "6e688dcc2ac0edf8e137d90d0efd4a6494bf54ceedb205e0e42db40b5893e493"
+  },
+  "direction": {
+    "method": "reviewed-imagery-pixel-order",
+    "providerId": "usda-naip-stac-v1",
+    "fragmentIds": [
+      "fragment-1"
+    ],
+    "orientation": "interpreted-downstream"
+  },
+  "features": {
+    "display": true,
+    "landOverlay": true,
+    "distanceEstimate": false,
+    "remainingTime": false
+  },
+  "landEvidence": {
+    "file": "research/colorado-bastrop-tx-intake-20261205/bob-bryant-park-to-bastrop-fisherman-s-park/riverfront.geojson",
+    "sha256": "b0bfa7a06fe095c552fa6c556a02e14027636410173d68666355af3a62def07d",
+    "kind": "riverfront-areas",
+    "sourceName": "Bastrop County parcels · city and county riverfront",
+    "url": "https://services3.arcgis.com/wdTkTU0MdZbNBEZy/ArcGIS/rest/services/ParcelARI/FeatureServer/0",
+    "corridorMeters": 125,
+    "checkedOn": "2026-12-05",
+    "routeSha256": "315e326c2037c950379649c38f6e1effd753e0ffbb7ed15f310f5cdeb0419d14",
+    "inputs": [
+      {
+        "file": "research/colorado-bastrop-tx-intake-20261205/bastrop-public-parcels.geojson",
+        "sha256": "6dbeb59cc3583014b02e8814aa7dd4d8974ec9ba3104b3107e88a0a687ff9d80"
+      },
+      {
+        "file": "research/colorado-bastrop-tx-intake-20261205/bastrop-parcel-receipt.json",
+        "sha256": "e46048d2195c5ae34391984d1f521b3d14caa597064628eb20f43513c5ce12ea"
+      }
+    ],
+    "reviewFile": "research/colorado-bastrop-tx-intake-20261205/bob-bryant-park-to-bastrop-fisherman-s-park/bank-review.json",
+    "reviewSha256": "13ae3211ac67ae2002d20e4b66458c510918db62dd14ba006ccc60b54ca162e2"
+  },
+  "review": {
+    "fullCourse": {
+      "file": "research/colorado-bastrop-tx-intake-20261205/bob-bryant-park-to-bastrop-fisherman-s-park/course-review.json",
+      "sha256": "a28601205fad9251b2fa708dd1fb18264a8ba144e981bbf3781939fc53792444"
+    },
+    "checkedOn": "2026-12-05",
+    "reviewer": "Float ETA imagery and access review",
+    "note": "The dotted line follows the Texas Colorado River from Bob Bryant Park to Bastrop Fisherman's Park. USDA NAIP, distributed by Microsoft Planetary Computer."
+  },
+  "imageryTraceReview": {
+    "fullCourse": {
+      "file": "research/colorado-bastrop-tx-intake-20261205/bob-bryant-park-to-bastrop-fisherman-s-park/course-review.json",
+      "sha256": "a28601205fad9251b2fa708dd1fb18264a8ba144e981bbf3781939fc53792444"
+    }
+  },
+  "putIn": {
+    "name": "Bob Bryant Park",
+    "lon": -97.338194,
+    "lat": 30.121889
+  },
+  "takeOut": {
+    "name": "Bastrop Fisherman's Park",
+    "lon": -97.325,
+    "lat": 30.1119
+  },
+  "checks": {
+    "metrics": {
+      "routeMiles": 1.1549,
+      "endpointOffsetsMeters": [
+        85.6,
+        59.9
+      ],
+      "mileageDifferencePercent": 3.76,
+      "maxSegmentMeters": 101.8,
+      "vertices": 25
+    },
+    "issues": []
+  },
+  "overviewReview": {
+    "signature": "46e233bb9673a886e2e363aad15a2ecd0184731095f7d793e6fa7f8df0b3ab11",
+    "routeReview": "The dotted line follows the Texas Colorado River from Bob Bryant Park to Bastrop Fisherman's Park.",
+    "note": "The dotted line follows the Texas Colorado River from Bob Bryant Park to Bastrop Fisherman's Park. USDA NAIP, distributed by Microsoft Planetary Computer.",
+    "acceptedIssues": {},
+    "connections": {
+      "putIn": {
+        "status": "not-mapped",
+        "note": "The course uses an in-channel water point beside the facility. Use the designated access."
+      },
+      "takeOut": {
+        "status": "not-mapped",
+        "note": "The course uses an in-channel water point beside the facility. Use the designated access."
+      }
+    }
+  }
+}

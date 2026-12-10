@@ -23,7 +23,16 @@
       "difficulty": "Not rated (no agency rating found)",
       "notes": "Put-in Wolf Pen Recreation Area Canoe Access: exact agency access pin. Take-out High Bank Access: exact agency access pin. Arkansas law: no glass containers in canoes, kayaks or tubes; keep food and drink in sealed containers, carry a closable trash bag affixed to the boat and use floating drink holders; children 12 and under wear life jackets. Banks and gravel bars beside private land may be private — use public accesses. Mileage: preliminary, measured along USGS river geometry (no agency mileage found).",
       "putInAccessId": "acc-fe48f025da945be1a671",
-      "takeOutAccessId": "acc-1f2aa0817f7b5cde8cec"
+      "takeOutAccessId": "acc-1f2aa0817f7b5cde8cec",
+      "notices": [
+        {
+          "title": "Variable water at the Little Mulberry confluence",
+          "text": "Check flow and scout gravel bars and riffles. The map shows the river corridor for planning.",
+          "sourceName": "USDA Forest Service · Mulberry Wild and Scenic River",
+          "sourceUrl": "https://www.fws.gov/rivers/sites/rivers/files/documents/plans/mulberry-plan.pdf#page=14",
+          "checkedOn": "2026-12-04"
+        }
+      ]
     },
     {
       "id": "high-bank-access-to-indian-creek-access",
@@ -36,6 +45,25 @@
       "takeOutAccessId": "acc-5b3e7709f74e51c694b1"
     },
     {
+      "id": "wolf-pen-to-indian-creek",
+      "putIn": "Wolf Pen Recreation Area Canoe Access",
+      "takeOut": "Indian Creek Access",
+      "putInAccessId": "acc-fe48f025da945be1a671",
+      "takeOutAccessId": "acc-5b3e7709f74e51c694b1",
+      "miles": 5.9,
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "This float combines the Wolf Pen–High Bank and High Bank–Indian Creek reaches at the same water point. The Indian Creek marker is approximate. Plan to take out at Indian Creek, upstream of the Forest Road 1504 low-water bridge. Water levels affect passage around gravel bars.",
+      "notices": [
+        {
+          "title": "Take out upstream of the low-water bridge",
+          "text": "The Indian Creek access marker identifies the facility area. Confirm the exact exit before launching. The Forest Road 1504 bridge lies farther downstream.",
+          "sourceName": "USDA Forest Service · Mulberry Wild and Scenic River",
+          "sourceUrl": "https://www.fws.gov/rivers/sites/rivers/files/documents/plans/mulberry-plan.pdf#page=14",
+          "checkedOn": "2026-12-04"
+        }
+      ]
+    },
+    {
       "id": "indian-creek-access-to-redding-recreation-area-canoe-access",
       "putIn": "Indian Creek Access",
       "takeOut": "Redding Recreation Area Canoe Access",
@@ -43,7 +71,17 @@
       "difficulty": "Not rated (no agency rating found)",
       "notes": "Put-in Indian Creek Access: approximate area only. Take-out Redding Recreation Area Canoe Access: exact agency access pin. Arkansas law: no glass containers in canoes, kayaks or tubes; keep food and drink in sealed containers, carry a closable trash bag affixed to the boat and use floating drink holders; children 12 and under wear life jackets. Banks and gravel bars beside private land may be private — use public accesses. Mileage: preliminary, measured along USGS river geometry (no agency mileage found).",
       "putInAccessId": "acc-5b3e7709f74e51c694b1",
-      "takeOutAccessId": "acc-912720a4988e58ed9def"
+      "takeOutAccessId": "acc-912720a4988e58ed9def",
+      "routeReview": "Forest Road 1504 crosses the river on a low-water bridge. The dotted line stops on both sides. Confirm conditions and a lawful carry before launching.",
+      "notices": [
+        {
+          "title": "Low-water bridge downstream of Indian Creek",
+          "text": "Forest Road 1504 crosses the river on a low-water bridge. The dotted line stops on both sides. Confirm conditions and a lawful carry before launching.",
+          "sourceName": "USDA Forest Service · Mulberry Wild and Scenic River",
+          "sourceUrl": "https://www.fws.gov/rivers/sites/rivers/files/documents/plans/mulberry-plan.pdf#page=14",
+          "checkedOn": "2026-12-04"
+        }
+      ]
     },
     {
       "id": "redding-recreation-area-canoe-access-to-big-eddy-canoe-access",
@@ -74,6 +112,15 @@
       "notes": "Put-in Campbell Cemetery Canoe Access: exact agency access pin. Take-out Bluff Hole Park Boating Access: exact agency access pin. Arkansas law: no glass containers in canoes, kayaks or tubes; keep food and drink in sealed containers, carry a closable trash bag affixed to the boat and use floating drink holders; children 12 and under wear life jackets. Banks and gravel bars beside private land may be private — use public accesses. Mileage: preliminary, measured along USGS river geometry (no agency mileage found).",
       "putInAccessId": "acc-80ba86a5f67c5e1bb6ee",
       "takeOutAccessId": "acc-febf13ffe8de5719a6a7"
+    }
+  ],
+  "overviewHazardAreas": [
+    {
+      "name": "Forest Road 1504 low-water bridge",
+      "lat": 35.68482824554793,
+      "lon": -93.7529046164257,
+      "radiusMeters": 62,
+      "sourceUrl": "https://www.fws.gov/rivers/sites/rivers/files/documents/plans/mulberry-plan.pdf#page=14"
     }
   ]
 }

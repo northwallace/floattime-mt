@@ -135,7 +135,11 @@ def valid_direction(direction):
 
 def validate_agency_course(record, section, payload, root):
     require(record.get('scope') == 'river-course-overview', 'Agency water-trail courses are display-only overviews')
-    require(not any(record.get('features', {}).get(k) for k in ('landOverlay', 'distanceEstimate', 'remainingTime')), 'Agency course cannot enable land access or timing features')
+    flags = record.get('features', {})
+    require(not any(flags.get(k) for k in ('distanceEstimate', 'remainingTime')), 'Agency course cannot enable land access or timing features')
+    if flags.get('landOverlay'):
+        require(record.get('landEvidence', {}).get('kind') == 'riverfront-areas',
+                'Agency course cannot enable land access or timing features')
     direction = record['direction']
     config = registered_source(record, root)
     chain = source_chain(payload, config, record['source']['streamId'], direction.get('parts'))

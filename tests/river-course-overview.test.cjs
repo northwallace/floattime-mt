@@ -16,3 +16,12 @@ test('display mode does not enable future features or unlimited mileage differen
   assert.throws(()=>R.prepare({...data,catalogMiles:20},{displayOnly:true}),/mileage/);
   assert.throws(()=>R.prepare({...data,geometry:{type:'LineString',coordinates:[[0,0],[1,1]]}},{displayOnly:true}),/gap/);
 });
+test('out-and-back mileage uses two traversals of the same display-only corridor', () => {
+  const [lon, lat] = data.geometry.coordinates[0];
+  const trip = {...data, catalogMiles: 19, outAndBack: {name: 'Water turnaround', lat, lon}};
+  const route = R.prepare(trip, {displayOnly: true});
+  assert.equal(route.coordinates, data.geometry.coordinates);
+  assert.throws(() => R.prepare({...trip, catalogMiles: 9.5}, {displayOnly: true}), /mileage/);
+  assert.throws(() => R.prepare({...trip, outAndBack: {name: '', lat, lon}}, {displayOnly: true}), /turnaround/);
+  assert.throws(() => GPS.prepare(trip), /display only/);
+});

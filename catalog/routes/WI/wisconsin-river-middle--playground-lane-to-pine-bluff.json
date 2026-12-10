@@ -1,0 +1,225 @@
+{
+  "version": 1,
+  "state": "WI",
+  "riverId": "wisconsin-river-middle",
+  "status": "reviewed",
+  "scope": "river-course-overview",
+  "sectionId": "playground-lane-to-pine-bluff",
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        -89.62728002355941,
+        45.110879637241666
+      ],
+      [
+        -89.62713473535644,
+        45.11040327444786
+      ],
+      [
+        -89.62663617037374,
+        45.10949350636512
+      ],
+      [
+        -89.62613760539105,
+        45.10858372378108
+      ],
+      [
+        -89.62588607711149,
+        45.10780389859581
+      ],
+      [
+        -89.62581421188875,
+        45.10651684673643
+      ],
+      [
+        -89.6261061643561,
+        45.10543582755502
+      ],
+      [
+        -89.62639811682344,
+        45.104354787902075
+      ],
+      [
+        -89.62669006929077,
+        45.103273727777584
+      ],
+      [
+        -89.62698202175812,
+        45.10219264718154
+      ],
+      [
+        -89.62746262043514,
+        45.1012859186385
+      ],
+      [
+        -89.62794321911214,
+        45.10037917569508
+      ],
+      [
+        -89.62879661863205,
+        45.09927584667816
+      ],
+      [
+        -89.6296140855406,
+        45.0983785835114
+      ],
+      [
+        -89.63043155244914,
+        45.09748130624475
+      ],
+      [
+        -89.63124303058913,
+        45.09674571860419
+      ],
+      [
+        -89.63205450872913,
+        45.096010121487765
+      ],
+      [
+        -89.6328659868691,
+        45.09527451489548
+      ],
+      [
+        -89.63403379673846,
+        45.0944226368
+      ],
+      [
+        -89.63520160660782,
+        45.09357074599672
+      ],
+      [
+        -89.63636941647718,
+        45.09271884248563
+      ],
+      [
+        -89.63709106308876,
+        45.091930344785354
+      ],
+      [
+        -89.63781270970033,
+        45.09114183619882
+      ],
+      [
+        -89.63853435631191,
+        45.090353316726066
+      ],
+      [
+        -89.63868356816461,
+        45.08976965736212
+      ]
+    ]
+  },
+  "direction": {
+    "method": "reviewed-section-interval",
+    "clip": {
+      "start": {
+        "segment": 118,
+        "fraction": 0.32610796779123596
+      },
+      "end": {
+        "segment": 141,
+        "fraction": 0.448923985525938
+      }
+    }
+  },
+  "source": {
+    "kind": "reviewed-section-interval",
+    "name": "Float ETA · reviewed Merrill to Brokaw course",
+    "streamId": "Wisconsin River — Merrill to Brokaw",
+    "url": "https://wvic.com/wisconsin-river-canoe-trail",
+    "checkedOn": "2026-11-28",
+    "evidenceFile": "research/wisconsin-middle-intake-20261128/playground-lane-to-pine-bluff/parent-source.json",
+    "sha256": "b4df23e16d453c64f64072f8f8ef2e03e87bd73a27d9ba3ca7761381e10557da"
+  },
+  "catalogMiles": 1.7,
+  "putIn": {
+    "name": "Playground Lane kayak access",
+    "lon": -89.6284081387,
+    "lat": 45.1107082674
+  },
+  "takeOut": {
+    "name": "Pine Bluff Road county forest landing",
+    "lon": -89.637823,
+    "lat": 45.08966
+  },
+  "features": {
+    "display": true,
+    "landOverlay": true,
+    "distanceEstimate": false,
+    "remainingTime": false
+  },
+  "review": {
+    "checkedOn": "2026-11-28",
+    "reviewer": "Float ETA · Merrill to Brokaw",
+    "fullCourse": {
+      "file": "research/wisconsin-middle-intake-20261128/playground-lane-to-pine-bluff/course-review.json",
+      "sha256": "b09fdf4879169d7e04e047a03a4cb7df9fcb111431f29da24bd1cc3acd31b44e"
+    },
+    "note": "Reviewed with the 2024 NAIP summer flight, county leaf-off imagery, two water-trail guides and local access records."
+  },
+  "note": "Pins mark the access areas. The dotted path follows the main channel as seen in aerial imagery. The line shows a planning route around islands. Channels and exposed rocks vary with water level. Shading shows public ownership along the bank. Check posted rules before landing. Imagery: Wisconsin Department of Natural Resources and county imagery partners.",
+  "landEvidence": {
+    "kind": "riverfront-areas",
+    "file": "research/wisconsin-middle-intake-20261128/playground-lane-to-pine-bluff/bank-frontage.geojson",
+    "sha256": "b28a6066ae81e1233caabd7719b42075e8beab2f11da3de651a7e42b3effbb23",
+    "sourceName": "Wisconsin Statewide Parcel Initiative and Marathon County Land Information",
+    "url": "https://services3.arcgis.com/n6uYoouQZW75n5WI/arcgis/rest/services/Wisconsin_Statewide_Parcels_DB/FeatureServer/0",
+    "checkedOn": "2026-11-28",
+    "routeSha256": "54536283f32c50f65866b3c9e7ae191efcd6815dbfca483015b18ec3f0777028",
+    "corridorMeters": 115,
+    "inputs": [
+      {
+        "file": "research/wisconsin-middle-intake-20261128/sources/public-statewide-parcels.geojson",
+        "sha256": "4e3941bb04bdbe91b078c284559bdd1a7bb3811e43cf39262eaed06c8a819eef"
+      },
+      {
+        "file": "research/wisconsin-middle-intake-20261128/sources/statewide-parcel-source.json",
+        "sha256": "6e98e5b2a3953140f8fb46011b77a760435f724c0b42731b893d5dbfc6a2d045"
+      },
+      {
+        "file": "research/wisconsin-middle-intake-20261128/sources/public-parcels.geojson",
+        "sha256": "a296267751f76c5ea972c43bd24c3d3dbc5fae66244aa46f2a00e9ecd96a81fd"
+      },
+      {
+        "file": "research/wisconsin-middle-intake-20261128/sources/county-parcel-source.json",
+        "sha256": "985ea9c5e11fee9b7ca62b8d7b09606defd80662c1e8ea7a74567c45f013a617"
+      },
+      {
+        "file": "research/wisconsin-middle-intake-20261128/sources/state-river-banks.geojson",
+        "sha256": "1b4eb755525805ce4df1ab2b42b26117db0f15fce3616b2451117505365caa62"
+      }
+    ],
+    "reviewFile": "research/wisconsin-middle-intake-20261128/playground-lane-to-pine-bluff/riverfront-review.json",
+    "reviewSha256": "bd61e65670dafc04ae7c7baf12314edda81926ebb7fc0bd2bd193fc74f412f99"
+  },
+  "checks": {
+    "metrics": {
+      "routeMiles": 1.6595,
+      "endpointOffsetsMeters": [
+        90.6,
+        68.6
+      ],
+      "mileageDifferencePercent": 2.38,
+      "maxSegmentMeters": 143.2,
+      "vertices": 25
+    },
+    "issues": []
+  },
+  "overviewReview": {
+    "signature": "4806ce4b205addfb19e7f043df42fe76b2b6c87bf629b84a00312040f70c2c62",
+    "routeReview": null,
+    "acceptedIssues": {},
+    "connections": {
+      "putIn": {
+        "status": "not-mapped",
+        "note": "The exact path between the access area and water is approximate."
+      },
+      "takeOut": {
+        "status": "not-mapped",
+        "note": "The exact path between the access area and water is approximate."
+      }
+    },
+    "note": "Pins mark the access areas. The dotted path follows the main channel as seen in aerial imagery. The line shows a planning route around islands. Channels and exposed rocks vary with water level. Shading shows public ownership along the bank. Check posted rules before landing. Imagery: Wisconsin Department of Natural Resources and county imagery partners."
+  }
+}

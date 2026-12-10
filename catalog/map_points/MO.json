@@ -93,6 +93,22 @@
     "missouri-river-mr340": {
       "status": "pending",
       "note": "Section-level review completed where evidence supports access maps. Some endpoints remain approximate or held. See each section and source for its approval and limitations."
+    },
+    "sac-river": {
+      "status": "pending",
+      "note": "Both managers document boat access. The two pins identify approximate ramp areas."
+    },
+    "mississippi-river-mo": {
+      "status": "pending",
+      "note": "The four boating facilities are documented. Exact water-edge positions vary with pool level."
+    },
+    "courtois-creek": {
+      "status": "pending",
+      "note": "Agency and operator sources locate the access areas. The exact shoreline approaches vary."
+    },
+    "spring-river-sw-missouri": {
+      "status": "pending",
+      "note": "Four access areas are documented. Exact shoreline approaches vary."
     }
   },
   "points": {
@@ -779,17 +795,22 @@
       "aliases": []
     },
     "Fort Osage County Park (Jackson County)": {
-      "status": "verified",
-      "lat": 39.189711,
-      "lon": -94.191056,
-      "accessType": "Boat ramp (MDC)",
-      "operator": "Missouri Department of Conservation",
+      "status": "access-verified",
+      "accessType": "Boat access (approximate location)",
+      "operator": "Jackson County Parks",
       "sourceName": "MDC Discover Nature — Boat Ramp features, OBJECTID 564",
       "sourceUrl": "https://gisblue.mdc.mo.gov/arcgis/rest/services/Discover_Nature/Area_Feature_Layers/FeatureServer/17/query?where=OBJECTID%3D564&outFields=*&outSR=4326&f=json",
-      "verifiedOn": "2026-10-30",
-      "note": "MDC Discover Nature — Boat Ramp features, OBJECTID 564 (Boat ramp (MDC)) is the managing agency's own access feature, 160 m from the USGS NHD High Resolution flowline of the Missouri River. Imagery check 2026-10-30: Pin on the bank at a visible ramp, gravel landing, bridge access or bank access. Public access: Missouri Department of Conservation — Fort Osage County Park (Jackson County) (area page).",
+      "verifiedOn": "2026-11-24",
+      "note": "The MDC facility point is on the riverbank about 70 metres upstream of the state water-trail ramp record and the visible ramp apron. Follow the signed ramp at the park.",
       "id": "acc-fb94e5d312a4579ea03d",
-      "aliases": []
+      "aliases": [],
+      "areaCenter": {
+        "lat": 39.189711,
+        "lon": -94.191056,
+        "feature": "MDC Fort Osage boat access facility, feature 564"
+      },
+      "directions": "Use the Fort Osage boat ramp below the historic site. The map marks the access area approximately.",
+      "coordinateSourceUrl": "https://gisblue.mdc.mo.gov/arcgis/rest/services/Discover_Nature/Area_Feature_Layers/FeatureServer/17/query?where=OBJECTID%3D564&outFields=*&outSR=4326&f=json"
     },
     "Franklin Island Conservation Area": {
       "status": "verified",
@@ -2279,6 +2300,298 @@
       "note": "Public river access is documented by Missouri Department of Conservation — Williams Ford Access (area page). The coordinate is MDC Conservation Area centroids (Discover Nature atlas) — area centroid; approximate area, not the exact launch. Why not exact: the MDC record is a conservation-area centroid, not a launch feature.",
       "id": "acc-15cde01c55085837aa10",
       "aliases": []
+    },
+    "Blackjack Access": {
+      "id": "acc-e200ee43459e5c508d76",
+      "aliases": [],
+      "status": "access-verified",
+      "areaCenter": {
+        "lon": -93.74440632087097,
+        "lat": 37.884592316594805,
+        "feature": "Boat ramp access area"
+      },
+      "accessType": "Public boat ramp",
+      "operator": "Missouri Department of Conservation",
+      "sourceName": "Missouri Department of Conservation",
+      "sourceUrl": "https://mdc.mo.gov/discover-nature/places/blackjack-access",
+      "coordinateSourceUrl": "https://gisblue.mdc.mo.gov/arcgis/rest/services/Discover_Nature/Area_Feature_Layers/FeatureServer/17/query?where=OBJECTID%3D118&outFields=*&outSR=4326&f=json",
+      "directions": "From Route J, take Route W west to the conservation area and follow the access road to the concrete ramp near Brush Creek.",
+      "verifiedOn": "2026-11-28",
+      "note": "The state point marks the ramp approach at the edge of the parking area. Water level changes the entry."
+    },
+    "Sac River Access at Highway 82": {
+      "id": "acc-3c93c66efe5c5530a4a5",
+      "aliases": [],
+      "status": "access-verified",
+      "areaCenter": {
+        "lon": -93.7357376,
+        "lat": 37.9960868,
+        "feature": "Boat ramp access area"
+      },
+      "accessType": "Public boat ramp",
+      "operator": "U.S. Army Corps of Engineers",
+      "sourceName": "USACE Kansas City District · Truman Lake Master Plan, compartment 0030",
+      "sourceUrl": "https://usace.contentdm.oclc.org/digital/api/collection/p16021coll7/id/24483/download",
+      "coordinateSourceUrl": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/mo_m_3709303_NW_15_30_20240904",
+      "directions": "Follow the signed Corps access road off Highway 82 to the ramp on the north bank, just downstream of the bridge.",
+      "verifiedOn": "2026-11-28",
+      "note": "The marker approximates the lower end of the ramp on September 2024 USDA imagery. The waterline moves with reservoir level."
+    },
+    "Clarksville Riverfront Park": {
+      "id": "acc-ae7b2169362952ef84df",
+      "aliases": [],
+      "status": "access-verified",
+      "areaCenter": {
+        "lat": 39.370125111029765,
+        "lon": -90.9024175729199,
+        "feature": "Boat access facility"
+      },
+      "accessType": "Public boat ramp",
+      "sourceName": "Missouri Department of Conservation",
+      "sourceUrl": "https://mdc.mo.gov/discover-nature/places/clarksville-riverfront-park",
+      "coordinateSourceUrl": "https://gisblue.mdc.mo.gov/arcgis/rest/services/Discover_Nature/Area_Feature_Layers/FeatureServer/17/query?where=OBJECTID%3D547&outFields=%2A&returnGeometry=true&outSR=4326&f=json",
+      "verifiedOn": "2026-11-28",
+      "directions": "Use the riverfront access downstream of Lock and Dam 24 in Clarksville. Walk the ramp during the shuttle.",
+      "note": "Agency facility coordinates and dated aerials identify the access area. The exact water edge changes with pool level."
+    },
+    "Hamburg Ferry Access": {
+      "id": "acc-2cf4b08ff0b858749652",
+      "aliases": [],
+      "status": "access-verified",
+      "areaCenter": {
+        "lat": 39.22878000517263,
+        "lon": -90.72408946342024,
+        "feature": "Boat access facility"
+      },
+      "accessType": "Public boat ramp",
+      "sourceName": "Missouri Department of Conservation",
+      "sourceUrl": "https://mdc.mo.gov/discover-nature/places/hamburg-ferry-access",
+      "coordinateSourceUrl": "https://gisblue.mdc.mo.gov/arcgis/rest/services/Discover_Nature/Area_Feature_Layers/FeatureServer/17/query?where=OBJECTID%3D343&outFields=%2A&returnGeometry=true&outSR=4326&f=json",
+      "verifiedOn": "2026-11-28",
+      "directions": "From Highway 79 in Elsberry, follow Route P east to the ramp on the Missouri shore. Floodwater can cover the approach road.",
+      "note": "Agency facility coordinates and dated aerials identify the access area. The exact water edge changes with pool level."
+    },
+    "Norton Woods Access": {
+      "id": "acc-833d0354617f568aa61a",
+      "aliases": [],
+      "status": "access-verified",
+      "areaCenter": {
+        "lat": 39.136303454382684,
+        "lon": -90.7170702042847,
+        "feature": "Boat access facility"
+      },
+      "accessType": "Public boat ramp",
+      "sourceName": "Missouri Department of Conservation",
+      "sourceUrl": "https://mdc.mo.gov/sites/default/files/2026-09/6131map.pdf",
+      "coordinateSourceUrl": "https://gisblue.mdc.mo.gov/arcgis/rest/services/Discover_Nature/Area_Feature_Layers/FeatureServer/17/query?where=OBJECTID%3D418&outFields=%2A&returnGeometry=true&outSR=4326&f=json",
+      "verifiedOn": "2026-11-28",
+      "directions": "From Highway M, follow Norton Woods Road to the gravel parking area and ramp.",
+      "note": "Agency facility coordinates and dated aerials identify the access area. The exact water edge changes with pool level."
+    },
+    "Foley Access Area": {
+      "id": "acc-213dbd9e432b5a348eac",
+      "aliases": [],
+      "status": "access-verified",
+      "areaCenter": {
+        "lat": 39.05082182914032,
+        "lon": -90.71827529719137,
+        "feature": "Boat access facility"
+      },
+      "accessType": "Public boat ramp",
+      "sourceName": "U.S. Army Corps of Engineers",
+      "sourceUrl": "https://www.mvs.usace.army.mil/Portals/54/docs/recreation/rivers/MasterPlan/2025%20RPO%20Master%20Plan/Rivers%20Project%20MP%20-%20Final%20July%202025_2.pdf",
+      "coordinateSourceUrl": "https://www.mvs.usace.army.mil/Portals/54/docs/recreation/rivers/MasterPlan/2015MasterPlan/Rivers%20Project%20Master%20Plan%202015%20-%20Pool%2025%20Maps.pdf",
+      "verifiedOn": "2026-11-28",
+      "directions": "Follow Harmony Harbor Road to the small-boat ramp by the spur dike. Inspect the approach during the shuttle. Flooding and silt at low water can limit access.",
+      "note": "Agency facility coordinates and dated aerials identify the access area. The exact water edge changes with pool level."
+    },
+    "Berryman · Highway 8 access area": {
+      "id": "acc-0e066c0d6ff955b4a532",
+      "aliases": [
+        "Berryman Highway 8"
+      ],
+      "status": "access-verified",
+      "areaCenter": {
+        "lon": -91.1012509,
+        "lat": 37.91751,
+        "feature": "Highway 8 access area"
+      },
+      "accessType": "Outfitter trip access area",
+      "sourceName": "Bass’ River Resort · river trip guide",
+      "sourceUrl": "https://bassresort.com/river-trips/",
+      "coordinateSourceUrl": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox/-10141643.859641394,4567518.289745555,-10141143.859641394,4568018.289745555/500x500.png?collection=naip&item=mo_m_3709108_SW_15_30_20240817&assets=image&asset_bidx=image%7C1%2C2%2C3&coord_crs=EPSG%3A3857&dst_crs=EPSG%3A3857&return_mask=true",
+      "verifiedOn": "2026-11-28",
+      "directions": "Arrange access and a shuttle with the outfitter. The Highway 8 marker locates the gravel approach. The state paddling guide describes a difficult carry here.",
+      "note": "Approximate rendezvous area. Confirm the exact shoreline approach with the outfitter."
+    },
+    "Blunts · Blunt Road crossing": {
+      "id": "acc-bbc2f1f2fb625ef39dda",
+      "aliases": [
+        "Blunt Low Water Bridge"
+      ],
+      "status": "access-verified",
+      "areaCenter": {
+        "lon": -91.139419,
+        "lat": 37.9567964,
+        "feature": "Blunt Road access area"
+      },
+      "accessType": "Low-water crossing with private parking",
+      "sourceName": "Bass’ River Resort · river trip guide",
+      "sourceUrl": "https://bassresort.com/river-trips/",
+      "coordinateSourceUrl": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox/-10145794.715898292,4573103.396587924,-10145294.715898292,4573603.396587924/500x500.png?collection=naip&item=mo_m_3709107_NE_15_30_20241003&assets=image&asset_bidx=image%7C1%2C2%2C3&coord_crs=EPSG%3A3857&dst_crs=EPSG%3A3857&return_mask=true",
+      "verifiedOn": "2026-11-28",
+      "directions": "Arrange access with the outfitter before using the Blunt Road low-water crossing. The paddling guide identifies private parking here.",
+      "note": "Approximate crossing area. Confirm the meeting point and parking arrangements in advance."
+    },
+    "Bass’ River Resort take-out beach": {
+      "id": "acc-d7211d598dcf5977910e",
+      "aliases": [
+        "Bass Resort take-out beach"
+      ],
+      "status": "access-verified",
+      "areaCenter": {
+        "lon": -91.16538840739845,
+        "lat": 37.99192824881346,
+        "feature": "Resort take-out beach area"
+      },
+      "accessType": "Private outfitter take-out beach",
+      "operator": "Bass’ River Resort",
+      "sourceName": "Bass’ River Resort · campground map",
+      "sourceUrl": "https://bassresort.com/wp-content/uploads/2026/03/2024-Bass-Campground-Map-Web.pdf",
+      "coordinateSourceUrl": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox/-10148734.615482602,4578035.6078860285,-10148234.615482602,4578535.6078860285/500x500.png?collection=naip&item=mo_m_3709107_NE_15_30_20241003&assets=image&asset_bidx=image%7C1%2C2%2C3&coord_crs=EPSG%3A3857&dst_crs=EPSG%3A3857&return_mask=true",
+      "verifiedOn": "2026-11-28",
+      "directions": "Arrange landing and shuttle fees with the resort. Its campground map places the take-out beach upstream of the Butts Road crossing.",
+      "note": "The shoreline moves with water level. The marked area is the resort take-out."
+    },
+    "Huzzah Conservation Area — Courtois Creek": {
+      "id": "acc-6cee2426a9e65b41a341",
+      "aliases": [
+        "Courtois Creek campground access"
+      ],
+      "status": "access-verified",
+      "areaCenter": {
+        "lat": 38.023035819559134,
+        "lon": -91.19939535843122,
+        "feature": "MDC boat ramp area"
+      },
+      "accessType": "Public boat ramp",
+      "operator": "Missouri Department of Conservation",
+      "sourceName": "Missouri Department of Conservation",
+      "sourceUrl": "https://mdc.mo.gov/discover-nature/places/huzzah-conservation-area",
+      "coordinateSourceUrl": "https://gisblue.mdc.mo.gov/arcgis/rest/services/Discover_Nature/Area_Feature_Layers/FeatureServer/17/query?where=1%3D1&geometry=-91.26%2C37.995%2C-91.17%2C38.09&geometryType=esriGeometryEnvelope&inSR=4326&outSR=4326&outFields=%2A&f=json",
+      "verifiedOn": "2026-11-28",
+      "directions": "Follow the conservation-area road to the Courtois Creek campground access. The state paddling guide places it on river right downstream of The Narrows.",
+      "note": "The state inventory marks the facility area. The exact water entry depends on level."
+    },
+    "Onondaga Cave State Park canoe launch": {
+      "id": "acc-06ccc11879b355d3a62b",
+      "aliases": [
+        "Onondaga downstream canoe launch"
+      ],
+      "status": "access-verified",
+      "areaCenter": {
+        "lon": -91.221584,
+        "lat": 38.059859,
+        "feature": "State park picnic-area canoe access"
+      },
+      "accessType": "Public canoe launch",
+      "operator": "Missouri State Parks",
+      "sourceName": "Missouri State Parks · Onondaga boating",
+      "sourceUrl": "https://mostateparks.com/park/onondaga-cave-state-park/boating",
+      "coordinateSourceUrl": "https://mostateparks.com/key-location/boat-launch-onondaga",
+      "verifiedOn": "2026-11-28",
+      "directions": "Use the picnic-area canoe access downstream of the Meramec River bridge. A separate boat ramp is upstream of the bridge.",
+      "note": "The state park marker identifies the canoe launch area. The exact landing depends on the gravel bar and water level."
+    },
+    "Talbot Conservation Area · County Road 1082": {
+      "id": "acc-9791810eed3d5ef5b74a",
+      "aliases": [],
+      "status": "access-verified",
+      "areaCenter": {
+        "lon": -93.9174077,
+        "lat": 37.131272,
+        "feature": "Talbot conservation-area bridge"
+      },
+      "accessType": "Conservation-area canoe access",
+      "sourceName": "Missouri Department of Conservation · A Paddler’s Guide to Missouri",
+      "sourceUrl": "https://rivers.moherp.org/maps/56.pdf",
+      "coordinateSourceUrl": "https://stateimagery.msdis.missouri.edu/arcgis/rest/services/Missouri_6inch_Statewide_2023_2024_Dynamic/ImageServer/exportImage?bbox=-10455438%2C4456760%2C-10454238%2C4457760&bboxSR=3857&imageSR=3857&size=900%2C750&format=jpg&bandIds=0%2C1%2C2&f=image",
+      "directions": "The paddling guide places canoe and kayak access on the right at County Road 1082. Use the conservation-area map to locate the approach.",
+      "verifiedOn": "2026-11-28",
+      "note": "The marker locates the access area. The shoreline entry changes with water level.",
+      "operator": "Missouri Department of Conservation"
+    },
+    "Spring River · Highway 97": {
+      "id": "acc-445f5e43d03251bcaed6",
+      "aliases": [],
+      "status": "access-verified",
+      "areaCenter": {
+        "lon": -93.948533,
+        "lat": 37.136419,
+        "feature": "Highway 97 crossing"
+      },
+      "accessType": "Guide-listed bridge access",
+      "sourceName": "Missouri Department of Conservation · A Paddler’s Guide to Missouri",
+      "sourceUrl": "https://rivers.moherp.org/maps/56.pdf",
+      "coordinateSourceUrl": "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/NTAD_National_Bridge_Inventory/FeatureServer/0/query?where=1%3D1&geometry=-94.335%2C37.08%2C-93.84%2C37.225&geometryType=esriGeometryEnvelope&inSR=4326&outSR=4326&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=true&f=geojson",
+      "directions": "The guide lists access at the Highway 97 bridge. Confirm the approach and parking during your shuttle.",
+      "verifiedOn": "2026-11-28",
+      "note": "Approximate crossing. The guide identifies this access. Current parking and the exact water exit need local confirmation."
+    },
+    "La Russell Access": {
+      "id": "acc-828b7b1029315820aca0",
+      "aliases": [],
+      "status": "access-verified",
+      "areaCenter": {
+        "lon": -94.0617666,
+        "lat": 37.1501351,
+        "feature": "Route U gravel launch area"
+      },
+      "accessType": "Public gravel launch",
+      "sourceName": "Missouri Department of Conservation",
+      "sourceUrl": "https://mdc.mo.gov/discover-nature/places/la-russell-access",
+      "coordinateSourceUrl": "https://gisblue.mdc.mo.gov/arcgis/rest/services/Discover_Nature/Area_Feature_Layers/FeatureServer/17/query?where=OBJECTID%3D20&outFields=*&outSR=4326&f=json",
+      "directions": "From La Russell, take Route U north about half a mile. Follow the access road to the gravel launch beside the bridge.",
+      "verifiedOn": "2026-11-28",
+      "note": "The marker locates the access area. The shoreline entry changes with water level.",
+      "operator": "Missouri Department of Conservation"
+    },
+    "Spring River · Highway 37": {
+      "id": "acc-0a6ac28ab0ba5b7cbf7a",
+      "aliases": [],
+      "status": "access-verified",
+      "areaCenter": {
+        "lon": -94.155208,
+        "lat": 37.155781,
+        "feature": "Highway 37 crossing"
+      },
+      "accessType": "Guide-listed bridge access",
+      "sourceName": "Missouri Department of Conservation · A Paddler’s Guide to Missouri",
+      "sourceUrl": "https://rivers.moherp.org/maps/56.pdf",
+      "coordinateSourceUrl": "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/NTAD_National_Bridge_Inventory/FeatureServer/0/query?where=1%3D1&geometry=-94.335%2C37.08%2C-93.84%2C37.225&geometryType=esriGeometryEnvelope&inSR=4326&outSR=4326&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=true&f=geojson",
+      "directions": "The guide lists access at the Highway 37 bridge. Check the shoreline approach and parking before putting in at La Russell.",
+      "verifiedOn": "2026-11-28",
+      "note": "Approximate crossing. The guide identifies this access. Current parking and the exact water exit need local confirmation."
+    },
+    "H. L. Kerr Access": {
+      "id": "acc-43eac204f5915e7d60ab",
+      "aliases": [
+        "H L Kerr Access"
+      ],
+      "status": "access-verified",
+      "areaCenter": {
+        "lat": 36.83234045303268,
+        "lon": -93.44664220914356,
+        "feature": "MDC boat ramp approach and parking area"
+      },
+      "accessType": "Public boat access area",
+      "operator": "Missouri Department of Conservation",
+      "sourceName": "Missouri Department of Conservation · H. L. Kerr Access and Boat Ramps inventory",
+      "sourceUrl": "https://mdc.mo.gov/discover-nature/places/h-l-kerr-access",
+      "coordinateSourceUrl": "https://gisblue.mdc.mo.gov/arcgis/rest/services/Discover_Nature/Area_Feature_Layers/FeatureServer/17/query?where=OBJECTID%3D201&outFields=*&outSR=4326&f=geojson",
+      "directions": "Follow the signed H. L. Kerr Access road to the public ramp. Check the ramp and river conditions when setting up your shuttle.",
+      "verifiedOn": "2026-12-04",
+      "note": "MDC identifies the public ramp. The aerials show a gravel approach beside the channel. The marker approximates the ramp area."
     }
   }
 }

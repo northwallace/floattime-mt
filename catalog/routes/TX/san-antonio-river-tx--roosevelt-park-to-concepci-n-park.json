@@ -1,0 +1,280 @@
+{
+  "version": 1,
+  "state": "TX",
+  "riverId": "san-antonio-river-tx",
+  "sectionId": "roosevelt-park-to-concepci-n-park",
+  "scope": "river-course-overview",
+  "status": "reviewed",
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        -98.48839241961817,
+        29.401531430765395
+      ],
+      [
+        -98.48851679207574,
+        29.401434322747573
+      ],
+      [
+        -98.48884569110535,
+        29.401147785014594
+      ],
+      [
+        -98.48910411177147,
+        29.4007384439953
+      ],
+      [
+        -98.48924506849846,
+        29.40026769978591
+      ],
+      [
+        -98.48940951801328,
+        29.399858355223635
+      ],
+      [
+        -98.4895974603159,
+        29.399428541659717
+      ],
+      [
+        -98.48992635934552,
+        29.3991010634392
+      ],
+      [
+        -98.49016128722383,
+        29.398753116674357
+      ],
+      [
+        -98.49020827279948,
+        29.39834376601501
+      ],
+      [
+        -98.49023176558732,
+        29.397873010719604
+      ],
+      [
+        -98.49023176558732,
+        29.39740225324496
+      ],
+      [
+        -98.49034922952647,
+        29.396972429299684
+      ],
+      [
+        -98.49053717182909,
+        29.39662447525152
+      ],
+      [
+        -98.49084257807093,
+        29.396378859912506
+      ],
+      [
+        -98.49126544825184,
+        29.39619464801895
+      ],
+      [
+        -98.49180578237196,
+        29.3961537119973
+      ],
+      [
+        -98.49246358043119,
+        29.396174180010174
+      ],
+      [
+        -98.4930274073391,
+        29.3961537119973
+      ],
+      [
+        -98.49337979915656,
+        29.395969499695923
+      ],
+      [
+        -98.49370869818618,
+        29.39560107409218
+      ],
+      [
+        -98.49403759721582,
+        29.395171242534257
+      ],
+      [
+        -98.49429601788194,
+        29.39470047255314
+      ],
+      [
+        -98.49450745297241,
+        29.394188763580367
+      ],
+      [
+        -98.49467190248724,
+        29.3937384575547
+      ],
+      [
+        -98.49481285921422,
+        29.39326768094164
+      ],
+      [
+        -98.49495381594119,
+        29.392817370838017
+      ],
+      [
+        -98.49511826545597,
+        29.392387527515684
+      ],
+      [
+        -98.4954236716978,
+        29.392060026622293
+      ],
+      [
+        -98.49594051303005,
+        29.39185533802842
+      ],
+      [
+        -98.49648084715015,
+        29.391712055767673
+      ],
+      [
+        -98.49709165963371,
+        29.391486897521542
+      ],
+      [
+        -98.49743230505729,
+        29.391333380133922
+      ],
+      [
+        -98.49777295048082,
+        29.39117986274633
+      ],
+      [
+        -98.49804526763704,
+        29.390988584490348
+      ],
+      [
+        -98.49831758479328,
+        29.390797306234365
+      ]
+    ]
+  },
+  "catalogMiles": 1.1,
+  "note": "The dotted line follows the Mission Reach from Roosevelt Park to Concepción Park. Check trail closures and use marked paddling access. USDA NAIP, distributed by Microsoft Planetary Computer.",
+  "source": {
+    "kind": "imagery-traced-river-course-v1",
+    "name": "Float ETA · Mission Reach USDA NAIP aerial imagery",
+    "url": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox",
+    "streamId": "San Antonio River",
+    "checkedOn": "2026-12-06",
+    "evidenceFile": "research/mission-reach-tx-intake-20261206/local-route/roosevelt-park-to-concepci-n-park/source-2024.json",
+    "sha256": "56a6c100ec1f14e3ad199a6eae2088ec5fa21483fad8c8c35465dd448ab30b1f"
+  },
+  "direction": {
+    "method": "reviewed-imagery-pixel-order",
+    "providerId": "usda-naip-stac-v1",
+    "fragmentIds": [
+      "fragment-1"
+    ],
+    "orientation": "interpreted-downstream"
+  },
+  "features": {
+    "display": true,
+    "landOverlay": true,
+    "distanceEstimate": false,
+    "remainingTime": false
+  },
+  "landEvidence": {
+    "file": "research/mission-reach-tx-intake-20261206/local-route/roosevelt-park-to-concepci-n-park/riverfront.geojson",
+    "sha256": "bc4dc8fa0b9cba29a51346e2f72d1cf5566e1053f655bd44a9d48b6f25d123e8",
+    "kind": "riverfront-areas",
+    "sourceName": "City of San Antonio · public park boundaries",
+    "url": "https://services.arcgis.com/g1fRTDLeMgspWrYp/arcgis/rest/services/Park_Boundaries/FeatureServer/0",
+    "checkedOn": "2026-12-06",
+    "corridorMeters": 150,
+    "routeSha256": "e1c8c012df731a200499780634f3db521b8f17252bdeef56c17b59970ca32c2b",
+    "inputs": [
+      {
+        "file": "research/mission-reach-tx-intake-20261206/san-antonio-park-boundaries.geojson",
+        "sha256": "2da12a2df36db92c6d8db885b2ba200d3cdcc8a9353c7b3562563a4356dd82a9"
+      },
+      {
+        "file": "research/mission-reach-tx-intake-20261206/agency-layer-receipts.json",
+        "sha256": "63e1407fd065a1aac969b1bb9268e8ffe25f614fbacdc350206bd17ce35671a2"
+      }
+    ],
+    "imagery": [
+      {
+        "file": "research/mission-reach-tx-intake-20261206/local-route/roosevelt-park-to-concepci-n-park/dry-bank-224-2024.jpg",
+        "sha256": "b8ec6505c73acc2eb85da2f7ce4b0bd039716824ef40a0bf09dfda275b75be78"
+      },
+      {
+        "file": "research/mission-reach-tx-intake-20261206/local-route/roosevelt-park-to-concepci-n-park/dry-bank-224-2022.jpg",
+        "sha256": "e8755017ec87fdc847cd4fb2f5d5fd7aa533fa5c209f743a2e7b9bc4f3934b3d"
+      },
+      {
+        "file": "research/mission-reach-tx-intake-20261206/local-route/roosevelt-park-to-concepci-n-park/dry-bank-71-2024.jpg",
+        "sha256": "2e4c773d0e42f01c745563430b240319d42f3ac2ad3b4b6485d951c30ab23ef7"
+      },
+      {
+        "file": "research/mission-reach-tx-intake-20261206/local-route/roosevelt-park-to-concepci-n-park/dry-bank-71-2022.jpg",
+        "sha256": "752654e1513ff607d323abc6437921a1c38bdf5c16149637647bc24f90d1a97e"
+      }
+    ],
+    "siteIds": [
+      224,
+      71
+    ],
+    "reviewFile": "research/mission-reach-tx-intake-20261206/local-route/roosevelt-park-to-concepci-n-park/bank-review.json",
+    "reviewSha256": "3848b782d8ce00363d1d51fe93f0323aea0d455c05b1d95109c32ea3dc975eb7"
+  },
+  "review": {
+    "fullCourse": {
+      "file": "research/mission-reach-tx-intake-20261206/local-route/roosevelt-park-to-concepci-n-park/course-review.json",
+      "sha256": "0199c391c052bba9b8cf32c1974e98bbc788977a7035d2baea280e92d6a0af23"
+    },
+    "checkedOn": "2026-12-06",
+    "reviewer": "Float ETA imagery and access review",
+    "note": "The dotted line follows the Mission Reach from Roosevelt Park to Concepción Park. Check trail closures and use marked paddling access. USDA NAIP, distributed by Microsoft Planetary Computer."
+  },
+  "imageryTraceReview": {
+    "fullCourse": {
+      "file": "research/mission-reach-tx-intake-20261206/local-route/roosevelt-park-to-concepci-n-park/course-review.json",
+      "sha256": "0199c391c052bba9b8cf32c1974e98bbc788977a7035d2baea280e92d6a0af23"
+    }
+  },
+  "putIn": {
+    "name": "Roosevelt Park",
+    "lon": -98.48830707966619,
+    "lat": 29.40147690871909
+  },
+  "takeOut": {
+    "name": "Concepción Park",
+    "lon": -98.49820948752077,
+    "lat": 29.390752692580946
+  },
+  "checks": {
+    "metrics": {
+      "routeMiles": 1.0557,
+      "endpointOffsetsMeters": [
+        10.3,
+        11.6
+      ],
+      "mileageDifferencePercent": 4.03,
+      "maxSegmentMeters": 64.3,
+      "vertices": 36
+    },
+    "issues": []
+  },
+  "overviewReview": {
+    "signature": "680c6f16a0af2e46c182e9b72b106d2b2f5e8c77dedfec078e3b24835fa980b6",
+    "routeReview": "The dotted line follows the Mission Reach from Roosevelt Park to Concepción Park.",
+    "note": "The dotted line follows the Mission Reach from Roosevelt Park to Concepción Park. Check trail closures and use marked paddling access. USDA NAIP, distributed by Microsoft Planetary Computer.",
+    "acceptedIssues": {},
+    "connections": {
+      "putIn": {
+        "status": "not-mapped",
+        "note": "The overview starts and ends at water points beside the documented access areas. Use the designated approaches."
+      },
+      "takeOut": {
+        "status": "not-mapped",
+        "note": "The overview starts and ends at water points beside the documented access areas. Use the designated approaches."
+      }
+    }
+  }
+}

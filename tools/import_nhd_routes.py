@@ -2,6 +2,8 @@
 """Stage high-resolution, flow-directed USGS river paths. Never auto-approves.
 python tools/import_nhd_routes.py --state WY --gpkg-dir /path/to/verified/archives
 Uses named-river and unnamed flowlines within the access-point envelope plus a 0.06 degree margin.
+An optional queryCoverage record supplies a hash-bound complete-course envelope
+when the default misses river bends. Saved source versions are never overwritten.
 Ambiguous branches, gaps and reversed endpoints stay in review. Use
 --overview-candidates to stage display-only candidates near approximate access
 areas. They still require a separate overview review; this command never approves.
@@ -19,6 +21,7 @@ from pyproj import Transformer
 ROOT=Path(__file__).resolve().parents[1];sys.path.insert(0,str(ROOT))
 from tools.build_catalog import build
 from tools.route_catalog import geometry_checks, distance, OVERVIEW_MAX_OFFSET_METERS
+from tools.source_query_scope import query_scope, cached_source, save_source
 SERVICE='https://hydro.nationalmap.gov/arcgis/rest/services/nhd/MapServer/6'
 QUERY_POLICY='named-and-unnamed-flowlines-v1'
 
@@ -101,11 +104,15 @@ def directed_route(edges,adj,section,project,unproject,*,overview=False,anchors=
     while stack and len(paths)<2:
         key,seen,length=stack.pop()
         if key==finish:
-            if key!=start or b>a:paths.append(seen)
+            # Budget only the trip between the projected access positions,
+            # including the final clipped edge (also for a single-edge trip).
+            final_length=length+b-(a if key==start else 0)
+            if (key!=start or b>a) and final_length<=max_m:paths.append(seen)
             continue
-        if length>max_m or len(seen)>1500:continue
+        next_length=length+edges[key]['line'].length-(a if key==start else 0)
+        if next_length>max_m or len(seen)>1500:continue
         for nxt in adj.get(edges[key]['end'],[]):
-            if nxt not in seen:stack.append((nxt,seen+[nxt],length+edges[key]['line'].length))
+            if nxt not in seen:stack.append((nxt,seen+[nxt],next_length))
     if len(paths)!=1:raise ValueError('River network is disconnected, reversed or has multiple downstream channel paths')
     ids=paths[0];coords=[]
     for i,key in enumerate(ids):
@@ -122,10 +129,8 @@ def directed_route(edges,adj,section,project,unproject,*,overview=False,anchors=
 
 def local_extract(river,stream,folder,gpkg_dir,archive_manifest):
     names=river_names(stream)
-    points=[s[k] for s in river['sections'] for k in ('putInCoords','takeOutCoords') if k in s]
-    if not points:raise ValueError('No mapped endpoints')
-    west=min(p['lon'] for p in points)-.06;east=max(p['lon'] for p in points)+.06
-    south=min(p['lat'] for p in points)-.06;north=max(p['lat'] for p in points)+.06
+    scope=query_scope(river,stream,names,ROOT)
+    west,south,east,north=map(float,scope['bounds'].split(','))
     features={};archives=[]
     meta=json.loads((ROOT/archive_manifest).read_text())['hu4']
     for gpkg in sorted(gpkg_dir.glob('*.gpkg')):
@@ -155,33 +160,19 @@ def local_extract(river,stream,folder,gpkg_dir,archive_manifest):
         conn.close()
         if count:archives.append({**meta[h],**receipt})
     if not features:raise ValueError('No source flowlines in the available regional archives')
-    scope={'riverName':stream['riverName'],'bounds':f'{west},{south},{east},{north}'}
-    if len(names)>1:scope['riverNames']=names
     payload={'checkedOn':date.today().isoformat(),'queryPolicy':QUERY_POLICY,'queryScope':scope,'sourceUrl':archives[0]['url'],'archives':archives,'crs':'NAD83 geographic (EPSG:4269); approximately WGS84 at map scale','features':list(features.values())}
-    path=folder/(river['id']+'.json');path.write_text(json.dumps(payload,separators=(',',':'))+'\n');return path,payload
+    return save_source(folder,river['id'],payload),payload
 
 
 def download(river,stream,folder,refresh):
     names=river_names(stream)
-    path=folder/(river['id']+'.json')
-    points=[s[k] for s in river['sections'] for k in ('putInCoords','takeOutCoords') if k in s]
-    if not points:raise ValueError('No mapped endpoints')
+    scope=query_scope(river,stream,names,ROOT)
     # Include unnamed alternatives, as local archives do. A name-only query can
     # hide a side channel and falsely make the downstream graph appear unique.
-    lo=min(p['lon'] for p in points);hi=max(p['lon'] for p in points);bottom=min(p['lat'] for p in points);top=max(p['lat'] for p in points)
-    margin=.06
-    box=f'{lo-margin},{bottom-margin},{hi+margin},{top+margin}'
-    scope={'riverName':stream['riverName'],'bounds':box}
-    if len(names)>1:scope['riverNames']=names
-    if path.exists():
-        raw=path.read_bytes();cached=json.loads(raw)
-        if not refresh and cached.get('queryPolicy')==QUERY_POLICY and cached.get('queryScope')==scope:
-            return path,cached
-        # Preserve prior source evidence before changing the working cache.
-        digest=hashlib.sha256(raw).hexdigest();snapshot=folder/(river['id']+'-'+digest[:16]+'.json')
-        if snapshot.exists() and snapshot.read_bytes()!=raw:
-            raise ValueError('Existing source snapshot does not match its content hash')
-        if not snapshot.exists():snapshot.write_bytes(raw)
+    box=scope['bounds']
+    if not refresh:
+        cached=cached_source(folder,river['id'],QUERY_POLICY,scope)
+        if cached is not None:return cached
     named=' OR '.join("gnis_name='"+name.replace("'","''")+"'" for name in names)
     params={'f':'json','where':f"({named} OR gnis_name IS NULL OR gnis_name='') AND ftype IN (460,558)", 'geometry':box,'geometryType':'esriGeometryEnvelope','inSR':4326,'spatialRel':'esriSpatialRelIntersects','outFields':'permanent_identifier,gnis_name,flowdir,ftype,reachcode','outSR':4326,'returnGeometry':'true','resultRecordCount':1000}
     features=[];urls=[]
@@ -194,7 +185,7 @@ def download(river,stream,folder,refresh):
     else:raise ValueError('Source result limit reached')
     if not features:raise ValueError('No source flowlines')
     payload={'checkedOn':date.today().isoformat(),'queryPolicy':QUERY_POLICY,'queryScope':scope,'sourceUrl':SERVICE,'requests':urls,'features':features}
-    path.write_text(json.dumps(payload,separators=(',',':'))+'\n');return path,payload
+    return save_source(folder,river['id'],payload),payload
 
 
 def run(state,refresh=False,gpkg_dir=None,source_config=None,overview_candidates=False):

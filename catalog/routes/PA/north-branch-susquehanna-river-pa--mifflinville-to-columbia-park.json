@@ -1,0 +1,212 @@
+{
+  "version": 1,
+  "state": "PA",
+  "riverId": "north-branch-susquehanna-river-pa",
+  "sectionId": "mifflinville-to-columbia-park",
+  "status": "reviewed",
+  "scope": "river-course-overview",
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        -76.30943579775835,
+        41.035100631271234
+      ],
+      [
+        -76.31072340586583,
+        41.03485699728702
+      ],
+      [
+        -76.31131720311495,
+        41.03447307555086
+      ],
+      [
+        -76.31191100036409,
+        41.03386519488944
+      ],
+      [
+        -76.31268105859883,
+        41.033183381509325
+      ],
+      [
+        -76.31345111683355,
+        41.03250156106792
+      ],
+      [
+        -76.31427250794258,
+        41.032360741384814
+      ],
+      [
+        -76.31542992268713,
+        41.0318537880316
+      ],
+      [
+        -76.3169980329862,
+        41.03129050194975
+      ],
+      [
+        -76.31845413540678,
+        41.030699046377
+      ],
+      [
+        -76.31998490974634,
+        41.03002309064505
+      ],
+      [
+        -76.32129166832888,
+        41.029459788900574
+      ],
+      [
+        -76.32259842691145,
+        41.02895281321012
+      ],
+      [
+        -76.32368116973699,
+        41.02827683955066
+      ],
+      [
+        -76.32472657660304,
+        41.02785435248943
+      ],
+      [
+        -76.3256226396311,
+        41.02760085895151
+      ],
+      [
+        -76.32685472629466,
+        41.027460028786564
+      ],
+      [
+        -76.32786279720119,
+        41.02723469989612
+      ],
+      [
+        -76.32920689174324,
+        41.026699540691034
+      ],
+      [
+        -76.330687501,
+        41.02641729999999
+      ],
+      [
+        -76.33178428799299,
+        41.025853408223995
+      ],
+      [
+        -76.332881074986,
+        41.025289511619256
+      ]
+    ]
+  },
+  "catalogMiles": 1.4,
+  "putIn": {
+    "name": "Mifflinville Municipal Carry-In",
+    "lat": 41.034332,
+    "lon": -76.309172
+  },
+  "takeOut": {
+    "name": "Columbia Park Municipal Carry-In",
+    "lat": 41.026464,
+    "lon": -76.333934
+  },
+  "source": {
+    "kind": "imagery-traced-river-course-v1",
+    "name": "Float ETA · North Branch Susquehanna 2022 NAIP imagery",
+    "url": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox",
+    "streamId": "North Branch Susquehanna River",
+    "checkedOn": "2026-12-03",
+    "evidenceFile": "research/north-branch-susquehanna-pa-20261203/shickshinny-to-columbia-park/mifflinville-to-columbia-park/dated/source.json",
+    "sha256": "b81baee921829c1553fdfd9e1f869ca0d1dcf262de9166aac0f3bcd7552c84c1"
+  },
+  "direction": {
+    "method": "reviewed-imagery-pixel-order",
+    "providerId": "usda-naip-stac-v1",
+    "fragmentIds": [
+      "fragment-1",
+      "fragment-2",
+      "fragment-3"
+    ],
+    "orientation": "interpreted-downstream"
+  },
+  "features": {
+    "display": true,
+    "landOverlay": true,
+    "distanceEstimate": false,
+    "remainingTime": false
+  },
+  "note": "The dotted line follows the river visible in 2022 aerial imagery. Use the designated launches. Shading shows selected public land. Check the site rules before landing. USDA NAIP, distributed by Microsoft Planetary Computer.",
+  "landEvidence": {
+    "kind": "riverfront-areas",
+    "sourceName": "Pennsylvania Fish and Boat Commission and North Branch Water Trail · selected public launch grounds",
+    "url": "https://fbweb.pa.gov/arcgis/rest/services/PFBC_Map_Services/Watertrails/MapServer/1",
+    "corridorMeters": 200,
+    "checkedOn": "2026-12-03",
+    "routeSha256": "d57e301df073b0b7602ecd3f0569f5d94a0bd43388424a0cfc1baed4575cb5bf",
+    "inputs": [
+      {
+        "file": "research/north-branch-susquehanna-pa-20261203/shickshinny-to-columbia-park/pfbc-water-trail-access.json",
+        "sha256": "f333878c2a5857517cbb0261431530bd8885a17f8531d2b84ef11d62cd9cb63d"
+      },
+      {
+        "file": "research/north-branch-susquehanna-pa-20261203/shickshinny-to-columbia-park/pfbc-water-trail-source.json",
+        "sha256": "3284093b72bc2f6ed0a99b43a7217ed9f86bf953f67749846f96fa4cd12b7149"
+      },
+      {
+        "file": "research/north-branch-susquehanna-pa-20261203/shickshinny-to-columbia-park/local-catalog/manager-and-mileage.json",
+        "sha256": "d83233892be596adb4a87f4755abd4f172625eb27d41ecc51479c71f92345871"
+      }
+    ],
+    "file": "research/north-branch-susquehanna-pa-20261203/shickshinny-to-columbia-park/mifflinville-to-columbia-park/riverfront.geojson",
+    "sha256": "85f74229da7c53f83edd16bcf25b0876403f7565a0fba002d66cf544f69474e2",
+    "reviewFile": "research/north-branch-susquehanna-pa-20261203/shickshinny-to-columbia-park/mifflinville-to-columbia-park/bank-review.json",
+    "reviewSha256": "37a5d8e0dba29389865ae129f42548d4be805a7d149efdd6c2cee96a6aaceff1"
+  },
+  "review": {
+    "fullCourse": {
+      "file": "research/north-branch-susquehanna-pa-20261203/shickshinny-to-columbia-park/mifflinville-to-columbia-park/course-review.json",
+      "sha256": "cf5cbb83da12749782565c44b9b7bc74ebe1fd053bec7b118a88f04f7299b043"
+    },
+    "checkedOn": "2026-12-03",
+    "reviewer": "Float ETA · North Branch imagery and access review",
+    "note": "The dotted line follows the river visible in 2022 aerial imagery. Use the designated launches. Shading shows selected public land. Check the site rules before landing. USDA NAIP, distributed by Microsoft Planetary Computer."
+  },
+  "imageryTraceReview": {
+    "fullCourse": {
+      "file": "research/north-branch-susquehanna-pa-20261203/shickshinny-to-columbia-park/mifflinville-to-columbia-park/course-review.json",
+      "sha256": "cf5cbb83da12749782565c44b9b7bc74ebe1fd053bec7b118a88f04f7299b043"
+    }
+  },
+  "checks": {
+    "metrics": {
+      "routeMiles": 1.4257,
+      "endpointOffsetsMeters": [
+        88.3,
+        157.7
+      ],
+      "mileageDifferencePercent": 1.83,
+      "maxSegmentMeters": 148.8,
+      "vertices": 22
+    },
+    "issues": [
+      "endpoint-offset-over-100m"
+    ]
+  },
+  "overviewReview": {
+    "signature": "28ed1edaf4eac96ef4e4ef4220eb717a4ea6fcb741f2996145dcf3eb6626d92f",
+    "routeReview": null,
+    "acceptedIssues": {
+      "endpoint-offset-over-100m": "The route shows the reviewed main channel. Approximate riverbank access areas are on a wide channel or beside a gravel bar, and no exact connection is drawn."
+    },
+    "note": "The dotted line follows the river visible in 2022 aerial imagery. Use the designated launches. Shading shows selected public land. Check the site rules before landing. USDA NAIP, distributed by Microsoft Planetary Computer.",
+    "connections": {
+      "putIn": {
+        "status": "not-mapped",
+        "note": "Use the signed approach to the named boating facility."
+      },
+      "takeOut": {
+        "status": "not-mapped",
+        "note": "Use the signed approach to the named boating facility."
+      }
+    }
+  }
+}

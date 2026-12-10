@@ -1,0 +1,263 @@
+{
+  "version": 1,
+  "state": "WV",
+  "riverId": "buckhannon-river-wv",
+  "sectionId": "pringle-tree-park-to-river-road",
+  "scope": "river-course-overview",
+  "status": "reviewed",
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        -80.20743147219981,
+        39.01839806672551
+      ],
+      [
+        -80.20669893872476,
+        39.01861646682048
+      ],
+      [
+        -80.2054204914753,
+        39.01888766825018
+      ],
+      [
+        -80.20433967893335,
+        39.01922491288021
+      ],
+      [
+        -80.20333623874079,
+        39.01965820357615
+      ],
+      [
+        -80.2023327985482,
+        39.02009149161685
+      ],
+      [
+        -80.20157169902271,
+        39.020424892513425
+      ],
+      [
+        -80.20081059949722,
+        39.02075829183786
+      ],
+      [
+        -80.20037719841886,
+        39.020887891060724
+      ],
+      [
+        -80.20001266507339,
+        39.0209453583297
+      ],
+      [
+        -80.19936526468175,
+        39.020906091553776
+      ],
+      [
+        -80.19891926481954,
+        39.02080489177292
+      ],
+      [
+        -80.19864046417962,
+        39.02067755837204
+      ],
+      [
+        -80.19845559773307,
+        39.020517957787476
+      ],
+      [
+        -80.19833906418502,
+        39.02032489173067
+      ],
+      [
+        -80.19828119697598,
+        39.019974291264376
+      ],
+      [
+        -80.19836506400432,
+        39.01969715763649
+      ],
+      [
+        -80.19872226470775,
+        39.01900195779626
+      ],
+      [
+        -80.19913299775617,
+        39.018324091292534
+      ],
+      [
+        -80.19922699750316,
+        39.01786869067603
+      ],
+      [
+        -80.1991248649436,
+        39.01759549158424
+      ],
+      [
+        -80.19884699766253,
+        39.01723369106656
+      ],
+      [
+        -80.1985001981355,
+        39.01689929123448
+      ],
+      [
+        -80.19771343072097,
+        39.01626722692933
+      ],
+      [
+        -80.19692666330646,
+        39.015635156974476
+      ],
+      [
+        -80.19614779666546,
+        39.01524689078937
+      ],
+      [
+        -80.19502062952733,
+        39.01478359214435
+      ],
+      [
+        -80.1938934623892,
+        39.014320290464
+      ],
+      [
+        -80.1935750631931,
+        39.014113156818894
+      ],
+      [
+        -80.19335979650953,
+        39.01388115671424
+      ],
+      [
+        -80.19312446313072,
+        39.01345549053872
+      ],
+      [
+        -80.19303882647476,
+        39.01315789486072
+      ],
+      [
+        -80.19284641131516,
+        39.012489228967226
+      ],
+      [
+        -80.19265399615553,
+        39.01182055675163
+      ],
+      [
+        -80.19257765253073,
+        39.0115015561767
+      ],
+      [
+        -80.19259186344075,
+        39.011150086460184
+      ],
+      [
+        -80.19304301393007,
+        39.01044341054784
+      ]
+    ]
+  },
+  "catalogMiles": 1.4,
+  "note": "The dotted line follows the reviewed Buckhannon River channel from Pringle Tree Park to River Road Ramp. USDA NAIP, distributed by Microsoft Planetary Computer.",
+  "source": {
+    "kind": "imagery-traced-river-course-v1",
+    "name": "Float ETA · Buckhannon River USDA NAIP aerial imagery",
+    "url": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox",
+    "streamId": "Buckhannon River",
+    "checkedOn": "2026-12-04",
+    "evidenceFile": "research/buckhannon-north-park-wv-intake-20261204/pringle-tree-park-to-river-road/source.json",
+    "sha256": "826a78fad798250a23d7cfc715f2cbca79eb256542c84a7dd1e0a8a5256641cb"
+  },
+  "direction": {
+    "method": "reviewed-imagery-pixel-order",
+    "providerId": "usda-naip-stac-v1",
+    "fragmentIds": [
+      "fragment-1",
+      "fragment-2"
+    ],
+    "orientation": "interpreted-downstream"
+  },
+  "features": {
+    "display": true,
+    "landOverlay": true,
+    "distanceEstimate": false,
+    "remainingTime": false
+  },
+  "review": {
+    "fullCourse": {
+      "file": "research/buckhannon-north-park-wv-intake-20261204/local-maps/pringle-tree-park-to-river-road-recentered-course-review.json",
+      "sha256": "d65c2b8ffe697e4ed811211c28c9103b4bbf1b4ca685a0beca07a5251767a204"
+    },
+    "checkedOn": "2026-12-04",
+    "reviewer": "Float ETA imagery and access review",
+    "note": "The dotted line follows the reviewed Buckhannon River channel from Pringle Tree Park to River Road Ramp. USDA NAIP, distributed by Microsoft Planetary Computer."
+  },
+  "imageryTraceReview": {
+    "fullCourse": {
+      "file": "research/buckhannon-north-park-wv-intake-20261204/local-maps/pringle-tree-park-to-river-road-recentered-course-review.json",
+      "sha256": "d65c2b8ffe697e4ed811211c28c9103b4bbf1b4ca685a0beca07a5251767a204"
+    }
+  },
+  "landEvidence": {
+    "file": "research/buckhannon-north-park-wv-intake-20261204/pringle-tree-park-to-river-road/dry-public-bank.geojson",
+    "sha256": "feb9f52b758c54956bd054a3483b936091f7602e64b3536fa0404c6add4b29f7",
+    "kind": "riverfront-areas",
+    "sourceName": "West Virginia GIS Technical Center · WV Parcels",
+    "url": "https://services.wvgis.wvu.edu/arcgis/rest/services/Planning_Cadastre/WV_Parcels/MapServer/0",
+    "corridorMeters": 80,
+    "checkedOn": "2026-12-04",
+    "routeSha256": "d32ea8650caf1b5fc17b1aff72158c25090de224111dc84ee750c82d799871bd",
+    "inputs": [
+      {
+        "file": "research/buckhannon-north-park-wv-intake-20261204/parcel-owner-candidates.geojson",
+        "sha256": "ba234f53197b95922ca258d277421f006b0454bfabf604ea6ee6c7ada67875f6"
+      },
+      {
+        "file": "research/buckhannon-north-park-wv-intake-20261204/parcel-owner-source.json",
+        "sha256": "0836ef517a0354463a1188fed354841f2bd435d10b249925fc86f41dd943b930"
+      }
+    ],
+    "reviewFile": "research/buckhannon-north-park-wv-intake-20261204/pringle-tree-park-to-river-road/bank-review.json",
+    "reviewSha256": "75ba74bc6d86a041355bfaf4d20058b0c488cd029bd8e18c7ce39c12762347c4"
+  },
+  "putIn": {
+    "name": "Pringle Tree Park",
+    "lat": 39.01867223814051,
+    "lon": -80.20756579493371
+  },
+  "takeOut": {
+    "name": "River Road Ramp",
+    "lat": 39.01059909180137,
+    "lon": -80.19328794427392
+  },
+  "checks": {
+    "metrics": {
+      "routeMiles": 1.4015,
+      "endpointOffsetsMeters": [
+        32.6,
+        27.3
+      ],
+      "mileageDifferencePercent": 0.11,
+      "maxSegmentMeters": 114.5,
+      "vertices": 37
+    },
+    "issues": []
+  },
+  "overviewReview": {
+    "signature": "666b717beb3fd950b62a16148d102390f9f55b780215b1c2269a3ac6642e4187",
+    "routeReview": "The dotted line follows the reviewed Buckhannon River channel from Pringle Tree Park to River Road Ramp.",
+    "note": "The dotted line follows the reviewed Buckhannon River channel from Pringle Tree Park to River Road Ramp. USDA NAIP, distributed by Microsoft Planetary Computer.",
+    "acceptedIssues": {},
+    "connections": {
+      "putIn": {
+        "status": "not-mapped",
+        "note": "The dotted route uses a river water point. Follow the designated path from the approximate facility."
+      },
+      "takeOut": {
+        "status": "not-mapped",
+        "note": "The dotted route uses a river water point. Follow the designated path from the approximate facility."
+      }
+    }
+  }
+}

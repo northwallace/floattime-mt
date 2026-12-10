@@ -1,0 +1,306 @@
+{
+  "version": 1,
+  "state": "WI",
+  "riverId": "chippewa-river",
+  "sectionId": "holcombe-flowage-access-town-of-birch-creek-to-holcombe-flowage-access-town-of-lake-holcombe-783",
+  "status": "reviewed",
+  "source": {
+    "name": "USGS National Hydrography Dataset — High Resolution",
+    "url": "https://hydro.nationalmap.gov/arcgis/rest/services/nhd/MapServer/6",
+    "checkedOn": "2026-11-19",
+    "streamId": "Chippewa River",
+    "evidenceFile": "research/holcombe-reservoir-native-20261119/nhd-sources/chippewa-river.json",
+    "sha256": "e17b058307a4dec4460a1e2ad8e7b492e7c0b18f505de43c1c07392e944251bf"
+  },
+  "putIn": {
+    "name": "Holcombe Flowage Access — Town of Birch Creek",
+    "lat": 45.25304919389004,
+    "lon": -91.15516223939233
+  },
+  "takeOut": {
+    "name": "Holcombe Flowage Access — Town of Lake Holcombe #783",
+    "lat": 45.2353825399757,
+    "lon": -91.13233343592775
+  },
+  "catalogMiles": 1.9,
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        -91.15301049207727,
+        45.25212824072771
+      ],
+      [
+        -91.15374134693185,
+        45.25127857435328
+      ],
+      [
+        -91.15454734653353,
+        45.25067850809015
+      ],
+      [
+        -91.15457234639983,
+        45.24974830787658
+      ],
+      [
+        -91.15467034699948,
+        45.248955107086765
+      ],
+      [
+        -91.1541669460874,
+        45.24847997393742
+      ],
+      [
+        -91.1535422792793,
+        45.24778010742111
+      ],
+      [
+        -91.15266307916177,
+        45.247032907024945
+      ],
+      [
+        -91.15251674472424,
+        45.24676557352804
+      ],
+      [
+        -91.15142687812333,
+        45.2458461070942
+      ],
+      [
+        -91.15077534473122,
+        45.24539097385292
+      ],
+      [
+        -91.15043107786356,
+        45.244737973763804
+      ],
+      [
+        -91.15026527815928,
+        45.2442853731199
+      ],
+      [
+        -91.15028127740777,
+        45.244215507040536
+      ],
+      [
+        -91.15026947775392,
+        45.243677707373045
+      ],
+      [
+        -91.15053734446411,
+        45.242969573903395
+      ],
+      [
+        -91.15075534358957,
+        45.242579506732106
+      ],
+      [
+        -91.15082134361114,
+        45.24204237294549
+      ],
+      [
+        -91.1509600769489,
+        45.24158090689105
+      ],
+      [
+        -91.15018394379031,
+        45.240437305859366
+      ],
+      [
+        -91.14989707693199,
+        45.23908657290129
+      ],
+      [
+        -91.1489945438834,
+        45.23783757227224
+      ],
+      [
+        -91.1471735420103,
+        45.237464906235985
+      ],
+      [
+        -91.14607647595564,
+        45.23730117253109
+      ],
+      [
+        -91.14516547504257,
+        45.23722510641373
+      ],
+      [
+        -91.1446872748198,
+        45.23702190634675
+      ],
+      [
+        -91.14337794090024,
+        45.23672537292332
+      ],
+      [
+        -91.14166747389751,
+        45.23653557333997
+      ],
+      [
+        -91.14044527324202,
+        45.23650437317719
+      ],
+      [
+        -91.13954207425175,
+        45.236668773757785
+      ],
+      [
+        -91.13820067315994,
+        45.23639410672152
+      ],
+      [
+        -91.13738947192954,
+        45.23618017286225
+      ],
+      [
+        -91.13678533901644,
+        45.23598857333395
+      ],
+      [
+        -91.13608273934456,
+        45.23569690647735
+      ],
+      [
+        -91.13465427262334,
+        45.23488517324758
+      ],
+      [
+        -91.13415407135285,
+        45.23452630606309
+      ],
+      [
+        -91.13403883875766,
+        45.234424224958076
+      ]
+    ]
+  },
+  "direction": {
+    "method": "usgs-flow-directed-network",
+    "featureIds": [
+      "74923219",
+      "74923343",
+      "74923361",
+      "74923359",
+      "74923497"
+    ],
+    "putInOffsetMeters": 197.44105757513637,
+    "takeOutOffsetMeters": 171.07579369645396,
+    "putInSourceStationMeters": 1693.4059643034889,
+    "takeOutSourceStationMeters": 507.90516382487874
+  },
+  "scope": "river-course-overview",
+  "features": {
+    "display": true,
+    "landOverlay": false,
+    "distanceEstimate": false,
+    "remainingTime": false
+  },
+  "note": "Approximate Chippewa River overview across Holcombe Flowage from original USGS river geometry. This is reservoir water, not a preferred navigation channel or usable-depth track. Islands, water levels, wind and conditions can affect your trip. Existing markers identify approximate public access areas; exact shoreline, driving and carry connections are not mapped. Planning mileage and float-time guidance remain separate. This line ends upstream of Holcombe Dam; do not continue toward the dam expecting a through route or a mapped portage.",
+  "checks": {
+    "metrics": {
+      "routeMiles": 1.8978,
+      "endpointOffsetsMeters": [
+        197.1,
+        170.8
+      ],
+      "mileageDifferencePercent": 0.12,
+      "maxSegmentMeters": 155.8,
+      "vertices": 37
+    },
+    "issues": [
+      "endpoint-offset-over-100m"
+    ]
+  },
+  "courseAnchors": {
+    "putIn": {
+      "featureId": "74923219",
+      "reason": "Reviewed original reservoir centerline endpoint feature near the retained agency facility area. Marker coordinates are unchanged and no shore connection is inferred.",
+      "imageryEvidence": [
+        {
+          "file": "research/holcombe-reservoir-native-20261119/imagery/lower-nhd-course-1.jpg",
+          "sha256": "6cb1d30d89c83567da3585bad0db9209404b0071113bfcb6f3a7b600717fc7d6"
+        },
+        {
+          "file": "research/holcombe-reservoir-native-20261119/imagery/lower-nhd-course-2.jpg",
+          "sha256": "c455c62e497981521c5d88ee854678116a399331ca5eab5fcc531fe9e52b7399"
+        },
+        {
+          "file": "research/holcombe-reservoir-native-20261119/imagery/lower-nhd-course-3.jpg",
+          "sha256": "bb12217270d30185041360f9921aa60f2ff6357bab8c122a2ab20efc8a6c2aee"
+        },
+        {
+          "file": "research/holcombe-reservoir-native-20261119/imagery/lower-nhd-course-4.jpg",
+          "sha256": "1bfae12289b27d899aee13595981a9d6caf254fb824ec6794fa1f023bc6ff25f"
+        },
+        {
+          "file": "research/holcombe-reservoir-native-20261119/imagery/lower-nhd-putIn.jpg",
+          "sha256": "f42d7a31bfac36e8347d2b7b4a6109cdd1aaa3fc9303a6ce9cd3371551101b85"
+        },
+        {
+          "file": "research/holcombe-reservoir-native-20261119/imagery/lower-nhd-takeOut.jpg",
+          "sha256": "d8c84ae9ad650b817f9c575ca55c25311fd59019c094454c5677ed54abcd5432"
+        }
+      ]
+    },
+    "takeOut": {
+      "featureId": "74923497",
+      "reason": "Reviewed original reservoir centerline endpoint feature near the retained agency facility area. Marker coordinates are unchanged and no shore connection is inferred.",
+      "imageryEvidence": [
+        {
+          "file": "research/holcombe-reservoir-native-20261119/imagery/lower-nhd-course-1.jpg",
+          "sha256": "6cb1d30d89c83567da3585bad0db9209404b0071113bfcb6f3a7b600717fc7d6"
+        },
+        {
+          "file": "research/holcombe-reservoir-native-20261119/imagery/lower-nhd-course-2.jpg",
+          "sha256": "c455c62e497981521c5d88ee854678116a399331ca5eab5fcc531fe9e52b7399"
+        },
+        {
+          "file": "research/holcombe-reservoir-native-20261119/imagery/lower-nhd-course-3.jpg",
+          "sha256": "bb12217270d30185041360f9921aa60f2ff6357bab8c122a2ab20efc8a6c2aee"
+        },
+        {
+          "file": "research/holcombe-reservoir-native-20261119/imagery/lower-nhd-course-4.jpg",
+          "sha256": "1bfae12289b27d899aee13595981a9d6caf254fb824ec6794fa1f023bc6ff25f"
+        },
+        {
+          "file": "research/holcombe-reservoir-native-20261119/imagery/lower-nhd-putIn.jpg",
+          "sha256": "f42d7a31bfac36e8347d2b7b4a6109cdd1aaa3fc9303a6ce9cd3371551101b85"
+        },
+        {
+          "file": "research/holcombe-reservoir-native-20261119/imagery/lower-nhd-takeOut.jpg",
+          "sha256": "d8c84ae9ad650b817f9c575ca55c25311fd59019c094454c5677ed54abcd5432"
+        }
+      ]
+    }
+  },
+  "review": {
+    "checkedOn": "2026-11-19",
+    "reviewer": "Float ETA complete agency hydrography, access and dam-context review",
+    "evidenceFile": "research/holcombe-reservoir-native-20261119/decisions.json",
+    "fullCourse": {
+      "file": "research/holcombe-reservoir-native-20261119/lower-full-course-review.json",
+      "sha256": "0b4111d99658a987546696fdd3496da7fa46b4a20e2428c0bc5dde3b246a4aef"
+    },
+    "note": "Display-only source overview with original vertices, area markers and all planning/timing inputs retained."
+  },
+  "overviewReview": {
+    "signature": "997d28685cf8803cd3d2268870f1587f6a974ec34c7d5942353f68d15693238a",
+    "acceptedIssues": {
+      "endpoint-offset-over-100m": "All four complete course panels and both endpoint contexts reviewed. Retained agency facility areas are about170–204m from the original centerline across broad reservoir water. No marker move, exact shore connection or navigation claim."
+    },
+    "routeReview": null,
+    "note": "Approximate Chippewa River overview across Holcombe Flowage from original USGS river geometry. This is reservoir water, not a preferred navigation channel or usable-depth track. Islands, water levels, wind and conditions can affect your trip. Existing markers identify approximate public access areas; exact shoreline, driving and carry connections are not mapped. Planning mileage and float-time guidance remain separate. This line ends upstream of Holcombe Dam; do not continue toward the dam expecting a through route or a mapped portage.",
+    "connections": {
+      "putIn": {
+        "status": "not-mapped",
+        "note": "Retained agency facility area; exact shoreline, driving and carry connections are not mapped."
+      },
+      "takeOut": {
+        "status": "not-mapped",
+        "note": "Retained agency facility area; exact shoreline, driving and carry connections are not mapped."
+      }
+    }
+  }
+}

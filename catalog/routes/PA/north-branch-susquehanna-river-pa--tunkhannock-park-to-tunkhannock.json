@@ -1,0 +1,217 @@
+{
+  "version": 1,
+  "state": "PA",
+  "riverId": "north-branch-susquehanna-river-pa",
+  "sectionId": "tunkhannock-park-to-tunkhannock",
+  "status": "reviewed",
+  "scope": "river-course-overview",
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        -75.95702827469044,
+        41.534317339248915
+      ],
+      [
+        -75.955840401,
+        41.534635894
+      ],
+      [
+        -75.95447866833334,
+        41.534761294909764
+      ],
+      [
+        -75.95311693566667,
+        41.53488669557646
+      ],
+      [
+        -75.951755203,
+        41.53501209600002
+      ],
+      [
+        -75.95009823633335,
+        41.53496272870435
+      ],
+      [
+        -75.94844126966666,
+        41.53491336137101
+      ],
+      [
+        -75.946784303,
+        41.534863994000006
+      ],
+      [
+        -75.94622930099999,
+        41.534392193
+      ],
+      [
+        -75.94472980100001,
+        41.53389864588293
+      ],
+      [
+        -75.943230301,
+        41.53340509499998
+      ],
+      [
+        -75.94190200050001,
+        41.53261885127829
+      ],
+      [
+        -75.9405737,
+        41.53183259799998
+      ],
+      [
+        -75.93965865300001,
+        41.53111180301568
+      ],
+      [
+        -75.938743606,
+        41.53039100000001
+      ],
+      [
+        -75.938029356,
+        41.529574105157565
+      ],
+      [
+        -75.937315106,
+        41.5287572
+      ],
+      [
+        -75.936901905,
+        41.52779619399999
+      ],
+      [
+        -75.93705540549999,
+        41.52666920681541
+      ],
+      [
+        -75.937208906,
+        41.52554219999999
+      ],
+      [
+        -75.93804132725033,
+        41.52441619550897
+      ],
+      [
+        -75.93887374850068,
+        41.523290171422886
+      ],
+      [
+        -75.93970616975102,
+        41.52216412774183
+      ]
+    ]
+  },
+  "catalogMiles": 1.5,
+  "putIn": {
+    "name": "Tunkhannock Riverside Park Borough Access",
+    "lat": 41.535222,
+    "lon": -75.957458
+  },
+  "takeOut": {
+    "name": "PFBC Tunkhannock Access",
+    "lat": 41.522597,
+    "lon": -75.940743
+  },
+  "source": {
+    "kind": "imagery-traced-river-course-v1",
+    "name": "Float ETA · North Branch Susquehanna 2022 NAIP imagery",
+    "url": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox",
+    "streamId": "North Branch Susquehanna River",
+    "checkedOn": "2026-12-03",
+    "evidenceFile": "research/north-branch-susquehanna-pa-20261203/tunkhannock-to-apple-tree/tunkhannock-park-to-tunkhannock/dated/source.json",
+    "sha256": "b21a1a3d2ae94c56cc5b56543f1cbe0d36018d15fa39b5265b13e84cebb344be"
+  },
+  "direction": {
+    "method": "reviewed-imagery-pixel-order",
+    "providerId": "usda-naip-stac-v1",
+    "fragmentIds": [
+      "fragment-1",
+      "fragment-2"
+    ],
+    "orientation": "interpreted-downstream"
+  },
+  "features": {
+    "display": true,
+    "landOverlay": true,
+    "distanceEstimate": false,
+    "remainingTime": false
+  },
+  "note": "The dotted line follows the river visible in 2022 aerial imagery. Use the designated launches. Shading shows selected public land. Check the site rules before landing. USDA NAIP, distributed by Microsoft Planetary Computer.",
+  "landEvidence": {
+    "kind": "riverfront-areas",
+    "sourceName": "Pennsylvania Fish and Boat Commission and Wyoming County · selected public launch grounds",
+    "url": "https://fbweb.pa.gov/arcgis/rest/services/PFBC_Map_Services/Access/MapServer/0",
+    "corridorMeters": 200,
+    "checkedOn": "2026-12-03",
+    "routeSha256": "27205bc9a3c6e721543d2b863b01748f8d1f25cc7bcba4d74355aa0098cfa81d",
+    "inputs": [
+      {
+        "file": "research/north-branch-susquehanna-pa-20261203/tunkhannock-to-apple-tree/pfbc-access-sites.json",
+        "sha256": "62281f9b78cef828b3805524d408c932cf13edde1594936594981628c7c33340"
+      },
+      {
+        "file": "research/north-branch-susquehanna-pa-20261203/tunkhannock-to-apple-tree/pfbc-access-source.json",
+        "sha256": "15e2eaedf4eb3711810fed1c346a77d87d30b9dc00241884249efc5a76871f7d"
+      },
+      {
+        "file": "research/north-branch-susquehanna-pa-20261203/tunkhannock-to-apple-tree/local-catalog/manager-and-mileage.json",
+        "sha256": "6d5728e169cc597ae0b8adab94c34de9c7d8f75499095231cf78cc31e6e27126"
+      }
+    ],
+    "file": "research/north-branch-susquehanna-pa-20261203/tunkhannock-to-apple-tree/tunkhannock-park-to-tunkhannock/riverfront.geojson",
+    "sha256": "b7f26f9c40c08d0acc492813838e84288a09c9bcef65fc76a006020f8b5d2000",
+    "reviewFile": "research/north-branch-susquehanna-pa-20261203/tunkhannock-to-apple-tree/tunkhannock-park-to-tunkhannock/bank-review.json",
+    "reviewSha256": "0d422e8bd4a4f27d75759d75535df704354fe2a211ffee933eb135c6d499c65c"
+  },
+  "review": {
+    "fullCourse": {
+      "file": "research/north-branch-susquehanna-pa-20261203/tunkhannock-to-apple-tree/tunkhannock-park-to-tunkhannock/course-review.json",
+      "sha256": "cbb67eb2ba6781ef403a555bbcecbe3904dcc6222e2a93f384aaf1b149841c29"
+    },
+    "checkedOn": "2026-12-03",
+    "reviewer": "Float ETA · North Branch imagery and access review",
+    "note": "The dotted line follows the river visible in 2022 aerial imagery. Use the designated launches. Shading shows selected public land. Check the site rules before landing. USDA NAIP, distributed by Microsoft Planetary Computer."
+  },
+  "imageryTraceReview": {
+    "fullCourse": {
+      "file": "research/north-branch-susquehanna-pa-20261203/tunkhannock-to-apple-tree/tunkhannock-park-to-tunkhannock/course-review.json",
+      "sha256": "cbb67eb2ba6781ef403a555bbcecbe3904dcc6222e2a93f384aaf1b149841c29"
+    }
+  },
+  "checks": {
+    "metrics": {
+      "routeMiles": 1.6889,
+      "endpointOffsetsMeters": [
+        106.8,
+        98.8
+      ],
+      "mileageDifferencePercent": 12.59,
+      "maxSegmentMeters": 143.1,
+      "vertices": 23
+    },
+    "issues": [
+      "endpoint-offset-over-100m",
+      "mileage-difference-over-5-percent"
+    ]
+  },
+  "overviewReview": {
+    "signature": "0428ba2e5d11fbf74a1a275c1138eafdc687da87c3d98818b43cb3b93c3290dc",
+    "routeReview": null,
+    "acceptedIssues": {
+      "endpoint-offset-over-100m": "The route shows the reviewed main channel. Approximate riverbank access areas are on a wide channel or beside a gravel bar, and no exact connection is drawn.",
+      "mileage-difference-over-5-percent": "The existing planning distance and the checked channel distance are shown separately."
+    },
+    "note": "The dotted line follows the river visible in 2022 aerial imagery. Use the designated launches. Shading shows selected public land. Check the site rules before landing. USDA NAIP, distributed by Microsoft Planetary Computer.",
+    "connections": {
+      "putIn": {
+        "status": "not-mapped",
+        "note": "Use the signed approach to the named boating facility."
+      },
+      "takeOut": {
+        "status": "not-mapped",
+        "note": "Use the signed approach to the named boating facility."
+      }
+    }
+  }
+}

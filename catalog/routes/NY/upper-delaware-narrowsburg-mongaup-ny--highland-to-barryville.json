@@ -1,0 +1,146 @@
+{
+  "version": 1,
+  "state": "NY",
+  "riverId": "upper-delaware-narrowsburg-mongaup-ny",
+  "sectionId": "highland-to-barryville",
+  "status": "reviewed",
+  "scope": "river-course-overview",
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        -74.93926023692703,
+        41.48334492954293
+      ],
+      [
+        -74.93719752167856,
+        41.48322896616501
+      ],
+      [
+        -74.93435131614012,
+        41.482755771206996
+      ],
+      [
+        -74.93237380028681,
+        41.48206524031591
+      ],
+      [
+        -74.93044533103706,
+        41.48064903399605
+      ],
+      [
+        -74.92789020027585,
+        41.478760764549655
+      ],
+      [
+        -74.92456311409946,
+        41.47712596291663
+      ],
+      [
+        -74.92287492908862,
+        41.47679824237211
+      ],
+      [
+        -74.92133113167648,
+        41.476760963007614
+      ],
+      [
+        -74.91959398330478,
+        41.47694117200056
+      ],
+      [
+        -74.9179775150085,
+        41.47715784342037
+      ],
+      [
+        -74.91619277469954,
+        41.476866240769525
+      ],
+      [
+        -74.91389262988001,
+        41.476292064746254
+      ],
+      [
+        -74.9131732506732,
+        41.47588510545142
+      ]
+    ]
+  },
+  "direction": {
+    "method": "usgs-flow-directed-network",
+    "featureIds": [
+      "26173402",
+      "26173404",
+      "26173410",
+      "26173414"
+    ],
+    "putInOffsetMeters": 75.9479814499018,
+    "takeOutOffsetMeters": 72.14906278662188,
+    "putInSourceStationMeters": 788.4954045542343,
+    "takeOutSourceStationMeters": 567.0851010676796
+  },
+  "source": {
+    "name": "USGS National Hydrography Dataset, high-resolution flowlines",
+    "url": "https://hydro.nationalmap.gov/arcgis/rest/services/nhd/MapServer/6",
+    "checkedOn": "2026-11-24",
+    "streamId": "Delaware River",
+    "evidenceFile": "research/upper-delaware-ny-intake-20261124/sources/delaware-native.json",
+    "sha256": "ef925f2b2021e8447bae350fb4aae87d095e1145145f470617cc71bf4dd57765"
+  },
+  "catalogMiles": 1.5,
+  "features": {
+    "display": true,
+    "landOverlay": false,
+    "distanceEstimate": false,
+    "remainingTime": false
+  },
+  "note": "The course follows the bend on the New York border downstream to the Barryville–Shohola bridge. The agency river-mile locations span about 1.5 miles. The trip chart rounds this to 2 miles. Pins mark approximate access areas. Use signed approaches at the landings.",
+  "review": {
+    "fullCourse": {
+      "file": "research/upper-delaware-ny-intake-20261124/course-review/highland-to-barryville/full-course.json",
+      "sha256": "b9c0e0818c009335551a72b6e51ad3ef8f61d2357b9fd37893dcfc5c358dee55"
+    },
+    "checkedOn": "2026-11-24",
+    "reviewer": "Float ETA Upper Delaware imagery review",
+    "note": "Reviewed source geometry against public imagery and confirmed named landings in downstream order."
+  },
+  "putIn": {
+    "name": "Highland Access",
+    "lat": 41.484027126031556,
+    "lon": -74.93919242424626
+  },
+  "takeOut": {
+    "name": "Barryville Bridge Access",
+    "lat": 41.476404457558715,
+    "lon": -74.91265379423297
+  },
+  "checks": {
+    "metrics": {
+      "routeMiles": 1.5152,
+      "endpointOffsetsMeters": [
+        76.1,
+        72.2
+      ],
+      "mileageDifferencePercent": 1.01,
+      "maxSegmentMeters": 331.5,
+      "vertices": 14
+    },
+    "issues": []
+  },
+  "overviewReview": {
+    "signature": "8d5cfeb13e8a23a70528f9e7fe3e3977476faaf62240430049a5e2442aaa00e0",
+    "acceptedIssues": {},
+    "routeReview": null,
+    "note": "The course follows the bend on the New York border downstream to the Barryville–Shohola bridge. The agency river-mile locations span about 1.5 miles. The trip chart rounds this to 2 miles. Pins mark approximate access areas. Use signed approaches at the landings.",
+    "connections": {
+      "putIn": {
+        "status": "not-mapped",
+        "note": "Follow the signs at the access. The dotted line stays in the main channel."
+      },
+      "takeOut": {
+        "status": "not-mapped",
+        "note": "Follow the signs at the access. The dotted line stays in the main channel."
+      }
+    }
+  }
+}

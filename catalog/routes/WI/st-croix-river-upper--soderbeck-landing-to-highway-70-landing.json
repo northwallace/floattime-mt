@@ -1,0 +1,426 @@
+{
+  "version": 1,
+  "state": "WI",
+  "riverId": "st-croix-river-upper",
+  "sectionId": "soderbeck-landing-to-highway-70-landing",
+  "status": "reviewed",
+  "scope": "river-course-overview",
+  "source": {
+    "name": "OpenStreetMap original river ways",
+    "url": "https://api.openstreetmap.org/api/0.6/map?bbox=-92.82,45.74,-92.74,45.84",
+    "checkedOn": "2026-11-18",
+    "streamId": "St. Croix River — Upper",
+    "evidenceFile": "research/st-croix-short-osm-courses-20261118/sources/soderbeck-raspberry.xml",
+    "sha256": "29905b045492cce129b16e6513fb79b9f8663035f7c8e304b90e35262ba16cb1"
+  },
+  "license": {
+    "name": "ODbL 1.0",
+    "url": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "attribution": "© OpenStreetMap contributors",
+    "attributionUrl": "https://www.openstreetmap.org/copyright"
+  },
+  "putIn": {
+    "name": "Soderbeck Landing (St. Croix NSR)",
+    "lat": 45.823570507694086,
+    "lon": -92.76325264138491
+  },
+  "takeOut": {
+    "name": "Highway 70 Landing (St. Croix NSR)",
+    "lat": 45.773996818946195,
+    "lon": -92.77959116184226
+  },
+  "catalogMiles": 3.9,
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        -92.7641745,
+        45.8230417
+      ],
+      [
+        -92.7634296,
+        45.8212573
+      ],
+      [
+        -92.7628122,
+        45.8189764
+      ],
+      [
+        -92.7620333,
+        45.8176633
+      ],
+      [
+        -92.7608162,
+        45.8166049
+      ],
+      [
+        -92.7598589,
+        45.8156385
+      ],
+      [
+        -92.7591557,
+        45.8139419
+      ],
+      [
+        -92.7588036,
+        45.8135028
+      ],
+      [
+        -92.7584207,
+        45.8130893
+      ],
+      [
+        -92.7577243,
+        45.811651
+      ],
+      [
+        -92.75745,
+        45.81048
+      ],
+      [
+        -92.7570638,
+        45.8094799
+      ],
+      [
+        -92.7569428,
+        45.8084903
+      ],
+      [
+        -92.7573189,
+        45.8068494
+      ],
+      [
+        -92.7578462,
+        45.8053478
+      ],
+      [
+        -92.7590366,
+        45.8031489
+      ],
+      [
+        -92.761182,
+        45.801297
+      ],
+      [
+        -92.7626676,
+        45.8002097
+      ],
+      [
+        -92.7643939,
+        45.7996128
+      ],
+      [
+        -92.766338,
+        45.7990442
+      ],
+      [
+        -92.7682115,
+        45.7980231
+      ],
+      [
+        -92.7699657,
+        45.7970217
+      ],
+      [
+        -92.7710426,
+        45.7959441
+      ],
+      [
+        -92.7724338,
+        45.7944131
+      ],
+      [
+        -92.7741501,
+        45.7921676
+      ],
+      [
+        -92.7752509,
+        45.7910895
+      ],
+      [
+        -92.7758817,
+        45.790233
+      ],
+      [
+        -92.7762335,
+        45.7895683
+      ],
+      [
+        -92.7764163,
+        45.788891
+      ],
+      [
+        -92.7770014,
+        45.7878094
+      ],
+      [
+        -92.7777524,
+        45.7862594
+      ],
+      [
+        -92.7783863,
+        45.7849822
+      ],
+      [
+        -92.7793121,
+        45.7828064
+      ],
+      [
+        -92.7800257,
+        45.7802319
+      ],
+      [
+        -92.7799741,
+        45.7787107
+      ],
+      [
+        -92.7802686,
+        45.776895
+      ],
+      [
+        -92.7807611,
+        45.7747129
+      ]
+    ]
+  },
+  "direction": {
+    "method": "osm-original-river-way-order",
+    "parts": [
+      {
+        "wayId": "1167427075",
+        "wayVersion": 4,
+        "fromNodeIndex": 1,
+        "toNodeIndex": 5
+      },
+      {
+        "wayId": "661321057",
+        "wayVersion": 5,
+        "fromNodeIndex": 0,
+        "toNodeIndex": 25
+      },
+      {
+        "wayId": "474088360",
+        "wayVersion": 7,
+        "fromNodeIndex": 0,
+        "toNodeIndex": 7
+      }
+    ],
+    "clip": {
+      "start": {
+        "segment": 0,
+        "fraction": 0.0
+      },
+      "end": {
+        "segment": 35,
+        "fraction": 1.0
+      }
+    }
+  },
+  "features": {
+    "display": true,
+    "landOverlay": false,
+    "distanceEstimate": false,
+    "remainingTime": false
+  },
+  "note": "Approximate St. Croix River course from original OpenStreetMap nodes. Banks, bars and channels may differ. The line does not identify the navigable channel, hazards or exact shoreline connections. Planning distance and timing are unchanged. The river trace ends about 121 m from the existing Highway 70 landing marker; its shoreline connection is not mapped. The Sandrock Cliffs side channel is not mapped.",
+  "checks": {
+    "metrics": {
+      "routeMiles": 3.8046,
+      "endpointOffsetsMeters": [
+        92.5,
+        120.7
+      ],
+      "mileageDifferencePercent": 2.45,
+      "maxSegmentMeters": 291.6,
+      "vertices": 37
+    },
+    "issues": [
+      "endpoint-offset-over-100m"
+    ]
+  },
+  "osmReview": {
+    "fullCourse": {
+      "file": "research/st-croix-short-osm-courses-20261118/soderbeck-landing-to-highway-70-landing-candidate/full-course-review.json",
+      "sha256": "7bc93347655627b1558d3e677c422c47ee26ac73ae5ee6b8fbee7f2d07c45435"
+    },
+    "parts": [
+      {
+        "part": {
+          "wayId": "1167427075",
+          "wayVersion": 4,
+          "fromNodeIndex": 1,
+          "toNodeIndex": 5
+        },
+        "reason": "Original Saint Croix River node order and joins retained; full selected river corridor and both existing access contexts visually inspected, with NPS map context.",
+        "imageryEvidence": [
+          {
+            "file": "research/st-croix-short-osm-courses-20261118/imagery/soderbeck-landing-to-highway-70-landing-course-1.jpg",
+            "sha256": "b15c0b80a576a8d09303ae332011536ec48e910160ec08fb917650556b27087f"
+          },
+          {
+            "file": "research/st-croix-short-osm-courses-20261118/imagery/soderbeck-landing-to-highway-70-landing-course-2.jpg",
+            "sha256": "c6bc173a970516ffd08fd26948b87d8cc9329544bf44fb4db8aace71467fb241"
+          },
+          {
+            "file": "research/st-croix-short-osm-courses-20261118/imagery/soderbeck-landing-to-highway-70-landing-course-3.jpg",
+            "sha256": "4140f3c66c1801b8225d4a1bb1dd7dc7af91e61c2d189b13ea8815a3685a0b36"
+          },
+          {
+            "file": "research/st-croix-short-osm-courses-20261118/imagery/soderbeck-landing-to-highway-70-landing-course-4.jpg",
+            "sha256": "3adba957a4ed517d93a78379c5251e8508283934522601685f2bc48266897e2f"
+          },
+          {
+            "file": "research/st-croix-short-osm-courses-20261118/imagery/soderbeck-landing-to-highway-70-landing-course-5.jpg",
+            "sha256": "9c228e5d0df29b788ee16332af01f473629dc8d7f6b9d3fc6d705fed48c16ea7"
+          },
+          {
+            "file": "research/st-croix-short-osm-courses-20261118/imagery/soderbeck-landing-to-highway-70-landing-course-6.jpg",
+            "sha256": "681d7f7dd585245fbb4aaec2d293b6d7f769520c0f61ff4604a5a212ace8fb59"
+          },
+          {
+            "file": "research/st-croix-short-osm-courses-20261118/imagery/soderbeck-landing-to-highway-70-landing-course-7.jpg",
+            "sha256": "4ec5d0a078f0b9dcbfd3718a19b3f6da66eb3b8d8b94845797c83eb82d3075be"
+          },
+          {
+            "file": "research/st-croix-short-osm-courses-20261118/imagery/soderbeck-landing-to-highway-70-landing-course-8.jpg",
+            "sha256": "cdeca3371dcdc1466967b5ca168cd54855e0e578ebaf9fa5790d5841b83d942f"
+          },
+          {
+            "file": "research/st-croix-short-osm-courses-20261118/imagery/soderbeck-landing-to-highway-70-landing-putIn.jpg",
+            "sha256": "43f3bb97b61f76f550723dc487a3625a251005c737f7e270a74107df6d65b464"
+          },
+          {
+            "file": "research/st-croix-short-osm-courses-20261118/imagery/soderbeck-landing-to-highway-70-landing-takeOut.jpg",
+            "sha256": "bd59328692e0fc26a04cdaa3dbbd642ff72cb2a5be0b2b568dc86090afc45b2b"
+          }
+        ]
+      },
+      {
+        "part": {
+          "wayId": "661321057",
+          "wayVersion": 5,
+          "fromNodeIndex": 0,
+          "toNodeIndex": 25
+        },
+        "reason": "Original Saint Croix River node order and joins retained; full selected river corridor and both existing access contexts visually inspected, with NPS map context.",
+        "imageryEvidence": [
+          {
+            "file": "research/st-croix-short-osm-courses-20261118/imagery/soderbeck-landing-to-highway-70-landing-course-1.jpg",
+            "sha256": "b15c0b80a576a8d09303ae332011536ec48e910160ec08fb917650556b27087f"
+          },
+          {
+            "file": "research/st-croix-short-osm-courses-20261118/imagery/soderbeck-landing-to-highway-70-landing-course-2.jpg",
+            "sha256": "c6bc173a970516ffd08fd26948b87d8cc9329544bf44fb4db8aace71467fb241"
+          },
+          {
+            "file": "research/st-croix-short-osm-courses-20261118/imagery/soderbeck-landing-to-highway-70-landing-course-3.jpg",
+            "sha256": "4140f3c66c1801b8225d4a1bb1dd7dc7af91e61c2d189b13ea8815a3685a0b36"
+          },
+          {
+            "file": "research/st-croix-short-osm-courses-20261118/imagery/soderbeck-landing-to-highway-70-landing-course-4.jpg",
+            "sha256": "3adba957a4ed517d93a78379c5251e8508283934522601685f2bc48266897e2f"
+          },
+          {
+            "file": "research/st-croix-short-osm-courses-20261118/imagery/soderbeck-landing-to-highway-70-landing-course-5.jpg",
+            "sha256": "9c228e5d0df29b788ee16332af01f473629dc8d7f6b9d3fc6d705fed48c16ea7"
+          },
+          {
+            "file": "research/st-croix-short-osm-courses-20261118/imagery/soderbeck-landing-to-highway-70-landing-course-6.jpg",
+            "sha256": "681d7f7dd585245fbb4aaec2d293b6d7f769520c0f61ff4604a5a212ace8fb59"
+          },
+          {
+            "file": "research/st-croix-short-osm-courses-20261118/imagery/soderbeck-landing-to-highway-70-landing-course-7.jpg",
+            "sha256": "4ec5d0a078f0b9dcbfd3718a19b3f6da66eb3b8d8b94845797c83eb82d3075be"
+          },
+          {
+            "file": "research/st-croix-short-osm-courses-20261118/imagery/soderbeck-landing-to-highway-70-landing-course-8.jpg",
+            "sha256": "cdeca3371dcdc1466967b5ca168cd54855e0e578ebaf9fa5790d5841b83d942f"
+          },
+          {
+            "file": "research/st-croix-short-osm-courses-20261118/imagery/soderbeck-landing-to-highway-70-landing-putIn.jpg",
+            "sha256": "43f3bb97b61f76f550723dc487a3625a251005c737f7e270a74107df6d65b464"
+          },
+          {
+            "file": "research/st-croix-short-osm-courses-20261118/imagery/soderbeck-landing-to-highway-70-landing-takeOut.jpg",
+            "sha256": "bd59328692e0fc26a04cdaa3dbbd642ff72cb2a5be0b2b568dc86090afc45b2b"
+          }
+        ]
+      },
+      {
+        "part": {
+          "wayId": "474088360",
+          "wayVersion": 7,
+          "fromNodeIndex": 0,
+          "toNodeIndex": 7
+        },
+        "reason": "Original Saint Croix River node order and joins retained; full selected river corridor and both existing access contexts visually inspected, with NPS map context.",
+        "imageryEvidence": [
+          {
+            "file": "research/st-croix-short-osm-courses-20261118/imagery/soderbeck-landing-to-highway-70-landing-course-1.jpg",
+            "sha256": "b15c0b80a576a8d09303ae332011536ec48e910160ec08fb917650556b27087f"
+          },
+          {
+            "file": "research/st-croix-short-osm-courses-20261118/imagery/soderbeck-landing-to-highway-70-landing-course-2.jpg",
+            "sha256": "c6bc173a970516ffd08fd26948b87d8cc9329544bf44fb4db8aace71467fb241"
+          },
+          {
+            "file": "research/st-croix-short-osm-courses-20261118/imagery/soderbeck-landing-to-highway-70-landing-course-3.jpg",
+            "sha256": "4140f3c66c1801b8225d4a1bb1dd7dc7af91e61c2d189b13ea8815a3685a0b36"
+          },
+          {
+            "file": "research/st-croix-short-osm-courses-20261118/imagery/soderbeck-landing-to-highway-70-landing-course-4.jpg",
+            "sha256": "3adba957a4ed517d93a78379c5251e8508283934522601685f2bc48266897e2f"
+          },
+          {
+            "file": "research/st-croix-short-osm-courses-20261118/imagery/soderbeck-landing-to-highway-70-landing-course-5.jpg",
+            "sha256": "9c228e5d0df29b788ee16332af01f473629dc8d7f6b9d3fc6d705fed48c16ea7"
+          },
+          {
+            "file": "research/st-croix-short-osm-courses-20261118/imagery/soderbeck-landing-to-highway-70-landing-course-6.jpg",
+            "sha256": "681d7f7dd585245fbb4aaec2d293b6d7f769520c0f61ff4604a5a212ace8fb59"
+          },
+          {
+            "file": "research/st-croix-short-osm-courses-20261118/imagery/soderbeck-landing-to-highway-70-landing-course-7.jpg",
+            "sha256": "4ec5d0a078f0b9dcbfd3718a19b3f6da66eb3b8d8b94845797c83eb82d3075be"
+          },
+          {
+            "file": "research/st-croix-short-osm-courses-20261118/imagery/soderbeck-landing-to-highway-70-landing-course-8.jpg",
+            "sha256": "cdeca3371dcdc1466967b5ca168cd54855e0e578ebaf9fa5790d5841b83d942f"
+          },
+          {
+            "file": "research/st-croix-short-osm-courses-20261118/imagery/soderbeck-landing-to-highway-70-landing-putIn.jpg",
+            "sha256": "43f3bb97b61f76f550723dc487a3625a251005c737f7e270a74107df6d65b464"
+          },
+          {
+            "file": "research/st-croix-short-osm-courses-20261118/imagery/soderbeck-landing-to-highway-70-landing-takeOut.jpg",
+            "sha256": "bd59328692e0fc26a04cdaa3dbbd642ff72cb2a5be0b2b568dc86090afc45b2b"
+          }
+        ]
+      }
+    ]
+  },
+  "review": {
+    "checkedOn": "2026-11-18",
+    "reviewer": "Float ETA native-source/full imagery and DNR/NPS facility/map review",
+    "evidenceFile": "research/st-croix-short-osm-courses-20261118/decisions.json",
+    "note": "Full selected course and endpoint contexts reviewed; approximate river-course display only."
+  },
+  "overviewReview": {
+    "signature": "6425c9810765a00150da2998a930b330e37ca43fa2990be604722dbb42c17047",
+    "acceptedIssues": {
+      "endpoint-offset-over-100m": "Existing agency landing markers are about100–121m from the river trace ends within this wide corridor. Both endpoint contexts are inspected. Preserve their original verified bank coordinates and review dates; no exact shoreline connector or timing capability is approved."
+    },
+    "routeReview": null,
+    "note": "Approximate St. Croix River course from original OpenStreetMap nodes. Banks, bars and channels may differ. The line does not identify the navigable channel, hazards or exact shoreline connections. Planning distance and timing are unchanged. The river trace ends about 121 m from the existing Highway 70 landing marker; its shoreline connection is not mapped. The Sandrock Cliffs side channel is not mapped.",
+    "connections": {
+      "putIn": {
+        "status": "not-mapped",
+        "note": "Existing agency facility coordinates retained. No exact shoreline, parking, carry or navigation connection is mapped."
+      },
+      "takeOut": {
+        "status": "not-mapped",
+        "note": "Existing agency facility coordinates retained. No exact shoreline, parking, carry or navigation connection is mapped."
+      }
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "sac-river",
+  "name": "Sac River — Blackjack to Highway 82",
+  "state": "MO",
+  "timezone": "America/Chicago",
+  "lon": -93.74440632087097,
+  "lat": 37.884592316594805,
+  "blurb": "Follow the lower Sac from the Blackjack conservation area to the Sac arm of Truman Reservoir. The take-out sits just downstream of the Highway 82 bridge.",
+  "gauge": "06919900",
+  "gaugeName": "Sac River near Caplinger Mills, MO",
+  "gaugeRelationship": "same-river-reference",
+  "refFlowCfs": null,
+  "refSpeedMph": null,
+  "gaugeContext": {
+    "status": "context-only",
+    "sourceName": "USGS · Sac River near Caplinger Mills",
+    "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-06919900/",
+    "checkedOn": "2026-11-28",
+    "note": "The gauge measures the Sac upstream. Stockton releases and Truman Reservoir backwater affect current along this stretch."
+  },
+  "timing": {
+    "mode": "unavailable",
+    "note": "Travel time on this stretch has yet to be calibrated across dam releases and reservoir levels."
+  },
+  "sections": [
+    {
+      "id": "blackjack-to-highway82",
+      "putIn": "Blackjack Access",
+      "takeOut": "Sac River Access at Highway 82",
+      "putInAccessId": "acc-e200ee43459e5c508d76",
+      "takeOutAccessId": "acc-3c93c66efe5c5530a4a5",
+      "miles": 17.0,
+      "difficulty": "Not rated",
+      "notes": "Start near the mouth of Brush Creek. The Sac passes wooded islands and gravel bars before it widens into the Truman Reservoir backwater. Look for the Highway 82 ramp just past the bridge on the north bank.",
+      "notices": [
+        {
+          "title": "Stockton releases and shallow bars",
+          "text": "Stockton Dam operations can change river levels quickly. At low water, long gravel bars emerge on the approach to Highway 82. Check conditions at both ramps before launching.",
+          "sourceUrl": "https://mdc.mo.gov/sites/default/files/2020-12/2017%20St%20Clair%20County%20River%20Accesses%20Area%20Plan.pdf",
+          "sourceName": "Missouri Department of Conservation",
+          "checkedOn": "2026-11-28"
+        }
+      ]
+    }
+  ]
+}

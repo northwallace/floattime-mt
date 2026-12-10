@@ -41,7 +41,7 @@
       "takeOut": "Fort Osage County Park (Jackson County)",
       "miles": 3.9,
       "difficulty": "Not rated (no agency rating found)",
-      "notes": "Put-in Cooley Lake Conservation Area: exact agency access pin. Take-out Fort Osage County Park: exact agency access pin. Lower Missouri River (water-trail safety page): large barges travel the channel marked by navigation markers and cannot steer around canoes or kayaks — move to the side and wait. Missouri law: no glass beverage containers on canoes, kayaks or tubes; keep food and drink in a sealed non-glass cooler; carry a closable trash bag affixed to the boat; children under 7 wear life jackets. Banks and gravel bars beside private land may be private — use public accesses. Mileage: preliminary, measured along USGS river geometry (no agency mileage found).",
+      "notes": "Put-in Cooley Lake Conservation Area: exact agency access pin. Take-out Fort Osage County Park: approximate access location. Follow the signed ramp. Lower Missouri River (water-trail safety page): large barges travel the channel marked by navigation markers and cannot steer around canoes or kayaks — move to the side and wait. Missouri law: no glass beverage containers on canoes, kayaks or tubes; keep food and drink in a sealed non-glass cooler; carry a closable trash bag affixed to the boat; children under 7 wear life jackets. Banks and gravel bars beside private land may be private — use public accesses. Mileage: preliminary, measured along USGS river geometry (no agency mileage found).",
       "putInAccessId": "acc-aa65024361075905b502",
       "takeOutAccessId": "acc-fb94e5d312a4579ea03d"
     },
@@ -49,51 +49,150 @@
       "id": "fort-osage-county-park-to-lexington-riverfront-park",
       "putIn": "Fort Osage County Park (Jackson County)",
       "takeOut": "Lexington Riverfront Park",
-      "miles": 20.4,
+      "miles": 20.8,
       "difficulty": "Not rated (no agency rating found)",
-      "notes": "Put-in Fort Osage County Park: exact agency access pin. Take-out Lexington Riverfront Park: exact agency access pin. Lower Missouri River (water-trail safety page): large barges travel the channel marked by navigation markers and cannot steer around canoes or kayaks — move to the side and wait. Missouri law: no glass beverage containers on canoes, kayaks or tubes; keep food and drink in a sealed non-glass cooler; carry a closable trash bag affixed to the boat; children under 7 wear life jackets. Banks and gravel bars beside private land may be private — use public accesses. Mileage: preliminary, measured along USGS river geometry (no agency mileage found).",
+      "notes": "Put-in Fort Osage County Park: approximate access location. Follow the signed ramp. Take-out Lexington Riverfront Park: exact agency access pin. Lower Missouri River (water-trail safety page): large barges travel the channel marked by navigation markers and cannot steer around canoes or kayaks — move to the side and wait. Missouri law: no glass beverage containers on canoes, kayaks or tubes; keep food and drink in a sealed non-glass cooler; carry a closable trash bag affixed to the boat; children under 7 wear life jackets. Banks and gravel bars beside private land may be private — use public accesses.",
       "putInAccessId": "acc-fb94e5d312a4579ea03d",
-      "takeOutAccessId": "acc-6d34942e6f0f5be3a5ee"
+      "takeOutAccessId": "acc-6d34942e6f0f5be3a5ee",
+      "distanceEvidence": {
+        "method": "published-guide-miles",
+        "sourceName": "Missouri River Water Trail Access Points",
+        "sourceUrl": "https://data.mo.gov/d/a8ys-t8hd",
+        "checkedOn": "2026-11-24",
+        "streamId": "missouri-river-mr340",
+        "measureDirection": "decreases-downstream",
+        "note": "Planning distance is the difference between published river miles at the two named ramps. Actual travel varies with channel choice.",
+        "putIn": {
+          "name": "Fort Osage County Park (Jackson County)",
+          "riverMile": 337.2,
+          "sourceLocation": "Fort Osage"
+        },
+        "takeOut": {
+          "name": "Lexington Riverfront Park",
+          "riverMile": 316.4,
+          "sourceLocation": "Lexington"
+        }
+      }
     },
     {
       "id": "lexington-riverfront-park-to-miami-access",
       "putIn": "Lexington Riverfront Park",
       "takeOut": "Miami Access",
-      "miles": 52.4,
+      "miles": 53.6,
       "difficulty": "Not rated (no agency rating found)",
-      "notes": "Put-in Lexington Riverfront Park: exact agency access pin. Take-out Miami Access: exact agency access pin. Lower Missouri River (water-trail safety page): large barges travel the channel marked by navigation markers and cannot steer around canoes or kayaks — move to the side and wait. Missouri law: no glass beverage containers on canoes, kayaks or tubes; keep food and drink in a sealed non-glass cooler; carry a closable trash bag affixed to the boat; children under 7 wear life jackets. Banks and gravel bars beside private land may be private — use public accesses. Mileage: preliminary, measured along USGS river geometry (no agency mileage found).",
+      "notes": "Put-in Lexington Riverfront Park: exact agency access pin. Take-out Miami Access: exact agency access pin. Lower Missouri River (water-trail safety page): large barges travel the channel marked by navigation markers and cannot steer around canoes or kayaks — move to the side and wait. Missouri law: no glass beverage containers on canoes, kayaks or tubes; keep food and drink in a sealed non-glass cooler; carry a closable trash bag affixed to the boat; children under 7 wear life jackets. Banks and gravel bars beside private land may be private — use public accesses.",
       "putInAccessId": "acc-6d34942e6f0f5be3a5ee",
-      "takeOutAccessId": "acc-26856ffb70db5ddb9e60"
+      "takeOutAccessId": "acc-26856ffb70db5ddb9e60",
+      "distanceEvidence": {
+        "method": "published-guide-miles",
+        "sourceName": "U.S. Army Corps of Engineers, Missouri River Boat Ramp Index",
+        "sourceUrl": "https://www.govinfo.gov/content/pkg/GOVPUB-D103-PURL-gpo214403/pdf/GOVPUB-D103-PURL-gpo214403.pdf",
+        "checkedOn": "2026-11-24",
+        "streamId": "missouri-river-mr340",
+        "measureDirection": "decreases-downstream",
+        "note": "Distance between the two named river-mile locations. Travel distance can vary with channel choice.",
+        "putIn": {
+          "name": "Lexington Riverfront Park",
+          "riverMile": 316.4,
+          "sourceLocation": "Lexington Riverfront Park",
+          "sourceUrl": "https://www.govinfo.gov/content/pkg/GOVPUB-D103-PURL-gpo214403/pdf/GOVPUB-D103-PURL-gpo214403.pdf"
+        },
+        "takeOut": {
+          "name": "Miami Access",
+          "riverMile": 262.8,
+          "sourceLocation": "Miami",
+          "sourceUrl": "https://www.govinfo.gov/content/pkg/GOVPUB-D103-PURL-gpo214403/pdf/GOVPUB-D103-PURL-gpo214403.pdf"
+        }
+      }
     },
     {
       "id": "miami-access-to-dalton-bottoms-access",
       "putIn": "Miami Access",
       "takeOut": "Dalton Bottoms Access",
-      "miles": 23.4,
+      "miles": 23.8,
       "difficulty": "Not rated (no agency rating found)",
-      "notes": "Put-in Miami Access: exact agency access pin. Take-out Dalton Bottoms Access: exact agency access pin. Lower Missouri River (water-trail safety page): large barges travel the channel marked by navigation markers and cannot steer around canoes or kayaks — move to the side and wait. Missouri law: no glass beverage containers on canoes, kayaks or tubes; keep food and drink in a sealed non-glass cooler; carry a closable trash bag affixed to the boat; children under 7 wear life jackets. Banks and gravel bars beside private land may be private — use public accesses. Mileage: preliminary, measured along USGS river geometry (no agency mileage found).",
+      "notes": "Put-in Miami Access: exact agency access pin. Take-out Dalton Bottoms Access: exact agency access pin. Lower Missouri River (water-trail safety page): large barges travel the channel marked by navigation markers and cannot steer around canoes or kayaks — move to the side and wait. Missouri law: no glass beverage containers on canoes, kayaks or tubes; keep food and drink in a sealed non-glass cooler; carry a closable trash bag affixed to the boat; children under 7 wear life jackets. Banks and gravel bars beside private land may be private — use public accesses.",
       "putInAccessId": "acc-26856ffb70db5ddb9e60",
-      "takeOutAccessId": "acc-abfd2f1104985a63b18f"
+      "takeOutAccessId": "acc-abfd2f1104985a63b18f",
+      "distanceEvidence": {
+        "method": "published-guide-miles",
+        "sourceName": "Missouri River Water Trail Access Points",
+        "sourceUrl": "https://data.mo.gov/d/a8ys-t8hd",
+        "checkedOn": "2026-11-24",
+        "streamId": "missouri-river-mr340",
+        "measureDirection": "decreases-downstream",
+        "note": "Planning distance is the difference between published river miles at the two named ramps. Actual travel varies with channel choice.",
+        "putIn": {
+          "name": "Miami Access",
+          "riverMile": 262.9,
+          "sourceLocation": "Miami Riverfront Park"
+        },
+        "takeOut": {
+          "name": "Dalton Bottoms Access",
+          "riverMile": 239.1,
+          "sourceLocation": "Dalton Access"
+        }
+      }
     },
     {
       "id": "dalton-bottoms-access-to-stump-island-park-access",
       "putIn": "Dalton Bottoms Access",
       "takeOut": "Stump Island Park Access",
-      "miles": 12.7,
+      "miles": 12.9,
       "difficulty": "Not rated (no agency rating found)",
-      "notes": "Put-in Dalton Bottoms Access: exact agency access pin. Take-out Stump Island Park Access: exact agency access pin. Lower Missouri River (water-trail safety page): large barges travel the channel marked by navigation markers and cannot steer around canoes or kayaks — move to the side and wait. Missouri law: no glass beverage containers on canoes, kayaks or tubes; keep food and drink in a sealed non-glass cooler; carry a closable trash bag affixed to the boat; children under 7 wear life jackets. Banks and gravel bars beside private land may be private — use public accesses. Mileage: preliminary, measured along USGS river geometry (no agency mileage found).",
+      "notes": "Put-in Dalton Bottoms Access: exact agency access pin. Take-out Stump Island Park Access: exact agency access pin. Lower Missouri River (water-trail safety page): large barges travel the channel marked by navigation markers and cannot steer around canoes or kayaks — move to the side and wait. Missouri law: no glass beverage containers on canoes, kayaks or tubes; keep food and drink in a sealed non-glass cooler; carry a closable trash bag affixed to the boat; children under 7 wear life jackets. Banks and gravel bars beside private land may be private — use public accesses.",
       "putInAccessId": "acc-abfd2f1104985a63b18f",
-      "takeOutAccessId": "acc-9655d00578bc5b99b21f"
+      "takeOutAccessId": "acc-9655d00578bc5b99b21f",
+      "distanceEvidence": {
+        "method": "published-guide-miles",
+        "sourceName": "Missouri River Water Trail Access Points",
+        "sourceUrl": "https://data.mo.gov/d/a8ys-t8hd",
+        "checkedOn": "2026-11-24",
+        "streamId": "missouri-river-mr340",
+        "measureDirection": "decreases-downstream",
+        "note": "Planning distance is the difference between published river miles at the two named ramps. Actual travel varies with channel choice.",
+        "putIn": {
+          "name": "Dalton Bottoms Access",
+          "riverMile": 239.1,
+          "sourceLocation": "Dalton Access"
+        },
+        "takeOut": {
+          "name": "Stump Island Park Access",
+          "riverMile": 226.2,
+          "sourceLocation": "Stump Island at Glascow"
+        }
+      }
     },
     {
       "id": "stump-island-park-access-to-franklin-island-conservation-area",
       "putIn": "Stump Island Park Access",
       "takeOut": "Franklin Island Conservation Area",
-      "miles": 30.7,
+      "miles": 30.9,
       "difficulty": "Not rated (no agency rating found)",
-      "notes": "Put-in Stump Island Park Access: exact agency access pin. Take-out Franklin Island Conservation Area: exact agency access pin. Lower Missouri River (water-trail safety page): large barges travel the channel marked by navigation markers and cannot steer around canoes or kayaks — move to the side and wait. Missouri law: no glass beverage containers on canoes, kayaks or tubes; keep food and drink in a sealed non-glass cooler; carry a closable trash bag affixed to the boat; children under 7 wear life jackets. Banks and gravel bars beside private land may be private — use public accesses. Mileage: preliminary, measured along USGS river geometry (no agency mileage found).",
+      "notes": "Put-in Stump Island Park Access: exact agency access pin. Take-out Franklin Island Conservation Area: exact agency access pin. Lower Missouri River (water-trail safety page): large barges travel the channel marked by navigation markers and cannot steer around canoes or kayaks — move to the side and wait. Missouri law: no glass beverage containers on canoes, kayaks or tubes; keep food and drink in a sealed non-glass cooler; carry a closable trash bag affixed to the boat; children under 7 wear life jackets. Banks and gravel bars beside private land may be private — use public accesses.",
       "putInAccessId": "acc-9655d00578bc5b99b21f",
-      "takeOutAccessId": "acc-3ebdfb2748e2585f9c40"
+      "takeOutAccessId": "acc-3ebdfb2748e2585f9c40",
+      "distanceEvidence": {
+        "method": "published-guide-miles",
+        "sourceName": "U.S. Army Corps of Engineers, Missouri River Boat Ramp Index",
+        "sourceUrl": "https://www.govinfo.gov/content/pkg/GOVPUB-D103-PURL-gpo214403/pdf/GOVPUB-D103-PURL-gpo214403.pdf",
+        "checkedOn": "2026-11-24",
+        "streamId": "missouri-river-mr340",
+        "measureDirection": "decreases-downstream",
+        "note": "Distance between the two named river-mile locations. Travel distance can vary with channel choice.",
+        "putIn": {
+          "name": "Stump Island Park Access",
+          "riverMile": 226.1,
+          "sourceLocation": "Stump Island",
+          "sourceUrl": "https://www.govinfo.gov/content/pkg/GOVPUB-D103-PURL-gpo214403/pdf/GOVPUB-D103-PURL-gpo214403.pdf"
+        },
+        "takeOut": {
+          "name": "Franklin Island Conservation Area",
+          "riverMile": 195.2,
+          "sourceLocation": "Franklin Island",
+          "sourceUrl": "https://www.govinfo.gov/content/pkg/GOVPUB-D103-PURL-gpo214403/pdf/GOVPUB-D103-PURL-gpo214403.pdf"
+        }
+      }
     },
     {
       "id": "franklin-island-conservation-area-to-taylors-landing-access",
@@ -109,41 +208,121 @@
       "id": "taylors-landing-access-to-hartsburg-access",
       "putIn": "Taylors Landing Access",
       "takeOut": "Hartsburg Access",
-      "miles": 24.3,
+      "miles": 24.2,
       "difficulty": "Not rated (no agency rating found)",
-      "notes": "Put-in Taylors Landing Access: exact agency access pin. Take-out Hartsburg Access: exact agency access pin. Lower Missouri River (water-trail safety page): large barges travel the channel marked by navigation markers and cannot steer around canoes or kayaks — move to the side and wait. Missouri law: no glass beverage containers on canoes, kayaks or tubes; keep food and drink in a sealed non-glass cooler; carry a closable trash bag affixed to the boat; children under 7 wear life jackets. Banks and gravel bars beside private land may be private — use public accesses. Mileage: preliminary, measured along USGS river geometry (no agency mileage found).",
+      "notes": "Put-in Taylors Landing Access: exact agency access pin. Take-out Hartsburg Access: exact agency access pin. Lower Missouri River (water-trail safety page): large barges travel the channel marked by navigation markers and cannot steer around canoes or kayaks — move to the side and wait. Missouri law: no glass beverage containers on canoes, kayaks or tubes; keep food and drink in a sealed non-glass cooler; carry a closable trash bag affixed to the boat; children under 7 wear life jackets. Banks and gravel bars beside private land may be private — use public accesses.",
       "putInAccessId": "acc-7301beb4a68355739d8e",
-      "takeOutAccessId": "acc-8141da5c86c15221a449"
+      "takeOutAccessId": "acc-8141da5c86c15221a449",
+      "distanceEvidence": {
+        "method": "published-guide-miles",
+        "sourceName": "Missouri Department of Conservation relocation assessment and Army Corps boat ramp index",
+        "sourceUrl": "https://mdc.mo.gov/sites/default/files/mdcd7/downloads/TaylorsLandingEA.pdf",
+        "checkedOn": "2026-11-24",
+        "streamId": "missouri-river-mr340",
+        "measureDirection": "decreases-downstream",
+        "note": "MDC places the replacement put-in near mile 184. The Army Corps lists Hartsburg at mile 159.8. The planning distance is approximate.",
+        "putIn": {
+          "name": "Taylors Landing Access",
+          "riverMile": 184,
+          "sourceLocation": "Replacement site, approximately river mile 184",
+          "sourceUrl": "https://mdc.mo.gov/sites/default/files/mdcd7/downloads/TaylorsLandingEA.pdf"
+        },
+        "takeOut": {
+          "name": "Hartsburg Access",
+          "riverMile": 159.8,
+          "sourceLocation": "Hartsburg",
+          "sourceUrl": "https://www.govinfo.gov/content/pkg/GOVPUB-D103-PURL-gpo214403/pdf/GOVPUB-D103-PURL-gpo214403.pdf"
+        }
+      }
     },
     {
       "id": "hartsburg-access-to-carl-r-noren-access",
       "putIn": "Hartsburg Access",
       "takeOut": "Carl R. Noren Access (Jefferson City)",
-      "miles": 15.6,
+      "miles": 15.8,
       "difficulty": "Not rated (no agency rating found)",
-      "notes": "Put-in Hartsburg Access: exact agency access pin. Take-out Carl R. Noren Access: exact agency access pin. Lower Missouri River (water-trail safety page): large barges travel the channel marked by navigation markers and cannot steer around canoes or kayaks — move to the side and wait. Missouri law: no glass beverage containers on canoes, kayaks or tubes; keep food and drink in a sealed non-glass cooler; carry a closable trash bag affixed to the boat; children under 7 wear life jackets. Banks and gravel bars beside private land may be private — use public accesses. Mileage: preliminary, measured along USGS river geometry (no agency mileage found).",
+      "notes": "Put-in Hartsburg Access: exact agency access pin. Take-out Carl R. Noren Access: exact agency access pin. Lower Missouri River (water-trail safety page): large barges travel the channel marked by navigation markers and cannot steer around canoes or kayaks — move to the side and wait. Missouri law: no glass beverage containers on canoes, kayaks or tubes; keep food and drink in a sealed non-glass cooler; carry a closable trash bag affixed to the boat; children under 7 wear life jackets. Banks and gravel bars beside private land may be private — use public accesses.",
       "putInAccessId": "acc-8141da5c86c15221a449",
-      "takeOutAccessId": "acc-16ec96252b0b5cc790a9"
+      "takeOutAccessId": "acc-16ec96252b0b5cc790a9",
+      "distanceEvidence": {
+        "method": "published-guide-miles",
+        "sourceName": "Missouri River Water Trail Access Points",
+        "sourceUrl": "https://data.mo.gov/d/a8ys-t8hd",
+        "checkedOn": "2026-11-24",
+        "streamId": "missouri-river-mr340",
+        "measureDirection": "decreases-downstream",
+        "note": "Planning distance is the difference between published river miles at the two named ramps. Actual travel varies with channel choice.",
+        "putIn": {
+          "name": "Hartsburg Access",
+          "riverMile": 159.8,
+          "sourceLocation": "Ramp at Hartsburg"
+        },
+        "takeOut": {
+          "name": "Carl R. Noren Access (Jefferson City)",
+          "riverMile": 144.0,
+          "sourceLocation": "Noren Access"
+        }
+      }
     },
     {
       "id": "carl-r-noren-access-to-chamois-access",
       "putIn": "Carl R. Noren Access (Jefferson City)",
       "takeOut": "Chamois Access",
-      "miles": 25.6,
+      "miles": 26.1,
       "difficulty": "Not rated (no agency rating found)",
-      "notes": "Put-in Carl R. Noren Access: exact agency access pin. Take-out Chamois Access: exact agency access pin. Lower Missouri River (water-trail safety page): large barges travel the channel marked by navigation markers and cannot steer around canoes or kayaks — move to the side and wait. Missouri law: no glass beverage containers on canoes, kayaks or tubes; keep food and drink in a sealed non-glass cooler; carry a closable trash bag affixed to the boat; children under 7 wear life jackets. Banks and gravel bars beside private land may be private — use public accesses. Mileage: preliminary, measured along USGS river geometry (no agency mileage found).",
+      "notes": "Put-in Carl R. Noren Access: exact agency access pin. Take-out Chamois Access: exact agency access pin. Lower Missouri River (water-trail safety page): large barges travel the channel marked by navigation markers and cannot steer around canoes or kayaks — move to the side and wait. Missouri law: no glass beverage containers on canoes, kayaks or tubes; keep food and drink in a sealed non-glass cooler; carry a closable trash bag affixed to the boat; children under 7 wear life jackets. Banks and gravel bars beside private land may be private — use public accesses.",
       "putInAccessId": "acc-16ec96252b0b5cc790a9",
-      "takeOutAccessId": "acc-da9baaa4543359efb8dc"
+      "takeOutAccessId": "acc-da9baaa4543359efb8dc",
+      "distanceEvidence": {
+        "method": "published-guide-miles",
+        "sourceName": "U.S. Army Corps of Engineers, Missouri River Boat Ramp Index",
+        "sourceUrl": "https://www.govinfo.gov/content/pkg/GOVPUB-D103-PURL-gpo214403/pdf/GOVPUB-D103-PURL-gpo214403.pdf",
+        "checkedOn": "2026-11-24",
+        "streamId": "missouri-river-mr340",
+        "measureDirection": "decreases-downstream",
+        "note": "Distance between the two named river-mile locations. Travel distance can vary with channel choice.",
+        "putIn": {
+          "name": "Carl R. Noren Access (Jefferson City)",
+          "riverMile": 144.0,
+          "sourceLocation": "Noren",
+          "sourceUrl": "https://www.govinfo.gov/content/pkg/GOVPUB-D103-PURL-gpo214403/pdf/GOVPUB-D103-PURL-gpo214403.pdf"
+        },
+        "takeOut": {
+          "name": "Chamois Access",
+          "riverMile": 117.9,
+          "sourceLocation": "Chamois",
+          "sourceUrl": "https://www.govinfo.gov/content/pkg/GOVPUB-D103-PURL-gpo214403/pdf/GOVPUB-D103-PURL-gpo214403.pdf"
+        }
+      }
     },
     {
       "id": "chamois-access-to-hermann-riverfront-park",
       "putIn": "Chamois Access",
       "takeOut": "Hermann Riverfront Park",
-      "miles": 19.9,
+      "miles": 20.2,
       "difficulty": "Not rated (no agency rating found)",
-      "notes": "Put-in Chamois Access: exact agency access pin. Take-out Hermann Riverfront Park: exact agency access pin. Lower Missouri River (water-trail safety page): large barges travel the channel marked by navigation markers and cannot steer around canoes or kayaks — move to the side and wait. Missouri law: no glass beverage containers on canoes, kayaks or tubes; keep food and drink in a sealed non-glass cooler; carry a closable trash bag affixed to the boat; children under 7 wear life jackets. Banks and gravel bars beside private land may be private — use public accesses. Mileage: preliminary, measured along USGS river geometry (no agency mileage found).",
+      "notes": "Put-in Chamois Access: exact agency access pin. Take-out Hermann Riverfront Park: exact agency access pin. Lower Missouri River (water-trail safety page): large barges travel the channel marked by navigation markers and cannot steer around canoes or kayaks — move to the side and wait. Missouri law: no glass beverage containers on canoes, kayaks or tubes; keep food and drink in a sealed non-glass cooler; carry a closable trash bag affixed to the boat; children under 7 wear life jackets. Banks and gravel bars beside private land may be private — use public accesses.",
       "putInAccessId": "acc-da9baaa4543359efb8dc",
-      "takeOutAccessId": "acc-9d3b55151bac54c58090"
+      "takeOutAccessId": "acc-9d3b55151bac54c58090",
+      "distanceEvidence": {
+        "method": "published-guide-miles",
+        "sourceName": "U.S. Army Corps of Engineers, Missouri River Boat Ramp Index",
+        "sourceUrl": "https://www.govinfo.gov/content/pkg/GOVPUB-D103-PURL-gpo214403/pdf/GOVPUB-D103-PURL-gpo214403.pdf",
+        "checkedOn": "2026-11-24",
+        "streamId": "missouri-river-mr340",
+        "measureDirection": "decreases-downstream",
+        "note": "Distance between named ramps in the Army Corps boat ramp index. Travel distance can vary with channel choice.",
+        "putIn": {
+          "name": "Chamois Access",
+          "sourceLocation": "Chamois",
+          "riverMile": 117.9
+        },
+        "takeOut": {
+          "name": "Hermann Riverfront Park",
+          "sourceLocation": "Hermann Riverfront Park",
+          "riverMile": 97.7
+        }
+      }
     },
     {
       "id": "hermann-riverfront-park-to-new-haven-access",
@@ -151,49 +330,157 @@
       "takeOut": "New Haven Access",
       "miles": 16.3,
       "difficulty": "Not rated (no agency rating found)",
-      "notes": "Put-in Hermann Riverfront Park: exact agency access pin. Take-out New Haven Access: exact agency access pin. Lower Missouri River (water-trail safety page): large barges travel the channel marked by navigation markers and cannot steer around canoes or kayaks — move to the side and wait. Missouri law: no glass beverage containers on canoes, kayaks or tubes; keep food and drink in a sealed non-glass cooler; carry a closable trash bag affixed to the boat; children under 7 wear life jackets. Banks and gravel bars beside private land may be private — use public accesses. Mileage: preliminary, measured along USGS river geometry (no agency mileage found).",
+      "notes": "Put-in Hermann Riverfront Park: exact agency access pin. Take-out New Haven Access: exact agency access pin. Lower Missouri River (water-trail safety page): large barges travel the channel marked by navigation markers and cannot steer around canoes or kayaks — move to the side and wait. Missouri law: no glass beverage containers on canoes, kayaks or tubes; keep food and drink in a sealed non-glass cooler; carry a closable trash bag affixed to the boat; children under 7 wear life jackets. Banks and gravel bars beside private land may be private — use public accesses.",
       "putInAccessId": "acc-9d3b55151bac54c58090",
-      "takeOutAccessId": "acc-f6b7d65d26e85dd19aac"
+      "takeOutAccessId": "acc-f6b7d65d26e85dd19aac",
+      "distanceEvidence": {
+        "method": "published-guide-miles",
+        "sourceName": "U.S. Army Corps of Engineers, Missouri River Boat Ramp Index",
+        "sourceUrl": "https://www.govinfo.gov/content/pkg/GOVPUB-D103-PURL-gpo214403/pdf/GOVPUB-D103-PURL-gpo214403.pdf",
+        "checkedOn": "2026-11-24",
+        "streamId": "missouri-river-mr340",
+        "measureDirection": "decreases-downstream",
+        "note": "Distance between named ramps in the Army Corps boat ramp index. Travel distance can vary with channel choice.",
+        "putIn": {
+          "name": "Hermann Riverfront Park",
+          "sourceLocation": "Hermann Riverfront Park",
+          "riverMile": 97.7
+        },
+        "takeOut": {
+          "name": "New Haven Access",
+          "sourceLocation": "New Haven",
+          "riverMile": 81.4
+        }
+      }
     },
     {
       "id": "new-haven-access-to-weldon-spring-conservation-area",
       "putIn": "New Haven Access",
       "takeOut": "Weldon Spring Conservation Area",
-      "miles": 32.1,
+      "miles": 32.8,
       "difficulty": "Not rated (no agency rating found)",
-      "notes": "Put-in New Haven Access: exact agency access pin. Take-out Weldon Spring Conservation Area: exact agency access pin. Lower Missouri River (water-trail safety page): large barges travel the channel marked by navigation markers and cannot steer around canoes or kayaks — move to the side and wait. Missouri law: no glass beverage containers on canoes, kayaks or tubes; keep food and drink in a sealed non-glass cooler; carry a closable trash bag affixed to the boat; children under 7 wear life jackets. Banks and gravel bars beside private land may be private — use public accesses. Mileage: preliminary, measured along USGS river geometry (no agency mileage found).",
+      "notes": "Put-in New Haven Access: exact agency access pin. Take-out Weldon Spring Conservation Area: exact agency access pin. Lower Missouri River (water-trail safety page): large barges travel the channel marked by navigation markers and cannot steer around canoes or kayaks — move to the side and wait. Missouri law: no glass beverage containers on canoes, kayaks or tubes; keep food and drink in a sealed non-glass cooler; carry a closable trash bag affixed to the boat; children under 7 wear life jackets. Banks and gravel bars beside private land may be private — use public accesses.",
       "putInAccessId": "acc-f6b7d65d26e85dd19aac",
-      "takeOutAccessId": "acc-6a8f4728a33359a4a42e"
+      "takeOutAccessId": "acc-6a8f4728a33359a4a42e",
+      "distanceEvidence": {
+        "method": "published-guide-miles",
+        "sourceName": "U.S. Army Corps of Engineers, Missouri River Boat Ramp Index",
+        "sourceUrl": "https://www.govinfo.gov/content/pkg/GOVPUB-D103-PURL-gpo214403/pdf/GOVPUB-D103-PURL-gpo214403.pdf",
+        "checkedOn": "2026-11-24",
+        "streamId": "missouri-river-mr340",
+        "measureDirection": "decreases-downstream",
+        "note": "Distance between named ramps in the Army Corps boat ramp index. Travel distance can vary with channel choice.",
+        "putIn": {
+          "name": "New Haven Access",
+          "sourceLocation": "New Haven",
+          "riverMile": 81.4
+        },
+        "takeOut": {
+          "name": "Weldon Spring Conservation Area",
+          "sourceLocation": "Weldon Spring",
+          "riverMile": 48.6
+        }
+      }
     },
     {
       "id": "weldon-spring-conservation-area-to-blanchette-landing-access",
       "putIn": "Weldon Spring Conservation Area",
       "takeOut": "Blanchette Landing Access",
-      "miles": 20.1,
+      "miles": 21.1,
       "difficulty": "Not rated (no agency rating found)",
-      "notes": "Put-in Weldon Spring Conservation Area: exact agency access pin. Take-out Blanchette Landing Access: exact agency access pin. Lower Missouri River (water-trail safety page): large barges travel the channel marked by navigation markers and cannot steer around canoes or kayaks — move to the side and wait. Missouri law: no glass beverage containers on canoes, kayaks or tubes; keep food and drink in a sealed non-glass cooler; carry a closable trash bag affixed to the boat; children under 7 wear life jackets. Banks and gravel bars beside private land may be private — use public accesses. Mileage: preliminary, measured along USGS river geometry (no agency mileage found).",
+      "notes": "Put-in Weldon Spring Conservation Area: exact agency access pin. Take-out Blanchette Landing Access: exact agency access pin. Lower Missouri River (water-trail safety page): large barges travel the channel marked by navigation markers and cannot steer around canoes or kayaks — move to the side and wait. Missouri law: no glass beverage containers on canoes, kayaks or tubes; keep food and drink in a sealed non-glass cooler; carry a closable trash bag affixed to the boat; children under 7 wear life jackets. Banks and gravel bars beside private land may be private — use public accesses.",
       "putInAccessId": "acc-6a8f4728a33359a4a42e",
-      "takeOutAccessId": "acc-3acf0d71e91d5b2c8d34"
+      "takeOutAccessId": "acc-3acf0d71e91d5b2c8d34",
+      "distanceEvidence": {
+        "method": "published-guide-miles",
+        "sourceName": "U.S. Army Corps of Engineers, Missouri River Boat Ramp Index",
+        "sourceUrl": "https://www.govinfo.gov/content/pkg/GOVPUB-D103-PURL-gpo214403/pdf/GOVPUB-D103-PURL-gpo214403.pdf",
+        "checkedOn": "2026-11-24",
+        "streamId": "missouri-river-mr340",
+        "measureDirection": "decreases-downstream",
+        "note": "Distance between the two named river-mile locations. Travel distance can vary with channel choice.",
+        "putIn": {
+          "name": "Weldon Spring Conservation Area",
+          "riverMile": 48.6,
+          "sourceLocation": "Weldon Spring",
+          "sourceUrl": "https://www.govinfo.gov/content/pkg/GOVPUB-D103-PURL-gpo214403/pdf/GOVPUB-D103-PURL-gpo214403.pdf"
+        },
+        "takeOut": {
+          "name": "Blanchette Landing Access",
+          "riverMile": 27.5,
+          "sourceLocation": "Blanchette Landing",
+          "sourceUrl": "https://www.govinfo.gov/content/pkg/GOVPUB-D103-PURL-gpo214403/pdf/GOVPUB-D103-PURL-gpo214403.pdf"
+        }
+      }
     },
     {
       "id": "blanchette-landing-access-to-pelican-island-access",
       "putIn": "Blanchette Landing Access",
       "takeOut": "Pelican Island Access",
-      "miles": 16.3,
+      "miles": 17.1,
       "difficulty": "Not rated (no agency rating found)",
-      "notes": "Put-in Blanchette Landing Access: exact agency access pin. Take-out Pelican Island Access: exact agency access pin. Lower Missouri River (water-trail safety page): large barges travel the channel marked by navigation markers and cannot steer around canoes or kayaks — move to the side and wait. Missouri law: no glass beverage containers on canoes, kayaks or tubes; keep food and drink in a sealed non-glass cooler; carry a closable trash bag affixed to the boat; children under 7 wear life jackets. Banks and gravel bars beside private land may be private — use public accesses. Mileage: preliminary, measured along USGS river geometry (no agency mileage found).",
+      "notes": "Put-in Blanchette Landing Access: exact agency access pin. Take-out Pelican Island Access: exact agency access pin. Lower Missouri River (water-trail safety page): large barges travel the channel marked by navigation markers and cannot steer around canoes or kayaks — move to the side and wait. Missouri law: no glass beverage containers on canoes, kayaks or tubes; keep food and drink in a sealed non-glass cooler; carry a closable trash bag affixed to the boat; children under 7 wear life jackets. Banks and gravel bars beside private land may be private — use public accesses.",
       "putInAccessId": "acc-3acf0d71e91d5b2c8d34",
-      "takeOutAccessId": "acc-9f489aff05ea57fc90ec"
+      "takeOutAccessId": "acc-9f489aff05ea57fc90ec",
+      "distanceEvidence": {
+        "method": "published-guide-miles",
+        "sourceName": "U.S. Army Corps of Engineers, Missouri River Boat Ramp Index",
+        "sourceUrl": "https://www.govinfo.gov/content/pkg/GOVPUB-D103-PURL-gpo214403/pdf/GOVPUB-D103-PURL-gpo214403.pdf",
+        "checkedOn": "2026-11-24",
+        "streamId": "missouri-river-mr340",
+        "measureDirection": "decreases-downstream",
+        "note": "Distance between the two named river-mile locations. Travel distance can vary with channel choice.",
+        "putIn": {
+          "name": "Blanchette Landing Access",
+          "riverMile": 27.5,
+          "sourceLocation": "Blanchette Landing",
+          "sourceUrl": "https://www.govinfo.gov/content/pkg/GOVPUB-D103-PURL-gpo214403/pdf/GOVPUB-D103-PURL-gpo214403.pdf"
+        },
+        "takeOut": {
+          "name": "Pelican Island Access",
+          "riverMile": 10.4,
+          "sourceLocation": "Souix Passage Park (as printed)",
+          "sourceUrl": "https://www.govinfo.gov/content/pkg/GOVPUB-D103-PURL-gpo214403/pdf/GOVPUB-D103-PURL-gpo214403.pdf"
+        }
+      }
     },
     {
       "id": "pelican-island-access-to-columbia-bottom-conservation-area-missouri-river",
       "putIn": "Pelican Island Access",
       "takeOut": "Columbia Bottom Conservation Area — Missouri River",
-      "miles": 6.9,
+      "miles": 7.0,
       "difficulty": "Not rated (no agency rating found)",
-      "notes": "Put-in Pelican Island Access: exact agency access pin. Take-out Columbia Bottom Conservation Area — Missouri River: exact agency access pin. Lower Missouri River (water-trail safety page): large barges travel the channel marked by navigation markers and cannot steer around canoes or kayaks — move to the side and wait. Missouri law: no glass beverage containers on canoes, kayaks or tubes; keep food and drink in a sealed non-glass cooler; carry a closable trash bag affixed to the boat; children under 7 wear life jackets. Banks and gravel bars beside private land may be private — use public accesses. Mileage: preliminary, measured along USGS river geometry (no agency mileage found).",
+      "notes": "Put-in Pelican Island Access: exact agency access pin. Take-out Columbia Bottom Conservation Area — Missouri River: exact agency access pin. Lower Missouri River (water-trail safety page): large barges travel the channel marked by navigation markers and cannot steer around canoes or kayaks — move to the side and wait. Missouri law: no glass beverage containers on canoes, kayaks or tubes; keep food and drink in a sealed non-glass cooler; carry a closable trash bag affixed to the boat; children under 7 wear life jackets. Banks and gravel bars beside private land may be private — use public accesses.",
       "putInAccessId": "acc-9f489aff05ea57fc90ec",
-      "takeOutAccessId": "acc-ea0e46fc973d5604bf1a"
+      "takeOutAccessId": "acc-ea0e46fc973d5604bf1a",
+      "notices": [
+        {
+          "title": "Columbia Bottom access limited to the boat ramp",
+          "text": "The Missouri River ramp is open. Levee construction has closed the rest of Columbia Bottom Conservation Area. Check the agency’s current notice before using the take-out.",
+          "sourceName": "Missouri Department of Conservation",
+          "sourceUrl": "https://mdc.mo.gov/discover-nature/places/columbia-bottom-conservation-area",
+          "checkedOn": "2026-11-24"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "published-guide-miles",
+        "sourceName": "Missouri River Water Trail Access Points",
+        "sourceUrl": "https://data.mo.gov/d/a8ys-t8hd",
+        "checkedOn": "2026-11-24",
+        "streamId": "missouri-river-mr340",
+        "measureDirection": "decreases-downstream",
+        "note": "Planning distance is the difference between published river miles at the two named ramps. Actual travel varies with channel choice.",
+        "putIn": {
+          "name": "Pelican Island Access",
+          "riverMile": 10.5,
+          "sourceLocation": "Ramp at Sioux Passage Park"
+        },
+        "takeOut": {
+          "name": "Columbia Bottom Conservation Area — Missouri River",
+          "riverMile": 3.5,
+          "sourceLocation": "Ramp at Columbia Bottom Conservation Area"
+        }
+      }
     }
   ]
 }

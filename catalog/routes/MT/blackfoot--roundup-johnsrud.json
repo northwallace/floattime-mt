@@ -1272,7 +1272,7 @@
   },
   "features": {
     "display": true,
-    "landOverlay": true,
+    "landOverlay": false,
     "distanceEstimate": false,
     "remainingTime": false
   },
@@ -1318,5 +1318,22 @@
         "sha256": "c6985f11fee910faf816fd3123acba129391c7061e4856fd4768272a78b7ca99"
       }
     ]
+  },
+  "scope": "river-course-overview",
+  "overviewReview": {
+    "signature": "7e7a4dc9bf7ba82198df9aa6eff39f39cef0580c865cdfb246fa2f1028d435b6",
+    "acceptedIssues": {},
+    "routeReview": null,
+    "note": "Existing 2026-10-27 agency course retained at its previous geometry and review date, with reduced display-only capability. Roundup is a facility-area marker, not an exact landing. This endpoint precision review is not a new full-course imagery review.",
+    "connections": {
+      "putIn": {
+        "status": "not-mapped",
+        "note": "No exact shoreline, landing or carry connection mapped. Existing source endpoint retained."
+      },
+      "takeOut": {
+        "status": "not-mapped",
+        "note": "No exact shoreline, landing or carry connection mapped. Existing source endpoint retained."
+      }
+    }
   }
 }

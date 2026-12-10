@@ -1,0 +1,328 @@
+{
+  "version": 1,
+  "state": "WI",
+  "riverId": "flambeau-river",
+  "sectionId": "beaver-dam-carry-in-landing-to-flambeau-river-access-town-of-cedar-rapids",
+  "status": "reviewed",
+  "source": {
+    "name": "USGS National Hydrography Dataset — High Resolution",
+    "url": "https://hydro.nationalmap.gov/arcgis/rest/services/nhd/MapServer/6",
+    "checkedOn": "2026-11-19",
+    "streamId": "Flambeau River",
+    "evidenceFile": "research/flambeau-beaver-landing-review-20261119/sources/flambeau-river.json",
+    "sha256": "dad7f44118b08eca745b6554eb352bfac5d3ba53c7a075ffed3bfc68c5c0a1ea"
+  },
+  "putIn": {
+    "name": "Beaver Dam Carry-in Landing",
+    "lat": 45.616572281358785,
+    "lon": -90.90674147160402
+  },
+  "takeOut": {
+    "name": "Flambeau River Access — Town of Cedar Rapids",
+    "lat": 45.58829743995861,
+    "lon": -90.92331680545503
+  },
+  "catalogMiles": 2.7,
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        -90.90596958915175,
+        45.61652212185093
+      ],
+      [
+        -90.90600985638699,
+        45.616216578172285
+      ],
+      [
+        -90.90586152308394,
+        45.61565177792653
+      ],
+      [
+        -90.90587485648469,
+        45.61473357782396
+      ],
+      [
+        -90.9066094556941,
+        45.613712377746104
+      ],
+      [
+        -90.90762625600802,
+        45.61292297722206
+      ],
+      [
+        -90.90866725705824,
+        45.611918977196524
+      ],
+      [
+        -90.90906612385864,
+        45.61076364329567
+      ],
+      [
+        -90.90941845694472,
+        45.61017464325192
+      ],
+      [
+        -90.90982805685175,
+        45.60970277623111
+      ],
+      [
+        -90.91026405718367,
+        45.609132843436896
+      ],
+      [
+        -90.91042665620583,
+        45.60885817659329
+      ],
+      [
+        -90.9109450574539,
+        45.608229043253445
+      ],
+      [
+        -90.91139845655233,
+        45.60794077661749
+      ],
+      [
+        -90.9118774569456,
+        45.60775124258068
+      ],
+      [
+        -90.91246385812134,
+        45.60753337631703
+      ],
+      [
+        -90.91279685808846,
+        45.607439042898726
+      ],
+      [
+        -90.91390872365605,
+        45.607423976266574
+      ],
+      [
+        -90.91585845829609,
+        45.607525976224544
+      ],
+      [
+        -90.91950272520344,
+        45.60749664226572
+      ],
+      [
+        -90.92094445977179,
+        45.60719197597136
+      ],
+      [
+        -90.92155086000815,
+        45.606835575911454
+      ],
+      [
+        -90.92224286080223,
+        45.60663477549564
+      ],
+      [
+        -90.92407272698323,
+        45.60622957574343
+      ],
+      [
+        -90.92539826097435,
+        45.605613574996624
+      ],
+      [
+        -90.92646552822056,
+        45.60453037485109
+      ],
+      [
+        -90.92700252693015,
+        45.60382737430012
+      ],
+      [
+        -90.92805932744635,
+        45.60162764135675
+      ],
+      [
+        -90.92823172829738,
+        45.6002783741173
+      ],
+      [
+        -90.92777452708826,
+        45.597879973815154
+      ],
+      [
+        -90.92683966049078,
+        45.596852440693915
+      ],
+      [
+        -90.92540966002267,
+        45.59620023987942
+      ],
+      [
+        -90.92389145974327,
+        45.59519704066485
+      ],
+      [
+        -90.92348405952477,
+        45.5945686402061
+      ],
+      [
+        -90.92308605844853,
+        45.59358223982718
+      ],
+      [
+        -90.92310592536136,
+        45.59143423966647
+      ],
+      [
+        -90.92341405760996,
+        45.589849972788365
+      ],
+      [
+        -90.92394885767153,
+        45.58855623965355
+      ]
+    ]
+  },
+  "direction": {
+    "method": "usgs-flow-directed-network",
+    "featureIds": [
+      "69883148",
+      "69883162",
+      "69883182"
+    ],
+    "putInOffsetMeters": 60.48096440646753,
+    "takeOutOffsetMeters": 57.10394222397459,
+    "putInSourceStationMeters": 1172.7369693879587,
+    "takeOutSourceStationMeters": 679.9647208113893
+  },
+  "scope": "river-course-overview",
+  "features": {
+    "display": true,
+    "landOverlay": false,
+    "distanceEstimate": false,
+    "remainingTime": false
+  },
+  "note": "Approximate Flambeau River course from the USGS high-resolution river network. Banks, gravel bars and sand islands are generalized; channels and conditions may differ. The line does not establish navigable passage, usable depth or an exact landing connection. Existing planning distance and timing remain separate from this overview.",
+  "checks": {
+    "metrics": {
+      "routeMiles": 2.6944,
+      "endpointOffsetsMeters": [
+        60.3,
+        57.0
+      ],
+      "mileageDifferencePercent": 0.21,
+      "maxSegmentMeters": 283.5,
+      "vertices": 38
+    },
+    "issues": []
+  },
+  "courseAnchors": {
+    "putIn": {
+      "featureId": "69883148",
+      "reason": "Original flow-directed NHD endpoint feature near the retained agency facility point. Full clipped course, both endpoint contexts and source fork alternatives reviewed where applicable. No source vertices moved or shoreline connector invented.",
+      "imageryEvidence": [
+        {
+          "file": "research/flambeau-beaver-landing-review-20261119/imagery/beaver-dam-carry-in-landing-to-flambeau-river-access-town-of-cedar-rapids-course-1.jpg",
+          "sha256": "468279ab34de3fe0109560ee135b56078b24bdf4bcaa1166ec62e749c2e5df35"
+        },
+        {
+          "file": "research/flambeau-beaver-landing-review-20261119/imagery/beaver-dam-carry-in-landing-to-flambeau-river-access-town-of-cedar-rapids-course-2.jpg",
+          "sha256": "86179b42d6115415b659942f7c121de2250339779622531f2d5a012e1916284e"
+        },
+        {
+          "file": "research/flambeau-beaver-landing-review-20261119/imagery/beaver-dam-carry-in-landing-to-flambeau-river-access-town-of-cedar-rapids-course-3.jpg",
+          "sha256": "77faac31368dd76277bb795a2473b9e9ea81fcf403a7398ba59686e07d372345"
+        },
+        {
+          "file": "research/flambeau-beaver-landing-review-20261119/imagery/beaver-dam-carry-in-landing-to-flambeau-river-access-town-of-cedar-rapids-course-4.jpg",
+          "sha256": "e3b840403516d50d99fb3401b86035aebec0b2f54c9dae96e18a2a32daa00912"
+        },
+        {
+          "file": "research/flambeau-beaver-landing-review-20261119/imagery/beaver-dam-carry-in-landing-to-flambeau-river-access-town-of-cedar-rapids-course-5.jpg",
+          "sha256": "dce1cb7f2bc5ca8babe1a988ee00541527250136118ffb558fe529b841b3531b"
+        },
+        {
+          "file": "research/flambeau-beaver-landing-review-20261119/imagery/beaver-dam-carry-in-landing-to-flambeau-river-access-town-of-cedar-rapids-course-6.jpg",
+          "sha256": "000127b0479452b1a583684adabdf2af117fbb6fa9b9dabb2f8b46b1eef968ff"
+        },
+        {
+          "file": "research/flambeau-beaver-landing-review-20261119/imagery/beaver-dam-carry-in-landing-to-flambeau-river-access-town-of-cedar-rapids-putIn.jpg",
+          "sha256": "c0c5258ddf5f937caeeb6ac204613f9e4288b5d27faa494304b4efe4386d4fd4"
+        },
+        {
+          "file": "research/flambeau-beaver-landing-review-20261119/imagery/beaver-dam-carry-in-landing-to-flambeau-river-access-town-of-cedar-rapids-takeOut.jpg",
+          "sha256": "94d7c7a223fb67165552967746857c4019260d1652ee61bc05de475d909363f6"
+        }
+      ],
+      "fullCourse": {
+        "file": "research/flambeau-beaver-landing-review-20261119/beaver-dam-carry-in-landing-to-flambeau-river-access-town-of-cedar-rapids-full-course-review.json",
+        "sha256": "832e62036971a8f071ce730d2e4d1afc5d285f3ee09fb37007f0861cd6da54b4"
+      }
+    },
+    "takeOut": {
+      "featureId": "69883182",
+      "reason": "Original flow-directed NHD endpoint feature near the retained agency facility point. Full clipped course, both endpoint contexts and source fork alternatives reviewed where applicable. No source vertices moved or shoreline connector invented.",
+      "imageryEvidence": [
+        {
+          "file": "research/flambeau-beaver-landing-review-20261119/imagery/beaver-dam-carry-in-landing-to-flambeau-river-access-town-of-cedar-rapids-course-1.jpg",
+          "sha256": "468279ab34de3fe0109560ee135b56078b24bdf4bcaa1166ec62e749c2e5df35"
+        },
+        {
+          "file": "research/flambeau-beaver-landing-review-20261119/imagery/beaver-dam-carry-in-landing-to-flambeau-river-access-town-of-cedar-rapids-course-2.jpg",
+          "sha256": "86179b42d6115415b659942f7c121de2250339779622531f2d5a012e1916284e"
+        },
+        {
+          "file": "research/flambeau-beaver-landing-review-20261119/imagery/beaver-dam-carry-in-landing-to-flambeau-river-access-town-of-cedar-rapids-course-3.jpg",
+          "sha256": "77faac31368dd76277bb795a2473b9e9ea81fcf403a7398ba59686e07d372345"
+        },
+        {
+          "file": "research/flambeau-beaver-landing-review-20261119/imagery/beaver-dam-carry-in-landing-to-flambeau-river-access-town-of-cedar-rapids-course-4.jpg",
+          "sha256": "e3b840403516d50d99fb3401b86035aebec0b2f54c9dae96e18a2a32daa00912"
+        },
+        {
+          "file": "research/flambeau-beaver-landing-review-20261119/imagery/beaver-dam-carry-in-landing-to-flambeau-river-access-town-of-cedar-rapids-course-5.jpg",
+          "sha256": "dce1cb7f2bc5ca8babe1a988ee00541527250136118ffb558fe529b841b3531b"
+        },
+        {
+          "file": "research/flambeau-beaver-landing-review-20261119/imagery/beaver-dam-carry-in-landing-to-flambeau-river-access-town-of-cedar-rapids-course-6.jpg",
+          "sha256": "000127b0479452b1a583684adabdf2af117fbb6fa9b9dabb2f8b46b1eef968ff"
+        },
+        {
+          "file": "research/flambeau-beaver-landing-review-20261119/imagery/beaver-dam-carry-in-landing-to-flambeau-river-access-town-of-cedar-rapids-putIn.jpg",
+          "sha256": "c0c5258ddf5f937caeeb6ac204613f9e4288b5d27faa494304b4efe4386d4fd4"
+        },
+        {
+          "file": "research/flambeau-beaver-landing-review-20261119/imagery/beaver-dam-carry-in-landing-to-flambeau-river-access-town-of-cedar-rapids-takeOut.jpg",
+          "sha256": "94d7c7a223fb67165552967746857c4019260d1652ee61bc05de475d909363f6"
+        }
+      ],
+      "fullCourse": {
+        "file": "research/flambeau-beaver-landing-review-20261119/beaver-dam-carry-in-landing-to-flambeau-river-access-town-of-cedar-rapids-full-course-review.json",
+        "sha256": "832e62036971a8f071ce730d2e4d1afc5d285f3ee09fb37007f0861cd6da54b4"
+      }
+    }
+  },
+  "review": {
+    "checkedOn": "2026-11-19",
+    "reviewer": "Float ETA full NHD-course and fork imagery review; retained agency access evidence",
+    "evidenceFile": "research/flambeau-beaver-landing-review-20261119/decisions.json",
+    "fullCourse": {
+      "file": "research/flambeau-beaver-landing-review-20261119/beaver-dam-carry-in-landing-to-flambeau-river-access-town-of-cedar-rapids-full-course-review.json",
+      "sha256": "832e62036971a8f071ce730d2e4d1afc5d285f3ee09fb37007f0861cd6da54b4"
+    },
+    "note": "Full clipped course and both endpoint contexts read; original coordinates retained. Access dates, statuses, planning miles and timing unchanged."
+  },
+  "overviewReview": {
+    "signature": "baf711f097485852dd7667257aafaf96fd6f6ab2677b2479349df7bcbf70fbb1",
+    "acceptedIssues": {},
+    "routeReview": null,
+    "note": "Approximate Flambeau River course from the USGS high-resolution river network. Banks, gravel bars and sand islands are generalized; channels and conditions may differ. The line does not establish navigable passage, usable depth or an exact landing connection. Existing planning distance and timing remain separate from this overview.",
+    "connections": {
+      "putIn": {
+        "status": "not-mapped",
+        "note": "Existing agency facility marker retained; no exact shoreline, walking, driving or carry connector mapped."
+      },
+      "takeOut": {
+        "status": "not-mapped",
+        "note": "Existing agency facility marker retained; no exact shoreline, walking, driving or carry connector mapped."
+      }
+    }
+  }
+}

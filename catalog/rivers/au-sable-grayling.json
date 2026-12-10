@@ -1,0 +1,106 @@
+{
+  "id": "au-sable-grayling",
+  "state": "MI",
+  "name": "Au Sable River — Grayling",
+  "timezone": "America/Detroit",
+  "lat": 44.66599532571259,
+  "lon": -84.6217534013382,
+  "gauge": null,
+  "gaugeName": null,
+  "gaugeRelationship": "none",
+  "refFlowCfs": null,
+  "refSpeedMph": null,
+  "timing": {
+    "mode": "unavailable",
+    "note": "Current discharge and a calibrated flow-to-speed estimate are unavailable for this reach."
+  },
+  "blurb": "Follow the Au Sable east of Grayling from Burton’s Landing through Keystone Landing to Stephans Bridge. Keystone splits the longer trip into two shorter floats.",
+  "sections": [
+    {
+      "id": "burtons-keystone",
+      "putIn": "Burton’s Landing",
+      "takeOut": "Keystone Landing",
+      "putInAccessId": "acc-7b5a95a5a9ba5b1fb84f",
+      "takeOutAccessId": "acc-6e1f203f5bd05a4aa874",
+      "miles": 1.3,
+      "difficulty": "Not rated",
+      "notes": "Mileage is approximate and follows river bends traced on aerial imagery. The DNR markers identify the access areas.",
+      "guideTimes": [
+        {
+          "min": 0.5,
+          "max": 0.5,
+          "unit": "hours",
+          "conditions": "Approximate float time from the visitor bureau’s map. Water level, pace and stops can change the time.",
+          "sourceName": "Oscoda Area Convention & Visitors Bureau, AuSable River access and float-time map",
+          "sourceUrl": "https://s39050.pcdn.co/wp-content/uploads/2023/07/OCVB_AuSable_Map063023.pdf",
+          "checkedOn": "2026-11-24"
+        }
+      ],
+      "notices": [
+        {
+          "title": "Vehicle access",
+          "text": "Michigan DNR requires a Recreation Passport for vehicles entering its state forest campgrounds and boating access sites.",
+          "sourceName": "Michigan Department of Natural Resources",
+          "sourceUrl": "https://www.michigan.gov/dnr/places/state-parks/rules",
+          "checkedOn": "2026-11-24"
+        }
+      ]
+    },
+    {
+      "id": "keystone-stephans",
+      "putIn": "Keystone Landing",
+      "takeOut": "Stephans Bridge Landing",
+      "putInAccessId": "acc-6e1f203f5bd05a4aa874",
+      "takeOutAccessId": "acc-82e03171e7cd5ded9c8a",
+      "miles": 3.7,
+      "difficulty": "Not rated",
+      "notes": "Mileage is approximate and follows river bends traced on aerial imagery. The DNR markers identify the access areas.",
+      "guideTimes": [
+        {
+          "min": 1.5,
+          "max": 1.5,
+          "unit": "hours",
+          "conditions": "Approximate float time from the visitor bureau’s map. Water level, pace and stops can change the time.",
+          "sourceName": "Oscoda Area Convention & Visitors Bureau, AuSable River access and float-time map",
+          "sourceUrl": "https://s39050.pcdn.co/wp-content/uploads/2023/07/OCVB_AuSable_Map063023.pdf",
+          "checkedOn": "2026-11-24"
+        }
+      ],
+      "notices": [
+        {
+          "title": "Vehicle access",
+          "text": "Michigan DNR requires a Recreation Passport for vehicles entering its state forest campgrounds and boating access sites.",
+          "sourceName": "Michigan Department of Natural Resources",
+          "sourceUrl": "https://www.michigan.gov/dnr/places/state-parks/rules",
+          "checkedOn": "2026-11-24"
+        }
+      ]
+    },
+    {
+      "id": "burtons-stephans",
+      "putIn": "Burton’s Landing",
+      "takeOut": "Stephans Bridge Landing",
+      "putInAccessId": "acc-7b5a95a5a9ba5b1fb84f",
+      "takeOutAccessId": "acc-82e03171e7cd5ded9c8a",
+      "miles": 5.0,
+      "difficulty": "Not rated",
+      "notes": "Mileage is approximate and follows river bends traced on aerial imagery. The DNR markers identify the access areas. Keystone Landing is an intermediate public access on this trip.",
+      "notices": [
+        {
+          "title": "Vehicle access",
+          "text": "Michigan DNR requires a Recreation Passport for vehicles entering its state forest campgrounds and boating access sites.",
+          "sourceName": "Michigan Department of Natural Resources",
+          "sourceUrl": "https://www.michigan.gov/dnr/places/state-parks/rules",
+          "checkedOn": "2026-11-24"
+        }
+      ]
+    }
+  ],
+  "gaugeContext": {
+    "status": "unresolved",
+    "note": "USGS last reported discharge at Grayling in 1993. The Burton’s Landing station has no current discharge reading. The downstream Mio Dam gauge measures a different regulated reach.",
+    "sourceName": "USGS Water Data, Au Sable River at Grayling",
+    "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-04135500/",
+    "checkedOn": "2026-11-24"
+  }
+}

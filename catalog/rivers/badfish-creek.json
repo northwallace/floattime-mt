@@ -1,0 +1,1078 @@
+{
+  "id": "badfish-creek",
+  "state": "WI",
+  "name": "Badfish Creek",
+  "timezone": "America/Chicago",
+  "lat": 42.8532644,
+  "lon": -89.256539,
+  "blurb": "Badfish Creek runs from a town landing on County A past two state wildlife-area launches. Below Old Stage Road the straight upper channel gives way to tight bends through woods and farmland toward Cooksville and North Casey Road.",
+  "gauge": "05430150",
+  "gaugeName": "Badfish Creek near Cooksville, WI",
+  "gaugeRelationship": "same-river-reference",
+  "refFlowCfs": null,
+  "refSpeedMph": null,
+  "gaugeContext": {
+    "status": "context-only",
+    "sourceName": "USGS · Badfish Creek near Cooksville",
+    "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-05430150/",
+    "checkedOn": "2026-11-28",
+    "note": "The Cooksville gage is on Badfish Creek near the lower end of the mapped floats."
+  },
+  "timing": {
+    "mode": "unavailable",
+    "note": "The Cooksville gauge supplies flow context. These sections have no calibrated float-time model."
+  },
+  "sections": [
+    {
+      "id": "county-a-to-old-stone",
+      "putIn": "County A Landing",
+      "takeOut": "Old Stone Road Landing",
+      "putInAccessId": "acc-147f2fe3fe79577590df",
+      "takeOutAccessId": "acc-c94b65061a525670ba03",
+      "miles": 1.6,
+      "difficulty": "Not rated",
+      "notes": "Enter the gravel lot at the Badfish Creek Wildlife Area on Old Stone Road. The path descends to the creek downstream of the bridge.",
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "streamId": "Badfish Creek",
+        "sourceName": "Float ETA · reviewed Badfish Creek course",
+        "sourceUrl": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox",
+        "checkedOn": "2026-11-28",
+        "note": "Mileage follows the creek between the two access areas.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "county-a-to-casey",
+          "parentSha256": "822d0f8d55a0c6164262aec937e4a813bc0bde0a03c961784c98a784ab89839d",
+          "interval": {
+            "start": {
+              "segment": 0,
+              "fraction": 0.0
+            },
+            "end": {
+              "segment": 200,
+              "fraction": 0.7796830127242026
+            }
+          },
+          "measuredMiles": 1.6086435102045584,
+          "reviewNote": "The route length excludes the carry to parking."
+        },
+        "putIn": {
+          "name": "County A Landing",
+          "lat": 42.8935486,
+          "lon": -89.2984561,
+          "sourceLocation": "County A Landing"
+        },
+        "takeOut": {
+          "name": "Old Stone Road Landing",
+          "lat": 42.8799828,
+          "lon": -89.2760901,
+          "sourceLocation": "Old Stone Road Landing"
+        }
+      }
+    },
+    {
+      "id": "county-a-to-old-stage",
+      "putIn": "County A Landing",
+      "takeOut": "Old Stage Road Landing",
+      "putInAccessId": "acc-147f2fe3fe79577590df",
+      "takeOutAccessId": "acc-488934e2c70354f5b723",
+      "miles": 4.2,
+      "difficulty": "Not rated",
+      "notes": "The creek passes through the Badfish Creek Wildlife Area. Watch for fallen trees in the narrow, wooded channel. Use the wildlife-area lot on Old Stage Road and follow the path to the creek upstream of the bridge.",
+      "notices": [
+        {
+          "title": "Badfish Creek Wildlife Area",
+          "text": "Old Stone Road and Old Stage Road have maintained canoe and kayak launches. Check the DNR property map and posted rules before using the banks between them.",
+          "sourceName": "Wisconsin Department of Natural Resources",
+          "sourceUrl": "https://dnr.wisconsin.gov/topic/Lands/WildlifeAreas/badfish",
+          "checkedOn": "2026-11-28"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "streamId": "Badfish Creek",
+        "sourceName": "Float ETA · reviewed Badfish Creek course",
+        "sourceUrl": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox",
+        "checkedOn": "2026-11-28",
+        "note": "Mileage follows the creek between the two access areas.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "county-a-to-casey",
+          "parentSha256": "822d0f8d55a0c6164262aec937e4a813bc0bde0a03c961784c98a784ab89839d",
+          "interval": {
+            "start": {
+              "segment": 0,
+              "fraction": 0.0
+            },
+            "end": {
+              "segment": 480,
+              "fraction": 1.0
+            }
+          },
+          "measuredMiles": 4.210372682260741,
+          "reviewNote": "The route length excludes the carry to parking."
+        },
+        "putIn": {
+          "name": "County A Landing",
+          "lat": 42.8935486,
+          "lon": -89.2984561,
+          "sourceLocation": "County A Landing"
+        },
+        "takeOut": {
+          "name": "Old Stage Road Landing",
+          "lat": 42.8532644,
+          "lon": -89.256539,
+          "sourceLocation": "Old Stage Road Landing"
+        }
+      }
+    },
+    {
+      "id": "county-a-to-cooksville",
+      "putIn": "County A Landing",
+      "takeOut": "Highway 138 at Cooksville",
+      "putInAccessId": "acc-147f2fe3fe79577590df",
+      "takeOutAccessId": "acc-946fcc4c82405d9db6ad",
+      "miles": 6.3,
+      "difficulty": "Not rated",
+      "notes": "The creek passes through the Badfish Creek Wildlife Area. Watch for fallen trees in the narrow, wooded channel. Below Old Stage Road, the creek winds through tight meanders and wooded banks. The paddling guide places the approach on the north side of the Highway 138 bridge at Cooksville. The west side is grassy and the east side is rocky. Check posted access and parking during your shuttle.",
+      "notices": [
+        {
+          "title": "Badfish Creek Wildlife Area",
+          "text": "Old Stone Road and Old Stage Road have maintained canoe and kayak launches. Check the DNR property map and posted rules before using the banks between them.",
+          "sourceName": "Wisconsin Department of Natural Resources",
+          "sourceUrl": "https://dnr.wisconsin.gov/topic/Lands/WildlifeAreas/badfish",
+          "checkedOn": "2026-11-28"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "streamId": "Badfish Creek",
+        "sourceName": "Float ETA · reviewed Badfish Creek course",
+        "sourceUrl": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox",
+        "checkedOn": "2026-11-28",
+        "note": "Mileage follows the creek between the two access areas.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "county-a-to-casey",
+          "parentSha256": "822d0f8d55a0c6164262aec937e4a813bc0bde0a03c961784c98a784ab89839d",
+          "interval": {
+            "start": {
+              "segment": 0,
+              "fraction": 0.0
+            },
+            "end": {
+              "segment": 760,
+              "fraction": 1.0
+            }
+          },
+          "measuredMiles": 6.312679327318681,
+          "reviewNote": "The route length excludes the carry to parking."
+        },
+        "putIn": {
+          "name": "County A Landing",
+          "lat": 42.8935486,
+          "lon": -89.2984561,
+          "sourceLocation": "County A Landing"
+        },
+        "takeOut": {
+          "name": "Highway 138 at Cooksville",
+          "lat": 42.839579,
+          "lon": -89.2406929,
+          "sourceLocation": "Highway 138 at Cooksville"
+        }
+      }
+    },
+    {
+      "id": "county-a-to-riley",
+      "putIn": "County A Landing",
+      "takeOut": "North Riley Road bridge",
+      "putInAccessId": "acc-147f2fe3fe79577590df",
+      "takeOutAccessId": "acc-e9cdf724b85a5d4bafce",
+      "miles": 9.1,
+      "difficulty": "Not rated",
+      "notes": "The creek passes through the Badfish Creek Wildlife Area. Watch for fallen trees in the narrow, wooded channel. Below Old Stage Road, the creek winds through tight meanders and wooded banks. The paddling guide identifies an approach downstream of the North Riley Road bridge on the left bank facing downstream. The opposite upstream bank is fenced and posted. Check parking and the approach before launching.",
+      "notices": [
+        {
+          "title": "Badfish Creek Wildlife Area",
+          "text": "Old Stone Road and Old Stage Road have maintained canoe and kayak launches. Check the DNR property map and posted rules before using the banks between them.",
+          "sourceName": "Wisconsin Department of Natural Resources",
+          "sourceUrl": "https://dnr.wisconsin.gov/topic/Lands/WildlifeAreas/badfish",
+          "checkedOn": "2026-11-28"
+        },
+        {
+          "title": "Fenced bank at North Riley Road",
+          "text": "The paddling guide identifies the approach on river left below the bridge. The upstream bank on the opposite side is fenced and posted.",
+          "sourceName": "Badfish Creek paddling guide · Dane County Parks",
+          "sourceUrl": "https://www.danecountyparks.com/recreation/lake-access-boating/paddlesports",
+          "checkedOn": "2026-11-28"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "streamId": "Badfish Creek",
+        "sourceName": "Float ETA · reviewed Badfish Creek course",
+        "sourceUrl": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox",
+        "checkedOn": "2026-11-28",
+        "note": "Mileage follows the creek between the two access areas.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "county-a-to-casey",
+          "parentSha256": "822d0f8d55a0c6164262aec937e4a813bc0bde0a03c961784c98a784ab89839d",
+          "interval": {
+            "start": {
+              "segment": 0,
+              "fraction": 0.0
+            },
+            "end": {
+              "segment": 1147,
+              "fraction": 1.0
+            }
+          },
+          "measuredMiles": 9.107032021775744,
+          "reviewNote": "The route length excludes the carry to parking."
+        },
+        "putIn": {
+          "name": "County A Landing",
+          "lat": 42.8935486,
+          "lon": -89.2984561,
+          "sourceLocation": "County A Landing"
+        },
+        "takeOut": {
+          "name": "North Riley Road bridge",
+          "lat": 42.8314322,
+          "lon": -89.2107961,
+          "sourceLocation": "North Riley Road bridge"
+        }
+      }
+    },
+    {
+      "id": "county-a-to-casey",
+      "putIn": "County A Landing",
+      "takeOut": "North Casey Road bridge",
+      "putInAccessId": "acc-147f2fe3fe79577590df",
+      "takeOutAccessId": "acc-3754da75cca65413927a",
+      "miles": 10.9,
+      "difficulty": "Not rated",
+      "notes": "The creek passes through the Badfish Creek Wildlife Area. Watch for fallen trees in the narrow, wooded channel. Below Old Stage Road, the creek winds through tight meanders and wooded banks. The paddling guide describes a small side channel on the left just upstream of North Casey Road, facing downstream. Check the exit on site and confirm legal parking before launching.",
+      "notices": [
+        {
+          "title": "Badfish Creek Wildlife Area",
+          "text": "Old Stone Road and Old Stage Road have maintained canoe and kayak launches. Check the DNR property map and posted rules before using the banks between them.",
+          "sourceName": "Wisconsin Department of Natural Resources",
+          "sourceUrl": "https://dnr.wisconsin.gov/topic/Lands/WildlifeAreas/badfish",
+          "checkedOn": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "id": "old-stone-to-old-stage",
+      "putIn": "Old Stone Road Landing",
+      "takeOut": "Old Stage Road Landing",
+      "putInAccessId": "acc-c94b65061a525670ba03",
+      "takeOutAccessId": "acc-488934e2c70354f5b723",
+      "miles": 2.6,
+      "difficulty": "Not rated",
+      "notes": "The creek passes through the Badfish Creek Wildlife Area. Watch for fallen trees in the narrow, wooded channel. Use the wildlife-area lot on Old Stage Road and follow the path to the creek upstream of the bridge.",
+      "notices": [
+        {
+          "title": "Badfish Creek Wildlife Area",
+          "text": "Old Stone Road and Old Stage Road have maintained canoe and kayak launches. Check the DNR property map and posted rules before using the banks between them.",
+          "sourceName": "Wisconsin Department of Natural Resources",
+          "sourceUrl": "https://dnr.wisconsin.gov/topic/Lands/WildlifeAreas/badfish",
+          "checkedOn": "2026-11-28"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "streamId": "Badfish Creek",
+        "sourceName": "Float ETA · reviewed Badfish Creek course",
+        "sourceUrl": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox",
+        "checkedOn": "2026-11-28",
+        "note": "Mileage follows the creek between the two access areas.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "county-a-to-casey",
+          "parentSha256": "822d0f8d55a0c6164262aec937e4a813bc0bde0a03c961784c98a784ab89839d",
+          "interval": {
+            "start": {
+              "segment": 200,
+              "fraction": 0.7796830127242026
+            },
+            "end": {
+              "segment": 480,
+              "fraction": 1.0
+            }
+          },
+          "measuredMiles": 2.6017291720561833,
+          "reviewNote": "The route length excludes the carry to parking."
+        },
+        "putIn": {
+          "name": "Old Stone Road Landing",
+          "lat": 42.8799828,
+          "lon": -89.2760901,
+          "sourceLocation": "Old Stone Road Landing"
+        },
+        "takeOut": {
+          "name": "Old Stage Road Landing",
+          "lat": 42.8532644,
+          "lon": -89.256539,
+          "sourceLocation": "Old Stage Road Landing"
+        }
+      }
+    },
+    {
+      "id": "old-stone-to-cooksville",
+      "putIn": "Old Stone Road Landing",
+      "takeOut": "Highway 138 at Cooksville",
+      "putInAccessId": "acc-c94b65061a525670ba03",
+      "takeOutAccessId": "acc-946fcc4c82405d9db6ad",
+      "miles": 4.7,
+      "difficulty": "Not rated",
+      "notes": "The creek passes through the Badfish Creek Wildlife Area. Watch for fallen trees in the narrow, wooded channel. Below Old Stage Road, the creek winds through tight meanders and wooded banks. The paddling guide places the approach on the north side of the Highway 138 bridge at Cooksville. The west side is grassy and the east side is rocky. Check posted access and parking during your shuttle.",
+      "notices": [
+        {
+          "title": "Badfish Creek Wildlife Area",
+          "text": "Old Stone Road and Old Stage Road have maintained canoe and kayak launches. Check the DNR property map and posted rules before using the banks between them.",
+          "sourceName": "Wisconsin Department of Natural Resources",
+          "sourceUrl": "https://dnr.wisconsin.gov/topic/Lands/WildlifeAreas/badfish",
+          "checkedOn": "2026-11-28"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "streamId": "Badfish Creek",
+        "sourceName": "Float ETA · reviewed Badfish Creek course",
+        "sourceUrl": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox",
+        "checkedOn": "2026-11-28",
+        "note": "Mileage follows the creek between the two access areas.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "county-a-to-casey",
+          "parentSha256": "822d0f8d55a0c6164262aec937e4a813bc0bde0a03c961784c98a784ab89839d",
+          "interval": {
+            "start": {
+              "segment": 200,
+              "fraction": 0.7796830127242026
+            },
+            "end": {
+              "segment": 760,
+              "fraction": 1.0
+            }
+          },
+          "measuredMiles": 4.704035817114128,
+          "reviewNote": "The route length excludes the carry to parking."
+        },
+        "putIn": {
+          "name": "Old Stone Road Landing",
+          "lat": 42.8799828,
+          "lon": -89.2760901,
+          "sourceLocation": "Old Stone Road Landing"
+        },
+        "takeOut": {
+          "name": "Highway 138 at Cooksville",
+          "lat": 42.839579,
+          "lon": -89.2406929,
+          "sourceLocation": "Highway 138 at Cooksville"
+        }
+      }
+    },
+    {
+      "id": "old-stone-to-riley",
+      "putIn": "Old Stone Road Landing",
+      "takeOut": "North Riley Road bridge",
+      "putInAccessId": "acc-c94b65061a525670ba03",
+      "takeOutAccessId": "acc-e9cdf724b85a5d4bafce",
+      "miles": 7.5,
+      "difficulty": "Not rated",
+      "notes": "The creek passes through the Badfish Creek Wildlife Area. Watch for fallen trees in the narrow, wooded channel. Below Old Stage Road, the creek winds through tight meanders and wooded banks. The paddling guide identifies an approach downstream of the North Riley Road bridge on the left bank facing downstream. The opposite upstream bank is fenced and posted. Check parking and the approach before launching.",
+      "notices": [
+        {
+          "title": "Badfish Creek Wildlife Area",
+          "text": "Old Stone Road and Old Stage Road have maintained canoe and kayak launches. Check the DNR property map and posted rules before using the banks between them.",
+          "sourceName": "Wisconsin Department of Natural Resources",
+          "sourceUrl": "https://dnr.wisconsin.gov/topic/Lands/WildlifeAreas/badfish",
+          "checkedOn": "2026-11-28"
+        },
+        {
+          "title": "Fenced bank at North Riley Road",
+          "text": "The paddling guide identifies the approach on river left below the bridge. The upstream bank on the opposite side is fenced and posted.",
+          "sourceName": "Badfish Creek paddling guide · Dane County Parks",
+          "sourceUrl": "https://www.danecountyparks.com/recreation/lake-access-boating/paddlesports",
+          "checkedOn": "2026-11-28"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "streamId": "Badfish Creek",
+        "sourceName": "Float ETA · reviewed Badfish Creek course",
+        "sourceUrl": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox",
+        "checkedOn": "2026-11-28",
+        "note": "Mileage follows the creek between the two access areas.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "county-a-to-casey",
+          "parentSha256": "822d0f8d55a0c6164262aec937e4a813bc0bde0a03c961784c98a784ab89839d",
+          "interval": {
+            "start": {
+              "segment": 200,
+              "fraction": 0.7796830127242026
+            },
+            "end": {
+              "segment": 1147,
+              "fraction": 1.0
+            }
+          },
+          "measuredMiles": 7.498388511571197,
+          "reviewNote": "The route length excludes the carry to parking."
+        },
+        "putIn": {
+          "name": "Old Stone Road Landing",
+          "lat": 42.8799828,
+          "lon": -89.2760901,
+          "sourceLocation": "Old Stone Road Landing"
+        },
+        "takeOut": {
+          "name": "North Riley Road bridge",
+          "lat": 42.8314322,
+          "lon": -89.2107961,
+          "sourceLocation": "North Riley Road bridge"
+        }
+      }
+    },
+    {
+      "id": "old-stone-to-casey",
+      "putIn": "Old Stone Road Landing",
+      "takeOut": "North Casey Road bridge",
+      "putInAccessId": "acc-c94b65061a525670ba03",
+      "takeOutAccessId": "acc-3754da75cca65413927a",
+      "miles": 9.3,
+      "difficulty": "Not rated",
+      "notes": "The creek passes through the Badfish Creek Wildlife Area. Watch for fallen trees in the narrow, wooded channel. Below Old Stage Road, the creek winds through tight meanders and wooded banks. The paddling guide describes a small side channel on the left just upstream of North Casey Road, facing downstream. Check the exit on site and confirm legal parking before launching.",
+      "notices": [
+        {
+          "title": "Badfish Creek Wildlife Area",
+          "text": "Old Stone Road and Old Stage Road have maintained canoe and kayak launches. Check the DNR property map and posted rules before using the banks between them.",
+          "sourceName": "Wisconsin Department of Natural Resources",
+          "sourceUrl": "https://dnr.wisconsin.gov/topic/Lands/WildlifeAreas/badfish",
+          "checkedOn": "2026-11-28"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "streamId": "Badfish Creek",
+        "sourceName": "Float ETA · reviewed Badfish Creek course",
+        "sourceUrl": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox",
+        "checkedOn": "2026-11-28",
+        "note": "Mileage follows the creek between the two access areas.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "county-a-to-casey",
+          "parentSha256": "822d0f8d55a0c6164262aec937e4a813bc0bde0a03c961784c98a784ab89839d",
+          "interval": {
+            "start": {
+              "segment": 200,
+              "fraction": 0.7796830127242026
+            },
+            "end": {
+              "segment": 1388,
+              "fraction": 1.0
+            }
+          },
+          "measuredMiles": 9.270687336592134,
+          "reviewNote": "The route length excludes the carry to parking."
+        },
+        "putIn": {
+          "name": "Old Stone Road Landing",
+          "lat": 42.8799828,
+          "lon": -89.2760901,
+          "sourceLocation": "Old Stone Road Landing"
+        },
+        "takeOut": {
+          "name": "North Casey Road bridge",
+          "lat": 42.8335007,
+          "lon": -89.1911462,
+          "sourceLocation": "North Casey Road bridge"
+        }
+      }
+    },
+    {
+      "id": "old-stage-to-cooksville",
+      "putIn": "Old Stage Road Landing",
+      "takeOut": "Highway 138 at Cooksville",
+      "putInAccessId": "acc-488934e2c70354f5b723",
+      "takeOutAccessId": "acc-946fcc4c82405d9db6ad",
+      "miles": 2.1,
+      "difficulty": "Not rated",
+      "notes": "Below Old Stage Road, the creek winds through tight meanders and wooded banks. The paddling guide places the approach on the north side of the Highway 138 bridge at Cooksville. The west side is grassy and the east side is rocky. Check posted access and parking during your shuttle.",
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "streamId": "Badfish Creek",
+        "sourceName": "Float ETA · reviewed Badfish Creek course",
+        "sourceUrl": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox",
+        "checkedOn": "2026-11-28",
+        "note": "Mileage follows the creek between the two access areas.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "county-a-to-casey",
+          "parentSha256": "822d0f8d55a0c6164262aec937e4a813bc0bde0a03c961784c98a784ab89839d",
+          "interval": {
+            "start": {
+              "segment": 480,
+              "fraction": 1.0
+            },
+            "end": {
+              "segment": 760,
+              "fraction": 1.0
+            }
+          },
+          "measuredMiles": 2.102306645057944,
+          "reviewNote": "The route length excludes the carry to parking."
+        },
+        "putIn": {
+          "name": "Old Stage Road Landing",
+          "lat": 42.8532644,
+          "lon": -89.256539,
+          "sourceLocation": "Old Stage Road Landing"
+        },
+        "takeOut": {
+          "name": "Highway 138 at Cooksville",
+          "lat": 42.839579,
+          "lon": -89.2406929,
+          "sourceLocation": "Highway 138 at Cooksville"
+        }
+      }
+    },
+    {
+      "id": "old-stage-to-riley",
+      "putIn": "Old Stage Road Landing",
+      "takeOut": "North Riley Road bridge",
+      "putInAccessId": "acc-488934e2c70354f5b723",
+      "takeOutAccessId": "acc-e9cdf724b85a5d4bafce",
+      "miles": 4.9,
+      "difficulty": "Not rated",
+      "notes": "Below Old Stage Road, the creek winds through tight meanders and wooded banks. The paddling guide identifies an approach downstream of the North Riley Road bridge on the left bank facing downstream. The opposite upstream bank is fenced and posted. Check parking and the approach before launching.",
+      "notices": [
+        {
+          "title": "Fenced bank at North Riley Road",
+          "text": "The paddling guide identifies the approach on river left below the bridge. The upstream bank on the opposite side is fenced and posted.",
+          "sourceName": "Badfish Creek paddling guide · Dane County Parks",
+          "sourceUrl": "https://www.danecountyparks.com/recreation/lake-access-boating/paddlesports",
+          "checkedOn": "2026-11-28"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "streamId": "Badfish Creek",
+        "sourceName": "Float ETA · reviewed Badfish Creek course",
+        "sourceUrl": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox",
+        "checkedOn": "2026-11-28",
+        "note": "Mileage follows the creek between the two access areas.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "county-a-to-casey",
+          "parentSha256": "822d0f8d55a0c6164262aec937e4a813bc0bde0a03c961784c98a784ab89839d",
+          "interval": {
+            "start": {
+              "segment": 480,
+              "fraction": 1.0
+            },
+            "end": {
+              "segment": 1147,
+              "fraction": 1.0
+            }
+          },
+          "measuredMiles": 4.896659339515012,
+          "reviewNote": "The route length excludes the carry to parking."
+        },
+        "putIn": {
+          "name": "Old Stage Road Landing",
+          "lat": 42.8532644,
+          "lon": -89.256539,
+          "sourceLocation": "Old Stage Road Landing"
+        },
+        "takeOut": {
+          "name": "North Riley Road bridge",
+          "lat": 42.8314322,
+          "lon": -89.2107961,
+          "sourceLocation": "North Riley Road bridge"
+        }
+      }
+    },
+    {
+      "id": "old-stage-to-casey",
+      "putIn": "Old Stage Road Landing",
+      "takeOut": "North Casey Road bridge",
+      "putInAccessId": "acc-488934e2c70354f5b723",
+      "takeOutAccessId": "acc-3754da75cca65413927a",
+      "miles": 6.7,
+      "difficulty": "Not rated",
+      "notes": "Below Old Stage Road, the creek winds through tight meanders and wooded banks. The paddling guide describes a small side channel on the left just upstream of North Casey Road, facing downstream. Check the exit on site and confirm legal parking before launching.",
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "streamId": "Badfish Creek",
+        "sourceName": "Float ETA · reviewed Badfish Creek course",
+        "sourceUrl": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox",
+        "checkedOn": "2026-11-28",
+        "note": "Mileage follows the creek between the two access areas.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "county-a-to-casey",
+          "parentSha256": "822d0f8d55a0c6164262aec937e4a813bc0bde0a03c961784c98a784ab89839d",
+          "interval": {
+            "start": {
+              "segment": 480,
+              "fraction": 1.0
+            },
+            "end": {
+              "segment": 1388,
+              "fraction": 1.0
+            }
+          },
+          "measuredMiles": 6.668958164535949,
+          "reviewNote": "The route length excludes the carry to parking."
+        },
+        "putIn": {
+          "name": "Old Stage Road Landing",
+          "lat": 42.8532644,
+          "lon": -89.256539,
+          "sourceLocation": "Old Stage Road Landing"
+        },
+        "takeOut": {
+          "name": "North Casey Road bridge",
+          "lat": 42.8335007,
+          "lon": -89.1911462,
+          "sourceLocation": "North Casey Road bridge"
+        }
+      }
+    },
+    {
+      "id": "cooksville-to-riley",
+      "putIn": "Highway 138 at Cooksville",
+      "takeOut": "North Riley Road bridge",
+      "putInAccessId": "acc-946fcc4c82405d9db6ad",
+      "takeOutAccessId": "acc-e9cdf724b85a5d4bafce",
+      "miles": 2.8,
+      "difficulty": "Not rated",
+      "notes": "The paddling guide identifies an approach downstream of the North Riley Road bridge on the left bank facing downstream. The opposite upstream bank is fenced and posted. Check parking and the approach before launching.",
+      "notices": [
+        {
+          "title": "Fenced bank at North Riley Road",
+          "text": "The paddling guide identifies the approach on river left below the bridge. The upstream bank on the opposite side is fenced and posted.",
+          "sourceName": "Badfish Creek paddling guide · Dane County Parks",
+          "sourceUrl": "https://www.danecountyparks.com/recreation/lake-access-boating/paddlesports",
+          "checkedOn": "2026-11-28"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "streamId": "Badfish Creek",
+        "sourceName": "Float ETA · reviewed Badfish Creek course",
+        "sourceUrl": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox",
+        "checkedOn": "2026-11-28",
+        "note": "Mileage follows the creek between the two access areas.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "county-a-to-casey",
+          "parentSha256": "822d0f8d55a0c6164262aec937e4a813bc0bde0a03c961784c98a784ab89839d",
+          "interval": {
+            "start": {
+              "segment": 760,
+              "fraction": 1.0
+            },
+            "end": {
+              "segment": 1147,
+              "fraction": 1.0
+            }
+          },
+          "measuredMiles": 2.794352694457072,
+          "reviewNote": "The route length excludes the carry to parking."
+        },
+        "putIn": {
+          "name": "Highway 138 at Cooksville",
+          "lat": 42.839579,
+          "lon": -89.2406929,
+          "sourceLocation": "Highway 138 at Cooksville"
+        },
+        "takeOut": {
+          "name": "North Riley Road bridge",
+          "lat": 42.8314322,
+          "lon": -89.2107961,
+          "sourceLocation": "North Riley Road bridge"
+        }
+      }
+    },
+    {
+      "id": "cooksville-to-casey",
+      "putIn": "Highway 138 at Cooksville",
+      "takeOut": "North Casey Road bridge",
+      "putInAccessId": "acc-946fcc4c82405d9db6ad",
+      "takeOutAccessId": "acc-3754da75cca65413927a",
+      "miles": 4.6,
+      "difficulty": "Not rated",
+      "notes": "The paddling guide describes a small side channel on the left just upstream of North Casey Road, facing downstream. Check the exit on site and confirm legal parking before launching.",
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "streamId": "Badfish Creek",
+        "sourceName": "Float ETA · reviewed Badfish Creek course",
+        "sourceUrl": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox",
+        "checkedOn": "2026-11-28",
+        "note": "Mileage follows the creek between the two access areas.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "county-a-to-casey",
+          "parentSha256": "822d0f8d55a0c6164262aec937e4a813bc0bde0a03c961784c98a784ab89839d",
+          "interval": {
+            "start": {
+              "segment": 760,
+              "fraction": 1.0
+            },
+            "end": {
+              "segment": 1388,
+              "fraction": 1.0
+            }
+          },
+          "measuredMiles": 4.566651519478005,
+          "reviewNote": "The route length excludes the carry to parking."
+        },
+        "putIn": {
+          "name": "Highway 138 at Cooksville",
+          "lat": 42.839579,
+          "lon": -89.2406929,
+          "sourceLocation": "Highway 138 at Cooksville"
+        },
+        "takeOut": {
+          "name": "North Casey Road bridge",
+          "lat": 42.8335007,
+          "lon": -89.1911462,
+          "sourceLocation": "North Casey Road bridge"
+        }
+      }
+    },
+    {
+      "id": "riley-to-casey",
+      "putIn": "North Riley Road bridge",
+      "takeOut": "North Casey Road bridge",
+      "putInAccessId": "acc-e9cdf724b85a5d4bafce",
+      "takeOutAccessId": "acc-3754da75cca65413927a",
+      "miles": 1.8,
+      "difficulty": "Not rated",
+      "notes": "The paddling guide describes a small side channel on the left just upstream of North Casey Road, facing downstream. Check the exit on site and confirm legal parking before launching.",
+      "notices": [
+        {
+          "title": "Fenced bank at North Riley Road",
+          "text": "The paddling guide identifies the approach on river left below the bridge. The upstream bank on the opposite side is fenced and posted.",
+          "sourceName": "Badfish Creek paddling guide · Dane County Parks",
+          "sourceUrl": "https://www.danecountyparks.com/recreation/lake-access-boating/paddlesports",
+          "checkedOn": "2026-11-28"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "streamId": "Badfish Creek",
+        "sourceName": "Float ETA · reviewed Badfish Creek course",
+        "sourceUrl": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox",
+        "checkedOn": "2026-11-28",
+        "note": "Mileage follows the creek between the two access areas.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "county-a-to-casey",
+          "parentSha256": "822d0f8d55a0c6164262aec937e4a813bc0bde0a03c961784c98a784ab89839d",
+          "interval": {
+            "start": {
+              "segment": 1147,
+              "fraction": 1.0
+            },
+            "end": {
+              "segment": 1388,
+              "fraction": 1.0
+            }
+          },
+          "measuredMiles": 1.7722988250209333,
+          "reviewNote": "The route length excludes the carry to parking."
+        },
+        "putIn": {
+          "name": "North Riley Road bridge",
+          "lat": 42.8314322,
+          "lon": -89.2107961,
+          "sourceLocation": "North Riley Road bridge"
+        },
+        "takeOut": {
+          "name": "North Casey Road bridge",
+          "lat": 42.8335007,
+          "lon": -89.1911462,
+          "sourceLocation": "North Casey Road bridge"
+        }
+      }
+    },
+    {
+      "id": "casey-to-murwin",
+      "putIn": "North Casey Road bridge",
+      "takeOut": "Murwin County Park",
+      "putInAccessId": "acc-3754da75cca65413927a",
+      "takeOutAccessId": "acc-c3ac102be03d59ad888d",
+      "difficulty": "Not rated",
+      "notes": "Follow Badfish Creek into the Yahara River and continue downstream to Murwin County Park in Fulton. Pass the Highway 59 bridge on the Yahara. The take-out area is just upstream of County H on river left. The Cooksville gauge describes the creek portion only. Check parking and the shore approach during your shuttle.",
+      "miles": 6.7
+    },
+    {
+      "id": "county-a-to-murwin",
+      "putIn": "County A Landing",
+      "takeOut": "Murwin County Park",
+      "putInAccessId": "acc-147f2fe3fe79577590df",
+      "takeOutAccessId": "acc-c3ac102be03d59ad888d",
+      "difficulty": "Not rated",
+      "notes": "Follow Badfish Creek into the Yahara River and continue downstream to Murwin County Park in Fulton. Pass the Highway 59 bridge on the Yahara. The take-out area is just upstream of County H on river left. The Cooksville gauge describes the creek portion only. Check parking and the shore approach during your shuttle.",
+      "notices": [
+        {
+          "title": "Badfish Creek Wildlife Area",
+          "text": "Old Stone Road and Old Stage Road have maintained canoe and kayak launches. Check the DNR property map and posted rules before using the banks between them.",
+          "sourceName": "Wisconsin Department of Natural Resources",
+          "sourceUrl": "https://dnr.wisconsin.gov/topic/Lands/WildlifeAreas/badfish",
+          "checkedOn": "2026-11-28"
+        }
+      ],
+      "miles": 17.5,
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "streamId": "Badfish Creek and Yahara River",
+        "sourceName": "Float ETA · reviewed Badfish Creek and Yahara River course",
+        "sourceUrl": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox",
+        "checkedOn": "2026-11-28",
+        "note": "The measured river distance covers both waterways.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "components": [
+            {
+              "sectionId": "county-a-to-casey",
+              "sha256": "822d0f8d55a0c6164262aec937e4a813bc0bde0a03c961784c98a784ab89839d"
+            },
+            {
+              "sectionId": "casey-to-murwin",
+              "sha256": "a218989ce9ced3162d242db063b9180fc1a6015eee8de3223e87f5d568c57315"
+            }
+          ],
+          "measuredMiles": 17.540635568225003,
+          "reviewNote": "Follows the reviewed channel through the confluence."
+        },
+        "putIn": {
+          "name": "County A Landing",
+          "lat": 42.8935486,
+          "lon": -89.2984561,
+          "sourceLocation": "County A Landing"
+        },
+        "takeOut": {
+          "name": "Murwin County Park",
+          "lat": 42.81095,
+          "lon": -89.12807,
+          "sourceLocation": "Murwin County Park"
+        }
+      }
+    },
+    {
+      "id": "old-stone-to-murwin",
+      "putIn": "Old Stone Road Landing",
+      "takeOut": "Murwin County Park",
+      "putInAccessId": "acc-c94b65061a525670ba03",
+      "takeOutAccessId": "acc-c3ac102be03d59ad888d",
+      "difficulty": "Not rated",
+      "notes": "Follow Badfish Creek into the Yahara River and continue downstream to Murwin County Park in Fulton. Pass the Highway 59 bridge on the Yahara. The take-out area is just upstream of County H on river left. The Cooksville gauge describes the creek portion only. Check parking and the shore approach during your shuttle.",
+      "notices": [
+        {
+          "title": "Badfish Creek Wildlife Area",
+          "text": "Old Stone Road and Old Stage Road have maintained canoe and kayak launches. Check the DNR property map and posted rules before using the banks between them.",
+          "sourceName": "Wisconsin Department of Natural Resources",
+          "sourceUrl": "https://dnr.wisconsin.gov/topic/Lands/WildlifeAreas/badfish",
+          "checkedOn": "2026-11-28"
+        }
+      ],
+      "miles": 15.9,
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "streamId": "Badfish Creek and Yahara River",
+        "sourceName": "Float ETA · reviewed Badfish Creek and Yahara River course",
+        "sourceUrl": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox",
+        "checkedOn": "2026-11-28",
+        "note": "The measured river distance covers both waterways.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "county-a-to-murwin",
+          "parentSha256": "652e9cafc1e429550142573b52a9e046d96e768d950c45acac9071fc70ac570c",
+          "interval": {
+            "start": {
+              "segment": 200,
+              "fraction": 0.7796830127242026
+            },
+            "end": {
+              "segment": 2125,
+              "fraction": 0.9686839094367791
+            }
+          },
+          "measuredMiles": 15.931478431083097,
+          "reviewNote": "Follows the reviewed channel through the confluence."
+        },
+        "putIn": {
+          "name": "Old Stone Road Landing",
+          "lat": 42.8799828,
+          "lon": -89.2760901,
+          "sourceLocation": "Old Stone Road Landing"
+        },
+        "takeOut": {
+          "name": "Murwin County Park",
+          "lat": 42.81095,
+          "lon": -89.12807,
+          "sourceLocation": "Murwin County Park"
+        }
+      }
+    },
+    {
+      "id": "old-stage-to-murwin",
+      "putIn": "Old Stage Road Landing",
+      "takeOut": "Murwin County Park",
+      "putInAccessId": "acc-488934e2c70354f5b723",
+      "takeOutAccessId": "acc-c3ac102be03d59ad888d",
+      "difficulty": "Not rated",
+      "notes": "Follow Badfish Creek into the Yahara River and continue downstream to Murwin County Park in Fulton. Pass the Highway 59 bridge on the Yahara. The take-out area is just upstream of County H on river left. The Cooksville gauge describes the creek portion only. Check parking and the shore approach during your shuttle.",
+      "miles": 13.3,
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "streamId": "Badfish Creek and Yahara River",
+        "sourceName": "Float ETA · reviewed Badfish Creek and Yahara River course",
+        "sourceUrl": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox",
+        "checkedOn": "2026-11-28",
+        "note": "The measured river distance covers both waterways.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "county-a-to-murwin",
+          "parentSha256": "652e9cafc1e429550142573b52a9e046d96e768d950c45acac9071fc70ac570c",
+          "interval": {
+            "start": {
+              "segment": 480,
+              "fraction": 1.0
+            },
+            "end": {
+              "segment": 2125,
+              "fraction": 0.9686839094367791
+            }
+          },
+          "measuredMiles": 13.329749259026928,
+          "reviewNote": "Follows the reviewed channel through the confluence."
+        },
+        "putIn": {
+          "name": "Old Stage Road Landing",
+          "lat": 42.8532644,
+          "lon": -89.256539,
+          "sourceLocation": "Old Stage Road Landing"
+        },
+        "takeOut": {
+          "name": "Murwin County Park",
+          "lat": 42.81095,
+          "lon": -89.12807,
+          "sourceLocation": "Murwin County Park"
+        }
+      }
+    },
+    {
+      "id": "cooksville-to-murwin",
+      "putIn": "Highway 138 at Cooksville",
+      "takeOut": "Murwin County Park",
+      "putInAccessId": "acc-946fcc4c82405d9db6ad",
+      "takeOutAccessId": "acc-c3ac102be03d59ad888d",
+      "difficulty": "Not rated",
+      "notes": "Follow Badfish Creek into the Yahara River and continue downstream to Murwin County Park in Fulton. Pass the Highway 59 bridge on the Yahara. The take-out area is just upstream of County H on river left. The Cooksville gauge describes the creek portion only. Check parking and the shore approach during your shuttle.",
+      "miles": 11.2,
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "streamId": "Badfish Creek and Yahara River",
+        "sourceName": "Float ETA · reviewed Badfish Creek and Yahara River course",
+        "sourceUrl": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox",
+        "checkedOn": "2026-11-28",
+        "note": "The measured river distance covers both waterways.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "county-a-to-murwin",
+          "parentSha256": "652e9cafc1e429550142573b52a9e046d96e768d950c45acac9071fc70ac570c",
+          "interval": {
+            "start": {
+              "segment": 760,
+              "fraction": 1.0
+            },
+            "end": {
+              "segment": 2125,
+              "fraction": 0.9686839094367791
+            }
+          },
+          "measuredMiles": 11.227442613969002,
+          "reviewNote": "Follows the reviewed channel through the confluence."
+        },
+        "putIn": {
+          "name": "Highway 138 at Cooksville",
+          "lat": 42.839579,
+          "lon": -89.2406929,
+          "sourceLocation": "Highway 138 at Cooksville"
+        },
+        "takeOut": {
+          "name": "Murwin County Park",
+          "lat": 42.81095,
+          "lon": -89.12807,
+          "sourceLocation": "Murwin County Park"
+        }
+      }
+    },
+    {
+      "id": "riley-to-murwin",
+      "putIn": "North Riley Road bridge",
+      "takeOut": "Murwin County Park",
+      "putInAccessId": "acc-e9cdf724b85a5d4bafce",
+      "takeOutAccessId": "acc-c3ac102be03d59ad888d",
+      "difficulty": "Not rated",
+      "notes": "Follow Badfish Creek into the Yahara River and continue downstream to Murwin County Park in Fulton. Pass the Highway 59 bridge on the Yahara. The take-out area is just upstream of County H on river left. The Cooksville gauge describes the creek portion only. Check parking and the shore approach during your shuttle.",
+      "notices": [
+        {
+          "title": "Fenced bank at North Riley Road",
+          "text": "The paddling guide identifies the approach on river left below the bridge. The upstream bank on the opposite side is fenced and posted.",
+          "sourceName": "Badfish Creek paddling guide · Dane County Parks",
+          "sourceUrl": "https://www.danecountyparks.com/recreation/lake-access-boating/paddlesports",
+          "checkedOn": "2026-11-28"
+        }
+      ],
+      "miles": 8.4,
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "streamId": "Badfish Creek and Yahara River",
+        "sourceName": "Float ETA · reviewed Badfish Creek and Yahara River course",
+        "sourceUrl": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox",
+        "checkedOn": "2026-11-28",
+        "note": "The measured river distance covers both waterways.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "county-a-to-murwin",
+          "parentSha256": "652e9cafc1e429550142573b52a9e046d96e768d950c45acac9071fc70ac570c",
+          "interval": {
+            "start": {
+              "segment": 1147,
+              "fraction": 1.0
+            },
+            "end": {
+              "segment": 2125,
+              "fraction": 0.9686839094367791
+            }
+          },
+          "measuredMiles": 8.433089919511929,
+          "reviewNote": "Follows the reviewed channel through the confluence."
+        },
+        "putIn": {
+          "name": "North Riley Road bridge",
+          "lat": 42.8314322,
+          "lon": -89.2107961,
+          "sourceLocation": "North Riley Road bridge"
+        },
+        "takeOut": {
+          "name": "Murwin County Park",
+          "lat": 42.81095,
+          "lon": -89.12807,
+          "sourceLocation": "Murwin County Park"
+        }
+      }
+    }
+  ]
+}

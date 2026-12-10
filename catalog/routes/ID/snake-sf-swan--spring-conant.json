@@ -1,0 +1,272 @@
+{
+  "version": 1,
+  "state": "ID",
+  "riverId": "snake-sf-swan",
+  "sectionId": "spring-conant",
+  "status": "reviewed",
+  "scope": "river-course-overview",
+  "source": {
+    "name": "OpenStreetMap original river ways",
+    "url": "https://api.openstreetmap.org/api/0.6/map?bbox=-111.445,43.44,-111.38,43.48",
+    "checkedOn": "2026-11-19",
+    "streamId": "South Fork Snake (Swan Valley)",
+    "evidenceFile": "research/spring-conant-current-osm-20261119/spring-conant.osm",
+    "sha256": "1a3d2f0e3235a8cca4a9e294b24835bd6f4bc5ef881e8ffac8269a095a03e1d9"
+  },
+  "license": {
+    "name": "ODbL 1.0",
+    "url": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "attribution": "© OpenStreetMap contributors",
+    "attributionUrl": "https://www.openstreetmap.org/copyright"
+  },
+  "putIn": {
+    "name": "Spring Creek",
+    "lat": 43.44990636697707,
+    "lon": -111.39751203470225
+  },
+  "takeOut": {
+    "name": "Conant",
+    "lat": 43.46351123902126,
+    "lon": -111.42722177132245
+  },
+  "catalogMiles": 2.0,
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        -111.39734521609466,
+        43.450247504856144
+      ],
+      [
+        -111.3980343,
+        43.4504251
+      ],
+      [
+        -111.3981577,
+        43.4504569
+      ],
+      [
+        -111.4000246,
+        43.4516285
+      ],
+      [
+        -111.401131,
+        43.453022
+      ],
+      [
+        -111.4020777,
+        43.4559644
+      ],
+      [
+        -111.4028341,
+        43.457444
+      ],
+      [
+        -111.4039328,
+        43.4583816
+      ],
+      [
+        -111.4057384,
+        43.4592069
+      ],
+      [
+        -111.4085644,
+        43.4599407
+      ],
+      [
+        -111.4111667,
+        43.4602622
+      ],
+      [
+        -111.4125852,
+        43.4607464
+      ],
+      [
+        -111.4146829,
+        43.461876
+      ],
+      [
+        -111.4155244,
+        43.4628778
+      ],
+      [
+        -111.416272,
+        43.4631633
+      ],
+      [
+        -111.4174052,
+        43.4631697
+      ],
+      [
+        -111.4187488,
+        43.4631949
+      ],
+      [
+        -111.4201713,
+        43.4629249
+      ],
+      [
+        -111.4217832,
+        43.4620865
+      ],
+      [
+        -111.4226997,
+        43.4614856
+      ],
+      [
+        -111.4239776,
+        43.4611471
+      ],
+      [
+        -111.4248473,
+        43.4610883
+      ],
+      [
+        -111.4254934,
+        43.4613918
+      ],
+      [
+        -111.4262253,
+        43.4615783
+      ],
+      [
+        -111.4268712,
+        43.4621647
+      ],
+      [
+        -111.4271753,
+        43.4625276
+      ],
+      [
+        -111.4270323,
+        43.4628126
+      ],
+      [
+        -111.4270155,
+        43.462846
+      ],
+      [
+        -111.42669794542051,
+        43.46302694411115
+      ]
+    ]
+  },
+  "direction": {
+    "method": "osm-original-river-way-order",
+    "parts": [
+      {
+        "wayId": "1348554531",
+        "wayVersion": 3,
+        "fromNodeIndex": 0,
+        "toNodeIndex": 125
+      }
+    ],
+    "clip": {
+      "start": {
+        "segment": 95,
+        "fraction": 0.7831296326122758
+      },
+      "end": {
+        "segment": 122,
+        "fraction": 0.42465175111593856
+      }
+    }
+  },
+  "features": {
+    "display": true,
+    "landOverlay": false,
+    "distanceEstimate": false,
+    "remainingTime": false
+  },
+  "note": "Approximate South Fork Snake River overview from Spring Creek to Conant. Banks, gravel bars and side channels are generalized; this is not a navigation track. The line is 2.1 mi; planning remains 2.0 mi from BLM river-mile markers. Access markers locate agency facility areas; exact shore connections and the choice of concrete or raft landing at Conant are not mapped. Waves and turbulent water occur upstream of Conant.",
+  "checks": {
+    "metrics": {
+      "routeMiles": 2.0777,
+      "endpointOffsetsMeters": [
+        40.3,
+        68.5
+      ],
+      "mileageDifferencePercent": 3.89,
+      "maxSegmentMeters": 336.0,
+      "vertices": 29
+    },
+    "issues": []
+  },
+  "osmReview": {
+    "fullCourse": {
+      "file": "research/spring-conant-overview-local-20261119/full-course-review.json",
+      "sha256": "3c89590b4e1e8d112934df62813e85fc3cc4151574d88ac2f2cec128516d6991"
+    },
+    "parts": [
+      {
+        "part": {
+          "wayId": "1348554531",
+          "wayVersion": 3,
+          "fromNodeIndex": 0,
+          "toNodeIndex": 125
+        },
+        "reason": "Original versioned source nodes retained over the clipped reach. Six course and two endpoint contexts reviewed, including bare gravel margins and the visible main channel. Geographic display only; no navigation or landing connector.",
+        "imageryEvidence": [
+          {
+            "file": "research/spring-conant-current-osm-20261119/imagery/spring-conant-course-1.jpg",
+            "sha256": "2a626d2d221b680c6fe33febe3c4cfc403a6f60c729d6be9c5be12cf7d1eda20"
+          },
+          {
+            "file": "research/spring-conant-current-osm-20261119/imagery/spring-conant-course-2.jpg",
+            "sha256": "053972c04539fbadc88002428391901ff22be30c74eca8737e1ecc9c3ea92f96"
+          },
+          {
+            "file": "research/spring-conant-current-osm-20261119/imagery/spring-conant-course-3.jpg",
+            "sha256": "3b7206a00c684e2cb7d09d4e8116568164891e700318d75a726b035fd8913132"
+          },
+          {
+            "file": "research/spring-conant-current-osm-20261119/imagery/spring-conant-course-4.jpg",
+            "sha256": "51afdc7e975c75df5c58203cd8d41f0ef67e7768727e4bed36488523383ff0aa"
+          },
+          {
+            "file": "research/spring-conant-current-osm-20261119/imagery/spring-conant-course-5.jpg",
+            "sha256": "c21950eec644489505b206f99500c5e5b384f6490c1660b79ccc89addac86a75"
+          },
+          {
+            "file": "research/spring-conant-current-osm-20261119/imagery/spring-conant-course-6.jpg",
+            "sha256": "9cd067d6b4d4582581521dc98e1d586cd6e44d382e4e2176bc32eaf920defb68"
+          },
+          {
+            "file": "research/spring-conant-current-osm-20261119/imagery/spring-conant-putIn.jpg",
+            "sha256": "c872077ff070835ad70a7f6210afadc21ed9725dda8ab82b8b1965a243e12dc6"
+          },
+          {
+            "file": "research/spring-conant-current-osm-20261119/imagery/spring-conant-takeOut.jpg",
+            "sha256": "ec1d52d871e8a6920fb8f23b27152f8b2828ca13a20a4ec2792c1d1b17735feb"
+          }
+        ]
+      }
+    ]
+  },
+  "review": {
+    "checkedOn": "2026-11-19",
+    "reviewer": "Float ETA full clipped OSM course, imagery and native agency facility review",
+    "evidenceFile": "research/spring-conant-overview-local-20261119/decisions.json",
+    "fullCourse": {
+      "file": "research/spring-conant-overview-local-20261119/full-course-review.json",
+      "sha256": "3c89590b4e1e8d112934df62813e85fc3cc4151574d88ac2f2cec128516d6991"
+    },
+    "note": "Display only. Retain original route-review context, planning distance, markers and timing."
+  },
+  "overviewReview": {
+    "signature": "c824e24c56a73cba31199b1dcf3285b59c284887123782128ee3facda7423715",
+    "acceptedIssues": {},
+    "routeReview": "Access areas are shown. The dotted river course still needs review around islands and changing channels.",
+    "note": "Approximate South Fork Snake River overview from Spring Creek to Conant. Banks, gravel bars and side channels are generalized; this is not a navigation track. The line is 2.1 mi; planning remains 2.0 mi from BLM river-mile markers. Access markers locate agency facility areas; exact shore connections and the choice of concrete or raft landing at Conant are not mapped. Waves and turbulent water occur upstream of Conant.",
+    "connections": {
+      "putIn": {
+        "status": "not-mapped",
+        "note": "Retained agency facility-area marker. Exact shoreline and launch/takeout connection are not mapped."
+      },
+      "takeOut": {
+        "status": "not-mapped",
+        "note": "Retained agency facility-area marker. Exact shoreline and launch/takeout connection are not mapped."
+      }
+    }
+  }
+}

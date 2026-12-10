@@ -1,0 +1,275 @@
+{
+  "version": 1,
+  "state": "OH",
+  "riverId": "great-miami-river-oh",
+  "sectionId": "case-landing-to-rice-field",
+  "scope": "river-course-overview",
+  "status": "reviewed",
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        -84.29244821598515,
+        39.64093868991101
+      ],
+      [
+        -84.29244821598515,
+        39.64029261128784
+      ],
+      [
+        -84.29242115158351,
+        39.63950063570951
+      ],
+      [
+        -84.29244821598515,
+        39.63866696740837
+      ],
+      [
+        -84.2926106023949,
+        39.63768739431404
+      ],
+      [
+        -84.29285418200959,
+        39.6368120193852
+      ],
+      [
+        -84.293557856452,
+        39.63585326270393
+      ],
+      [
+        -84.29426153089442,
+        39.63493617866062
+      ],
+      [
+        -84.2946133681156,
+        39.634446365694934
+      ],
+      [
+        -84.2949652053368,
+        39.63395655272926
+      ],
+      [
+        -84.295317042558,
+        39.63344588927305
+      ],
+      [
+        -84.29566887977917,
+        39.632935225816816
+      ],
+      [
+        -84.29602071700037,
+        39.63244539868283
+      ],
+      [
+        -84.29637255422159,
+        39.63195557154888
+      ],
+      [
+        -84.29704916426238,
+        39.63103843583137
+      ],
+      [
+        -84.29756338789336,
+        39.63022550991729
+      ],
+      [
+        -84.29783403190966,
+        39.62947510828762
+      ],
+      [
+        -84.29794228951619,
+        39.62859962943288
+      ],
+      [
+        -84.29791522511456,
+        39.62768244922694
+      ],
+      [
+        -84.29791522511456,
+        39.626827793092076
+      ],
+      [
+        -84.29796935391784,
+        39.62588974371906
+      ],
+      [
+        -84.29802348272109,
+        39.6251601409703
+      ],
+      [
+        -84.29808667918189,
+        39.62467942921492
+      ],
+      [
+        -84.29807918368466,
+        39.624549529358674
+      ],
+      [
+        -84.29803453624817,
+        39.62377576702147
+      ],
+      [
+        -84.2978259645133,
+        39.62291225656643
+      ],
+      [
+        -84.29756524984468,
+        39.6220888993534
+      ],
+      [
+        -84.2971220349081,
+        39.62128561458311
+      ],
+      [
+        -84.29670489143837,
+        39.620522485415066
+      ],
+      [
+        -84.29636596236921,
+        39.62003046171458
+      ],
+      [
+        -84.29602703330004,
+        39.61953843801407
+      ],
+      [
+        -84.29547953249597,
+        39.61867487468666
+      ],
+      [
+        -84.29511453195998,
+        39.61781130058448
+      ],
+      [
+        -84.29480167435769,
+        39.61688746519781
+      ],
+      [
+        -84.29441060235477,
+        39.61588328231383
+      ],
+      [
+        -84.29412381621931,
+        39.61533097331455
+      ],
+      [
+        -84.29383703008388,
+        39.614778664315274
+      ],
+      [
+        -84.29315917194555,
+        39.61391504160213
+      ],
+      [
+        -84.2925595282078,
+        39.613192000346785
+      ],
+      [
+        -84.29198595593691,
+        39.612408697131286
+      ]
+    ]
+  },
+  "catalogMiles": 2.1,
+  "note": "The dotted route follows the Great Miami River from Case Landing to the approximate Rice Field dock area upstream of the Chautauqua Road bridge. USDA NAIP, distributed by Microsoft Planetary Computer.",
+  "source": {
+    "kind": "imagery-traced-river-course-v1",
+    "name": "Float ETA · Great Miami River USDA NAIP aerial imagery",
+    "url": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox",
+    "streamId": "Great Miami River",
+    "checkedOn": "2026-12-05",
+    "evidenceFile": "research/great-miami-shared-corridor-20261203/case-landing-to-crains-run-intake-20261205/local-review/source.json",
+    "sha256": "b8708d91771584de8ad1e6d6aa002509f35ea5c398408228a8966e9800c44919"
+  },
+  "direction": {
+    "method": "reviewed-imagery-pixel-order",
+    "providerId": "usda-naip-stac-v1",
+    "fragmentIds": [
+      "fragment-1",
+      "fragment-2"
+    ],
+    "orientation": "interpreted-downstream"
+  },
+  "features": {
+    "display": true,
+    "landOverlay": true,
+    "distanceEstimate": false,
+    "remainingTime": false
+  },
+  "landEvidence": {
+    "file": "research/great-miami-shared-corridor-20261203/case-landing-to-crains-run-intake-20261205/local-review/rice-field-dry-bank.geojson",
+    "sha256": "0a042bf24ec285047cd1469aedf5368555d00cd4c550abcf8c65ca8a7dd88d96",
+    "kind": "riverfront-areas",
+    "sourceName": "City of Miamisburg parcel GIS and municipal Rice Field agreement",
+    "url": "https://services9.arcgis.com/YtNfKpWRw2IkjDVy/arcgis/rest/services/Miamisburg_Land_Parcels/FeatureServer/0",
+    "corridorMeters": 87,
+    "checkedOn": "2026-12-05",
+    "routeSha256": "ab4129a0c105d25eaabc34237d692712bac4f47ebe0ec29773b5fb09656780f3",
+    "inputs": [
+      {
+        "file": "research/great-miami-shared-corridor-20261203/case-landing-to-crains-run-intake-20261205/city-parcels-public-candidates.geojson",
+        "sha256": "274fa8e54e342656de5b11a5ad95b358f4034dec7c6850bdf8ba24900daaa4f2"
+      },
+      {
+        "file": "research/great-miami-shared-corridor-20261203/case-landing-to-crains-run-intake-20261205/miamisburg-rice-field-ordinance-2024.pdf",
+        "sha256": "69a15ee0a38d81a38f76a5705e68e3fe94cd993dc9a6a09abbdb30670b6ca75d"
+      }
+    ],
+    "reviewFile": "research/great-miami-shared-corridor-20261203/case-landing-to-crains-run-intake-20261205/local-review/rice-field-bank-review.json",
+    "reviewSha256": "dbab88e9659e9e14b3171cf6a1215d466ae3e0cdb554e03f75ed8ba013008323"
+  },
+  "review": {
+    "fullCourse": {
+      "file": "research/great-miami-shared-corridor-20261203/case-landing-to-crains-run-intake-20261205/local-review/course-review.json",
+      "sha256": "76a76addf9ac2cd9b423d229b997d8d15ff34640c29d45e30d7b3f27324bc19f"
+    },
+    "checkedOn": "2026-12-05",
+    "reviewer": "Float ETA imagery and access review",
+    "note": "The dotted route follows the Great Miami River from Case Landing to the approximate Rice Field dock area upstream of the Chautauqua Road bridge. USDA NAIP, distributed by Microsoft Planetary Computer."
+  },
+  "imageryTraceReview": {
+    "fullCourse": {
+      "file": "research/great-miami-shared-corridor-20261203/case-landing-to-crains-run-intake-20261205/local-review/course-review.json",
+      "sha256": "76a76addf9ac2cd9b423d229b997d8d15ff34640c29d45e30d7b3f27324bc19f"
+    }
+  },
+  "putIn": {
+    "name": "Case Landing",
+    "lon": -84.292815,
+    "lat": 39.641009
+  },
+  "takeOut": {
+    "name": "Rice Field",
+    "lon": -84.29130809779858,
+    "lat": 39.61222793359214
+  },
+  "checks": {
+    "metrics": {
+      "routeMiles": 2.1096,
+      "endpointOffsetsMeters": [
+        32.4,
+        61.4
+      ],
+      "mileageDifferencePercent": 0.46,
+      "maxSegmentMeters": 122.5,
+      "vertices": 40
+    },
+    "issues": []
+  },
+  "overviewReview": {
+    "signature": "cd88061e4b99d2bf21a0b7d7b7a1d613fb726dc6726775b948f68074c7ac2168",
+    "routeReview": "The dotted route follows the Great Miami River from Case Landing to the approximate Rice Field dock area upstream of the Chautauqua Road bridge.",
+    "note": "The dotted route follows the Great Miami River from Case Landing to the approximate Rice Field dock area upstream of the Chautauqua Road bridge. USDA NAIP, distributed by Microsoft Planetary Computer.",
+    "acceptedIssues": {},
+    "connections": {
+      "putIn": {
+        "status": "not-mapped",
+        "note": "The course uses an in-channel water point beside the facility. Use the designated access."
+      },
+      "takeOut": {
+        "status": "not-mapped",
+        "note": "The course uses an in-channel water point beside the facility. Use the designated access."
+      }
+    }
+  }
+}

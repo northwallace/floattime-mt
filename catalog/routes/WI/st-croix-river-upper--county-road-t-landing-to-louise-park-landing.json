@@ -1,0 +1,342 @@
+{
+  "version": 1,
+  "state": "WI",
+  "riverId": "st-croix-river-upper",
+  "sectionId": "county-road-t-landing-to-louise-park-landing",
+  "status": "reviewed",
+  "scope": "river-course-overview",
+  "source": {
+    "name": "OpenStreetMap original river ways",
+    "url": "https://api.openstreetmap.org/api/0.6/map?bbox=-92.14,46.14,-92.05,46.205",
+    "checkedOn": "2026-11-18",
+    "streamId": "St. Croix River — Upper",
+    "evidenceFile": "research/st-croix-short-osm-courses-20261118/sources/t-louise-dry.xml",
+    "sha256": "7106ac9eb3cec96bc404b14396664e49dd43de6430a659bcc0685b958531c768"
+  },
+  "license": {
+    "name": "ODbL 1.0",
+    "url": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "attribution": "© OpenStreetMap contributors",
+    "attributionUrl": "https://www.openstreetmap.org/copyright"
+  },
+  "putIn": {
+    "name": "County Road T Landing (St. Croix NSR)",
+    "lat": 46.19229578142854,
+    "lon": -92.07028106962917
+  },
+  "takeOut": {
+    "name": "Louise Park Landing (St. Croix NSR)",
+    "lat": 46.18486015970373,
+    "lon": -92.08790577288823
+  },
+  "catalogMiles": 1.2,
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        -92.0706267374753,
+        46.19279683859996
+      ],
+      [
+        -92.0708994,
+        46.1927067
+      ],
+      [
+        -92.0714607,
+        46.192661
+      ],
+      [
+        -92.0716624,
+        46.1925511
+      ],
+      [
+        -92.0718026,
+        46.1924747
+      ],
+      [
+        -92.0720132,
+        46.1921904
+      ],
+      [
+        -92.0729356,
+        46.1914668
+      ],
+      [
+        -92.0731191,
+        46.1912965
+      ],
+      [
+        -92.0735821,
+        46.1912984
+      ],
+      [
+        -92.0739881,
+        46.1912045
+      ],
+      [
+        -92.0742004,
+        46.1910131
+      ],
+      [
+        -92.0744673,
+        46.1908495
+      ],
+      [
+        -92.0747503,
+        46.1906424
+      ],
+      [
+        -92.0751159,
+        46.1904215
+      ],
+      [
+        -92.0757614,
+        46.1902263
+      ],
+      [
+        -92.0765955,
+        46.1899459
+      ],
+      [
+        -92.0783383,
+        46.1891085
+      ],
+      [
+        -92.0793667,
+        46.1886316
+      ],
+      [
+        -92.0801349,
+        46.1884912
+      ],
+      [
+        -92.0808139,
+        46.1883998
+      ],
+      [
+        -92.0811489,
+        46.1882357
+      ],
+      [
+        -92.0813673,
+        46.1879948
+      ],
+      [
+        -92.0814906,
+        46.1876449
+      ],
+      [
+        -92.0817902,
+        46.1871266
+      ],
+      [
+        -92.0820518,
+        46.1868448
+      ],
+      [
+        -92.0826985,
+        46.1865012
+      ],
+      [
+        -92.0844932,
+        46.1858365
+      ],
+      [
+        -92.0850603,
+        46.1857945
+      ],
+      [
+        -92.0855771,
+        46.1856271
+      ],
+      [
+        -92.0865342,
+        46.1850725
+      ],
+      [
+        -92.0871504,
+        46.184524
+      ]
+    ]
+  },
+  "direction": {
+    "method": "osm-original-river-way-order",
+    "parts": [
+      {
+        "wayId": "59492812",
+        "wayVersion": 6,
+        "fromNodeIndex": 28,
+        "toNodeIndex": 31
+      },
+      {
+        "wayId": "1496540981",
+        "wayVersion": 2,
+        "fromNodeIndex": 0,
+        "toNodeIndex": 1
+      },
+      {
+        "wayId": "59492131",
+        "wayVersion": 6,
+        "fromNodeIndex": 0,
+        "toNodeIndex": 26
+      }
+    ],
+    "clip": {
+      "start": {
+        "segment": 0,
+        "fraction": 0.10131007021592324
+      },
+      "end": {
+        "segment": 29,
+        "fraction": 1.0
+      }
+    }
+  },
+  "features": {
+    "display": true,
+    "landOverlay": false,
+    "distanceEstimate": false,
+    "remainingTime": false
+  },
+  "note": "Approximate St. Croix River course from original OpenStreetMap nodes. Banks, bars and channels may differ. The line does not identify the navigable channel, hazards or exact shoreline connections. Planning distance and timing are unchanged.",
+  "checks": {
+    "metrics": {
+      "routeMiles": 1.0193,
+      "endpointOffsetsMeters": [
+        61.7,
+        69.1
+      ],
+      "mileageDifferencePercent": 15.06,
+      "maxSegmentMeters": 163.3,
+      "vertices": 31
+    },
+    "issues": [
+      "mileage-difference-over-5-percent"
+    ]
+  },
+  "osmReview": {
+    "fullCourse": {
+      "file": "research/st-croix-short-osm-courses-20261118/county-road-t-landing-to-louise-park-landing-candidate/full-course-review.json",
+      "sha256": "357ae7791a3fe4aaf28caf72eac00c7bed2e4ae9208d3e277d2c75abd2cfb0fd"
+    },
+    "parts": [
+      {
+        "part": {
+          "wayId": "59492812",
+          "wayVersion": 6,
+          "fromNodeIndex": 28,
+          "toNodeIndex": 31
+        },
+        "reason": "Original Saint Croix River node order and joins retained; full selected river corridor and both existing access contexts visually inspected, with NPS map context.",
+        "imageryEvidence": [
+          {
+            "file": "research/st-croix-short-osm-courses-20261118/imagery/county-road-t-landing-to-louise-park-landing-course-1.jpg",
+            "sha256": "2c0ff8904cac4c302b2fb01f1f8742b10fbc2dbb0a4a7f2f0dd162f895161daa"
+          },
+          {
+            "file": "research/st-croix-short-osm-courses-20261118/imagery/county-road-t-landing-to-louise-park-landing-course-2.jpg",
+            "sha256": "8ba52e00a3e27c12cb0ea4a0e63f9691cf5443aae4ae5899e26c4e1f43d42c8e"
+          },
+          {
+            "file": "research/st-croix-short-osm-courses-20261118/imagery/county-road-t-landing-to-louise-park-landing-course-3.jpg",
+            "sha256": "506fe7d99582f3e449d7da434982d4f53cfe54fd4538912e0e82c7c249dfc3e9"
+          },
+          {
+            "file": "research/st-croix-short-osm-courses-20261118/imagery/county-road-t-landing-to-louise-park-landing-putIn.jpg",
+            "sha256": "4229f091c7f9ec37af7e9d1c2e6d0a1d635a35b65eebc2906039dc4b5959f2b4"
+          },
+          {
+            "file": "research/st-croix-short-osm-courses-20261118/imagery/county-road-t-landing-to-louise-park-landing-takeOut.jpg",
+            "sha256": "17e2148035977d07195f2cab2941203cec023ccc5f2165b85651ca3b2b4cae5a"
+          }
+        ]
+      },
+      {
+        "part": {
+          "wayId": "1496540981",
+          "wayVersion": 2,
+          "fromNodeIndex": 0,
+          "toNodeIndex": 1
+        },
+        "reason": "Original Saint Croix River node order and joins retained; full selected river corridor and both existing access contexts visually inspected, with NPS map context.",
+        "imageryEvidence": [
+          {
+            "file": "research/st-croix-short-osm-courses-20261118/imagery/county-road-t-landing-to-louise-park-landing-course-1.jpg",
+            "sha256": "2c0ff8904cac4c302b2fb01f1f8742b10fbc2dbb0a4a7f2f0dd162f895161daa"
+          },
+          {
+            "file": "research/st-croix-short-osm-courses-20261118/imagery/county-road-t-landing-to-louise-park-landing-course-2.jpg",
+            "sha256": "8ba52e00a3e27c12cb0ea4a0e63f9691cf5443aae4ae5899e26c4e1f43d42c8e"
+          },
+          {
+            "file": "research/st-croix-short-osm-courses-20261118/imagery/county-road-t-landing-to-louise-park-landing-course-3.jpg",
+            "sha256": "506fe7d99582f3e449d7da434982d4f53cfe54fd4538912e0e82c7c249dfc3e9"
+          },
+          {
+            "file": "research/st-croix-short-osm-courses-20261118/imagery/county-road-t-landing-to-louise-park-landing-putIn.jpg",
+            "sha256": "4229f091c7f9ec37af7e9d1c2e6d0a1d635a35b65eebc2906039dc4b5959f2b4"
+          },
+          {
+            "file": "research/st-croix-short-osm-courses-20261118/imagery/county-road-t-landing-to-louise-park-landing-takeOut.jpg",
+            "sha256": "17e2148035977d07195f2cab2941203cec023ccc5f2165b85651ca3b2b4cae5a"
+          }
+        ]
+      },
+      {
+        "part": {
+          "wayId": "59492131",
+          "wayVersion": 6,
+          "fromNodeIndex": 0,
+          "toNodeIndex": 26
+        },
+        "reason": "Original Saint Croix River node order and joins retained; full selected river corridor and both existing access contexts visually inspected, with NPS map context.",
+        "imageryEvidence": [
+          {
+            "file": "research/st-croix-short-osm-courses-20261118/imagery/county-road-t-landing-to-louise-park-landing-course-1.jpg",
+            "sha256": "2c0ff8904cac4c302b2fb01f1f8742b10fbc2dbb0a4a7f2f0dd162f895161daa"
+          },
+          {
+            "file": "research/st-croix-short-osm-courses-20261118/imagery/county-road-t-landing-to-louise-park-landing-course-2.jpg",
+            "sha256": "8ba52e00a3e27c12cb0ea4a0e63f9691cf5443aae4ae5899e26c4e1f43d42c8e"
+          },
+          {
+            "file": "research/st-croix-short-osm-courses-20261118/imagery/county-road-t-landing-to-louise-park-landing-course-3.jpg",
+            "sha256": "506fe7d99582f3e449d7da434982d4f53cfe54fd4538912e0e82c7c249dfc3e9"
+          },
+          {
+            "file": "research/st-croix-short-osm-courses-20261118/imagery/county-road-t-landing-to-louise-park-landing-putIn.jpg",
+            "sha256": "4229f091c7f9ec37af7e9d1c2e6d0a1d635a35b65eebc2906039dc4b5959f2b4"
+          },
+          {
+            "file": "research/st-croix-short-osm-courses-20261118/imagery/county-road-t-landing-to-louise-park-landing-takeOut.jpg",
+            "sha256": "17e2148035977d07195f2cab2941203cec023ccc5f2165b85651ca3b2b4cae5a"
+          }
+        ]
+      }
+    ]
+  },
+  "review": {
+    "checkedOn": "2026-11-18",
+    "reviewer": "Float ETA native-source/full imagery and DNR/NPS facility/map review",
+    "evidenceFile": "research/st-croix-short-osm-courses-20261118/decisions.json",
+    "note": "Full selected course and endpoint contexts reviewed; approximate river-course display only."
+  },
+  "overviewReview": {
+    "signature": "42c10e8d1a1f7aa855a688c308d0f96a98a4bb745e0f54d957e7d9889e47e93b",
+    "acceptedIssues": {
+      "mileage-difference-over-5-percent": "Original source length1.0193mi differs from retained1.2mi planning distance by15.06percent. Full river-corridor and both facility contexts are inspected; the shorter source trim is display-only, with no invented shore connections or mileage/timing adoption."
+    },
+    "routeReview": null,
+    "note": "Approximate St. Croix River course from original OpenStreetMap nodes. Banks, bars and channels may differ. The line does not identify the navigable channel, hazards or exact shoreline connections. Planning distance and timing are unchanged.",
+    "connections": {
+      "putIn": {
+        "status": "not-mapped",
+        "note": "Existing agency facility coordinates retained. No exact shoreline, parking, carry or navigation connection is mapped."
+      },
+      "takeOut": {
+        "status": "not-mapped",
+        "note": "Existing agency facility coordinates retained. No exact shoreline, parking, carry or navigation connection is mapped."
+      }
+    }
+  }
+}

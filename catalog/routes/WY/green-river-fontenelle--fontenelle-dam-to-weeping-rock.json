@@ -1,0 +1,218 @@
+{
+  "version": 1,
+  "state": "WY",
+  "riverId": "green-river-fontenelle",
+  "sectionId": "fontenelle-dam-to-weeping-rock",
+  "status": "reviewed",
+  "scope": "river-course-overview",
+  "source": {
+    "name": "OpenStreetMap original river ways",
+    "url": "https://api.openstreetmap.org/api/0.6/map?bbox=-110.075,42.012,-110.035,42.035",
+    "checkedOn": "2026-11-19",
+    "streamId": "Green River — Fontenelle Dam to Green River city",
+    "evidenceFile": "research/fontenelle-osm-followup-20261119/sources/green-native.xml",
+    "sha256": "e8f6a8c9ea59106f570c768ac0d384a33a09193ff94dbaa81a1d9a33ada26bf7"
+  },
+  "license": {
+    "name": "ODbL 1.0",
+    "url": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "attribution": "© OpenStreetMap contributors",
+    "attributionUrl": "https://www.openstreetmap.org/copyright"
+  },
+  "putIn": {
+    "name": "Fontenelle Dam (Green)",
+    "lat": 42.025346,
+    "lon": -110.065078
+  },
+  "takeOut": {
+    "name": "Weeping Rock (Green)",
+    "lat": 42.020455,
+    "lon": -110.046838
+  },
+  "catalogMiles": 1.2,
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        -110.06306774863815,
+        42.02577615788407
+      ],
+      [
+        -110.0626601,
+        42.0247249
+      ],
+      [
+        -110.0615527,
+        42.0236307
+      ],
+      [
+        -110.0601529,
+        42.0220707
+      ],
+      [
+        -110.0594425,
+        42.0210463
+      ],
+      [
+        -110.0594425,
+        42.0206582
+      ],
+      [
+        -110.0590246,
+        42.0204177
+      ],
+      [
+        -110.0574158,
+        42.0198744
+      ],
+      [
+        -110.0556816,
+        42.01982
+      ],
+      [
+        -110.0548249,
+        42.0198977
+      ],
+      [
+        -110.0543548,
+        42.0200218
+      ],
+      [
+        -110.0536549,
+        42.0201771
+      ],
+      [
+        -110.0507402,
+        42.0211394
+      ],
+      [
+        -110.0492672,
+        42.0214188
+      ],
+      [
+        -110.0480344,
+        42.0216051
+      ],
+      [
+        -110.0474598,
+        42.0215042
+      ],
+      [
+        -110.04655595994114,
+        42.0206128399013
+      ]
+    ]
+  },
+  "direction": {
+    "method": "osm-original-river-way-order",
+    "parts": [
+      {
+        "wayId": "174530862",
+        "wayVersion": 10,
+        "fromNodeIndex": 0,
+        "toNodeIndex": 1281
+      }
+    ],
+    "clip": {
+      "start": {
+        "segment": 0,
+        "fraction": 0.2637734546770041
+      },
+      "end": {
+        "segment": 15,
+        "fraction": 0.76564172711283
+      }
+    }
+  },
+  "features": {
+    "display": true,
+    "landOverlay": false,
+    "distanceEstimate": false,
+    "remainingTime": false
+  },
+  "note": "Approximate Green River course from original OpenStreetMap river-way nodes. The below-dam ramp is in a side cove; its connection to the main-river line is not mapped. Banks, bars and side channels are generalized and may differ with conditions. This overview does not identify safe passage or usable depth. Source overview is 1.1 miles; existing 1.2-mile agency planning distance and timing remain separate. WGFD closes fishing from Fontenelle Dam to the Weeping Rocks gauge October 1–December 31; check current rules.",
+  "checks": {
+    "metrics": {
+      "routeMiles": 1.1342,
+      "endpointOffsetsMeters": [
+        172.8,
+        29.2
+      ],
+      "mileageDifferencePercent": 5.48,
+      "maxSegmentMeters": 263.5,
+      "vertices": 17
+    },
+    "issues": [
+      "endpoint-offset-over-100m",
+      "mileage-difference-over-5-percent"
+    ]
+  },
+  "osmReview": {
+    "parts": [
+      {
+        "part": {
+          "wayId": "174530862",
+          "wayVersion": 10,
+          "fromNodeIndex": 0,
+          "toNodeIndex": 1281
+        },
+        "reason": "Original named river way follows the visible open main channel through the full clip; upstream tunnel segment is excluded. All three course panels and both endpoint contexts read. Ramp side-cove connection not mapped.",
+        "imageryEvidence": [
+          {
+            "file": "research/fontenelle-osm-followup-20261119/imagery/osm-course-1.jpg",
+            "sha256": "94ff4a6cd954afd01f2349a79824ec7ce2174369f3ccbf9e5f45f98ce904c376"
+          },
+          {
+            "file": "research/fontenelle-osm-followup-20261119/imagery/osm-course-2.jpg",
+            "sha256": "0350e01b823bfa0def484f24863aa3bb724b479077addd26f6a8152916a8cf54"
+          },
+          {
+            "file": "research/fontenelle-osm-followup-20261119/imagery/osm-course-3.jpg",
+            "sha256": "2d66c16651f426fcce8f04e9c6f901ff20353ef8b438348c962c86f25f678b87"
+          },
+          {
+            "file": "research/fontenelle-osm-followup-20261119/imagery/osm-putIn.jpg",
+            "sha256": "80fb1f1d6dd1a10a2f476f241e7ae917b3fb89b6704031f3efdd16933d2160c0"
+          },
+          {
+            "file": "research/fontenelle-osm-followup-20261119/imagery/osm-takeOut.jpg",
+            "sha256": "cb75184a892b4f50a45fe52d863400c0f82649f75577419e1e9b38ce1d5c7cd1"
+          }
+        ]
+      }
+    ],
+    "fullCourse": {
+      "file": "research/fontenelle-osm-followup-20261119/full-course-review.json",
+      "sha256": "2bbc8cc72a0f5362ea834dcedc1e613ed0336928910e04078c550fd4cfa6f6b0"
+    }
+  },
+  "review": {
+    "checkedOn": "2026-11-19",
+    "reviewer": "Float ETA complete OSM course and native agency-source review",
+    "evidenceFile": "research/fontenelle-osm-followup-20261119/decisions.json",
+    "fullCourse": {
+      "file": "research/fontenelle-osm-followup-20261119/full-course-review.json",
+      "sha256": "2bbc8cc72a0f5362ea834dcedc1e613ed0336928910e04078c550fd4cfa6f6b0"
+    },
+    "note": "Source-only display overview. No access status, distance adoption or timing capability promoted."
+  },
+  "overviewReview": {
+    "signature": "7cd56f96afcd54317b4ee3701485fa1bb19758d377d1f8f839fa3d559cbfd2f2",
+    "acceptedIssues": {
+      "endpoint-offset-over-100m": "Existing agency below-dam ramp is in a side cove about173m from the native main-river line. Both endpoint context and agency facility identity reviewed; no connecting geometry or pin move.",
+      "mileage-difference-over-5-percent": "Complete original-source overview is1.1342miles versus unchanged1.2mile agency planning distance, a5.48percent difference. Source-only display; no mileage adoption or timing enabled."
+    },
+    "routeReview": "Approximate Green River overview from original OpenStreetMap river-way nodes. Side channels, bars and banks may differ with conditions. The below-dam launch is in a side cove; its connection to the main river line is not mapped. The river overview does not identify safe passage or usable depth. Existing planning mileage and timing remain separate.",
+    "note": "Approximate Green River course from original OpenStreetMap river-way nodes. The below-dam ramp is in a side cove; its connection to the main-river line is not mapped. Banks, bars and side channels are generalized and may differ with conditions. This overview does not identify safe passage or usable depth. Source overview is 1.1 miles; existing 1.2-mile agency planning distance and timing remain separate. WGFD closes fishing from Fontenelle Dam to the Weeping Rocks gauge October 1–December 31; check current rules.",
+    "connections": {
+      "putIn": {
+        "status": "not-mapped",
+        "note": "Existing agency facility pin retained. Exact shoreline, side-cove, driving and carry connections are not mapped."
+      },
+      "takeOut": {
+        "status": "not-mapped",
+        "note": "Existing agency facility pin retained. Exact shoreline, side-cove, driving and carry connections are not mapped."
+      }
+    }
+  }
+}

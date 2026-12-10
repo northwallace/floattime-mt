@@ -6,9 +6,11 @@ from datetime import date
 try:
     from tools.build_catalog import ROOT, build
     from tools.check_agency_bindings import check as check_bindings
+    from tools.flow_sources import gauge_relationship, supports_live_timing
 except ModuleNotFoundError:
     from build_catalog import ROOT, build
     from check_agency_bindings import check as check_bindings
+    from flow_sources import gauge_relationship, supports_live_timing
 
 PACKAGES = {'WA':'Washington/floateta-washington-v2','UT':'Utah/floateta-utah-v1','AZ':'Arizona/floateta-arizona-v1','CO':'Colorado/floateta-colorado-v1.1','WY':'Wyoming/floateta-wyoming-v1'}
 
@@ -31,7 +33,11 @@ def import_evidence(base, root=ROOT):
 def inventory(root=ROOT):
     catalog=build(root); items=[]; sections=[]
     route_index=json.loads((root/'public/routes/index.json').read_text())
-    routes={(r['riverId'],r['sectionId']) for r in route_index['routes']}
+    routes={(r['riverId'],r['sectionId']):r for r in route_index['routes']}
+    access_lookup = {}
+    for point in catalog['accessPoints']:
+        for label in {point['name'], *point.get('aliases', [])}:
+            access_lookup.setdefault((point['state'], label), []).append(point['id'])
     path_reviews={}
     for path in (root/'research/routes').glob('*/review-queue.json'):
         for row in json.loads(path.read_text()).get('sections',[]):
@@ -44,8 +50,19 @@ def inventory(root=ROOT):
             for end in ('putIn','takeOut'):
                 point=by_id.get(sec.get(end+'AccessId'))
                 endpoints.append({'endpoint':end,'label':sec[end],'accessId':sec.get(end+'AccessId'),'existing':point})
-            sections.append({'id':identity,'state':river['state'],'river':river['name'],'riverId':river['id'],'sectionId':sec['id'],'label':sec['putIn']+' → '+sec['takeOut'],'accessMap':sec.get('mapPrecision','withheld'),'released':sec.get('mapReleased',False),'riverPath':identity in {a+'/'+b for a,b in routes},'distance': 'held' if sec.get('distanceReview') or sec.get('accessReview') else 'catalog','timing': 'unavailable' if river.get('timing',{}).get('mode')=='unavailable' or sec.get('distanceReview') or sec.get('accessReview') else 'existing-model','blocker':sec.get('accessReview') or sec.get('mapPendingReason') or sec.get('distanceReview') or '', 'endpoints':endpoints})
+            sections.append({'id':identity,'state':river['state'],'river':river['name'],'riverId':river['id'],'sectionId':sec['id'],'label':sec['putIn']+' → '+sec['takeOut'],'accessMap':sec.get('mapPrecision','withheld'),'released':sec.get('mapReleased',False),'riverPath':(river['id'],sec['id']) in routes,'distance': 'held' if sec.get('distanceReview') or sec.get('accessReview') else 'catalog','timing': 'unavailable' if not supports_live_timing(river) or sec.get('distanceReview') or sec.get('accessReview') or sec.get('outAndBack') else 'existing-model','blocker':sec.get('accessReview') or sec.get('mapPendingReason') or sec.get('distanceReview') or '', 'endpoints':endpoints})
             row=sections[-1];review=path_reviews.get((river['id'],sec['id']),{})
+            route=routes.get((river['id'],sec['id']),{})
+            row['riverPathFile']=route.get('file')
+            row['riverPathScope']=route.get('scope')
+            row['gaugeRelationship']=gauge_relationship(river)
+            row['reviewRequirements']={
+                'pendingEndpointIds':[e['accessId'] for e in endpoints if not e['existing'] or e['existing'].get('status') not in ('verified','access-verified')],
+                'accessReview':bool(sec.get('accessReview')),
+                'distanceReview':bool(sec.get('distanceReview')),
+                'mapApproval':bool(sec.get('mapPilot') and not sec.get('mapReleased')),
+                'riverPathReview':not row['riverPath'],
+            }
             row['riverPathIssues']=[] if row['riverPath'] else (['route-review-required'] if sec.get('routeReview') else review.get('issues') or ['geometry-review-required'])
             row['riverPathNextAction']='' if row['riverPath'] else sec.get('routeReview') or review.get('detail') or 'Review endpoint precision, downstream continuity, finer river geometry and catalog mileage; passing import checks does not release a path.'
     # Imported state packages are already local. Discover their review evidence
@@ -73,7 +90,7 @@ def inventory(root=ROOT):
             if not groups: groups=[(path.stem,payload)]
         for name,record in groups:
             key=hashlib.sha256((str(path.relative_to(root))+'#'+name).encode()).hexdigest()[:16]
-            items.append({'id':'research-'+key,'state':code,'subject':name,'sourceFile':str(path.relative_to(root)),'blocker':record.get('blocker') or record.get('grade') or 'research-review','nextAction':record.get('nextAction') or record.get('action') or record.get('note') or 'Review the source evidence and affected sections.','evidence':record,'accessIds':[p['id'] for p in catalog['accessPoints'] if p['state']==code and (p['name']==name or name in p.get('aliases',[]))]})
+            items.append({'id':'research-'+key,'state':code,'subject':name,'sourceFile':str(path.relative_to(root)),'blocker':record.get('blocker') or record.get('grade') or 'research-review','nextAction':record.get('nextAction') or record.get('action') or record.get('note') or 'Review the source evidence and affected sections.','evidence':record,'accessIds':access_lookup.get((code,name),[])})
     source_index = root/'catalog/agency_sources/index.json'
     if source_index.exists():
         for source in json.loads(source_index.read_text())['sources']:
@@ -86,7 +103,55 @@ def inventory(root=ROOT):
                     'sourceFile':source['bindings'], 'accessIds':[binding['accessId']],
                     'blocker':'' if result['status']=='unchanged' else 'agency-source-changed',
                     'nextAction':result['reason'], 'evidence':{'binding':binding, 'sourceCheck':result}})
-    return {'version':1,'generatedOn':date.today().isoformat(),'sections':sections,'research':items}
+    return {'version':1,'generatedOn':date.today().isoformat(),
+            'summary':{'sections':len(sections),'accessMaps':sum(s['released'] for s in sections),
+                       'heldMaps':sum(not s['released'] for s in sections),
+                       'riverPaths':sum(s['riverPath'] for s in sections)},
+            'sections':sections,'research':items}
+
+
+def held_access_work(data):
+    """Group current holds by stable access ID, without certifying any source."""
+    held = [s for s in data['sections'] if not s['released']]
+    groups = {}
+    documented = []
+    for section in held:
+        pending = []
+        for end in section['endpoints']:
+            point = end['existing']
+            if point and point.get('status') in ('verified', 'access-verified'):
+                continue
+            access_id = end['accessId']
+            if not access_id:
+                raise ValueError('Held endpoint has no stable access ID')
+            pending.append(access_id)
+            group = groups.setdefault(access_id, {
+                'accessId':access_id, 'labels':set(), 'states':set(),
+                'sectionIds':set(), 'existingRecord':point,
+            })
+            group['labels'].add(end['label'])
+            group['states'].add(section['state'])
+            group['sectionIds'].add(section['id'])
+        if not pending:
+            documented.append(section)
+    pending_groups = []
+    for group in groups.values():
+        pending_groups.append({**group, **{
+            key:sorted(group[key]) for key in ('labels','states','sectionIds')
+        }})
+    pending_groups.sort(key=lambda g:(-len(g['sectionIds']),g['accessId']))
+    return {
+        'version':1, 'generatedOn':data['generatedOn'], 'localOnly':True,
+        'note':'Review work only. Existing point statuses are catalog records, not new '
+               'current-condition verification. A documented endpoint does not clear '
+               'a dam, carry, closure, distance or section approval. Nothing is promoted.',
+        'summary':{'heldSections':len(held),
+                   'sectionsWithDocumentedEndpoints':len(documented),
+                   'sectionsWithPendingEndpoints':len(held)-len(documented),
+                   'uniquePendingAccessIds':len(groups)},
+        'pendingEndpointGroups':pending_groups,
+        'heldSectionsWithDocumentedEndpoints':documented,
+    }
 
 
 def main():
@@ -94,6 +159,8 @@ def main():
     if args.packages:import_evidence(args.packages)
     data=inventory();out=ROOT/'research/national-review.json'
     targets={out:json.dumps(data,indent=2,ensure_ascii=False)+'\n'}
+    targets[ROOT/'research/held-access-review.json']=json.dumps(
+        held_access_work(data),indent=2,ensure_ascii=False)+'\n'
     for state in sorted({s['state'] for s in data['sections']}):
         rows=[s for s in data['sections'] if s['state']==state]
         targets[ROOT/f'research/readiness/{state}.json']=json.dumps({'version':1,'state':state,'generatedOn':data['generatedOn'],'sections':rows},indent=2,ensure_ascii=False)+'\n'

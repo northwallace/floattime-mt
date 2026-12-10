@@ -1,0 +1,333 @@
+{
+  "version": 1,
+  "state": "TX",
+  "riverId": "san-antonio-river-tx",
+  "sectionId": "padre-park-to-espada-park",
+  "scope": "river-course-overview",
+  "status": "reviewed",
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        -98.47027620894845,
+        29.362842423817636
+      ],
+      [
+        -98.47013863559874,
+        29.362540461245516
+      ],
+      [
+        -98.47000106224911,
+        29.362238498673392
+      ],
+      [
+        -98.46984305056168,
+        29.361931291692443
+      ],
+      [
+        -98.46968503887433,
+        29.361624084711494
+      ],
+      [
+        -98.469466253461,
+        29.361295688992683
+      ],
+      [
+        -98.46924746804767,
+        29.36096729327387
+      ],
+      [
+        -98.46904986823645,
+        29.360558469620322
+      ],
+      [
+        -98.46885226842522,
+        29.36014964596672
+      ],
+      [
+        -98.46884309491726,
+        29.360067028687297
+      ],
+      [
+        -98.46878977259964,
+        29.35958680269223
+      ],
+      [
+        -98.46875852468686,
+        29.3592781449148
+      ],
+      [
+        -98.46872727677405,
+        29.358969487137344
+      ],
+      [
+        -98.46871686080311,
+        29.358642670981016
+      ],
+      [
+        -98.46870644483218,
+        29.358315854824713
+      ],
+      [
+        -98.46868561289031,
+        29.35800719319581
+      ],
+      [
+        -98.46866478094846,
+        29.357698531566907
+      ],
+      [
+        -98.46861270109378,
+        29.357380789700787
+      ],
+      [
+        -98.46856062123912,
+        29.3570630478347
+      ],
+      [
+        -98.46851895735539,
+        29.35675438240946
+      ],
+      [
+        -98.46847729347165,
+        29.35644571698422
+      ],
+      [
+        -98.468425213617,
+        29.35613704968838
+      ],
+      [
+        -98.46837313376234,
+        29.355828382392513
+      ],
+      [
+        -98.46835230182047,
+        29.355247358182787
+      ],
+      [
+        -98.4683418858495,
+        29.354938687255796
+      ],
+      [
+        -98.46833146987856,
+        29.35463001632881
+      ],
+      [
+        -98.468268974053,
+        29.354067142554403
+      ],
+      [
+        -98.4682377261402,
+        29.35376754673996
+      ],
+      [
+        -98.4682064782274,
+        29.353467950925495
+      ],
+      [
+        -98.46813356643088,
+        29.35315927460701
+      ],
+      [
+        -98.46806065463436,
+        29.352850598288523
+      ],
+      [
+        -98.46800857477966,
+        29.35255099889652
+      ],
+      [
+        -98.46795649492502,
+        29.35225139950449
+      ],
+      [
+        -98.46790441507035,
+        29.35196087719919
+      ],
+      [
+        -98.4678523352157,
+        29.35167035489387
+      ],
+      [
+        -98.4678210873029,
+        29.35136167312905
+      ],
+      [
+        -98.46778983939012,
+        29.351052991364256
+      ],
+      [
+        -98.46776900744821,
+        29.350753386686197
+      ],
+      [
+        -98.46774817550634,
+        29.350453782008135
+      ],
+      [
+        -98.46770651162261,
+        29.350145096557565
+      ],
+      [
+        -98.4676648477389,
+        29.349836411106967
+      ],
+      [
+        -98.46756068802952,
+        29.349545881915514
+      ],
+      [
+        -98.46745652832023,
+        29.349255352724036
+      ],
+      [
+        -98.46724820890158,
+        29.349001138322425
+      ],
+      [
+        -98.46703988948292,
+        29.348746923920814
+      ],
+      [
+        -98.46676907423867,
+        29.34851086655499
+      ],
+      [
+        -98.46649825899442,
+        29.348274809189167
+      ],
+      [
+        -98.46623282166036,
+        29.34807908896657
+      ],
+      [
+        -98.46596738432629,
+        29.34788336874395
+      ]
+    ]
+  },
+  "catalogMiles": 1.1,
+  "note": "The dotted line follows the Mission Reach from Padre Park to Espada Park. Check trail closures and use marked paddling access. USDA NAIP, distributed by Microsoft Planetary Computer.",
+  "source": {
+    "kind": "imagery-traced-river-course-v1",
+    "name": "Float ETA · Mission Reach USDA NAIP aerial imagery",
+    "url": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox",
+    "streamId": "San Antonio River",
+    "checkedOn": "2026-12-06",
+    "evidenceFile": "research/mission-reach-tx-intake-20261206/local-route/padre-park-to-espada-park/source-2024.json",
+    "sha256": "6591602d6e80096fa857e059711c28785dd3d1cdaf1e8fd95876c6cfb64f9344"
+  },
+  "direction": {
+    "method": "reviewed-imagery-pixel-order",
+    "providerId": "usda-naip-stac-v1",
+    "fragmentIds": [
+      "fragment-1",
+      "fragment-2"
+    ],
+    "orientation": "interpreted-downstream"
+  },
+  "features": {
+    "display": true,
+    "landOverlay": true,
+    "distanceEstimate": false,
+    "remainingTime": false
+  },
+  "landEvidence": {
+    "file": "research/mission-reach-tx-intake-20261206/local-route/padre-park-to-espada-park/riverfront.geojson",
+    "sha256": "bce5e41448aeae33c5ba3522f392985d428c41781f1691727a5f7225e056fcf9",
+    "kind": "riverfront-areas",
+    "sourceName": "City of San Antonio · public park boundaries",
+    "url": "https://services.arcgis.com/g1fRTDLeMgspWrYp/arcgis/rest/services/Park_Boundaries/FeatureServer/0",
+    "checkedOn": "2026-12-06",
+    "corridorMeters": 150,
+    "routeSha256": "470f0a9380e0fd66ccf14a2acee345b71f9b1178d022c84ea44f4e919c584c3d",
+    "inputs": [
+      {
+        "file": "research/mission-reach-tx-intake-20261206/san-antonio-park-boundaries.geojson",
+        "sha256": "2da12a2df36db92c6d8db885b2ba200d3cdcc8a9353c7b3562563a4356dd82a9"
+      },
+      {
+        "file": "research/mission-reach-tx-intake-20261206/agency-layer-receipts.json",
+        "sha256": "63e1407fd065a1aac969b1bb9268e8ffe25f614fbacdc350206bd17ce35671a2"
+      }
+    ],
+    "imagery": [
+      {
+        "file": "research/mission-reach-tx-intake-20261206/local-route/padre-park-to-espada-park/dry-bank-198-2024.jpg",
+        "sha256": "991ebad77989464a81c109774166c556a3bcce0ca5b703235b5e657c00396795"
+      },
+      {
+        "file": "research/mission-reach-tx-intake-20261206/local-route/padre-park-to-espada-park/dry-bank-198-2022.jpg",
+        "sha256": "ae8faa8beff8334755a6fee917d450898ee7cccf3e64c6b3c75c3bedd21d9248"
+      },
+      {
+        "file": "research/mission-reach-tx-intake-20261206/local-route/padre-park-to-espada-park/dry-bank-88-2024.jpg",
+        "sha256": "cfcf55bae501211143649e0d21c3085852bf4bd742332e67d018ed636db613ce"
+      },
+      {
+        "file": "research/mission-reach-tx-intake-20261206/local-route/padre-park-to-espada-park/dry-bank-88-2022.jpg",
+        "sha256": "f6eb3e79faf5793bfc30b1bd920ccaa8633f4dbfc35672d7ad5be4680b59dd53"
+      }
+    ],
+    "siteIds": [
+      198,
+      88
+    ],
+    "reviewFile": "research/mission-reach-tx-intake-20261206/local-route/padre-park-to-espada-park/bank-review.json",
+    "reviewSha256": "32561dd7c41b7fdcba8ba3bc807af281de4031d0bf3cc31aaffd14a41bfe17c7"
+  },
+  "review": {
+    "fullCourse": {
+      "file": "research/mission-reach-tx-intake-20261206/local-route/padre-park-to-espada-park/course-review.json",
+      "sha256": "fba8a77981b1da0690d8347ea9cdc677d194f32b488b5edb3cf178646b32c78e"
+    },
+    "checkedOn": "2026-12-06",
+    "reviewer": "Float ETA imagery and access review",
+    "note": "The dotted line follows the Mission Reach from Padre Park to Espada Park. Check trail closures and use marked paddling access. USDA NAIP, distributed by Microsoft Planetary Computer."
+  },
+  "imageryTraceReview": {
+    "fullCourse": {
+      "file": "research/mission-reach-tx-intake-20261206/local-route/padre-park-to-espada-park/course-review.json",
+      "sha256": "fba8a77981b1da0690d8347ea9cdc677d194f32b488b5edb3cf178646b32c78e"
+    }
+  },
+  "putIn": {
+    "name": "Padre Park",
+    "lon": -98.47049909633591,
+    "lat": 29.362819570464243
+  },
+  "takeOut": {
+    "name": "Espada Park",
+    "lon": -98.46627455528117,
+    "lat": 29.347687019585216
+  },
+  "checks": {
+    "metrics": {
+      "routeMiles": 1.0954,
+      "endpointOffsetsMeters": [
+        21.7,
+        36.9
+      ],
+      "mileageDifferencePercent": 0.42,
+      "maxSegmentMeters": 64.6,
+      "vertices": 49
+    },
+    "issues": []
+  },
+  "overviewReview": {
+    "signature": "8d92769e21850a3b5f4e3e5092027b79fd591a2565f62f6fcf7acef03f91e8a7",
+    "routeReview": "The dotted line follows the Mission Reach from Padre Park to Espada Park.",
+    "note": "The dotted line follows the Mission Reach from Padre Park to Espada Park. Check trail closures and use marked paddling access. USDA NAIP, distributed by Microsoft Planetary Computer.",
+    "acceptedIssues": {},
+    "connections": {
+      "putIn": {
+        "status": "not-mapped",
+        "note": "The overview starts and ends at water points beside the documented access areas. Use the designated approaches."
+      },
+      "takeOut": {
+        "status": "not-mapped",
+        "note": "The overview starts and ends at water points beside the documented access areas. Use the designated approaches."
+      }
+    }
+  }
+}

@@ -1,0 +1,235 @@
+{
+  "version": 1,
+  "state": "WI",
+  "riverId": "chippewa-river",
+  "sectionId": "holcombe-flowage-access-town-of-lake-holcombe-779-to-holcombe-flowage-access-town-of-birch-creek",
+  "status": "reviewed",
+  "source": {
+    "name": "USGS National Hydrography Dataset — High Resolution",
+    "url": "https://hydro.nationalmap.gov/arcgis/rest/services/nhd/MapServer/6",
+    "checkedOn": "2026-11-19",
+    "streamId": "Chippewa River",
+    "evidenceFile": "research/holcombe-reservoir-native-20261119/nhd-sources/chippewa-river.json",
+    "sha256": "e17b058307a4dec4460a1e2ad8e7b492e7c0b18f505de43c1c07392e944251bf"
+  },
+  "putIn": {
+    "name": "Holcombe Flowage Access — Town of Lake Holcombe #779",
+    "lat": 45.27202505351131,
+    "lon": -91.15358307719808
+  },
+  "takeOut": {
+    "name": "Holcombe Flowage Access — Town of Birch Creek",
+    "lat": 45.25304919389004,
+    "lon": -91.15516223939233
+  },
+  "catalogMiles": 1.6,
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        -91.1554892973507,
+        45.27077400424984
+      ],
+      [
+        -91.15494294917924,
+        45.270359976981034
+      ],
+      [
+        -91.15361894789449,
+        45.26957170978935
+      ],
+      [
+        -91.15110034715515,
+        45.26759011084491
+      ],
+      [
+        -91.15002688040825,
+        45.26692731032255
+      ],
+      [
+        -91.14810768023406,
+        45.26610877678264
+      ],
+      [
+        -91.14683294614605,
+        45.265655110228444
+      ],
+      [
+        -91.14628934628973,
+        45.26378770985885
+      ],
+      [
+        -91.14626994553608,
+        45.26260097586587
+      ],
+      [
+        -91.14706427867225,
+        45.26063070938002
+      ],
+      [
+        -91.14724094571206,
+        45.26004431004497
+      ],
+      [
+        -91.14732347877602,
+        45.258390909408014
+      ],
+      [
+        -91.14742054497624,
+        45.25763870898246
+      ],
+      [
+        -91.14791834573515,
+        45.25617010856093
+      ],
+      [
+        -91.14841747837737,
+        45.25579357517529
+      ],
+      [
+        -91.15050067917282,
+        45.25494930851388
+      ],
+      [
+        -91.15101368005021,
+        45.254599174835185
+      ],
+      [
+        -91.15175547975385,
+        45.25386810812174
+      ],
+      [
+        -91.15268408025646,
+        45.252507708065195
+      ],
+      [
+        -91.15301049207727,
+        45.25212824072771
+      ]
+    ]
+  },
+  "direction": {
+    "method": "usgs-flow-directed-network",
+    "featureIds": [
+      "74923105",
+      "74923219"
+    ],
+    "putInOffsetMeters": 204.2167155394335,
+    "takeOutOffsetMeters": 197.44105757513637,
+    "putInSourceStationMeters": 323.77252760208796,
+    "takeOutSourceStationMeters": 1693.4059643034889
+  },
+  "scope": "river-course-overview",
+  "features": {
+    "display": true,
+    "landOverlay": false,
+    "distanceEstimate": false,
+    "remainingTime": false
+  },
+  "note": "Approximate Chippewa River overview across Holcombe Flowage from original USGS river geometry. This is reservoir water, not a preferred navigation channel or usable-depth track. Islands, water levels, wind and conditions can affect your trip. Existing markers identify approximate public access areas; exact shoreline, driving and carry connections are not mapped. Planning mileage and float-time guidance remain separate.",
+  "checks": {
+    "metrics": {
+      "routeMiles": 1.6068,
+      "endpointOffsetsMeters": [
+        204.0,
+        197.1
+      ],
+      "mileageDifferencePercent": 0.43,
+      "maxSegmentMeters": 295.6,
+      "vertices": 20
+    },
+    "issues": [
+      "endpoint-offset-over-100m"
+    ]
+  },
+  "courseAnchors": {
+    "putIn": {
+      "featureId": "74923105",
+      "reason": "Reviewed original reservoir centerline endpoint feature near the retained agency facility area. Marker coordinates are unchanged and no shore connection is inferred.",
+      "imageryEvidence": [
+        {
+          "file": "research/holcombe-reservoir-native-20261119/imagery/upper-nhd-course-1.jpg",
+          "sha256": "ae7d7d7336f7775e089632d15ddd9d404422d61a4782a209cf38b6a32652ed4d"
+        },
+        {
+          "file": "research/holcombe-reservoir-native-20261119/imagery/upper-nhd-course-2.jpg",
+          "sha256": "0a993031efd5f34171b8fd6dd0ab4592db7baa898bbea3a5497aeea4351bc2b3"
+        },
+        {
+          "file": "research/holcombe-reservoir-native-20261119/imagery/upper-nhd-course-3.jpg",
+          "sha256": "ff4910cd7b59d7478d43aea191733c80b60c1b789223196e0389c2a870070320"
+        },
+        {
+          "file": "research/holcombe-reservoir-native-20261119/imagery/upper-nhd-course-4.jpg",
+          "sha256": "64d64d603677013a0fbc6ff5e6fa6ac457c535c683571fc3e1d39a662067c8f1"
+        },
+        {
+          "file": "research/holcombe-reservoir-native-20261119/imagery/upper-nhd-putIn.jpg",
+          "sha256": "791a4f7dd6626e4c70380c69cbb4602294d71e8c9de904b765c54cf0b1d80e6b"
+        },
+        {
+          "file": "research/holcombe-reservoir-native-20261119/imagery/upper-nhd-takeOut.jpg",
+          "sha256": "7cde687b8b04552aff3dce83db04826f5704834bfdcf2db55d9117fc79f88b13"
+        }
+      ]
+    },
+    "takeOut": {
+      "featureId": "74923219",
+      "reason": "Reviewed original reservoir centerline endpoint feature near the retained agency facility area. Marker coordinates are unchanged and no shore connection is inferred.",
+      "imageryEvidence": [
+        {
+          "file": "research/holcombe-reservoir-native-20261119/imagery/upper-nhd-course-1.jpg",
+          "sha256": "ae7d7d7336f7775e089632d15ddd9d404422d61a4782a209cf38b6a32652ed4d"
+        },
+        {
+          "file": "research/holcombe-reservoir-native-20261119/imagery/upper-nhd-course-2.jpg",
+          "sha256": "0a993031efd5f34171b8fd6dd0ab4592db7baa898bbea3a5497aeea4351bc2b3"
+        },
+        {
+          "file": "research/holcombe-reservoir-native-20261119/imagery/upper-nhd-course-3.jpg",
+          "sha256": "ff4910cd7b59d7478d43aea191733c80b60c1b789223196e0389c2a870070320"
+        },
+        {
+          "file": "research/holcombe-reservoir-native-20261119/imagery/upper-nhd-course-4.jpg",
+          "sha256": "64d64d603677013a0fbc6ff5e6fa6ac457c535c683571fc3e1d39a662067c8f1"
+        },
+        {
+          "file": "research/holcombe-reservoir-native-20261119/imagery/upper-nhd-putIn.jpg",
+          "sha256": "791a4f7dd6626e4c70380c69cbb4602294d71e8c9de904b765c54cf0b1d80e6b"
+        },
+        {
+          "file": "research/holcombe-reservoir-native-20261119/imagery/upper-nhd-takeOut.jpg",
+          "sha256": "7cde687b8b04552aff3dce83db04826f5704834bfdcf2db55d9117fc79f88b13"
+        }
+      ]
+    }
+  },
+  "review": {
+    "checkedOn": "2026-11-19",
+    "reviewer": "Float ETA complete agency hydrography, access and dam-context review",
+    "evidenceFile": "research/holcombe-reservoir-native-20261119/decisions.json",
+    "fullCourse": {
+      "file": "research/holcombe-reservoir-native-20261119/upper-full-course-review.json",
+      "sha256": "03a8c1816465446808fb9c4704b2550b26f5e349f171bf051bbb8d206294c8fa"
+    },
+    "note": "Display-only source overview with original vertices, area markers and all planning/timing inputs retained."
+  },
+  "overviewReview": {
+    "signature": "cba82a99e7850289e217f7f1472a0c8351f7776c4a3d46b3292457a789f79d65",
+    "acceptedIssues": {
+      "endpoint-offset-over-100m": "All four complete course panels and both endpoint contexts reviewed. Retained agency facility areas are about170–204m from the original centerline across broad reservoir water. No marker move, exact shore connection or navigation claim."
+    },
+    "routeReview": null,
+    "note": "Approximate Chippewa River overview across Holcombe Flowage from original USGS river geometry. This is reservoir water, not a preferred navigation channel or usable-depth track. Islands, water levels, wind and conditions can affect your trip. Existing markers identify approximate public access areas; exact shoreline, driving and carry connections are not mapped. Planning mileage and float-time guidance remain separate.",
+    "connections": {
+      "putIn": {
+        "status": "not-mapped",
+        "note": "Retained agency facility area; exact shoreline, driving and carry connections are not mapped."
+      },
+      "takeOut": {
+        "status": "not-mapped",
+        "note": "Retained agency facility area; exact shoreline, driving and carry connections are not mapped."
+      }
+    }
+  }
+}

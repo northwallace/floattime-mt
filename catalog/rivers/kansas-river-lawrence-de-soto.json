@@ -1,0 +1,53 @@
+{
+  "id": "kansas-river-lawrence-de-soto",
+  "state": "KS",
+  "name": "Kansas River — Lawrence to De Soto",
+  "lat": 38.972,
+  "lon": -95.21639,
+  "timezone": "America/Chicago",
+  "gauge": "06892350",
+  "gaugeName": "Kansas River at De Soto, KS",
+  "gaugeRelationship": "same-river-reference",
+  "refFlowCfs": null,
+  "refSpeedMph": null,
+  "timing": {
+    "mode": "unavailable",
+    "note": "No reviewed flow-to-speed calibration."
+  },
+  "gaugeContext": {
+    "status": "context-only",
+    "note": "This reference gauge measures the Kansas River near De Soto. Conditions can differ along the 8th Street to Riverfest Park reach.",
+    "sourceName": "U.S. Geological Survey",
+    "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-06892350/",
+    "checkedOn": "2026-12-03"
+  },
+  "blurb": "Launch below Bowersock Dam in North Lawrence and follow the Kansas River past the Wakarusa confluence to Riverfest Park.",
+  "sections": [
+    {
+      "id": "eighth-street-to-de-soto",
+      "putIn": "Lawrence / 8th Street Access Ramp",
+      "putInAccessId": "acc-e430590f9f2a503aba8d",
+      "takeOut": "De Soto / Riverfest Park Boat Ramp",
+      "takeOutAccessId": "acc-88e5a21c2c8157709793",
+      "miles": 19.8,
+      "difficulty": "Long river paddle · scout bridge openings and sandbars",
+      "notes": "Use the 8th Street ramp below Bowersock Dam. Stay on the Kansas River past the Wakarusa confluence and take out at Riverfest Park on river right.",
+      "notices": [
+        {
+          "title": "Start below Bowersock Dam",
+          "text": "Use the 8th Street ramp in North Lawrence. The similarly named Riverfront Park ramp upstream of the dam is a separate access.",
+          "sourceUrl": "https://kansasriver.org/river-access-map/river-mile-52-bowersock-dam/",
+          "sourceName": "Friends of the Kaw",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "title": "Scout the Riverfest take-out",
+          "text": "The south-bank ramp can be partly or fully blocked by a recurring sandbar. Check the ramp in person before launching. City events can temporarily close the access.",
+          "sourceUrl": "https://kansasriver.org/river-access-map/river-mile-31-de-soto-access-ramp/",
+          "sourceName": "Friends of the Kaw",
+          "checkedOn": "2026-12-03"
+        }
+      ]
+    }
+  ]
+}

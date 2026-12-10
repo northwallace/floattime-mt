@@ -1,0 +1,278 @@
+{
+  "version": 1,
+  "state": "WI",
+  "riverId": "apple-river",
+  "sectionId": "north-park-canoe-launch-to-birch-street",
+  "status": "reviewed",
+  "scope": "river-course-overview",
+  "source": {
+    "kind": "imagery-traced-river-course-v1",
+    "name": "Float ETA · Wisconsin DNR leaf-off imagery",
+    "url": "https://dnrmaps.wi.gov/arcgis_image/rest/services/DW_Imagery/EN_Image_Basemap_Latest_Leaf_Off/ImageServer",
+    "streamId": "Apple River",
+    "checkedOn": "2026-11-28",
+    "evidenceFile": "research/apple-upper-polk-20261128/flowage-access/course-source.json",
+    "sha256": "c6275bede8f0fba6a643b1b8131321fc9294dd4fe862cdecf2b23dfd861c771a"
+  },
+  "direction": {
+    "method": "reviewed-imagery-pixel-order",
+    "providerId": "wisconsin-dnr-leaf-off",
+    "fragmentIds": [
+      "flowage"
+    ],
+    "orientation": "interpreted-downstream"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        -92.35743795647106,
+        45.31931583195134
+      ],
+      [
+        -92.35733054362922,
+        45.31935359587905
+      ],
+      [
+        -92.35716942436648,
+        45.31936618384931
+      ],
+      [
+        -92.3569008922619,
+        45.31936618384931
+      ],
+      [
+        -92.35663236015733,
+        45.31935359587905
+      ],
+      [
+        -92.35638173019305,
+        45.31936618384931
+      ],
+      [
+        -92.3561131980885,
+        45.31937877181682
+      ],
+      [
+        -92.35580886170331,
+        45.319391359781534
+      ],
+      [
+        -92.35550452531812,
+        45.31935359587905
+      ],
+      [
+        -92.35523599321354,
+        45.31921512802117
+      ],
+      [
+        -92.3550569718105,
+        45.31900113157525
+      ],
+      [
+        -92.3550569718105,
+        45.31879972241726
+      ],
+      [
+        -92.35520018893293,
+        45.31861090068141
+      ],
+      [
+        -92.35546872103751,
+        45.31842207831635
+      ],
+      [
+        -92.35593417668544,
+        45.318245843541256
+      ],
+      [
+        -92.35620270879002,
+        45.31801925516785
+      ],
+      [
+        -92.35648914303489,
+        45.31771713592715
+      ],
+      [
+        -92.35666816443795,
+        45.31744019187476
+      ],
+      [
+        -92.35673977299916,
+        45.31718842337985
+      ],
+      [
+        -92.35672187085885,
+        45.31689888822776
+      ],
+      [
+        -92.35668606657823,
+        45.316609351596256
+      ],
+      [
+        -92.35666816443795,
+        45.316332402129646
+      ],
+      [
+        -92.35672187085885,
+        45.3160680400125
+      ],
+      [
+        -92.35686508798129,
+        45.31579108790031
+      ],
+      [
+        -92.35711571794556,
+        45.315514134434565
+      ],
+      [
+        -92.35740215219045,
+        45.315249768500024
+      ],
+      [
+        -92.35765278215472,
+        45.314972812388696
+      ],
+      [
+        -92.35786760783837,
+        45.31464549887568
+      ],
+      [
+        -92.35804662924143,
+        45.31434336164721
+      ],
+      [
+        -92.3582972592057,
+        45.31404122280791
+      ],
+      [
+        -92.35856579131026,
+        45.31373908235777
+      ],
+      [
+        -92.35878061699394,
+        45.313474708142515
+      ],
+      [
+        -92.35897754053727,
+        45.31324810069066
+      ],
+      [
+        -92.35913865980002,
+        45.31300890295295
+      ],
+      [
+        -92.35928187692247,
+        45.31283265134229
+      ],
+      [
+        -92.35940719190461,
+        45.3126815780969
+      ],
+      [
+        -92.35953250688672,
+        45.31258086237624
+      ],
+      [
+        -92.35958621330764,
+        45.31254309393484
+      ]
+    ]
+  },
+  "putIn": {
+    "name": "North Park Canoe Launch",
+    "lon": -92.35748887,
+    "lat": 45.3192882
+  },
+  "takeOut": {
+    "name": "Birch Street Boat Ramp",
+    "lon": -92.35970590799245,
+    "lat": 45.312583789450045
+  },
+  "catalogMiles": 0.6,
+  "features": {
+    "display": true,
+    "distanceEstimate": false,
+    "remainingTime": false,
+    "landOverlay": true
+  },
+  "review": {
+    "checkedOn": "2026-11-28",
+    "reviewer": "Float ETA · Amery flowage local review",
+    "fullCourse": {
+      "file": "research/apple-upper-polk-20261128/flowage-access/local-map/full-course.json",
+      "sha256": "4759b7c6b0af803749a6f638fdb138ff2d651b56813df65061372b5589db6fd7"
+    },
+    "note": "Reviewed the full open-water course in 2020 leaf-off and August 2024 aerials, both DNR landings, and the county parcel at the put-in."
+  },
+  "imageryTraceReview": {
+    "fullCourse": {
+      "file": "research/apple-upper-polk-20261128/flowage-access/local-map/full-course.json",
+      "sha256": "4759b7c6b0af803749a6f638fdb138ff2d651b56813df65061372b5589db6fd7"
+    }
+  },
+  "landEvidence": {
+    "kind": "riverfront-areas",
+    "file": "research/apple-upper-polk-20261128/flowage-access/park-bank.geojson",
+    "sha256": "9ce9352c7a804866f324bd8831f6c295dbfa9701af6bf5e0b372254dc7c00b89",
+    "sourceName": "Polk County Land Information · City of Amery parcel",
+    "url": "https://services8.arcgis.com/2RIFco0Rk0YlWKga/arcgis/rest/services/Parcels/FeatureServer/0",
+    "checkedOn": "2026-11-28",
+    "routeSha256": "e85d08833ba366c288594ab9890326457cfcce01a00400abeec854a87acd3bb8",
+    "corridorMeters": 65,
+    "inputs": [
+      {
+        "file": "research/apple-upper-polk-20261128/flowage-access/amery-parcels.geojson",
+        "sha256": "848e9b0ea1642f09989a53731196b84f44646c45fab105cae03e0d3b728afd35"
+      },
+      {
+        "file": "research/apple-upper-polk-20261128/flowage-access/parcel-source.json",
+        "sha256": "c242aeff45f2872abea4b419fa79867a830f3e9dde55b13b215cfef6014605e5"
+      },
+      {
+        "file": "research/apple-upper-polk-20261128/flowage-access/city-north-park.html",
+        "sha256": "978a785c5584e4ea442218d85dea011b3d348e49abed1572a1f1673fe8d9e818"
+      },
+      {
+        "file": "research/apple-upper-polk-20261128/flowage-access/hwy-46.html",
+        "sha256": "62ab9700a01d3aed00348f34adf235eec33aae5b86e497170f7109ae836ce8a9"
+      }
+    ],
+    "reviewFile": "research/apple-upper-polk-20261128/flowage-access/local-map/riverfront-review.json",
+    "reviewSha256": "42e71daa06ee05b2c7d2ec50c7ac6412366535c425c3f50eb784e18557304c48"
+  },
+  "note": "Suggested flatwater course around the North Park point. Pins show approximate access areas. Shading identifies a city-owned bank near the designated carry-in. The Birch Street ramp is upstream of Amery Dam. Wisconsin Department of Natural Resources and county imagery partners.",
+  "checks": {
+    "metrics": {
+      "routeMiles": 0.6448,
+      "endpointOffsetsMeters": [
+        5.0,
+        10.4
+      ],
+      "mileageDifferencePercent": 7.46,
+      "maxSegmentMeters": 41.3,
+      "vertices": 38
+    },
+    "issues": [
+      "mileage-difference-over-5-percent"
+    ]
+  },
+  "overviewReview": {
+    "signature": "d434cc0738dacc48e02ee88bd9396f6063027cc0350f2d5e586a4b19e7ebff5f",
+    "acceptedIssues": {
+      "mileage-difference-over-5-percent": "The 0.645-mile outlined trip rounds to 0.6 planning mile."
+    },
+    "routeReview": null,
+    "note": "Suggested flatwater course around the North Park point. Pins show approximate access areas. Shading identifies a city-owned bank near the designated carry-in. The Birch Street ramp is upstream of Amery Dam. Wisconsin Department of Natural Resources and county imagery partners.",
+    "connections": {
+      "putIn": {
+        "status": "not-mapped",
+        "note": "Use the designated landing. The pin identifies its approximate area."
+      },
+      "takeOut": {
+        "status": "not-mapped",
+        "note": "Use the designated landing. The pin identifies its approximate area."
+      }
+    }
+  }
+}

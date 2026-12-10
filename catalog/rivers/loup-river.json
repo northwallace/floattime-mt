@@ -1,0 +1,70 @@
+{
+  "id": "loup-river",
+  "name": "Loup River Water Trail — George D. Syas WMA to Columbus (Loup River Water Trail end)",
+  "gauge": "06793000",
+  "gaugeName": "Loup River near Genoa, Nebr. (USGS 06793000)",
+  "lat": 41.42443,
+  "lon": -97.69631,
+  "refFlowCfs": null,
+  "refSpeedMph": null,
+  "blurb": "The Loup River Water Trail from George D. Syas WMA and Platte County's Monroe access to Columbus.",
+  "state": "NE",
+  "timezone": "America/Chicago",
+  "timing": {
+    "mode": "unavailable",
+    "note": "A reviewed speed and flow calibration is still needed for a live float estimate."
+  },
+  "sections": [
+    {
+      "id": "george-d-syas-wma-to-monroe-access-point",
+      "putIn": "George D. Syas WMA",
+      "takeOut": "Monroe Access Point",
+      "miles": 7.6,
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "Put-in George D. Syas WMA: exact agency access pin. Take-out Monroe Access Point: exact agency access pin. NGPC: \"The river above Genoa is diverted at times which will affect flows.\" \"During low water conditions, shallow draft canoes/kayaks are recommended, otherwise some dragging across low points may occur.\" NGPC: \"Encountering fences: When you encounter a fence, STOP and plan your passage.\" \"Electric fences create an entirely new set of challenges. Always assume that electric fences are \"hot.\" If you cannot safely go under the fence, get out and portage.\" NGPC paddlecraft-launch record 'George D. Syas WMA' site note: 'Long walking path to get to launch site.'. Nebraska: NGPC says always wear a USCG-approved life jacket. Only the water belongs to the state — riverbeds and banks are private unless marked public, so launch, rest, picnic and camp only at public sites. Mileage: preliminary, measured along USGS river geometry (no agency mileage for this pair).",
+      "guideTimes": [
+        {
+          "min": 2,
+          "max": 3,
+          "unit": "hours",
+          "conditions": "Quoted: \"which is approximately a 2 to 3 hour float from the George Syas WMA Fishing Access Point to the Monroe Access Point\". NGPC Loup River Water Trail guide. No river level stated; NGPC notes the river above Genoa is diverted at times, which affects flows.",
+          "sourceName": "NGPC — Loup River Water Trail, Monroe to Columbus (PDF, text excerpt)",
+          "sourceUrl": "https://outdoornebraska.gov/wp-content/uploads/2023/05/Loup-River-Trail-Guide-.pdf",
+          "checkedOn": "2026-11-24"
+        }
+      ],
+      "putInAccessId": "acc-958493cdd62c5909ac9a",
+      "takeOutAccessId": "acc-0875a1c67d8851ba9381"
+    },
+    {
+      "id": "monroe-access-point-to-columbus-loup-river-water-trail-end",
+      "putIn": "Monroe Access Point",
+      "takeOut": "Columbus (Loup River Water Trail end)",
+      "miles": 16,
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "Put-in Monroe Access Point: exact agency access pin. Take-out Columbus (Loup River Water Trail end): approximate area only. Public ownership not stated in the agency record. NGPC Loup River Water Trail: \"Hazards ½ mile before your take out in Columbus there is an I-Beam protruding from the river on the south side, just before the sandbar.\" NGPC: \"The river above Genoa is diverted at times which will affect flows.\" \"During low water conditions, shallow draft canoes/kayaks are recommended, otherwise some dragging across low points may occur.\" NGPC: \"Encountering fences: When you encounter a fence, STOP and plan your passage.\" \"Electric fences create an entirely new set of challenges. Always assume that electric fences are \"hot.\" If you cannot safely go under the fence, get out and portage.\" Nebraska: NGPC says always wear a USCG-approved life jacket. Only the water belongs to the state — riverbeds and banks are private unless marked public, so launch, rest, picnic and camp only at public sites. Mileage: NGPC Loup River Water Trail guide miles.",
+      "guideTimes": [
+        {
+          "min": 6,
+          "max": 8,
+          "unit": "hours",
+          "conditions": "Quoted: \"16 miles / appx 6 - 8 hours\". NGPC Loup River Water Trail guide. No river level stated; NGPC notes the river above Genoa is diverted at times, which affects flows.",
+          "sourceName": "NGPC — Loup River Water Trail, Monroe to Columbus (PDF, text excerpt)",
+          "sourceUrl": "https://outdoornebraska.gov/wp-content/uploads/2023/05/Loup-River-Trail-Guide-.pdf",
+          "checkedOn": "2026-11-24"
+        }
+      ],
+      "accessReview": "Confirm public permission at the named launch and take-out.",
+      "putInAccessId": "acc-0875a1c67d8851ba9381",
+      "takeOutAccessId": "acc-db243060ea6f5c5ba64a"
+    }
+  ],
+  "gaugeRelationship": "same-river-reference",
+  "gaugeContext": {
+    "status": "context-only",
+    "note": "same-river USGS station upstream of the accessed reach (Loup River near Genoa, Nebr.)",
+    "sourceName": "USGS Water Data and state research gauge review",
+    "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-06793000/",
+    "checkedOn": "2026-12-03"
+  }
+}

@@ -6,7 +6,9 @@ Legacy research layouts from WA/UT/AZ are supported. Uncalibrated timing is
 removed, never filled with defaults. Imports fail on cross-state ID collisions.
 """
 import argparse
+import errno
 import json
+import os
 import shutil
 import tempfile
 from pathlib import Path
@@ -24,6 +26,8 @@ def prepare(package, root):
         state_files = [package/'catalog/state.json']
     require(len(state_files) == 1, 'Package must have one state-entry JSON')
     state = read(state_files[0]); code = state['id']
+    require(isinstance(code, str) and len(code) == 2 and code.isascii() and code.isalpha() and code.isupper(),
+            'Invalid state code')
     settings = read(root/'catalog/settings.json')
     existing = next((s for s in settings['states'] if s['id'] == code), None)
     if existing:
@@ -62,6 +66,27 @@ def prepare(package, root):
     return code
 
 
+def stage_evidence(project, temp, package, code):
+    """Mirror the evidence used by the full catalog validator without copying imagery bytes."""
+    staged = temp / 'research'
+    if (package/'research').is_dir():
+        shutil.copytree(package/'research', staged/code,
+                        ignore=shutil.ignore_patterns('__pycache__', '*.pyc'))
+
+    def link_existing(source, destination):
+        # Incoming evidence takes precedence just as it will during an applied import.
+        if not os.path.exists(destination):
+            try:
+                os.link(source, destination)
+            except OSError as error:
+                if error.errno not in (errno.EXDEV, errno.ENOTSUP, errno.EPERM):
+                    raise
+                shutil.copy2(source, destination)
+        return destination
+
+    shutil.copytree(project/'research', staged, dirs_exist_ok=True, symlinks=True, copy_function=link_existing)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('package', type=Path)
@@ -69,11 +94,14 @@ def main():
     parser.add_argument('--replace-existing', action='store_true', help='Explicitly replace an existing state after inspecting the dry-run and backing up curated records')
     args = parser.parse_args()
     package = args.package.resolve()
-    with tempfile.TemporaryDirectory() as td:
+    # Keep immutable evidence on its original volume so hard links work for large archives.
+    temp_volume = Path(tempfile.gettempdir()).stat().st_dev
+    project_volume = (ROOT/'research').stat().st_dev
+    with tempfile.TemporaryDirectory(dir=None if temp_volume == project_volume else ROOT) as td:
         temp = Path(td)
         shutil.copytree(ROOT/'catalog', temp/'catalog')
-        shutil.copytree(ROOT/'research/routes', temp/'research/routes')
         code = prepare(package, temp)
+        stage_evidence(ROOT, temp, package, code)
         catalog = build(temp)
         incoming = [r for r in catalog['rivers'] if r['state'] == code]
         print(f'{code}: {len(incoming)} rivers; {sum(len(r["sections"]) for r in incoming)} sections; '

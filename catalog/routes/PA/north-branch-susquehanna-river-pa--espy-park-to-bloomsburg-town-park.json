@@ -1,0 +1,267 @@
+{
+  "version": 1,
+  "state": "PA",
+  "riverId": "north-branch-susquehanna-river-pa",
+  "sectionId": "espy-park-to-bloomsburg-town-park",
+  "status": "reviewed",
+  "scope": "river-course-overview",
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        -76.40824219825319,
+        41.00348962418421
+      ],
+      [
+        -76.40867387775533,
+        41.003348452980504
+      ],
+      [
+        -76.4101239545764,
+        41.00264929319459
+      ],
+      [
+        -76.41157403139748,
+        41.00201092343406
+      ],
+      [
+        -76.41262130910158,
+        41.00152454232337
+      ],
+      [
+        -76.41382768055009,
+        41.001027916813854
+      ],
+      [
+        -76.41503405199857,
+        41.000531287562225
+      ],
+      [
+        -76.41624042344705,
+        41.00003465456849
+      ],
+      [
+        -76.41744679489554,
+        40.999538017832656
+      ],
+      [
+        -76.41875628598685,
+        40.99910563848647
+      ],
+      [
+        -76.42006577707814,
+        40.99867325630392
+      ],
+      [
+        -76.42141618976605,
+        40.99830264074714
+      ],
+      [
+        -76.42276660245395,
+        40.998024677711996
+      ],
+      [
+        -76.42403517194865,
+        40.997808483429836
+      ],
+      [
+        -76.42546742782974,
+        40.9976849435217
+      ],
+      [
+        -76.42673599732444,
+        40.99734520758038
+      ],
+      [
+        -76.42808641001234,
+        40.99694369921043
+      ],
+      [
+        -76.42943682270024,
+        40.99651130284627
+      ],
+      [
+        -76.43070539219494,
+        40.996078903645795
+      ],
+      [
+        -76.43197396168962,
+        40.99549207162276
+      ],
+      [
+        -76.4330379232013,
+        40.994874348060165
+      ],
+      [
+        -76.43387265028191,
+        40.99460610677154
+      ],
+      [
+        -76.4347073773625,
+        40.994337864391454
+      ],
+      [
+        -76.43588042181649,
+        40.99398951566894
+      ],
+      [
+        -76.43645732892502,
+        40.99382985522265
+      ],
+      [
+        -76.43764960361595,
+        40.99346698913389
+      ],
+      [
+        -76.43822651072448,
+        40.993278297978435
+      ],
+      [
+        -76.43908225626879,
+        40.992944458457345
+      ],
+      [
+        -76.43993800181309,
+        40.99261061724573
+      ],
+      [
+        -76.4404764484477,
+        40.99239289380567
+      ],
+      [
+        -76.44097643460843,
+        40.99217516964661
+      ],
+      [
+        -76.44204114384813,
+        40.99161247327489
+      ],
+      [
+        -76.44310585308783,
+        40.99104977210069
+      ],
+      [
+        -76.44392642870626,
+        40.99070037710983
+      ],
+      [
+        -76.44478908512562,
+        40.99035098026744
+      ],
+      [
+        -76.44565174154498,
+        40.98998569977069
+      ],
+      [
+        -76.4468378982205,
+        40.989477106301045
+      ],
+      [
+        -76.44802405489602,
+        40.98896850890833
+      ],
+      [
+        -76.44921021157154,
+        40.988459907592585
+      ]
+    ]
+  },
+  "catalogMiles": 2.4,
+  "putIn": {
+    "name": "Espy Park Municipal Carry-In",
+    "lat": 41.005188,
+    "lon": -76.40921
+  },
+  "takeOut": {
+    "name": "Bloomsburg Town Park Municipal Access",
+    "lat": 40.98987,
+    "lon": -76.450253
+  },
+  "source": {
+    "kind": "reviewed-section-chain",
+    "name": "Float ETA · shared imagery-reviewed North Branch Susquehanna course",
+    "url": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox",
+    "streamId": "North Branch Susquehanna River",
+    "checkedOn": "2026-12-03",
+    "evidenceFile": "research/north-branch-susquehanna-pa-20261203/columbia-park-to-bloomsburg/shared-routes/espy-park-to-bloomsburg-town-park/shared-line.json",
+    "sha256": "04d8b1467f2b42951f6bac7c3bd7dba865318997f7758f90d7407822e7b07c4b"
+  },
+  "direction": {
+    "method": "reviewed-section-chain",
+    "sectionIds": [
+      "espy-park-to-pfbc-bloomsburg",
+      "bloomsburg-to-bloomsburg-town-park"
+    ]
+  },
+  "features": {
+    "display": true,
+    "landOverlay": true,
+    "distanceEstimate": false,
+    "remainingTime": false
+  },
+  "note": "The dotted line follows the river visible in 2022 aerial imagery. Use the designated launches. Shading shows selected public land. Check the site rules before landing. USDA NAIP, distributed by Microsoft Planetary Computer.",
+  "landEvidence": {
+    "kind": "riverfront-areas",
+    "sourceName": "Pennsylvania Fish and Boat Commission and North Branch Water Trail · selected public launch grounds",
+    "url": "https://fbweb.pa.gov/arcgis/rest/services/PFBC_Map_Services/Watertrails/MapServer/1",
+    "corridorMeters": 280,
+    "checkedOn": "2026-12-03",
+    "routeSha256": "5829c2661ae0b98140ef28a1b0e9fa20e8c4f0e9ff0849bc2105075a15ae4d41",
+    "inputs": [
+      {
+        "file": "research/north-branch-susquehanna-pa-20261203/columbia-park-to-bloomsburg/espy-park-to-pfbc-bloomsburg/bank-review.json",
+        "sha256": "4b8713dd74ac3d90a33d18e8e3b5316cdc80149f131ced7ea9b6c920d7dc310b"
+      },
+      {
+        "file": "research/north-branch-susquehanna-pa-20261203/columbia-park-to-bloomsburg/bloomsburg-to-bloomsburg-town-park/bank-review.json",
+        "sha256": "8a82014fd5bd5f8e35ef8c1f06782e709e2cef746123e5736fe9d1d8ca773d8d"
+      }
+    ],
+    "file": "research/north-branch-susquehanna-pa-20261203/columbia-park-to-bloomsburg/shared-routes/espy-park-to-bloomsburg-town-park/riverfront.geojson",
+    "sha256": "d4fd617042e0706d3467ff6f528b9bb5fe0ed4ef533ee3a7e20d66deacb41f21",
+    "reviewFile": "research/north-branch-susquehanna-pa-20261203/columbia-park-to-bloomsburg/shared-routes/espy-park-to-bloomsburg-town-park/bank-review.json",
+    "reviewSha256": "dcbde3c9d2e6a8b0a2676f8a6490171a44163d84861c2742eedddd8ef76d11b9"
+  },
+  "review": {
+    "fullCourse": {
+      "file": "research/north-branch-susquehanna-pa-20261203/columbia-park-to-bloomsburg/shared-routes/espy-park-to-bloomsburg-town-park/shared-review.json",
+      "sha256": "5c4b5b3fe2e7230a15ddee8c345f2474ae4852295a8c0861c33ab843746cbd16"
+    },
+    "checkedOn": "2026-12-03",
+    "reviewer": "Float ETA · shared North Branch course review",
+    "note": "The dotted line follows the river visible in 2022 aerial imagery. Use the designated launches. Shading shows selected public land. Check the site rules before landing. USDA NAIP, distributed by Microsoft Planetary Computer."
+  },
+  "checks": {
+    "metrics": {
+      "routeMiles": 2.3905,
+      "endpointOffsetsMeters": [
+        205.6,
+        179.6
+      ],
+      "mileageDifferencePercent": 0.39,
+      "maxSegmentMeters": 144.4,
+      "vertices": 39
+    },
+    "issues": [
+      "endpoint-offset-over-100m"
+    ]
+  },
+  "overviewReview": {
+    "signature": "b1bdd6e5965f2137fb1d29b08c137f7aebdefa2dbdcd212baf93f5fb493174b4",
+    "routeReview": null,
+    "acceptedIssues": {
+      "endpoint-offset-over-100m": "The main channel is offset from the approximate access area. Use the signed bank approach."
+    },
+    "note": "The dotted line follows the river visible in 2022 aerial imagery. Use the designated launches. Shading shows selected public land. Check the site rules before landing. USDA NAIP, distributed by Microsoft Planetary Computer.",
+    "connections": {
+      "putIn": {
+        "status": "not-mapped",
+        "note": "Use the signed approach at the named launch."
+      },
+      "takeOut": {
+        "status": "not-mapped",
+        "note": "Use the signed approach at the named launch."
+      }
+    }
+  }
+}

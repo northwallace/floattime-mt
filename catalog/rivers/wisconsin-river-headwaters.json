@@ -39,21 +39,116 @@
       "id": "wisconsin-river-carry-in-town-of-land-o-lakes-to-wisconsin-river-access-town-of-conover",
       "putIn": "Wisconsin River Carry-In — Town of Land O Lakes",
       "takeOut": "Wisconsin River Access — Town of Conover",
-      "miles": 6.6,
+      "miles": 8,
       "difficulty": "Not rated (no agency rating found)",
-      "notes": "Markers identify agency-listed access; the map states whether a landing or an approximate facility area has been reviewed. Mileage is preliminary, measured along USGS river geometry; it is not a surveyed paddling route. Difficulty has not been independently rated for every section. Check current conditions, hazards and access with the managing agency before paddling.",
+      "notes": "Launch at US 45 and take out at Rummels Road. The WVIC trail guide places the accesses at miles 5 and 13. Shallow rapids upstream of Portage Creek can require walking a canoe. Tree cover and shoals obscure parts of the waterway in aerial imagery.",
       "putInAccessId": "acc-e5b5fb69b9ac5a678169",
-      "takeOutAccessId": "acc-85fb11e6babd5075a341"
+      "takeOutAccessId": "acc-85fb11e6babd5075a341",
+      "guideTimes": [
+        {
+          "min": 4,
+          "max": 4,
+          "unit": "hours",
+          "conditions": "WVIC planning time from US 45 to Rummels Road. Water level, stops and paddling pace affect the trip.",
+          "sourceName": "Wisconsin Valley Improvement Company — Centennial Trail guide",
+          "sourceUrl": "https://www.wvic.com/maps/pdfs/map-1.pdf",
+          "checkedOn": "2026-11-24"
+        }
+      ]
+    },
+    {
+      "id": "us-45-to-county-k",
+      "putIn": "Wisconsin River Carry-In — Town of Land O Lakes",
+      "takeOut": "Wisconsin River at County Highway K — Conover",
+      "putInAccessId": "acc-e5b5fb69b9ac5a678169",
+      "takeOutAccessId": "acc-42d505ff31c65afcb9bc",
+      "miles": 14,
+      "difficulty": "Not rated",
+      "notes": "From the US 45 wayside, follow the river past Rummels Road to the left-bank County K carry-in. Shallow rapids above Portage Creek can require walking a canoe.",
+      "guideTimes": [
+        {
+          "min": 6.5,
+          "max": 6.5,
+          "unit": "hours",
+          "conditions": "Sum of the WVIC planning times from mile 5 to 13, 15 and 19. Conditions and stops affect the trip.",
+          "sourceName": "Wisconsin Valley Improvement Company — Centennial Trail guide",
+          "sourceUrl": "https://www.wvic.com/maps/pdfs/map-1.pdf",
+          "checkedOn": "2026-11-24"
+        }
+      ]
     },
     {
       "id": "wisconsin-river-access-town-of-conover-to-wisconsin-river-hwy-g-access",
       "putIn": "Wisconsin River Access — Town of Conover",
       "takeOut": "Wisconsin River - Hwy G Access",
-      "miles": 19.2,
+      "miles": 22,
       "difficulty": "Not rated (no agency rating found)",
-      "notes": "Markers identify agency-listed access; the map states whether a landing or an approximate facility area has been reviewed. Mileage is preliminary, measured along USGS river geometry; it is not a surveyed paddling route. Difficulty has not been independently rated for every section. Check current conditions, hazards and access with the managing agency before paddling.",
+      "notes": "Start at Rummels Road and pass the County K and River Road carry-ins before finishing at Dr. Oldfield Park. The 22-mile planning distance spans miles 13 to 35 in the Wisconsin River Centennial Trail guides. The dotted line follows the main channel through the bends.",
       "putInAccessId": "acc-85fb11e6babd5075a341",
       "takeOutAccessId": "acc-00a5a87a0a9c5035a522"
+    },
+    {
+      "id": "rummels-road-to-county-k",
+      "putIn": "Wisconsin River Access — Town of Conover",
+      "takeOut": "Wisconsin River at County Highway K — Conover",
+      "putInAccessId": "acc-85fb11e6babd5075a341",
+      "takeOutAccessId": "acc-42d505ff31c65afcb9bc",
+      "miles": 6,
+      "difficulty": "Not rated",
+      "notes": "Start at the Rummels Road access. The river broadens toward County K.",
+      "guideTimes": [
+        {
+          "min": 2.5,
+          "max": 2.5,
+          "unit": "hours",
+          "conditions": "The guide adds the times from Rummels Road to Heart Lake Road and on to County K. Actual time varies with river conditions, stops and paddling pace.",
+          "sourceName": "Wisconsin Valley Improvement Company — Centennial Trail guide",
+          "sourceUrl": "https://www.wvic.com/maps/pdfs/map-1.pdf",
+          "checkedOn": "2026-11-24"
+        }
+      ]
+    },
+    {
+      "id": "county-k-to-river-road",
+      "putIn": "Wisconsin River at County Highway K — Conover",
+      "takeOut": "Wisconsin River at River Road — Vilas County",
+      "putInAccessId": "acc-42d505ff31c65afcb9bc",
+      "takeOutAccessId": "acc-e0dcc62361e45c368896",
+      "miles": 6,
+      "difficulty": "Not rated",
+      "notes": "Between County K and River Road the river winds through a marshy floodplain. Buckatabon Creek has a county canoe campsite.",
+      "guideTimes": [
+        {
+          "min": 2.0,
+          "max": 2.0,
+          "unit": "hours",
+          "conditions": "The guide covers the County K bridge to the River Road landing. Actual time varies with river conditions, stops and paddling pace.",
+          "sourceName": "Wisconsin Valley Improvement Company — Centennial Trail guide",
+          "sourceUrl": "https://www.wvic.com/maps/pdfs/map-1.pdf",
+          "checkedOn": "2026-11-24"
+        }
+      ]
+    },
+    {
+      "id": "river-road-to-county-g",
+      "putIn": "Wisconsin River at River Road — Vilas County",
+      "takeOut": "Wisconsin River - Hwy G Access",
+      "putInAccessId": "acc-e0dcc62361e45c368896",
+      "takeOutAccessId": "acc-00a5a87a0a9c5035a522",
+      "miles": 10,
+      "difficulty": "Not rated",
+      "notes": "Follow the Wisconsin River through marshland to the public landing at Dr. Oldfield Park below the County G bridge. Watch for fallen trees.",
+      "guideTimes": [
+        {
+          "min": 3.75,
+          "max": 3.75,
+          "unit": "hours",
+          "conditions": "The guide covers the River Road landing to the County G bridge. Actual time varies with river conditions, stops and paddling pace.",
+          "sourceName": "Wisconsin Valley Improvement Company — Centennial Trail guide",
+          "sourceUrl": "https://www.wvic.com/maps/pdfs/map-2.pdf",
+          "checkedOn": "2026-11-24"
+        }
+      ]
     },
     {
       "id": "wisconsin-river-hwy-g-access-to-wisconsin-river-canoe-launch",
@@ -150,9 +245,9 @@
       "id": "wisconsin-river-carry-in-access-1-to-fredrich-s-landing",
       "putIn": "Wisconsin River Carry-in Access 1",
       "takeOut": "Fredrich's Landing",
-      "miles": 3.9,
+      "miles": 4.1,
       "difficulty": "Not rated (no agency rating found)",
-      "notes": "Markers identify agency-listed access; the map states whether a landing or an approximate facility area has been reviewed. Mileage is preliminary, measured along USGS river geometry; it is not a surveyed paddling route. Difficulty has not been independently rated for every section. Check current conditions, hazards and access with the managing agency before paddling.",
+      "notes": "The 4.1-mile planning distance follows the main channel visible in the 2022 and 2024 aerials. Both pins mark agency-listed access areas. Watch the current and bridge clearance near McNaughton and identify the signed take-out at Fredrich’s Landing.",
       "putInAccessId": "acc-03c435621ee95be18ad6",
       "takeOutAccessId": "acc-5477a82b9f115a848789"
     },
@@ -175,6 +270,60 @@
           "checkedOn": "2026-11-01"
         }
       ]
+    },
+    {
+      "id": "hwy-d-to-fredrich-s-landing",
+      "putIn": "Wisconsin River - Hwy D Access",
+      "takeOut": "Fredrich's Landing",
+      "miles": 11.1,
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "The dotted line follows the Wisconsin River below Rainbow Dam and reuses the two reviewed stretches at Carry-in Access 1. Check releases and current. The Fredrich’s Landing marker shows the access area just downstream of Bridge Road. Look for the signed take-out. Shading marks a documented public bank. Check posted shoreline rules.",
+      "putInAccessId": "acc-48e8ff7d36695fcf8189",
+      "takeOutAccessId": "acc-5477a82b9f115a848789",
+      "notices": [
+        {
+          "title": "Fredrich’s Landing",
+          "text": "The Fredrich’s Landing marker shows the access area just downstream of Bridge Road. Look for the signed take-out.",
+          "sourceName": "Wisconsin DNR",
+          "sourceUrl": "https://wgfd.wyo.gov/Public-Access/Public-Access-Areas/wisconsin-river-headwaters-boulder-bridge",
+          "checkedOn": "2026-12-03"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "sourceName": "Float ETA · reviewed Wisconsin River courses",
+        "sourceUrl": "https://wgfd.wyo.gov/Public-Access/Public-Access-Areas/wisconsin-river-headwaters-boulder-bridge",
+        "checkedOn": "2026-12-03",
+        "streamId": "Wisconsin River",
+        "note": "Distance along imagery-reviewed courses between Water Access Areas.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "measuredMiles": 11.115847960888022,
+          "reviewNote": "The component floats meet at the same mapped water points.",
+          "components": [
+            {
+              "sectionId": "wisconsin-river-hwy-d-access-to-wisconsin-river-carry-in-access-1",
+              "sha256": "6449be5da94fcc6666f09996703c229b0861e38a2e732ac8cc57ded23099597d"
+            },
+            {
+              "sectionId": "wisconsin-river-carry-in-access-1-to-fredrich-s-landing",
+              "sha256": "b5e10dd37145a203346a4a8f031ba1bfe1ac4649abadf45947b5f7b93f392086"
+            }
+          ]
+        },
+        "putIn": {
+          "name": "Wisconsin River - Hwy D Access",
+          "lat": 45.83040918028544,
+          "lon": -89.55242363888303,
+          "sourceLocation": "Wisconsin River - Hwy D Access"
+        },
+        "takeOut": {
+          "name": "Fredrich's Landing",
+          "lat": 45.733096992607216,
+          "lon": -89.51394915597736,
+          "sourceLocation": "Fredrich's Landing"
+        }
+      }
     }
   ],
   "gaugeRelationship": "same-river-reference",

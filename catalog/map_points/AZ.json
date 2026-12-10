@@ -24,7 +24,7 @@
     },
     "verde-river-wild": {
       "status": "pending",
-      "note": "Audited 2026-10-25. Pending: Childs River Access Point (Verde) (pending); Horseshoe Campground (Verde) (pending); Sheep Bridge (Verde) (pending)."
+      "note": "Local review 2026-11-19: Sheep Bridge access vicinity and the separate Ocotillo reservoir boat-launch area are documented. Childs access/shuttle remains unresolved. The legacy Horseshoe Campground identity is retained separately; the old ten-mile Dam distance is not verified for the corrected Ocotillo take-out."
     },
     "verde-river-lower": {
       "status": "pending",
@@ -41,6 +41,10 @@
     "colorado-river-lower-gorge": {
       "status": "pending",
       "note": "Audited 2026-10-25. Pending: Diamond Creek (Grand Canyon) (access-verified)."
+    },
+    "colorado-river-black-canyon": {
+      "status": "pending",
+      "note": "Willow Beach and the approximate Nelson’s Landing shoreline are mapped. The Hoover launch requires a vendor escort."
     }
   },
   "points": {
@@ -235,10 +239,22 @@
       "aliases": []
     },
     "Sheep Bridge (Verde)": {
-      "status": "pending",
-      "note": "Tonto page lists non-motorized boating but gives no launch/take-out statement; the 2006-07 paddle guide calls it a River Access Point. Road is rocky and technical (4x4).",
+      "status": "access-verified",
+      "operator": "USDA Forest Service — Tonto National Forest",
+      "verifiedOn": "2026-11-19",
+      "aliases": [],
       "id": "acc-d7a26cb6916250c4a61e",
-      "aliases": []
+      "accessType": "Public river access vicinity; no developed ramp confirmed",
+      "sourceName": "USDA Forest Service — Sheep Bridge; Arizona State Parks-hosted Verde River Paddle Map 2 (2006–2007)",
+      "sourceUrl": "https://www.fs.usda.gov/r03/tonto/recreation/sheep-bridge",
+      "coordinateSourceUrl": "https://www.openstreetmap.org/way/300590307",
+      "areaCenter": {
+        "lat": 34.077629200000004,
+        "lon": -111.70744055,
+        "feature": "Named Sheep Bridge footbridge and river-access vicinity; approximate area, not a shoreline landing."
+      },
+      "directions": "Use the Forest Service approach via FR 24 and FR 269/Bloody Basin Road. FR 269 is rarely maintained; high clearance and off-road experience are advised, with 4WD often needed in muddy conditions. The bridge is for pedestrians and bicycles. Identify the usable river entry locally; the marker is not a carry route.",
+      "note": "The historic agency paddle guide identifies a River Access Point at Sheep Bridge beside the Bloody Basin Road end; the current Forest Service page lists non-motorized boating. The area center follows the visible named footbridge, using OpenStreetMap way 300590307 version 7 (© OpenStreetMap contributors, ODbL 1.0), not the rounded agency point on upland about 355 m away. Exact shore entry, bank side and boat-carry route are unconfirmed. Motorized boats are prohibited on the flowing river. Imagery dates and current water conditions are not established by this location review."
     },
     "Horseshoe Campground (Verde)": {
       "status": "pending",
@@ -277,9 +293,11 @@
     },
     "Dry Canyon Boat Take-Out (Gila Box)": {
       "status": "pending",
-      "note": "Closure-uncertain: a non-agency (American Whitewater) report dated Oct 4, 2026 describes a road washout on the take-out access; no BLM notice was found either way. The BLM page coordinate is more than 400 m from any NHD Gila River flowline (no flowline in the 0.004-degree NHD query).",
+      "note": "BLM’s July 13, 2026 announcement identifies periodic partial access restrictions for road and facility work at Dry Canyon, starting July 17 and expected to last about six months. This does not establish a blanket closure or a reopening date. A separate October 4, 2026 American Whitewater report describes a take-out road washout. Current road and landing usability remain unconfirmed. The BLM visit page distinguishes the river take-out from nearby picnic and overnight-parking areas to its west; its coordinate is not adopted as an exact river landing.",
       "id": "acc-2ef901b8cf6056a18bc7",
-      "aliases": []
+      "aliases": [],
+      "sourceName": "BLM Safford Field Office — Gila Box recreation work announcement",
+      "sourceUrl": "https://www.blm.gov/announcement/blm-announces-more-work-recreation-areas-gila-box-riparian-national-conservation-area"
     },
     "Lees Ferry Boat Launch": {
       "status": "access-verified",
@@ -333,6 +351,38 @@
       "bankNote": "Facing downstream (flow bearing ~329), the point is left of the NHD centreline (98 m).",
       "id": "acc-891b79d7284e5918b6ec",
       "aliases": []
+    },
+    "Ocotillo Boat Launch (Horseshoe Reservoir)": {
+      "status": "access-verified",
+      "operator": "USDA Forest Service — Tonto National Forest",
+      "verifiedOn": "2026-11-19",
+      "aliases": [],
+      "id": "acc-dfce3ec3af09500fbdb7",
+      "accessType": "Public reservoir boat-launch facility area",
+      "sourceName": "USDA Forest Service — Ocotillo Boat Launch and native facility inventory, site_cn 5079.002601",
+      "sourceUrl": "https://www.fs.usda.gov/r03/tonto/recreation/ocotillo-boat-launch",
+      "coordinateSourceUrl": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_InfraRecreationSites_01/MapServer/0/query?where=UPPER%28site_name%29+LIKE+%27%25OCOTILLO%25%27&outFields=%2A&outSR=4326&returnGeometry=true&f=json",
+      "areaCenter": {
+        "lat": 33.98773155909036,
+        "lon": -111.72457529112975,
+        "feature": "USFS Ocotillo boating-site facility point; approximate area, not the ramp end or waterline."
+      },
+      "directions": "Follow the Forest Service directions from Bartlett Dam Road onto FR 205 toward Horseshoe Reservoir. The road is unpaved and unmaintained. This steep ramp is for small boats and four-wheel-drive vehicles and can close for long periods at low water. Check current Forest Service road notices and SRP reservoir levels before the trip.",
+      "note": "This is the reservoir boat-launch facility, separate from Horseshoe Campground and its campsites 11–12 river access. Native USFS site_cn 5079.002601 and the current agency page identify boating access. The agency point locates the bank/facility vicinity, displaced from the visible ramp/parking approach; retain area precision and locate the usable ramp on site. Low-water closure, steep-ramp, small-boat, 4WD, no-wake and driftwood restrictions apply. A facility marker does not certify current ramp or road conditions."
+    },
+    "Willow Beach Paddlecraft Launch": {
+      "id": "acc-14b4432f3cc95b8fa81d",
+      "aliases": [],
+      "status": "verified",
+      "lat": 35.86795018147521,
+      "lon": -114.66259286457816,
+      "accessType": "Paddlecraft launch",
+      "operator": "National Park Service",
+      "sourceName": "National Park Service public points of interest, Willow Beach canoe/kayak access",
+      "sourceUrl": "https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_POIs_Geographic/MapServer/0/20605",
+      "verifiedOn": "2026-11-24",
+      "directions": "Follow the Willow Beach turnoff from US 93 and use the designated paddlecraft launch at the marina.",
+      "note": "The park maps a dedicated canoe and kayak launch. The separate trailer ramp is farther along the shore."
     }
   }
 }

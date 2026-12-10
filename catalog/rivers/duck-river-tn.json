@@ -1,0 +1,579 @@
+{
+  "id": "duck-river-tn",
+  "name": "Duck River — Normandy Dam Ramp to Duck River Mile 11.5 R (Cold Branch)",
+  "gauge": "03599500",
+  "gaugeName": "DUCK RIVER AT COLUMBIA, TN (USGS 03599500)",
+  "lat": 35.46132,
+  "lon": -86.24534,
+  "refFlowCfs": null,
+  "refSpeedMph": null,
+  "blurb": "Duck River: official TWRA / TDEC / TVA / county public accesses on the free-flowing Duck. Official public boating or paddling accesses listed by the Tennessee Wildlife Resources Agency, TDEC / State Parks, the U.S. Forest Service, or the National Park Service.",
+  "state": "TN",
+  "timezone": "America/Chicago",
+  "timing": {
+    "mode": "unavailable",
+    "note": "A reviewed speed and flow calibration is still needed for a live float estimate."
+  },
+  "sections": [
+    {
+      "id": "normandy-dam-ramp-to-dement-bridge",
+      "putIn": "Normandy Dam Ramp",
+      "takeOut": "Dement Bridge",
+      "miles": 4.1,
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "Cortner’s Mill low-head dam lies between the Normandy tailwater ramp and Dement Bridge. Plan a different launch until a public bypass is documented.",
+      "putInAccessId": "acc-a6bdef6a557855ba9f32",
+      "takeOutAccessId": "acc-c3f1ce3c53d2518d9ee7",
+      "accessReview": "A documented public carry and re-entry around the Cortner’s Mill low-head dam is still needed.",
+      "notices": [
+        {
+          "title": "Cortner’s Mill low-head dam",
+          "text": "The corridor plan identifies the dam as intact. A legal carry route is still under review.",
+          "sourceName": "Duck River Agency · Basin conservation plan",
+          "sourceUrl": "https://webgen1files1.revize.com/theduckriveragencytn/Document%20Center/Other%20Reports/Conserving%20the%20Duck%20River%20-%20A%20Plan%20for%20Collaborative%20Action%20%28Nov.%202025%29.pdf#page=52",
+          "checkedOn": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "dement-bridge-to-three-forks-bridge",
+      "putIn": "Dement Bridge",
+      "takeOut": "Three Forks bridge",
+      "miles": 3.2,
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "Use the documented paddling accesses. The route can change with river level, obstructions and debris. Keep the shuttle at the chosen take-out.",
+      "putInAccessId": "acc-c3f1ce3c53d2518d9ee7",
+      "takeOutAccessId": "acc-026d0478c42f5c898d76",
+      "routeReview": "The dotted line follows the reviewed Duck River channel from Dement Bridge to Three Forks bridge.",
+      "notices": [
+        {
+          "title": "High water can close access",
+          "text": "Three Forks and Dement have steps. Access gates may close during high water. The USGS Shelbyville page describes flood impacts at the local launches.",
+          "sourceName": "USGS · Duck River near Shelbyville flood impacts",
+          "sourceUrl": "https://apps.usgs.gov/rtfi-map/gage/03598000/",
+          "checkedOn": "2026-12-04"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "streamId": "Duck River",
+        "miles": 3.2,
+        "sourceName": "Float ETA · Reviewed Duck River imagery",
+        "sourceUrl": "https://services3.arcgis.com/PWXNAH2YKmZY7lBq/arcgis/rest/services/Paddling_Access_Sites/FeatureServer/0/query?where=OBJECTID%3D769&outFields=*&outSR=4326&f=json",
+        "checkedOn": "2026-12-04",
+        "note": "Measured along the reviewed channel with a shared water point at Three Forks.",
+        "putIn": {
+          "name": "Dement Bridge",
+          "lat": 35.4663274075989,
+          "lon": -86.2938786064444,
+          "sourceLocation": "Documented paddling facility area"
+        },
+        "takeOut": {
+          "name": "Three Forks bridge",
+          "lat": 35.4799819064955,
+          "lon": -86.3243308813792,
+          "sourceLocation": "Documented paddling facility area"
+        },
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "sectionRouteSha256": "04bef1b2ce732ae69dcefd2b327af28b7d7539d7751ed0f2014924920728abac",
+          "measuredMiles": 3.221925152839891,
+          "reviewNote": "Reviewed connected water, both recorded aerial years and the three facility approaches."
+        }
+      }
+    },
+    {
+      "id": "three-forks-bridge-to-mullins-mill-bridge",
+      "putIn": "Three Forks bridge",
+      "takeOut": "Mullins Mill Bridge",
+      "miles": 4.4,
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "Use the documented paddling accesses. The route can change with river level, obstructions and debris. Keep the shuttle at the chosen take-out.",
+      "putInAccessId": "acc-026d0478c42f5c898d76",
+      "takeOutAccessId": "acc-d02dda5123ef5d60bd02",
+      "routeReview": "The dotted line follows the reviewed Duck River channel from Three Forks bridge to Mullins Mill Bridge.",
+      "notices": [
+        {
+          "title": "High water can close access",
+          "text": "Three Forks and Dement have steps. Access gates may close during high water. The USGS Shelbyville page describes flood impacts at the local launches.",
+          "sourceName": "USGS · Duck River near Shelbyville flood impacts",
+          "sourceUrl": "https://apps.usgs.gov/rtfi-map/gage/03598000/",
+          "checkedOn": "2026-12-04"
+        },
+        {
+          "title": "Mullins Mill take-out",
+          "text": "The narrow paddlecraft ramp is below the highway bridge on river left. Check the take-out before launching.",
+          "sourceName": "Tennessee Wildlife Resources Agency · Mullins Mill Bridge",
+          "sourceUrl": "https://services3.arcgis.com/PWXNAH2YKmZY7lBq/arcgis/rest/services/Paddling_Access_Sites/FeatureServer/0/query?where=OBJECTID%3D770&outFields=*&outSR=4326&f=json",
+          "checkedOn": "2026-12-04"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "streamId": "Duck River",
+        "miles": 4.4,
+        "sourceName": "Float ETA · Reviewed Duck River imagery",
+        "sourceUrl": "https://services3.arcgis.com/PWXNAH2YKmZY7lBq/arcgis/rest/services/Paddling_Access_Sites/FeatureServer/0/query?where=OBJECTID%3D770&outFields=*&outSR=4326&f=json",
+        "checkedOn": "2026-12-04",
+        "note": "Measured along the reviewed channel with a shared water point at Three Forks.",
+        "putIn": {
+          "name": "Three Forks bridge",
+          "lat": 35.4799819064955,
+          "lon": -86.3243308813792,
+          "sourceLocation": "Documented paddling facility area"
+        },
+        "takeOut": {
+          "name": "Mullins Mill Bridge",
+          "lat": 35.468236713653,
+          "lon": -86.3790548748526,
+          "sourceLocation": "Documented paddling facility area"
+        },
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "sectionRouteSha256": "934f78e376aa37d8fdf9bfcd599c379259aa0de2548a727c3003eda8c5e95c7a",
+          "measuredMiles": 4.448328400606701,
+          "reviewNote": "Reviewed connected water, both recorded aerial years and the three facility approaches."
+        }
+      }
+    },
+    {
+      "id": "mullins-mill-bridge-to-hwy-82-bridge",
+      "putIn": "Mullins Mill Bridge",
+      "takeOut": "Hwy 82 Bridge",
+      "miles": 11.3,
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "Use the documented paddling accesses. The route can change with river level, obstructions and debris. Keep the shuttle at the chosen take-out.",
+      "putInAccessId": "acc-d02dda5123ef5d60bd02",
+      "takeOutAccessId": "acc-281851ef34fd570990aa",
+      "routeReview": "The dotted line follows the reviewed Duck River channel from Mullins Mill Bridge to Hwy 82 Bridge.",
+      "notices": [
+        {
+          "title": "Highway 82 take-out",
+          "text": "Use the concrete ramp just below the highway bridge on river right. The area pin marks the gravel approach. Scout the take-out before launching.",
+          "sourceName": "Tennessee Wildlife Resources Agency · Highway 82 Bridge",
+          "sourceUrl": "https://services3.arcgis.com/PWXNAH2YKmZY7lBq/arcgis/rest/services/Paddling_Access_Sites/FeatureServer/0/query?where=OBJECTID%3D1065&outFields=*&outSR=4326&f=json",
+          "checkedOn": "2026-12-04"
+        },
+        {
+          "title": "High water and changing channels",
+          "text": "Access and river conditions can change with flow, debris and gravel bars. Check the Shelbyville flood-impact page and posted access rules before launching.",
+          "sourceName": "USGS · Duck River near Shelbyville flood impacts",
+          "sourceUrl": "https://apps.usgs.gov/rtfi-map/gage/03598000/",
+          "checkedOn": "2026-12-04"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "streamId": "Duck River",
+        "miles": 11.3,
+        "sourceName": "Float ETA · Reviewed Duck River imagery",
+        "sourceUrl": "https://services3.arcgis.com/PWXNAH2YKmZY7lBq/arcgis/rest/services/Paddling_Access_Sites/FeatureServer/0/query?where=OBJECTID%3D1065&outFields=*&outSR=4326&f=json",
+        "checkedOn": "2026-12-04",
+        "note": "Measured along the reviewed channel with a shared water point at Mullins Mill.",
+        "putIn": {
+          "name": "Mullins Mill Bridge",
+          "lat": 35.468236713653,
+          "lon": -86.3790548748526,
+          "sourceLocation": "Documented paddling facility area"
+        },
+        "takeOut": {
+          "name": "Hwy 82 Bridge",
+          "lat": 35.460069375876,
+          "lon": -86.449427662128,
+          "sourceLocation": "Documented paddling facility area"
+        },
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "sectionRouteSha256": "fe76ce357e8e34e6c10f394a645276874c540de94c3f2ecf7a6911777a75466c",
+          "measuredMiles": 11.317099196905321,
+          "reviewNote": "Reviewed connected water, both recorded aerial years and the three facility approaches."
+        }
+      }
+    },
+    {
+      "id": "hwy-82-bridge-to-shelbyville-city-park",
+      "putIn": "Hwy 82 Bridge",
+      "takeOut": "Shelbyville City Park",
+      "miles": 2.5,
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "Use the documented paddling accesses. The route can change with river level, obstructions and debris. Keep the shuttle at the chosen take-out.",
+      "putInAccessId": "acc-281851ef34fd570990aa",
+      "takeOutAccessId": "acc-2bcec2106d585618b8ac",
+      "routeReview": "The dotted line follows the reviewed Duck River channel from Hwy 82 Bridge to Shelbyville City Park.",
+      "notices": [
+        {
+          "title": "Take out above Shelbyville Dam",
+          "text": "Use the Shelbyville City Park ramp on river right. The low-head dam is downstream of the ramp. End this float at the park and stay clear of the dam.",
+          "sourceName": "National Park Service · Shelbyville dam record",
+          "sourceUrl": "https://npgallery.nps.gov/GetAsset/73e67d03-a4a6-452b-88bf-2de8037a42e4/#page=2",
+          "checkedOn": "2026-12-04"
+        },
+        {
+          "title": "City Park hours",
+          "text": "TWRA lists the ramp open 5 a.m. to 9 p.m. Check the signs on site and the USGS flood-impact guidance before launching.",
+          "sourceName": "Tennessee Wildlife Resources Agency · Shelbyville City Park",
+          "sourceUrl": "https://services3.arcgis.com/PWXNAH2YKmZY7lBq/arcgis/rest/services/Boat_Launch_Sites/FeatureServer/0/query?where=OBJECTID%3D137&outFields=*&outSR=4326&f=json",
+          "checkedOn": "2026-12-04"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "streamId": "Duck River",
+        "miles": 2.5,
+        "sourceName": "Float ETA · Reviewed Duck River imagery",
+        "sourceUrl": "https://services3.arcgis.com/PWXNAH2YKmZY7lBq/arcgis/rest/services/Boat_Launch_Sites/FeatureServer/0/query?where=OBJECTID%3D137&outFields=*&outSR=4326&f=json",
+        "checkedOn": "2026-12-04",
+        "note": "Measured along the reviewed channel with a shared water point at Highway 82.",
+        "putIn": {
+          "name": "Hwy 82 Bridge",
+          "lat": 35.460069375876,
+          "lon": -86.449427662128,
+          "sourceLocation": "Documented paddling facility area"
+        },
+        "takeOut": {
+          "name": "Shelbyville City Park",
+          "lat": 35.4790667124985,
+          "lon": -86.4626148990156,
+          "sourceLocation": "Documented paddling facility area"
+        },
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "sectionRouteSha256": "adb38c90813444efe3aad683747f639fa3c84e8f86d44a175077b091eaeb108e",
+          "measuredMiles": 2.549295839813886,
+          "reviewNote": "Reviewed connected water, both recorded aerial years and the three facility approaches."
+        }
+      }
+    },
+    {
+      "id": "shelbyville-city-park-to-warners-bridge",
+      "putIn": "Shelbyville City Park",
+      "takeOut": "Warners Bridge",
+      "miles": 11.5,
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "Shelbyville City Park is upstream of the low-head dam. This trip is on hold pending a documented public bypass or alternate launch.",
+      "putInAccessId": "acc-2bcec2106d585618b8ac",
+      "takeOutAccessId": "acc-982939653d0b510caf7c",
+      "accessReview": "A documented lawful portage or a separate public launch below Shelbyville Dam is still needed.",
+      "notices": [
+        {
+          "title": "Shelbyville low-head dam",
+          "text": "The dam spans the river below the city ramp. Stay clear of the dam and use only designated public launches.",
+          "sourceName": "National Park Service · Shelbyville dam record",
+          "sourceUrl": "https://npgallery.nps.gov/GetAsset/73e67d03-a4a6-452b-88bf-2de8037a42e4/#page=2",
+          "checkedOn": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "warners-bridge-to-henry-horton-park",
+      "putIn": "Warners Bridge",
+      "takeOut": "Henry Horton Park",
+      "miles": 23.5,
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "Put-in Warners Bridge: exact agency access pin. Take-out Henry Horton Park: exact agency access pin. Tennessee: navigable waters are public highways (T.C.A. § 69-1-101); the waters of the state are held in public trust (T.C.A. § 69-3-102(a)). Attorney General Opinion 11-75 explains that even where a bed is private, the public retains a right to use the waterway for the transportation and navigation to which it is naturally adapted. Banks remain private. Launch and land only at public accesses. Do not boat over dams or weirs; scout and carry around them. Check current TWRA boating rules, including life-jacket requirements, before you go. On the Ocoee, also check scheduled water and commercial rafting rules. Mileage: preliminary, measured along USGS river geometry (no agency mileage for this pair).",
+      "putInAccessId": "acc-982939653d0b510caf7c",
+      "takeOutAccessId": "acc-0b7be401f68b5a79ac32"
+    },
+    {
+      "id": "henry-horton-park-to-lillard-s-mill",
+      "putIn": "Henry Horton Park",
+      "takeOut": "Lillard's Mill",
+      "miles": 7.9,
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "Put-in Henry Horton Park: exact agency access pin. Take-out Lillard's Mill: exact agency access pin. USACE National Inventory of Dams record TN11708 'Lillard Mill Dam' ('Lillard Mill') on the Duck River, height 16 ft, owner City Of Lewisburg, lies 6 m from the routed river line inside this section. It has no TWRA-named dam/weir/lock record within 400 m and no agency portage description was found in this package; treat it as a dam to scout and carry around. Tennessee: navigable waters are public highways (T.C.A. § 69-1-101); the waters of the state are held in public trust (T.C.A. § 69-3-102(a)). Attorney General Opinion 11-75 explains that even where a bed is private, the public retains a right to use the waterway for the transportation and navigation to which it is naturally adapted. Banks remain private. Launch and land only at public accesses. Do not boat over dams or weirs; scout and carry around them. Check current TWRA boating rules, including life-jacket requirements, before you go. On the Ocoee, also check scheduled water and commercial rafting rules. Mileage: preliminary, measured along USGS river geometry (no agency mileage for this pair).",
+      "accessReview": "Confirm a lawful take-out, carry and re-entry around the documented dam before using this stretch.",
+      "putInAccessId": "acc-0b7be401f68b5a79ac32",
+      "takeOutAccessId": "acc-fd18f5a0817755c1bc60"
+    },
+    {
+      "id": "lillard-s-mill-to-carpenter-bridge-access",
+      "putIn": "Lillard's Mill",
+      "takeOut": "Carpenter Bridge Access",
+      "miles": 13.9,
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "Put-in Lillard's Mill: exact agency access pin. Take-out Carpenter Bridge Access: exact agency access pin. Tennessee: navigable waters are public highways (T.C.A. § 69-1-101); the waters of the state are held in public trust (T.C.A. § 69-3-102(a)). Attorney General Opinion 11-75 explains that even where a bed is private, the public retains a right to use the waterway for the transportation and navigation to which it is naturally adapted. Banks remain private. Launch and land only at public accesses. Do not boat over dams or weirs; scout and carry around them. Check current TWRA boating rules, including life-jacket requirements, before you go. On the Ocoee, also check scheduled water and commercial rafting rules. Mileage: preliminary, measured along USGS river geometry (no agency mileage for this pair).",
+      "putInAccessId": "acc-fd18f5a0817755c1bc60",
+      "takeOutAccessId": "acc-d0a9de70197a50daac59"
+    },
+    {
+      "id": "carpenter-bridge-access-to-sowell-mill-pk",
+      "putIn": "Carpenter Bridge Access",
+      "takeOut": "Sowell Mill Pk",
+      "miles": 8.3,
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "Put-in Carpenter Bridge Access: exact agency access pin. Take-out Sowell Mill Pk: exact agency access pin. Tennessee: navigable waters are public highways (T.C.A. § 69-1-101); the waters of the state are held in public trust (T.C.A. § 69-3-102(a)). Attorney General Opinion 11-75 explains that even where a bed is private, the public retains a right to use the waterway for the transportation and navigation to which it is naturally adapted. Banks remain private. Launch and land only at public accesses. Do not boat over dams or weirs; scout and carry around them. Check current TWRA boating rules, including life-jacket requirements, before you go. On the Ocoee, also check scheduled water and commercial rafting rules. Mileage: preliminary, measured along USGS river geometry (no agency mileage for this pair).",
+      "putInAccessId": "acc-d0a9de70197a50daac59",
+      "takeOutAccessId": "acc-28fb3611bd5c54cfba7a"
+    },
+    {
+      "id": "sowell-mill-pk-to-howard-bridge-road-access",
+      "putIn": "Sowell Mill Pk",
+      "takeOut": "Howard Bridge Road Access",
+      "miles": 5.5,
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "Put-in Sowell Mill Pk: exact agency access pin. Take-out Howard Bridge Road Access: exact agency access pin. Tennessee: navigable waters are public highways (T.C.A. § 69-1-101); the waters of the state are held in public trust (T.C.A. § 69-3-102(a)). Attorney General Opinion 11-75 explains that even where a bed is private, the public retains a right to use the waterway for the transportation and navigation to which it is naturally adapted. Banks remain private. Launch and land only at public accesses. Do not boat over dams or weirs; scout and carry around them. Check current TWRA boating rules, including life-jacket requirements, before you go. On the Ocoee, also check scheduled water and commercial rafting rules. Mileage: preliminary, measured along USGS river geometry (no agency mileage for this pair).",
+      "putInAccessId": "acc-28fb3611bd5c54cfba7a",
+      "takeOutAccessId": "acc-2e25d8f7aa4a580888bc"
+    },
+    {
+      "id": "howard-bridge-road-access-to-fountain-creek",
+      "putIn": "Howard Bridge Road Access",
+      "takeOut": "Fountain Creek",
+      "miles": 4.5,
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "Put-in Howard Bridge Road Access: exact agency access pin. Take-out Fountain Creek: exact agency access pin. Tennessee: navigable waters are public highways (T.C.A. § 69-1-101); the waters of the state are held in public trust (T.C.A. § 69-3-102(a)). Attorney General Opinion 11-75 explains that even where a bed is private, the public retains a right to use the waterway for the transportation and navigation to which it is naturally adapted. Banks remain private. Launch and land only at public accesses. Do not boat over dams or weirs; scout and carry around them. Check current TWRA boating rules, including life-jacket requirements, before you go. On the Ocoee, also check scheduled water and commercial rafting rules. Mileage: preliminary, measured along USGS river geometry (no agency mileage for this pair).",
+      "putInAccessId": "acc-2e25d8f7aa4a580888bc",
+      "takeOutAccessId": "acc-8fb1d89c059b50fb9b2a"
+    },
+    {
+      "id": "fountain-creek-to-iron-bridge-access",
+      "putIn": "Fountain Creek",
+      "takeOut": "Iron Bridge Access",
+      "miles": 9.3,
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "Put-in Fountain Creek: exact agency access pin. Take-out Iron Bridge Access: exact agency access pin. Tennessee: navigable waters are public highways (T.C.A. § 69-1-101); the waters of the state are held in public trust (T.C.A. § 69-3-102(a)). Attorney General Opinion 11-75 explains that even where a bed is private, the public retains a right to use the waterway for the transportation and navigation to which it is naturally adapted. Banks remain private. Launch and land only at public accesses. Do not boat over dams or weirs; scout and carry around them. Check current TWRA boating rules, including life-jacket requirements, before you go. On the Ocoee, also check scheduled water and commercial rafting rules. Mileage: preliminary, measured along USGS river geometry (no agency mileage for this pair).",
+      "putInAccessId": "acc-8fb1d89c059b50fb9b2a",
+      "takeOutAccessId": "acc-4fa8817ec6fb587d8497"
+    },
+    {
+      "id": "iron-bridge-access-to-riverside-access-area",
+      "putIn": "Iron Bridge Access",
+      "takeOut": "Riverside Access Area",
+      "miles": 3.3,
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "Put-in Iron Bridge Access: exact agency access pin. Take-out Riverside Access Area: exact agency access pin. USACE National Inventory of Dams record TN11935 'Columbia Dam' ('Columbia') on the Duck River, height 25 ft, owner Columbia Power & Water Systems, lies 43 m from the routed river line inside this section. It has no TWRA-named dam/weir/lock record within 400 m and no agency portage description was found in this package; treat it as a dam to scout and carry around. Tennessee: navigable waters are public highways (T.C.A. § 69-1-101); the waters of the state are held in public trust (T.C.A. § 69-3-102(a)). Attorney General Opinion 11-75 explains that even where a bed is private, the public retains a right to use the waterway for the transportation and navigation to which it is naturally adapted. Banks remain private. Launch and land only at public accesses. Do not boat over dams or weirs; scout and carry around them. Check current TWRA boating rules, including life-jacket requirements, before you go. On the Ocoee, also check scheduled water and commercial rafting rules. Mileage: preliminary, measured along USGS river geometry (no agency mileage for this pair).",
+      "accessReview": "Confirm a lawful take-out, carry and re-entry around the documented dam before using this stretch.",
+      "putInAccessId": "acc-4fa8817ec6fb587d8497",
+      "takeOutAccessId": "acc-c09db0da2a2b52f5b762"
+    },
+    {
+      "id": "riverside-access-area-to-chickasaw-trace-park",
+      "putIn": "Riverside Access Area",
+      "takeOut": "Chickasaw Trace Park",
+      "miles": 8.0,
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "Put-in Riverside Access Area: exact agency access pin. Take-out Chickasaw Trace Park: exact agency access pin. Tennessee: navigable waters are public highways (T.C.A. § 69-1-101); the waters of the state are held in public trust (T.C.A. § 69-3-102(a)). Attorney General Opinion 11-75 explains that even where a bed is private, the public retains a right to use the waterway for the transportation and navigation to which it is naturally adapted. Banks remain private. Launch and land only at public accesses. Do not boat over dams or weirs; scout and carry around them. Check current TWRA boating rules, including life-jacket requirements, before you go. On the Ocoee, also check scheduled water and commercial rafting rules. Mileage: preliminary, measured along USGS river geometry (no agency mileage for this pair).",
+      "putInAccessId": "acc-c09db0da2a2b52f5b762",
+      "takeOutAccessId": "acc-67cbffbe22d95fc7890b"
+    },
+    {
+      "id": "chickasaw-trace-park-to-williamsport-bridge",
+      "putIn": "Chickasaw Trace Park",
+      "takeOut": "Williamsport Bridge",
+      "miles": 11.1,
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "Put-in Chickasaw Trace Park: exact agency access pin. Take-out Williamsport Bridge: exact agency access pin. Tennessee: navigable waters are public highways (T.C.A. § 69-1-101); the waters of the state are held in public trust (T.C.A. § 69-3-102(a)). Attorney General Opinion 11-75 explains that even where a bed is private, the public retains a right to use the waterway for the transportation and navigation to which it is naturally adapted. Banks remain private. Launch and land only at public accesses. Do not boat over dams or weirs; scout and carry around them. Check current TWRA boating rules, including life-jacket requirements, before you go. On the Ocoee, also check scheduled water and commercial rafting rules. Mileage: preliminary, measured along USGS river geometry (no agency mileage for this pair).",
+      "putInAccessId": "acc-67cbffbe22d95fc7890b",
+      "takeOutAccessId": "acc-786004f7d51e5ca490d7"
+    },
+    {
+      "id": "williamsport-bridge-to-littlelot-road-bridge",
+      "putIn": "Williamsport Bridge",
+      "takeOut": "Littlelot Road Bridge",
+      "miles": 24.6,
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "Put-in Williamsport Bridge: exact agency access pin. Take-out Littlelot Road Bridge: exact agency access pin. Tennessee: navigable waters are public highways (T.C.A. § 69-1-101); the waters of the state are held in public trust (T.C.A. § 69-3-102(a)). Attorney General Opinion 11-75 explains that even where a bed is private, the public retains a right to use the waterway for the transportation and navigation to which it is naturally adapted. Banks remain private. Launch and land only at public accesses. Do not boat over dams or weirs; scout and carry around them. Check current TWRA boating rules, including life-jacket requirements, before you go. On the Ocoee, also check scheduled water and commercial rafting rules. Mileage: preliminary, measured along USGS river geometry (no agency mileage for this pair).",
+      "putInAccessId": "acc-786004f7d51e5ca490d7",
+      "takeOutAccessId": "acc-8dc9abb5b9195b4fa9d6"
+    },
+    {
+      "id": "littlelot-road-bridge-to-highway-48-bridge",
+      "putIn": "Littlelot Road Bridge",
+      "takeOut": "Highway 48 Bridge",
+      "miles": 15.8,
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "Put-in Littlelot Road Bridge: exact agency access pin. Take-out Highway 48 Bridge: exact agency access pin. Tennessee: navigable waters are public highways (T.C.A. § 69-1-101); the waters of the state are held in public trust (T.C.A. § 69-3-102(a)). Attorney General Opinion 11-75 explains that even where a bed is private, the public retains a right to use the waterway for the transportation and navigation to which it is naturally adapted. Banks remain private. Launch and land only at public accesses. Do not boat over dams or weirs; scout and carry around them. Check current TWRA boating rules, including life-jacket requirements, before you go. On the Ocoee, also check scheduled water and commercial rafting rules. Mileage: preliminary, measured along USGS river geometry (no agency mileage for this pair).",
+      "putInAccessId": "acc-8dc9abb5b9195b4fa9d6",
+      "takeOutAccessId": "acc-44309f52697b58a3ab1e"
+    },
+    {
+      "id": "highway-48-bridge-to-hurricane-mills",
+      "putIn": "Highway 48 Bridge",
+      "takeOut": "Hurricane Mills",
+      "miles": 45.9,
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "Put-in Highway 48 Bridge: exact agency access pin. Take-out Hurricane Mills: exact agency access pin. Tennessee: navigable waters are public highways (T.C.A. § 69-1-101); the waters of the state are held in public trust (T.C.A. § 69-3-102(a)). Attorney General Opinion 11-75 explains that even where a bed is private, the public retains a right to use the waterway for the transportation and navigation to which it is naturally adapted. Banks remain private. Launch and land only at public accesses. Do not boat over dams or weirs; scout and carry around them. Check current TWRA boating rules, including life-jacket requirements, before you go. On the Ocoee, also check scheduled water and commercial rafting rules. Mileage: preliminary, measured along USGS river geometry (no agency mileage for this pair).",
+      "putInAccessId": "acc-44309f52697b58a3ab1e",
+      "takeOutAccessId": "acc-7643b1e21ad65ac5b301"
+    },
+    {
+      "id": "hurricane-mills-to-duck-river-mile-11-5-r-cold-branch",
+      "putIn": "Hurricane Mills",
+      "takeOut": "Duck River Mile 11.5 R (Cold Branch)",
+      "miles": 14.0,
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "Put-in Hurricane Mills: exact agency access pin. Take-out Duck River Mile 11.5 R (Cold Branch): exact agency access pin. Tennessee: navigable waters are public highways (T.C.A. § 69-1-101); the waters of the state are held in public trust (T.C.A. § 69-3-102(a)). Attorney General Opinion 11-75 explains that even where a bed is private, the public retains a right to use the waterway for the transportation and navigation to which it is naturally adapted. Banks remain private. Launch and land only at public accesses. Do not boat over dams or weirs; scout and carry around them. Check current TWRA boating rules, including life-jacket requirements, before you go. On the Ocoee, also check scheduled water and commercial rafting rules. Mileage: preliminary, measured along USGS river geometry (no agency mileage for this pair).",
+      "putInAccessId": "acc-7643b1e21ad65ac5b301",
+      "takeOutAccessId": "acc-f5d13b753edc555498c6"
+    },
+    {
+      "id": "dement-bridge-to-mullins-mill-bridge",
+      "putIn": "Dement Bridge",
+      "takeOut": "Mullins Mill Bridge",
+      "putInAccessId": "acc-c3f1ce3c53d2518d9ee7",
+      "takeOutAccessId": "acc-d02dda5123ef5d60bd02",
+      "difficulty": "Not rated (no agency rating found)",
+      "miles": 7.7,
+      "routeReview": "The dotted line follows the reviewed Duck River channel from Dement Bridge to Mullins Mill Bridge.",
+      "notes": "Use the documented paddling accesses. The route can change with river level, obstructions and debris. Keep the shuttle at the chosen take-out.",
+      "notices": [
+        {
+          "title": "High water can close access",
+          "text": "Three Forks and Dement have steps. Access gates may close during high water. The USGS Shelbyville page describes flood impacts at the local launches.",
+          "sourceName": "USGS · Duck River near Shelbyville flood impacts",
+          "sourceUrl": "https://apps.usgs.gov/rtfi-map/gage/03598000/",
+          "checkedOn": "2026-12-04"
+        },
+        {
+          "title": "Mullins Mill take-out",
+          "text": "The narrow paddlecraft ramp is below the highway bridge on river left. Check the take-out before launching.",
+          "sourceName": "Tennessee Wildlife Resources Agency · Mullins Mill Bridge",
+          "sourceUrl": "https://services3.arcgis.com/PWXNAH2YKmZY7lBq/arcgis/rest/services/Paddling_Access_Sites/FeatureServer/0/query?where=OBJECTID%3D770&outFields=*&outSR=4326&f=json",
+          "checkedOn": "2026-12-04"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "streamId": "Duck River",
+        "miles": 7.7,
+        "sourceName": "Float ETA · Reviewed Duck River imagery",
+        "sourceUrl": "https://services3.arcgis.com/PWXNAH2YKmZY7lBq/arcgis/rest/services/Paddling_Access_Sites/FeatureServer/0/query?where=OBJECTID%3D770&outFields=*&outSR=4326&f=json",
+        "checkedOn": "2026-12-04",
+        "note": "Measured along the reviewed channel with a shared water point at Three Forks.",
+        "putIn": {
+          "name": "Dement Bridge",
+          "lat": 35.4663274075989,
+          "lon": -86.2938786064444,
+          "sourceLocation": "Documented paddling facility area"
+        },
+        "takeOut": {
+          "name": "Mullins Mill Bridge",
+          "lat": 35.468236713653,
+          "lon": -86.3790548748526,
+          "sourceLocation": "Documented paddling facility area"
+        },
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "sectionRouteSha256": "f13b36b9814f44bd51d0512a3b06cda6afbf72e79133dca7f8644f9b421d2b55",
+          "measuredMiles": 7.670253553446599,
+          "reviewNote": "Reviewed connected water, both recorded aerial years and the three facility approaches."
+        }
+      }
+    },
+    {
+      "id": "three-forks-bridge-to-hwy-82-bridge",
+      "putIn": "Three Forks bridge",
+      "takeOut": "Hwy 82 Bridge",
+      "putInAccessId": "acc-026d0478c42f5c898d76",
+      "takeOutAccessId": "acc-281851ef34fd570990aa",
+      "difficulty": "Not rated (no agency rating found)",
+      "miles": 15.8,
+      "routeReview": "The dotted line follows the reviewed Duck River channel from Three Forks bridge to Hwy 82 Bridge.",
+      "notes": "Use the documented paddling accesses. The route can change with river level, obstructions and debris. Keep the shuttle at the chosen take-out.",
+      "notices": [
+        {
+          "title": "Highway 82 take-out",
+          "text": "Use the concrete ramp just below the highway bridge on river right. The area pin marks the gravel approach. Scout the take-out before launching.",
+          "sourceName": "Tennessee Wildlife Resources Agency · Highway 82 Bridge",
+          "sourceUrl": "https://services3.arcgis.com/PWXNAH2YKmZY7lBq/arcgis/rest/services/Paddling_Access_Sites/FeatureServer/0/query?where=OBJECTID%3D1065&outFields=*&outSR=4326&f=json",
+          "checkedOn": "2026-12-04"
+        },
+        {
+          "title": "High water and changing channels",
+          "text": "Access and river conditions can change with flow, debris and gravel bars. Check the Shelbyville flood-impact page and posted access rules before launching.",
+          "sourceName": "USGS · Duck River near Shelbyville flood impacts",
+          "sourceUrl": "https://apps.usgs.gov/rtfi-map/gage/03598000/",
+          "checkedOn": "2026-12-04"
+        },
+        {
+          "title": "Three Forks carry-down",
+          "text": "Use the concrete steps at the public access. The gate may close during high water.",
+          "sourceName": "Tennessee Wildlife Resources Agency · Three Forks bridge",
+          "sourceUrl": "https://services3.arcgis.com/PWXNAH2YKmZY7lBq/arcgis/rest/services/Paddling_Access_Sites/FeatureServer/0/query?where=OBJECTID%3D769&outFields=*&outSR=4326&f=json",
+          "checkedOn": "2026-12-04"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "streamId": "Duck River",
+        "miles": 15.8,
+        "sourceName": "Float ETA · Reviewed Duck River imagery",
+        "sourceUrl": "https://services3.arcgis.com/PWXNAH2YKmZY7lBq/arcgis/rest/services/Paddling_Access_Sites/FeatureServer/0/query?where=OBJECTID%3D1065&outFields=*&outSR=4326&f=json",
+        "checkedOn": "2026-12-04",
+        "note": "Measured along the reviewed channel with a shared water point at Mullins Mill.",
+        "putIn": {
+          "name": "Three Forks bridge",
+          "lat": 35.4799819064955,
+          "lon": -86.3243308813792,
+          "sourceLocation": "Documented paddling facility area"
+        },
+        "takeOut": {
+          "name": "Hwy 82 Bridge",
+          "lat": 35.460069375876,
+          "lon": -86.449427662128,
+          "sourceLocation": "Documented paddling facility area"
+        },
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "sectionRouteSha256": "a3f35a5d62d518c424529cb0a3ca303953f5d98298ed11f953b79860096bfe06",
+          "measuredMiles": 15.765427597512051,
+          "reviewNote": "Reviewed connected water, both recorded aerial years and the three facility approaches."
+        }
+      }
+    },
+    {
+      "id": "mullins-mill-bridge-to-shelbyville-city-park",
+      "putIn": "Mullins Mill Bridge",
+      "takeOut": "Shelbyville City Park",
+      "putInAccessId": "acc-d02dda5123ef5d60bd02",
+      "takeOutAccessId": "acc-2bcec2106d585618b8ac",
+      "difficulty": "Not rated (no agency rating found)",
+      "miles": 13.9,
+      "routeReview": "The dotted line follows the reviewed Duck River channel from Mullins Mill Bridge to Shelbyville City Park.",
+      "notes": "Use the documented paddling accesses. The route can change with river level, obstructions and debris. Keep the shuttle at the chosen take-out.",
+      "notices": [
+        {
+          "title": "Take out above Shelbyville Dam",
+          "text": "Use the Shelbyville City Park ramp on river right. The low-head dam is downstream of the ramp. End this float at the park and stay clear of the dam.",
+          "sourceName": "National Park Service · Shelbyville dam record",
+          "sourceUrl": "https://npgallery.nps.gov/GetAsset/73e67d03-a4a6-452b-88bf-2de8037a42e4/#page=2",
+          "checkedOn": "2026-12-04"
+        },
+        {
+          "title": "City Park hours",
+          "text": "TWRA lists the ramp open 5 a.m. to 9 p.m. Check the signs on site and the USGS flood-impact guidance before launching.",
+          "sourceName": "Tennessee Wildlife Resources Agency · Shelbyville City Park",
+          "sourceUrl": "https://services3.arcgis.com/PWXNAH2YKmZY7lBq/arcgis/rest/services/Boat_Launch_Sites/FeatureServer/0/query?where=OBJECTID%3D137&outFields=*&outSR=4326&f=json",
+          "checkedOn": "2026-12-04"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "streamId": "Duck River",
+        "miles": 13.9,
+        "sourceName": "Float ETA · Reviewed Duck River imagery",
+        "sourceUrl": "https://services3.arcgis.com/PWXNAH2YKmZY7lBq/arcgis/rest/services/Boat_Launch_Sites/FeatureServer/0/query?where=OBJECTID%3D137&outFields=*&outSR=4326&f=json",
+        "checkedOn": "2026-12-04",
+        "note": "Measured along the reviewed channel with a shared water point at Highway 82.",
+        "putIn": {
+          "name": "Mullins Mill Bridge",
+          "lat": 35.468236713653,
+          "lon": -86.3790548748526,
+          "sourceLocation": "Documented paddling facility area"
+        },
+        "takeOut": {
+          "name": "Shelbyville City Park",
+          "lat": 35.4790667124985,
+          "lon": -86.4626148990156,
+          "sourceLocation": "Documented paddling facility area"
+        },
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "sectionRouteSha256": "4d8f5e378391e420b40e44dc46227c7a7b7cb3df72f2d0800e75a95bae60e009",
+          "measuredMiles": 13.866395036719206,
+          "reviewNote": "Reviewed connected water, both recorded aerial years and the three facility approaches."
+        }
+      }
+    }
+  ]
+}

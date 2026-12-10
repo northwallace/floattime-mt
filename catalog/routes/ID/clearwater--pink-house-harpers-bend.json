@@ -1,0 +1,410 @@
+{
+  "version": 1,
+  "state": "ID",
+  "riverId": "clearwater",
+  "sectionId": "pink-house-harpers-bend",
+  "status": "reviewed",
+  "scope": "river-course-overview",
+  "source": {
+    "name": "OpenStreetMap original river ways",
+    "url": "https://api.openstreetmap.org/api/0.6/map?bbox=-116.46,46.48,-116.34,46.515",
+    "checkedOn": "2026-11-21",
+    "streamId": "Clearwater River",
+    "evidenceFile": "research/clearwater-named-ramps-20261121/sources/pink-harpers-native.osm",
+    "sha256": "dd73cd30e7a43c4ad6e225f945ad05b29fb91060569877f9c65098507c7dff9c"
+  },
+  "license": {
+    "name": "ODbL 1.0",
+    "url": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "attribution": "\u00a9 OpenStreetMap contributors",
+    "attributionUrl": "https://www.openstreetmap.org/copyright"
+  },
+  "putIn": {
+    "name": "Pink House Recreation Site",
+    "lat": 46.50270403033255,
+    "lon": -116.35018612845755
+  },
+  "takeOut": {
+    "name": "Harpers Bend Recreation Site",
+    "lat": 46.491328634431135,
+    "lon": -116.45015002733736
+  },
+  "catalogMiles": 5.3,
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        -116.35046959877,
+        46.50331927241368
+      ],
+      [
+        -116.3515941,
+        46.5030738
+      ],
+      [
+        -116.3529538,
+        46.502777
+      ],
+      [
+        -116.3559388,
+        46.5023552
+      ],
+      [
+        -116.3603471,
+        46.5025865
+      ],
+      [
+        -116.3631989,
+        46.5020086
+      ],
+      [
+        -116.3654227,
+        46.5012237
+      ],
+      [
+        -116.3676351,
+        46.50072
+      ],
+      [
+        -116.3693844,
+        46.5003542
+      ],
+      [
+        -116.3718557,
+        46.4998375
+      ],
+      [
+        -116.3734043,
+        46.4991893
+      ],
+      [
+        -116.374658,
+        46.4990096
+      ],
+      [
+        -116.3774207,
+        46.4991541
+      ],
+      [
+        -116.3798884,
+        46.4995602
+      ],
+      [
+        -116.3827929,
+        46.49965
+      ],
+      [
+        -116.3854307,
+        46.5000483
+      ],
+      [
+        -116.3872631,
+        46.5005482
+      ],
+      [
+        -116.390315,
+        46.5007785
+      ],
+      [
+        -116.3930437,
+        46.5006614
+      ],
+      [
+        -116.394581,
+        46.4999195
+      ],
+      [
+        -116.3966516,
+        46.4990409
+      ],
+      [
+        -116.3981265,
+        46.4986386
+      ],
+      [
+        -116.4005318,
+        46.4982794
+      ],
+      [
+        -116.4038844,
+        46.4978303
+      ],
+      [
+        -116.4072938,
+        46.4975765
+      ],
+      [
+        -116.410238,
+        46.4975296
+      ],
+      [
+        -116.4132389,
+        46.4975374
+      ],
+      [
+        -116.416688,
+        46.4980021
+      ],
+      [
+        -116.4188323,
+        46.4978264
+      ],
+      [
+        -116.4223608,
+        46.4977132
+      ],
+      [
+        -116.4260595,
+        46.4975569
+      ],
+      [
+        -116.428601,
+        46.4975413
+      ],
+      [
+        -116.4336328,
+        46.4981544
+      ],
+      [
+        -116.435431,
+        46.4985577
+      ],
+      [
+        -116.4368719,
+        46.4988808
+      ],
+      [
+        -116.4397991,
+        46.4994235
+      ],
+      [
+        -116.4412003,
+        46.4995524
+      ],
+      [
+        -116.4436453,
+        46.4991619
+      ],
+      [
+        -116.4460619,
+        46.4985098
+      ],
+      [
+        -116.4482403,
+        46.4974671
+      ],
+      [
+        -116.4493805,
+        46.4960261
+      ],
+      [
+        -116.4504584,
+        46.4947608
+      ],
+      [
+        -116.4505435,
+        46.4931245
+      ],
+      [
+        -116.4508328,
+        46.4919216
+      ],
+      [
+        -116.45101417474629,
+        46.49150844451155
+      ]
+    ]
+  },
+  "direction": {
+    "method": "osm-original-river-way-order",
+    "parts": [
+      {
+        "wayId": "293933222",
+        "wayVersion": 9,
+        "fromNodeIndex": 0,
+        "toNodeIndex": 255
+      }
+    ],
+    "clip": {
+      "start": {
+        "segment": 11,
+        "fraction": 0.33638168781301586
+      },
+      "end": {
+        "segment": 54,
+        "fraction": 0.39472197233796613
+      }
+    }
+  },
+  "features": {
+    "display": true,
+    "landOverlay": false,
+    "distanceEstimate": false,
+    "remainingTime": false
+  },
+  "note": "Approximate Clearwater River course from Pink House to Harpers Bend. Markers identify agency-documented facility areas, not exact shoreline landings. Original source bends generalize banks and gravel bars; the line is map context, not a navigation track. Harpers ramp may be inaccessible at low water. Planning mileage remains under review; GPS remaining time is unavailable.",
+  "checks": {
+    "metrics": {
+      "routeMiles": 5.2644,
+      "endpointOffsetsMeters": [
+        71.8,
+        69.1
+      ],
+      "mileageDifferencePercent": 0.67,
+      "maxSegmentMeters": 391.1,
+      "vertices": 45
+    },
+    "issues": []
+  },
+  "osmReview": {
+    "fullCourse": {
+      "file": "research/clearwater-riverside-review-20261121/full-visual-review.json",
+      "sha256": "3ca40718806e7872414b2b6dfa0f2ee7095355eded355a153e3bbbca2dbd3a25"
+    },
+    "parts": [
+      {
+        "part": {
+          "wayId": "293933222",
+          "wayVersion": 9,
+          "fromNodeIndex": 0,
+          "toNodeIndex": 255
+        },
+        "reason": "Original complete-way node order and standard endpoint trim retained. Eleven overlapping course frames and both facility endpoints reviewed. No hand-edited vertices, branch connector or shoreline approach added.",
+        "imageryEvidence": [
+          {
+            "file": "research/clearwater-riverside-review-20261121/imagery/course-00.jpg",
+            "sha256": "4c38cba631b4f5e2461ddd99abfcd49847ef41c6dcee7e086f09b1f839dadd72"
+          },
+          {
+            "file": "research/clearwater-riverside-review-20261121/imagery/course-01.jpg",
+            "sha256": "f2c80250fd3eeebd5547454efabfcdbc15346fcd84aaa08bfdf35566dddea6d0"
+          },
+          {
+            "file": "research/clearwater-riverside-review-20261121/imagery/course-02.jpg",
+            "sha256": "7be6be9e66937e91d05fbba719ba9530901849589177da59172ff123f85decb8"
+          },
+          {
+            "file": "research/clearwater-riverside-review-20261121/imagery/course-03.jpg",
+            "sha256": "1c05cde3fff577d850ac3859296d0557976114693e4520524d2bc47b083a3992"
+          },
+          {
+            "file": "research/clearwater-riverside-review-20261121/imagery/course-04.jpg",
+            "sha256": "3e1b1eb14eba40f84531fa4bc672e42e22bec0c2b56caa23793f5c5e88dc09ec"
+          },
+          {
+            "file": "research/clearwater-riverside-review-20261121/imagery/course-05.jpg",
+            "sha256": "dceee8ddb5478817a14db9b4d2d1ce20e3ead9dc100cbe0d464cb4202e62f3d3"
+          },
+          {
+            "file": "research/clearwater-riverside-review-20261121/imagery/course-06.jpg",
+            "sha256": "cf327f2760c0574429c671a27a76cdec11e2d5d4881542391be2dfb8e2afdc19"
+          },
+          {
+            "file": "research/clearwater-riverside-review-20261121/imagery/course-07.jpg",
+            "sha256": "cb52396413c64179b7419bbd4d3578ff7e8eb5bdb2a6aa9a5b59cb3e3522fe4d"
+          },
+          {
+            "file": "research/clearwater-riverside-review-20261121/imagery/course-08.jpg",
+            "sha256": "f08594c578efc77769f801388ad5f21a204076579de37f86110540b0414276a6"
+          },
+          {
+            "file": "research/clearwater-riverside-review-20261121/imagery/course-09.jpg",
+            "sha256": "0e70ec218c590ae1bc2ee5d0775d1712941684871fa44120f16e1d163ea51b6c"
+          },
+          {
+            "file": "research/clearwater-riverside-review-20261121/imagery/course-10.jpg",
+            "sha256": "7791e3a6d1cc02b404397a0ee4523d5cd4fd7d358ec2c65e5fc0af61cd0409b7"
+          },
+          {
+            "file": "research/clearwater-riverside-review-20261121/imagery/putIn.jpg",
+            "sha256": "918b9e80d5cc1882db0cb3a5b23f0c9c66261dd93637c9e0c63124dfed281e7a"
+          },
+          {
+            "file": "research/clearwater-riverside-review-20261121/imagery/takeOut.jpg",
+            "sha256": "bf56a11f2bca58811ebb3669ff11174414ec90071cb2ec06ec8e873ad025f3f5"
+          }
+        ]
+      }
+    ]
+  },
+  "review": {
+    "checkedOn": "2026-11-21",
+    "reviewer": "Float ETA original-source and complete imagery review",
+    "evidenceFile": "research/clearwater-riverside-review-20261121/summary.json",
+    "note": "Research-only display draft. Both approximate facility identities are distinct from exact ramp coordinates. Separate section map review and local integration are still required."
+  },
+  "distanceDiscrepancyReview": {
+    "planningDistanceReview": "Preliminary planning mileage is rounded from mapped river-course geometry between approximate facility areas, not an agency-published trip length or surveyed landing-to-landing distance. It remains under review; no trip-time estimate is approved.",
+    "note": "The 5.3-mile rounded planning draft is not an agency-published distance and remains held. The 5.2644-mile native course is display context only.",
+    "imageryEvidence": [
+      {
+        "file": "research/clearwater-riverside-review-20261121/imagery/course-00.jpg",
+        "sha256": "4c38cba631b4f5e2461ddd99abfcd49847ef41c6dcee7e086f09b1f839dadd72"
+      },
+      {
+        "file": "research/clearwater-riverside-review-20261121/imagery/course-01.jpg",
+        "sha256": "f2c80250fd3eeebd5547454efabfcdbc15346fcd84aaa08bfdf35566dddea6d0"
+      },
+      {
+        "file": "research/clearwater-riverside-review-20261121/imagery/course-02.jpg",
+        "sha256": "7be6be9e66937e91d05fbba719ba9530901849589177da59172ff123f85decb8"
+      },
+      {
+        "file": "research/clearwater-riverside-review-20261121/imagery/course-03.jpg",
+        "sha256": "1c05cde3fff577d850ac3859296d0557976114693e4520524d2bc47b083a3992"
+      },
+      {
+        "file": "research/clearwater-riverside-review-20261121/imagery/course-04.jpg",
+        "sha256": "3e1b1eb14eba40f84531fa4bc672e42e22bec0c2b56caa23793f5c5e88dc09ec"
+      },
+      {
+        "file": "research/clearwater-riverside-review-20261121/imagery/course-05.jpg",
+        "sha256": "dceee8ddb5478817a14db9b4d2d1ce20e3ead9dc100cbe0d464cb4202e62f3d3"
+      },
+      {
+        "file": "research/clearwater-riverside-review-20261121/imagery/course-06.jpg",
+        "sha256": "cf327f2760c0574429c671a27a76cdec11e2d5d4881542391be2dfb8e2afdc19"
+      },
+      {
+        "file": "research/clearwater-riverside-review-20261121/imagery/course-07.jpg",
+        "sha256": "cb52396413c64179b7419bbd4d3578ff7e8eb5bdb2a6aa9a5b59cb3e3522fe4d"
+      },
+      {
+        "file": "research/clearwater-riverside-review-20261121/imagery/course-08.jpg",
+        "sha256": "f08594c578efc77769f801388ad5f21a204076579de37f86110540b0414276a6"
+      },
+      {
+        "file": "research/clearwater-riverside-review-20261121/imagery/course-09.jpg",
+        "sha256": "0e70ec218c590ae1bc2ee5d0775d1712941684871fa44120f16e1d163ea51b6c"
+      },
+      {
+        "file": "research/clearwater-riverside-review-20261121/imagery/course-10.jpg",
+        "sha256": "7791e3a6d1cc02b404397a0ee4523d5cd4fd7d358ec2c65e5fc0af61cd0409b7"
+      },
+      {
+        "file": "research/clearwater-riverside-review-20261121/imagery/putIn.jpg",
+        "sha256": "918b9e80d5cc1882db0cb3a5b23f0c9c66261dd93637c9e0c63124dfed281e7a"
+      },
+      {
+        "file": "research/clearwater-riverside-review-20261121/imagery/takeOut.jpg",
+        "sha256": "bf56a11f2bca58811ebb3669ff11174414ec90071cb2ec06ec8e873ad025f3f5"
+      }
+    ]
+  },
+  "overviewReview": {
+    "signature": "37f7a848441228ea4efc34a8441237f836ca2b5234fa8f9c76db74f046c91b1d",
+    "acceptedIssues": {},
+    "routeReview": null,
+    "note": "Approximate Clearwater River course from Pink House to Harpers Bend. Markers identify agency-documented facility areas, not exact shoreline landings. Original source bends generalize banks and gravel bars; the line is map context, not a navigation track. Harpers ramp may be inaccessible at low water. Planning mileage remains under review; GPS remaining time is unavailable.",
+    "connections": {
+      "putIn": {
+        "status": "not-mapped",
+        "note": "Approximate facility area only; shoreline connection not mapped."
+      },
+      "takeOut": {
+        "status": "not-mapped",
+        "note": "Approximate facility area only; shoreline connection not mapped."
+      }
+    }
+  }
+}

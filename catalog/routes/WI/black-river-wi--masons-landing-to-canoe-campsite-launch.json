@@ -1,0 +1,306 @@
+{
+  "version": 1,
+  "state": "WI",
+  "riverId": "black-river-wi",
+  "sectionId": "masons-landing-to-canoe-campsite-launch",
+  "status": "reviewed",
+  "scope": "river-course-overview",
+  "source": {
+    "name": "OpenStreetMap original river ways",
+    "url": "https://api.openstreetmap.org/api/0.6/map?bbox=-90.90,44.225,-90.84,44.283",
+    "checkedOn": "2026-11-18",
+    "streamId": "Black River",
+    "evidenceFile": "research/black-river-below-falls-osm-courses-20261118/sources/black.osm",
+    "sha256": "4e4c0b08ff3cb9514d32dc91bc893b9da0fc297e04600331cc5b4bb28c1d1175"
+  },
+  "license": {
+    "name": "ODbL 1.0",
+    "url": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "attribution": "© OpenStreetMap contributors",
+    "attributionUrl": "https://www.openstreetmap.org/copyright"
+  },
+  "putIn": {
+    "name": "Masons Landing",
+    "lat": 44.254956201645605,
+    "lon": -90.88050554477816
+  },
+  "takeOut": {
+    "name": "Canoe Campsite Launch",
+    "lat": 44.23476999361762,
+    "lon": -90.88259488125551
+  },
+  "catalogMiles": 1.5,
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        -90.88015476142682,
+        44.254875644847104
+      ],
+      [
+        -90.880241,
+        44.254683
+      ],
+      [
+        -90.8801856,
+        44.2541663
+      ],
+      [
+        -90.8803147,
+        44.2530646
+      ],
+      [
+        -90.8803553,
+        44.2527169
+      ],
+      [
+        -90.8811478,
+        44.2511591
+      ],
+      [
+        -90.8814999,
+        44.2506747
+      ],
+      [
+        -90.8819622,
+        44.2499735
+      ],
+      [
+        -90.8817627,
+        44.2493441
+      ],
+      [
+        -90.8809125,
+        44.2483569
+      ],
+      [
+        -90.8794473,
+        44.2464647
+      ],
+      [
+        -90.8787284,
+        44.2450621
+      ],
+      [
+        -90.878091,
+        44.2429186
+      ],
+      [
+        -90.8780742,
+        44.2428655
+      ],
+      [
+        -90.8775508,
+        44.2412125
+      ],
+      [
+        -90.877533,
+        44.2399565
+      ],
+      [
+        -90.8787489,
+        44.2380385
+      ],
+      [
+        -90.8809438,
+        44.2365242
+      ],
+      [
+        -90.8819203,
+        44.2359551
+      ],
+      [
+        -90.88313615747904,
+        44.23524733691566
+      ]
+    ]
+  },
+  "direction": {
+    "method": "osm-original-river-way-order",
+    "parts": [
+      {
+        "wayId": "887668833",
+        "wayVersion": 6,
+        "fromNodeIndex": 0,
+        "toNodeIndex": 24
+      },
+      {
+        "wayId": "887671130",
+        "wayVersion": 6,
+        "fromNodeIndex": 0,
+        "toNodeIndex": 22
+      },
+      {
+        "wayId": "34795329",
+        "wayVersion": 12,
+        "fromNodeIndex": 0,
+        "toNodeIndex": 23
+      }
+    ],
+    "clip": {
+      "start": {
+        "segment": 43,
+        "fraction": 0.6906794362470245
+      },
+      "end": {
+        "segment": 61,
+        "fraction": 0.7658944749874466
+      }
+    }
+  },
+  "features": {
+    "display": true,
+    "landOverlay": false,
+    "distanceEstimate": false,
+    "remainingTime": false
+  },
+  "note": "Approximate river-course overview from original OpenStreetMap nodes. Generalized bends may cross bank margins or sandbars, and channels and conditions can differ. Exact shoreline and side-channel connections are not drawn. These stretches start below Black River Falls Dam; they do not show a carry around it. Existing planning distances and timing are unchanged.",
+  "checks": {
+    "metrics": {
+      "routeMiles": 1.529,
+      "endpointOffsetsMeters": [
+        29.3,
+        68.4
+      ],
+      "mileageDifferencePercent": 1.93,
+      "maxSegmentMeters": 243.7,
+      "vertices": 20
+    },
+    "issues": []
+  },
+  "osmReview": {
+    "fullCourse": {
+      "file": "research/black-river-below-falls-osm-courses-20261118/masons-landing-to-canoe-campsite-launch-candidate/full-course-review.json",
+      "sha256": "af740a89d5f17d339f7e810c716f51038db561a8bb08db5e503af20db501a183"
+    },
+    "parts": [
+      {
+        "part": {
+          "wayId": "887668833",
+          "wayVersion": 6,
+          "fromNodeIndex": 0,
+          "toNodeIndex": 24
+        },
+        "reason": "Source-bound original Black River node order and shared-node joins retained. Full imagery review covers the trimmed course, without inventing shoreline connectors. No fabricated bank connections or routes across wooded meander interiors.",
+        "imageryEvidence": [
+          {
+            "file": "research/black-river-below-falls-osm-courses-20261118/imagery/masons-landing-to-canoe-campsite-launch-course-1.jpg",
+            "sha256": "b24f7ae7b948d8d539f0ab78d8bbe7282936c60cf6a15828c455ebca63d770a9"
+          },
+          {
+            "file": "research/black-river-below-falls-osm-courses-20261118/imagery/masons-landing-to-canoe-campsite-launch-course-2.jpg",
+            "sha256": "f4de51722e187b3b003d46db487ae6b8ae38df619b334d8d983a32f4367f47c4"
+          },
+          {
+            "file": "research/black-river-below-falls-osm-courses-20261118/imagery/masons-landing-to-canoe-campsite-launch-course-3.jpg",
+            "sha256": "3a3b2608cc17459c008a0d24f1d84bb66556418f7b02a471242e6fd58b75e3bc"
+          },
+          {
+            "file": "research/black-river-below-falls-osm-courses-20261118/imagery/masons-landing-to-canoe-campsite-launch-course-4.jpg",
+            "sha256": "6affd996fa039b7b7bdfb90e92ec899acff008b11f09345e55604fd40f0d4304"
+          },
+          {
+            "file": "research/black-river-below-falls-osm-courses-20261118/imagery/masons-landing-to-canoe-campsite-launch-putIn.jpg",
+            "sha256": "f4d601ff65d89fb1d2babfe3c79f928ac5f3e5ea5d8978fe9ca582becc10f2ae"
+          },
+          {
+            "file": "research/black-river-below-falls-osm-courses-20261118/imagery/masons-landing-to-canoe-campsite-launch-takeOut.jpg",
+            "sha256": "6303b741f0ec99c1976354b302b38a11bd8ae5c8210ce9733cad38efc15f0a90"
+          }
+        ]
+      },
+      {
+        "part": {
+          "wayId": "887671130",
+          "wayVersion": 6,
+          "fromNodeIndex": 0,
+          "toNodeIndex": 22
+        },
+        "reason": "Source-bound original Black River node order and shared-node joins retained. Full imagery review covers the trimmed course, without inventing shoreline connectors. No fabricated bank connections or routes across wooded meander interiors.",
+        "imageryEvidence": [
+          {
+            "file": "research/black-river-below-falls-osm-courses-20261118/imagery/masons-landing-to-canoe-campsite-launch-course-1.jpg",
+            "sha256": "b24f7ae7b948d8d539f0ab78d8bbe7282936c60cf6a15828c455ebca63d770a9"
+          },
+          {
+            "file": "research/black-river-below-falls-osm-courses-20261118/imagery/masons-landing-to-canoe-campsite-launch-course-2.jpg",
+            "sha256": "f4de51722e187b3b003d46db487ae6b8ae38df619b334d8d983a32f4367f47c4"
+          },
+          {
+            "file": "research/black-river-below-falls-osm-courses-20261118/imagery/masons-landing-to-canoe-campsite-launch-course-3.jpg",
+            "sha256": "3a3b2608cc17459c008a0d24f1d84bb66556418f7b02a471242e6fd58b75e3bc"
+          },
+          {
+            "file": "research/black-river-below-falls-osm-courses-20261118/imagery/masons-landing-to-canoe-campsite-launch-course-4.jpg",
+            "sha256": "6affd996fa039b7b7bdfb90e92ec899acff008b11f09345e55604fd40f0d4304"
+          },
+          {
+            "file": "research/black-river-below-falls-osm-courses-20261118/imagery/masons-landing-to-canoe-campsite-launch-putIn.jpg",
+            "sha256": "f4d601ff65d89fb1d2babfe3c79f928ac5f3e5ea5d8978fe9ca582becc10f2ae"
+          },
+          {
+            "file": "research/black-river-below-falls-osm-courses-20261118/imagery/masons-landing-to-canoe-campsite-launch-takeOut.jpg",
+            "sha256": "6303b741f0ec99c1976354b302b38a11bd8ae5c8210ce9733cad38efc15f0a90"
+          }
+        ]
+      },
+      {
+        "part": {
+          "wayId": "34795329",
+          "wayVersion": 12,
+          "fromNodeIndex": 0,
+          "toNodeIndex": 23
+        },
+        "reason": "Source-bound original Black River node order and shared-node joins retained. Full imagery review covers the trimmed course, without inventing shoreline connectors. No fabricated bank connections or routes across wooded meander interiors.",
+        "imageryEvidence": [
+          {
+            "file": "research/black-river-below-falls-osm-courses-20261118/imagery/masons-landing-to-canoe-campsite-launch-course-1.jpg",
+            "sha256": "b24f7ae7b948d8d539f0ab78d8bbe7282936c60cf6a15828c455ebca63d770a9"
+          },
+          {
+            "file": "research/black-river-below-falls-osm-courses-20261118/imagery/masons-landing-to-canoe-campsite-launch-course-2.jpg",
+            "sha256": "f4de51722e187b3b003d46db487ae6b8ae38df619b334d8d983a32f4367f47c4"
+          },
+          {
+            "file": "research/black-river-below-falls-osm-courses-20261118/imagery/masons-landing-to-canoe-campsite-launch-course-3.jpg",
+            "sha256": "3a3b2608cc17459c008a0d24f1d84bb66556418f7b02a471242e6fd58b75e3bc"
+          },
+          {
+            "file": "research/black-river-below-falls-osm-courses-20261118/imagery/masons-landing-to-canoe-campsite-launch-course-4.jpg",
+            "sha256": "6affd996fa039b7b7bdfb90e92ec899acff008b11f09345e55604fd40f0d4304"
+          },
+          {
+            "file": "research/black-river-below-falls-osm-courses-20261118/imagery/masons-landing-to-canoe-campsite-launch-putIn.jpg",
+            "sha256": "f4d601ff65d89fb1d2babfe3c79f928ac5f3e5ea5d8978fe9ca582becc10f2ae"
+          },
+          {
+            "file": "research/black-river-below-falls-osm-courses-20261118/imagery/masons-landing-to-canoe-campsite-launch-takeOut.jpg",
+            "sha256": "6303b741f0ec99c1976354b302b38a11bd8ae5c8210ce9733cad38efc15f0a90"
+          }
+        ]
+      }
+    ]
+  },
+  "review": {
+    "checkedOn": "2026-11-18",
+    "reviewer": "Float ETA original river nodes, complete course imagery, DNR facility-source review",
+    "evidenceFile": "research/black-river-below-falls-osm-courses-20261118/decisions.json",
+    "note": "The full trimmed course and both endpoints inspected. Public facilities and exact source geometry remain independent; no field test or access promotion claimed."
+  },
+  "overviewReview": {
+    "signature": "24eedbd3d06225fa9b3bf7b77c6c4ef6fc953f405488c66b81620107dd36b820",
+    "acceptedIssues": {},
+    "routeReview": null,
+    "note": "Approximate river-course overview from original OpenStreetMap nodes. Generalized bends may cross bank margins or sandbars, and channels and conditions can differ. Exact shoreline and side-channel connections are not drawn. These stretches start below Black River Falls Dam; they do not show a carry around it. Existing planning distances and timing are unchanged.",
+    "connections": {
+      "putIn": {
+        "status": "not-mapped",
+        "note": "Existing approximate agency facility coordinate retained; no exact shore, walking or driving connection drawn."
+      },
+      "takeOut": {
+        "status": "not-mapped",
+        "note": "Existing approximate agency facility coordinate retained; no exact shore, walking or driving connection drawn."
+      }
+    }
+  }
+}

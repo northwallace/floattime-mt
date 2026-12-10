@@ -7,8 +7,18 @@
   function prepare(data,{displayOnly=false}={}){
     const overview=data?.scope==='river-course-overview';
     if(overview&&(!displayOnly||data.status!=='reviewed'||data.features?.display!==true||data.features?.remainingTime!==false||data.features?.distanceEstimate!==false||!data.overview?.note))throw Error('River-course overview is for display only');
+    const turnaround=data?.outAndBack;
+    if(turnaround&&(!overview||!validPoint([turnaround.lon,turnaround.lat])||
+        typeof turnaround.name!=='string'||!turnaround.name.trim()))throw Error('Invalid water turnaround');
     const distanceReview=data?.overview?.planningDistanceReview;
-    if(distanceReview!==undefined&&(!overview||!displayOnly||data.features?.landOverlay!==false||typeof distanceReview!=='string'||!distanceReview.trim()))throw Error('Planning distance review requires a display-only overview');
+    if (distanceReview !== undefined) {
+      const reviewedBanks = data.features?.landOverlay === true && data.landKind === 'riverfront-areas' &&
+        data.land?.type === 'FeatureCollection' && Array.isArray(data.land.features) && data.land.features.length > 0;
+      if (!overview || !displayOnly || (data.features?.landOverlay !== false && !reviewedBanks) ||
+          typeof distanceReview !== 'string' || !distanceReview.trim()) {
+        throw Error('Planning distance review requires a display-only overview');
+      }
+    }
     const c=data?.geometry?.coordinates;
     if(!['local-pilot','reviewed'].includes(data?.status)||data.geometry.type!=='LineString'||!Array.isArray(c)||c.length<2||c.length>20000||!c.every(validPoint))throw Error('Invalid pilot route');
     const reviewed=data.overview?.longSourceSegments ?? [];
@@ -23,7 +33,8 @@
     }
     if(longSegments.length!==reviewed.length||longSegments.some(i=>!reviewed.includes(i)))throw Error('Reviewed source segments do not match geometry');
     const length=cumulative.at(-1);
-    if(!Number.isFinite(data.catalogMiles)||data.catalogMiles<=0||(!distanceReview&&Math.abs(length/MI-data.catalogMiles)/data.catalogMiles>(overview ? .20 : .05)))throw Error('Route mileage needs review');
+    const tripMiles=length/MI*(turnaround?2:1);
+    if(!Number.isFinite(data.catalogMiles)||data.catalogMiles<=0||(!distanceReview&&Math.abs(tripMiles-data.catalogMiles)/data.catalogMiles>(overview ? .20 : .05)))throw Error('Route mileage needs review');
     return {coordinates:c,cumulative,length,...(overview?{displayOnly:true}:{})};
   }
   function pointAt(route,fraction){

@@ -40,8 +40,12 @@ test('a contiguous access phrase outranks scattered words without hiding exact r
   const split=S.createIndex({states,rivers:[{id:'split',name:'Test',state:'WI',sections:[{id:'s',putIn:'River',takeOut:'Prairie'}]}]});
   assert.equal(S.search(split,'River Prairie').rows[0].score,60);
 });
-test('Soldiers Grove local names find the existing access on both adjoining stretches',()=>{
-  const expected=['andrew-s-canoe-landing-to-village-park-access','village-park-access-to-village-park-landing-village-of-gays-mills'].sort();
+test('Soldiers Grove local names find every stretch using Village Park Access',()=>{
+  const expected=[
+    'andrew-s-canoe-landing-to-village-park-access',
+    'soldiers-grove-to-county-highway-b',
+    'village-park-access-to-village-park-landing-village-of-gays-mills',
+  ].sort();
   for(const query of ['Soldiers Grove','Beauford Anderson','Beauford T. Anderson Park']){
     const result=S.search(index,query);
     assert.equal(result.total,1);

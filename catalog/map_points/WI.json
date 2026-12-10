@@ -269,6 +269,42 @@
     "eau-claire-river-harstad": {
       "status": "pending",
       "note": "Two source-backed access maps. County D–K has a general course; Harstad–D geometry still needs bend refinement. All three access locations remain approximate areas."
+    },
+    "rice-creek-vilas": {
+      "status": "pending",
+      "note": "Two public boat ramps are identified. Exact launch positions remain approximate."
+    },
+    "east-fork-black-river": {
+      "status": "pending",
+      "note": "The three carry-in areas are documented. Exact water-edge approaches remain approximate."
+    },
+    "wisconsin-river-dells": {
+      "status": "pending",
+      "note": "Four public boating facilities are documented. Their pins identify the access areas. Exact paths between the ramps and the main channel are approximate."
+    },
+    "wisconsin-river-middle": {
+      "status": "pending",
+      "note": "Five documented access areas have approximate pins. Follow local signs for the route between each access and the main channel."
+    },
+    "fox-river": {
+      "status": "pending",
+      "note": "Five agency-listed access areas have approximate pins. Follow local signs for the route between each access and the main channel."
+    },
+    "trempealeau-river": {
+      "status": "pending",
+      "note": "The county supplies four landing areas. Exact water entries can vary with river level."
+    },
+    "badfish-creek": {
+      "status": "pending",
+      "note": "The maps mark access areas documented by the town, DNR and county-linked paddling guide. The precise shore entries vary."
+    },
+    "ahnapee-river": {
+      "status": "pending",
+      "note": "The regional water trail and park sources document the access areas. The exact shore entries remain approximate."
+    },
+    "root-river-wi": {
+      "status": "pending",
+      "note": "The village plan, county launch inventory and operator map document the access areas. The exact shore entries remain approximate."
     }
   },
   "points": {
@@ -2859,14 +2895,14 @@
         "lon": -88.9942672621734,
         "feature": "Hwy A Carry-In — agency access facility"
       },
-      "directions": "Use the signed public approach to Hwy A Carry-In. The map shows the access area; find the designated landing on arrival and check current site conditions.",
-      "sourceName": "Wisconsin DNR — public boat access inventory",
-      "sourceUrl": "https://dnrmaps.wi.gov/arcgis2/rest/services/PR_Recreation/PR_Boat_Access_Shore_Fishing_WTM_Ext/MapServer/2/query?where=BOATLANDING_SEQ_NO%3D1769&outFields=BOATLANDING_SEQ_NO%2CLMS_BOAT_LANDING_NAME%2CLANDING_TYPE_CODE%2CRAMP_TYPE_CODE%2COWNERSHIP_NAME_TEXT%2COWNERSHIP_MANAGER_NAME_TEXT%2CLL_LAT_DD_AMT%2CLL_LONG_DD_AMT%2CWATERBODY_NAME_TEXT%2CCOUNTY_NAME_TEXT%2CMUNICIPALITY_NAME_TEXT%2CABANDON_FLAG&outSR=4326&f=json",
+      "directions": "Langlade County lists shoreline fishing at Highway A and says there is no public boat landing here. Confirm hand-carry permission with the county before using this area as a put-in or take-out. Pearson and Military Park are alternative access areas.",
+      "sourceName": "Langlade County Forestry, Parks and Recreation",
+      "sourceUrl": "https://www.langladeforestryandparks.com/parks/recreation/page/day-use-areas/",
       "coordinateSourceUrl": "https://dnrmaps.wi.gov/arcgis2/rest/services/PR_Recreation/PR_Boat_Access_Shore_Fishing_WTM_Ext/MapServer/2/query?where=BOATLANDING_SEQ_NO%3D1769&outFields=BOATLANDING_SEQ_NO%2CLMS_BOAT_LANDING_NAME%2CLANDING_TYPE_CODE%2CRAMP_TYPE_CODE%2COWNERSHIP_NAME_TEXT%2COWNERSHIP_MANAGER_NAME_TEXT%2CLL_LAT_DD_AMT%2CLL_LONG_DD_AMT%2CWATERBODY_NAME_TEXT%2CCOUNTY_NAME_TEXT%2CMUNICIPALITY_NAME_TEXT%2CABANDON_FLAG&outSR=4326&f=json",
       "verifiedOn": "2026-10-30",
-      "accessType": "Public boat access area",
+      "accessType": "Shore fishing area · boat access unconfirmed",
       "operator": "Forestry, Recreation & Parks Dept. (ownership 'County' in the WDNR record)",
-      "note": "Agency-listed access area; the marker does not identify the exact water-edge landing. Confirm the signed approach and current access conditions with the site manager. DNR notes that non-DNR sites in this inventory are not actively maintained."
+      "note": "The Wisconsin DNR inventory locates the county fishing area. The managing county identifies shoreline fishing only. Hand-carry permission and the exact landing remain unresolved."
     },
     "Hwy D East of Rr Launch-W6914 Hwy D": {
       "id": "acc-84228a31b01f54eea3b9",
@@ -5561,20 +5597,19 @@
       "operator": "NPS Visitor Center (ownership 'Federal' in the WDNR record)",
       "note": "Agency coordinate at the river-edge landing clearing at the end of the access road. Agency record and satellite imagery reviewed together on 2026-11-01. This is a desktop review, not a field survey. Check current signs and conditions. DNR does not actively maintain non-DNR records.",
       "lat": 45.67900821514175,
-      "lon": -92.87582469801424
+      "lon": -92.87582469801424,
+      "directions": "Use the Wisconsin ramp at the river end of County Road O. The Rush City Ferry carry-in is across the river in Minnesota.",
+      "riverBank": "river-left",
+      "bankVerifiedOn": "2026-11-28",
+      "bankSourceName": "National Park Service · St. Croix River Map 7",
+      "bankSourceUrl": "https://www.nps.gov/sacn/planyourvisit/upload/Section-7_St-Croix_Highway-70-to-Highway-8_2024_508.pdf",
+      "bankNote": "On the Wisconsin bank, river left facing downstream. The park map labels this site County Road O Landing."
     },
     "Russian Slough Access": {
       "id": "acc-e9dbdb9b8abb5b8a86df",
       "aliases": [],
-      "status": "verified",
-      "sourceName": "Wisconsin DNR — public boat access inventory",
-      "sourceUrl": "https://dnrmaps.wi.gov/arcgis2/rest/services/PR_Recreation/PR_Boat_Access_Shore_Fishing_WTM_Ext/MapServer/2/query?where=BOATLANDING_SEQ_NO%3D3001&outFields=BOATLANDING_SEQ_NO%2CLMS_BOAT_LANDING_NAME%2CLANDING_TYPE_CODE%2CRAMP_TYPE_CODE%2COWNERSHIP_NAME_TEXT%2COWNERSHIP_MANAGER_NAME_TEXT%2CLL_LAT_DD_AMT%2CLL_LONG_DD_AMT%2CWATERBODY_NAME_TEXT%2CCOUNTY_NAME_TEXT%2CMUNICIPALITY_NAME_TEXT%2CABANDON_FLAG&outSR=4326&f=json",
-      "verifiedOn": "2026-10-31",
-      "accessType": "Boat ramp (WDNR boat access 'RAMP'), ramp type Gravel",
-      "operator": "Facilities & Parks (ownership 'County' in the WDNR record)",
-      "note": "Agency pin meets the bank at the end of the access track by the channel junction. Agency source and satellite imagery reviewed together in a desktop check on 2026-10-31. The coordinate comes directly from the agency canoe-access record; this is not a field survey. Confirm current signs and conditions. Non-DNR records are not actively maintained by DNR.",
-      "lat": 44.99342589254174,
-      "lon": -91.809601399403
+      "status": "pending",
+      "note": "Russian Slough landing access is unconfirmed. Dunn County lists no boat landing at its Russian Slough park and reports a spring closure. The state inventory lists a ramp at this location. Confirm current access with Dunn County before relying on this site."
     },
     "Rustic Road Landing": {
       "id": "acc-cef5713fcadf5adf9a14",
@@ -6224,7 +6259,13 @@
       "operator": "NPS Visitor Center (ownership 'Federal' in the WDNR record)",
       "note": "Agency coordinate at the bank where the landing approach reaches the river west of the tributary mouth. Agency record and satellite imagery reviewed together on 2026-11-01. This is a desktop review, not a field survey. Check current signs and conditions. DNR does not actively maintain non-DNR records.",
       "lat": 45.56819392313035,
-      "lon": -92.86478279669454
+      "lon": -92.86478279669454,
+      "directions": "Use the signed Wisconsin ramp at Sunrise Ferry Landing. The Sunrise River Landing at the end of Ferry Road is across the river in Minnesota.",
+      "riverBank": "river-left",
+      "bankVerifiedOn": "2026-11-28",
+      "bankSourceName": "National Park Service · St. Croix River Map 7",
+      "bankSourceUrl": "https://www.nps.gov/sacn/planyourvisit/upload/Section-7_St-Croix_Highway-70-to-Highway-8_2024_508.pdf",
+      "bankNote": "On the Wisconsin bank, river left facing downstream. The park map labels this site Sunrise Ferry Landing."
     },
     "Sweet Allyn Park Canoe Launch": {
       "id": "acc-874d3c4e6727506a98f4",
@@ -8388,6 +8429,1189 @@
       "accessType": "Public canoe/kayak access area",
       "operator": "City of Stevens Point",
       "note": "The city parks plan recognizes this park as a canoe starting/stopping place and the local published guide specifies the beach take-out. The county GIS maps Iverson as municipal parkland. This manually reviewed approximate beach-area marker uses imagery and the public park boundary; it is not an agency landing coordinate or a field-verified carry route. County 2025 imagery confirms the park/beach context. Do not interpret the whole-park centroid as a landing."
+    },
+    "Riverview Park — Cadott (above dam)": {
+      "id": "acc-ccc55a86e9df539bafcc",
+      "aliases": [
+        "Riverview Park, Cadott",
+        "Cadott canoe access"
+      ],
+      "status": "access-verified",
+      "areaCenter": {
+        "lat": 44.95456424738407,
+        "lon": -91.14805462738745,
+        "feature": "Riverview Park, Cadott — approximate canoe-access area upstream of Svetlik Dam"
+      },
+      "directions": "Identify the park’s canoe-access area during your shuttle, before launching. The marker shows an approximate park area, not a confirmed water-edge landing. Finish before Svetlik Dam; no portage or through route is established here.",
+      "sourceName": "Village of Cadott adopted comprehensive plan; Chippewa County public park GIS",
+      "sourceUrl": "https://villageofcadott.com/wp-content/uploads/2024/02/Village-of-Cadott-Comprehensive-Plan.pdf",
+      "coordinateSourceUrl": "https://mapping.co.chippewa.wi.us/cgi-bin/mapserv?map=%2Fvar%2Fwww%2Fgm3%2Fdata%2Fdemo%2Fparcels%2Fpublic_lands.map&SERVICE=WFS&VERSION=1.0.0&REQUEST=GetFeature&TYPENAME=parks&OUTPUTFORMAT=geojson&BBOX=231810.1202302384%2C134528.42246772716%2C239562.86423547717%2C141835.0590638601&MAXFEATURES=100",
+      "verifiedOn": "2026-11-18",
+      "accessType": "Public canoe access area",
+      "operator": "Village of Cadott",
+      "note": "The adopted municipal plan describes canoe access at Riverview Park. County park feature36 and municipal ownership corroborate this approximate park area. Placement uses the agency park footprint and imagery; it is not a surveyed or field-verified shoreline landing. Confirm current signs, hours and your exit before launching. Park access does not grant access to surrounding private land."
+    },
+    "Niebauer Springs River Access": {
+      "status": "access-verified",
+      "areaCenter": {
+        "lon": -90.55090071211683,
+        "lat": 45.7530874941559,
+        "feature": "DNR inventory facility 3640, river access area"
+      },
+      "directions": "From County F follow Chase Road and River Road to the marked Niebauer Springs Fishery Area parking area. Use the signed carry-in path to the South Fork.",
+      "sourceName": "Wisconsin DNR — Niebauer Springs Fishery Area and public boat access inventory",
+      "sourceUrl": "https://dnr.wisconsin.gov/topic/Lands/FisheriesAreas/1780niebauersprings.html",
+      "coordinateSourceUrl": "https://dnrmaps.wi.gov/arcgis2/rest/services/PR_Recreation/PR_Boat_Access_Shore_Fishing_WTM_Ext/MapServer/2/query?where=BOATLANDING_SEQ_NO%3D3640&outFields=*&outSR=4326&f=json",
+      "verifiedOn": "2026-11-24",
+      "accessType": "Public carry-in access area",
+      "operator": "Wisconsin Department of Natural Resources",
+      "note": "Agency inventory facility 3640 and the water-trail guide identify the South Fork access. The marker is approximate. Niebauer Springs pond has a separate access.",
+      "id": "acc-d0c92b29ec6e59b19b53",
+      "aliases": [
+        "Niebauer Springs Fishing Area Canoe Landing",
+        "Niebauer Springs Landing"
+      ]
+    },
+    "Wisconsin River at County Highway K — Conover": {
+      "id": "acc-42d505ff31c65afcb9bc",
+      "aliases": [
+        "WI River @ Hwy K"
+      ],
+      "status": "access-verified",
+      "areaCenter": {
+        "lat": 46.047650779336564,
+        "lon": -89.26540639814185,
+        "feature": "County-listed carry-in area"
+      },
+      "sourceName": "Vilas County Land Information — Lake Access Sites",
+      "sourceUrl": "https://maps.vilascountywi.gov/vilasgis/rest/services/V4/LakeAccess/MapServer/0/query?where=objectid%3D2004&outFields=objectid,featname,type,ownertype&outSR=4326&f=pjson",
+      "coordinateSourceUrl": "https://maps.vilascountywi.gov/vilasgis/rest/services/V4/LakeAccess/MapServer/0/query?where=objectid%3D2004&outFields=objectid,featname,type,ownertype&outSR=4326&f=pjson",
+      "verifiedOn": "2026-11-24",
+      "accessType": "Public carry-in area",
+      "operator": "Vilas County (county ownership listed)",
+      "directions": "Use the public carry-in upstream of the County K bridge, on river left.",
+      "note": "The county marker identifies the facility. Follow the signed approach to the water."
+    },
+    "Wisconsin River at River Road — Vilas County": {
+      "id": "acc-e0dcc62361e45c368896",
+      "aliases": [
+        "River Road @ WI River"
+      ],
+      "status": "access-verified",
+      "areaCenter": {
+        "lat": 46.00628167728197,
+        "lon": -89.28894296146449,
+        "feature": "County-listed carry-in area"
+      },
+      "sourceName": "Vilas County Land Information — Lake Access Sites",
+      "sourceUrl": "https://maps.vilascountywi.gov/vilasgis/rest/services/V4/LakeAccess/MapServer/0/query?where=objectid%3D1605&outFields=objectid,featname,type,ownertype&outSR=4326&f=pjson",
+      "coordinateSourceUrl": "https://maps.vilascountywi.gov/vilasgis/rest/services/V4/LakeAccess/MapServer/0/query?where=objectid%3D1605&outFields=objectid,featname,type,ownertype&outSR=4326&f=pjson",
+      "verifiedOn": "2026-11-24",
+      "accessType": "Public carry-in area",
+      "operator": "Vilas County (county ownership listed)",
+      "directions": "Use the public carry-in on river left at River Road.",
+      "note": "The county marker identifies the facility. Follow the signed approach to the water."
+    },
+    "Round Lake Access — Rice Creek": {
+      "id": "acc-5708f28941fa564d9e88",
+      "aliases": [],
+      "status": "access-verified",
+      "areaCenter": {
+        "lat": 46.16908855659427,
+        "lon": -89.70587146847511,
+        "feature": "County-mapped boat ramp area"
+      },
+      "accessType": "Public boat ramp",
+      "operator": "Wisconsin Department of Natural Resources",
+      "directions": "From Boulder Junction, take County K west, then Bear Lake Road north and Round Lake Road to the boat access.",
+      "sourceName": "Wisconsin DNR boat landings and Vilas County lake access",
+      "sourceUrl": "https://dnrmaps.wi.gov/arcgis2/rest/services/PR_Recreation/PR_Boat_Access_Shore_Fishing_WTM_Ext/MapServer/2/query?where=BOATLANDING_SEQ_NO%3D1888&outFields=BOATLANDING_SEQ_NO%2CLMS_BOAT_LANDING_NAME%2CLANDING_TYPE_CODE%2COWNERSHIP_NAME_TEXT%2CABANDON_FLAG&outSR=4326&f=json",
+      "coordinateSourceUrl": "https://maps.vilascountywi.gov/vilasgis/rest/services/V4/LakeAccess/MapServer/0/query?where=objectid%3D2941&outFields=objectid%2Cfeatname%2Cownertype%2Ctype&outSR=4326&f=geojson",
+      "verifiedOn": "2026-11-24",
+      "note": "The state and county list this ramp. The marker identifies the facility area."
+    },
+    "Big Lake Campground Access — Rice Creek": {
+      "id": "acc-12a2006f711d57529700",
+      "aliases": [],
+      "status": "access-verified",
+      "areaCenter": {
+        "lat": 46.16232675209508,
+        "lon": -89.78624526828784,
+        "feature": "County-mapped boat ramp area"
+      },
+      "accessType": "Public boat ramp",
+      "operator": "Wisconsin Department of Natural Resources",
+      "directions": "Look for the signed Big Lake Campground boat access.",
+      "sourceName": "Wisconsin DNR boat landings and Vilas County lake access",
+      "sourceUrl": "https://dnrmaps.wi.gov/arcgis2/rest/services/PR_Recreation/PR_Boat_Access_Shore_Fishing_WTM_Ext/MapServer/2/query?where=BOATLANDING_SEQ_NO%3D1889&outFields=BOATLANDING_SEQ_NO%2CLMS_BOAT_LANDING_NAME%2CLANDING_TYPE_CODE%2COWNERSHIP_NAME_TEXT%2CABANDON_FLAG&outSR=4326&f=json",
+      "coordinateSourceUrl": "https://maps.vilascountywi.gov/vilasgis/rest/services/V4/LakeAccess/MapServer/0/query?where=objectid%3D2953&outFields=objectid%2Cfeatname%2Cownertype%2Ctype&outSR=4326&f=geojson",
+      "verifiedOn": "2026-11-24",
+      "note": "The state and county list this ramp. The marker identifies the facility area."
+    },
+    "Highway 8 Canoe Landing at Bruce": {
+      "id": "acc-0fc54dfe7c6a5b58bb3b",
+      "status": "access-verified",
+      "areaCenter": {
+        "lon": -91.256361,
+        "lat": 45.452909,
+        "feature": "County-listed parking and carry-in area beside the side channel"
+      },
+      "accessType": "Public canoe access area",
+      "operator": "Site operator unconfirmed",
+      "sourceName": "Rusk County Tourism — Chippewa River paddling access",
+      "sourceUrl": "https://ruskcountywi.com/chippewa-river-bruce-to-the-flambeau-river/",
+      "coordinateSourceUrl": "https://ruskcountywi.com/chippewa-river-imalone-to-bruce/",
+      "verifiedOn": "2026-11-24",
+      "directions": "Turn north from US 8 opposite Sawdust Road, east of the river bridge. Follow signs from the parking area to the water.",
+      "note": "Rusk County identifies this canoe access in both river guides. Its coordinates mark the parking area beside a side channel. The water-edge landing can shift.",
+      "aliases": [
+        "Highway 8 Canoe Landing",
+        "Bruce Highway 8 Landing"
+      ]
+    },
+    "David Hanson Memorial Landing (Irving)": {
+      "status": "access-verified",
+      "areaCenter": {
+        "lon": -90.899767,
+        "lat": 44.187657,
+        "feature": "Easement holder’s hand-carry facility marker"
+      },
+      "directions": "From Highway 54 at County X, take John Deere Road east and Nichols Road south. Look for the landing on the east side and follow signs for parking.",
+      "sourceName": "Landmark Conservancy — David Hanson Memorial Landing",
+      "sourceUrl": "https://landmarkwi.org/david-hanson-memorial-landing/",
+      "coordinateSourceUrl": "https://www.google.com/maps/d/viewer?mid=17IdVff3T6f-bxdAf3G_PS49dWYZDXa8l",
+      "verifiedOn": "2026-11-25",
+      "accessType": "Public hand-carry access easement",
+      "operator": "Friends of the Black River",
+      "note": "The pin marks the approximate carry-in area. The conservancy lists parking separately to the west.",
+      "id": "acc-1d8943ee9f1756c2a621",
+      "aliases": [
+        "David Hansen Memorial Landing",
+        "Irving Landing"
+      ]
+    },
+    "Bruce Cormican Canoe Landing": {
+      "status": "access-verified",
+      "areaCenter": {
+        "lon": -90.85130939721388,
+        "lat": 44.28859766794258,
+        "feature": "Third Street municipal canoe landing approach"
+      },
+      "directions": "Use South Third Street in Black River Falls. The city lists the canoe landing at 210 South Third Street, downstream of the dam. Follow the signed carry-in to the river.",
+      "sourceName": "Travel Wisconsin — Black River and City of Black River Falls",
+      "sourceUrl": "https://www.travelwisconsin.com/outdoors/on-the-water/black-river",
+      "coordinateSourceUrl": "https://dnrmaps.wi.gov/arcgis_image/rest/services/DW_Imagery/EN_Image_Basemap_Latest_Leaf_Off/ImageServer/exportImage?bbox=-10115366%2C5508245%2C-10112906%2C5510405&bboxSR=3857&imageSR=3857&size=2460%2C2160&format=jpg&f=json",
+      "verifiedOn": "2026-11-25",
+      "accessType": "Public canoe landing",
+      "operator": "City of Black River Falls",
+      "note": "The marker identifies the approximate municipal landing area. The paddling guide waypoint is offshore. The county aerial shows the approach at the end of South Third Street.",
+      "id": "acc-acceb7460a9e5aa78c6d",
+      "aliases": [
+        "South Third Street Landing",
+        "Cormican Landing"
+      ]
+    },
+    "North Park Canoe Launch": {
+      "id": "acc-0257d18e93d55a0493ea",
+      "aliases": [],
+      "status": "access-verified",
+      "areaCenter": {
+        "lat": 45.3192882,
+        "lon": -92.35748887,
+        "feature": "North Park city carry-in area"
+      },
+      "directions": "Bring a hand-carried boat to the designated canoe launch in North Park off Highway 46. Wisconsin DNR lists a gravel approach and no trailer stalls.",
+      "sourceName": "Wisconsin DNR · North Park Canoe Launch",
+      "sourceUrl": "https://dnrmaps.wi.gov/LF_ShowDetails/boats.aspx?ID=1177",
+      "coordinateSourceUrl": "https://dnrmaps.wi.gov/LF_ShowDetails/boats.aspx?ID=1177",
+      "verifiedOn": "2026-11-28",
+      "accessType": "Canoe carry-in",
+      "operator": "City of Amery Public Works",
+      "note": "The DNR identifies this city-managed carry-in. The pin locates the facility area."
+    },
+    "Rock Springs River Street Canoe Landing": {
+      "id": "acc-e387dacb56d15afc8990",
+      "aliases": [
+        "Rock Springs Landing",
+        "Rock Springs Firemen’s Park Landing"
+      ],
+      "status": "access-verified",
+      "areaCenter": {
+        "lon": -89.9163049,
+        "lat": 43.4767736,
+        "feature": "Approximate carry-in area across River Street from Firemen’s Park"
+      },
+      "sourceName": "City of Baraboo paddling guide and the Baraboo River Corridor Plan",
+      "sourceUrl": "https://baraboowi.gov/vertical/Sites/%7BD06131C5-F452-44C7-954E-97BD998BCA20%7D/uploads/Baraboo_River_Map.pdf",
+      "coordinateSourceUrl": "https://www.wisconsinrivertrips.com/segments/baraboo-river/rock-springs",
+      "verifiedOn": "2026-11-28",
+      "operator": "Village of Rock Springs",
+      "accessType": "Canoe carry-in",
+      "directions": "Use River Street (County DD), south of the Highway 136 bridge. The landing is on the river side of the road, across from Firemen’s Park. Inspect the bank during your shuttle. Mud and steep banks can make the landing difficult to use.",
+      "note": "Approximate facility area. The municipal guide identifies the site. A paddler’s map, ground photos and county aerial imagery locate the bank opposite the ballfield. The exact water entry changes with river level."
+    },
+    "Overguard Road carry-in": {
+      "id": "acc-2223a78e21615baa8339",
+      "aliases": [],
+      "status": "access-verified",
+      "accessType": "Hand-carry landing",
+      "areaCenter": {
+        "lon": -90.59928,
+        "lat": 44.41102,
+        "feature": "Trail-end river access area"
+      },
+      "note": "The state paddling guide lists landing B. The trail-end location is approximate. Check posted directions.",
+      "directions": "Carry your boat on the trail from the end of Overguard Road. The pin marks the approximate river end of the carry.",
+      "sourceName": "Wisconsin DNR · Paddling the Black River",
+      "sourceUrl": "https://p.widencdn.net/ixm7ly/Paddling-the-Black-River",
+      "coordinateSourceUrl": "https://milespaddled.com/black-river-east-fork-i/",
+      "verifiedOn": "2026-11-28"
+    },
+    "East Fork Road carry-in": {
+      "id": "acc-45f53a3d07645709a95d",
+      "aliases": [],
+      "status": "access-verified",
+      "accessType": "Hand-carry landing",
+      "areaCenter": {
+        "lon": -90.639481,
+        "lat": 44.417797,
+        "feature": "East Fork Road bridge and nearby carry-in area"
+      },
+      "note": "The DNR identifies a public carry-in in this bridge area. The exact shoreline approach is approximate.",
+      "directions": "Follow East Fork Road north from Clay School Road for about 0.6 mile. Look for the carry-in beside the bridge. The pin marks the crossing.",
+      "sourceName": "Wisconsin DNR · East Fork of the Black River",
+      "sourceUrl": "https://dnr.wisconsin.gov/topic/statenaturalareas/EastForkBlackRiver",
+      "coordinateSourceUrl": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Transportation/MapServer/8/query?f=geojson&geometryType=esriGeometryEnvelope&geometry=-90.716%2C44.408%2C-90.621%2C44.441&inSR=4326&outSR=4326&spatialRel=esriSpatialRelIntersects&returnGeometry=true&outFields=%2A&where=1%3D1",
+      "verifiedOn": "2026-11-28"
+    },
+    "East Fork Campground canoe landing": {
+      "id": "acc-de39b409481d5816b355",
+      "aliases": [],
+      "status": "access-verified",
+      "accessType": "Hand-carry landing",
+      "areaCenter": {
+        "lon": -90.67878400339765,
+        "lat": 44.421806113113185,
+        "feature": "DNR canoe landing facility area"
+      },
+      "note": "The agency facility marker is set back from the river. Follow the signed hand launch.",
+      "directions": "Use the signed canoe landing near the campground entrance off Campground Road.",
+      "sourceName": "Wisconsin DNR · Black River State Forest",
+      "sourceUrl": "https://dnr.wisconsin.gov/topic/StateForests/blackriver/recreation/camping",
+      "coordinateSourceUrl": "https://dnrmaps.wi.gov/arcgis2/rest/services/PR_Recreation/PR_Boat_Access_Shore_Fishing_WTM_Ext/MapServer/2/query?where=BOATLANDING_SEQ_NO%3D3700&outFields=*&outSR=4326&f=json",
+      "verifiedOn": "2026-11-28",
+      "operator": "Wisconsin Department of Natural Resources"
+    },
+    "Newport Park boat launch": {
+      "id": "acc-5ac3462b11fe577ba01b",
+      "aliases": [],
+      "status": "access-verified",
+      "areaCenter": {
+        "lon": -89.76208685662552,
+        "lat": 43.60294627749644,
+        "feature": "DNR boating facility location"
+      },
+      "accessType": "Public boat ramp",
+      "sourceName": "Wisconsin DNR boat access inventory",
+      "sourceUrl": "https://dnrmaps.wi.gov/arcgis2/rest/services/PR_Recreation/PR_Boat_Access_Shore_Fishing_WTM_Ext/MapServer/2/query?where=BOATLANDING_SEQ_NO%3D5164&outFields=*&returnGeometry=true&outSR=4326&f=pjson",
+      "coordinateSourceUrl": "https://dnrmaps.wi.gov/arcgis2/rest/services/PR_Recreation/PR_Boat_Access_Shore_Fishing_WTM_Ext/MapServer/2/query?where=BOATLANDING_SEQ_NO%3D5164&outFields=*&returnGeometry=true&outSR=4326&f=pjson",
+      "verifiedOn": "2026-11-28",
+      "directions": "Use the signed Newport Park launch off County Road A in Lake Delton.",
+      "note": "The agency pin marks the facility area. The exact point of entry or exit varies with the water level."
+    },
+    "Fox Run Road boat landing": {
+      "id": "acc-8db96c2aee4450fcb02e",
+      "aliases": [],
+      "status": "access-verified",
+      "areaCenter": {
+        "lon": -89.72740950862526,
+        "lat": 43.583711074732896,
+        "feature": "DNR boating facility location"
+      },
+      "accessType": "Public boat ramp",
+      "sourceName": "Wisconsin DNR boat access inventory",
+      "sourceUrl": "https://dnrmaps.wi.gov/arcgis2/rest/services/PR_Recreation/PR_Boat_Access_Shore_Fishing_WTM_Ext/MapServer/2/query?where=BOATLANDING_SEQ_NO%3D427&outFields=*&returnGeometry=true&outSR=4326&f=pjson",
+      "coordinateSourceUrl": "https://dnrmaps.wi.gov/arcgis2/rest/services/PR_Recreation/PR_Boat_Access_Shore_Fishing_WTM_Ext/MapServer/2/query?where=BOATLANDING_SEQ_NO%3D427&outFields=*&returnGeometry=true&outSR=4326&f=pjson",
+      "verifiedOn": "2026-11-28",
+      "directions": "Follow Fox Run Road to the Town of Newport ramp. Indian Trail is a different landing across the river.",
+      "note": "The agency pin marks the facility area. The exact point of entry or exit varies with the water level."
+    },
+    "Pine Island boat landing on Levee Road": {
+      "id": "acc-757ccb074b485e0399f4",
+      "aliases": [],
+      "status": "access-verified",
+      "areaCenter": {
+        "lon": -89.58240984218347,
+        "lat": 43.54308823317138,
+        "feature": "DNR boating facility location"
+      },
+      "accessType": "Public boat ramp",
+      "sourceName": "Wisconsin DNR boat access inventory",
+      "sourceUrl": "https://dnrmaps.wi.gov/arcgis2/rest/services/PR_Recreation/PR_Boat_Access_Shore_Fishing_WTM_Ext/MapServer/2/query?where=BOATLANDING_SEQ_NO%3D424&outFields=*&returnGeometry=true&outSR=4326&f=pjson",
+      "coordinateSourceUrl": "https://dnrmaps.wi.gov/arcgis2/rest/services/PR_Recreation/PR_Boat_Access_Shore_Fishing_WTM_Ext/MapServer/2/query?where=BOATLANDING_SEQ_NO%3D424&outFields=*&returnGeometry=true&outSR=4326&f=pjson",
+      "verifiedOn": "2026-11-28",
+      "directions": "Use the Pine Island Wildlife Area gravel ramp off Levee Road.",
+      "note": "The agency pin marks the facility area. The exact point of entry or exit varies with the water level."
+    },
+    "Highway 33 carry-in at Portage": {
+      "id": "acc-625b5c616ef954298a97",
+      "aliases": [],
+      "status": "access-verified",
+      "areaCenter": {
+        "lon": -89.47370383786156,
+        "lat": 43.53565771043376,
+        "feature": "DNR boating facility location"
+      },
+      "accessType": "Hand-carry landing",
+      "sourceName": "Wisconsin DNR boat access inventory",
+      "sourceUrl": "https://dnrmaps.wi.gov/arcgis2/rest/services/PR_Recreation/PR_Boat_Access_Shore_Fishing_WTM_Ext/MapServer/2/query?where=BOATLANDING_SEQ_NO%3D3692&outFields=*&returnGeometry=true&outSR=4326&f=pjson",
+      "coordinateSourceUrl": "https://dnrmaps.wi.gov/arcgis2/rest/services/PR_Recreation/PR_Boat_Access_Shore_Fishing_WTM_Ext/MapServer/2/query?where=BOATLANDING_SEQ_NO%3D3692&outFields=*&returnGeometry=true&outSR=4326&f=pjson",
+      "verifiedOn": "2026-11-28",
+      "directions": "Look for the gravel hand-carry on the south bank just downstream of the Highway 33 bridge in Portage.",
+      "note": "The agency pin marks the facility area. The exact point of entry or exit varies with the water level."
+    },
+    "Merrill Dam downstream carry-in": {
+      "id": "acc-185cc18e3be65b5eb88e",
+      "aliases": [],
+      "status": "access-verified",
+      "areaCenter": {
+        "lon": -89.683888,
+        "lat": 45.178587,
+        "feature": "Documented river access area"
+      },
+      "accessType": "Public carry-in area",
+      "sourceName": "Wisconsin DNR boat access inventory",
+      "sourceUrl": "https://dnrmaps.wi.gov/arcgis2/rest/services/PR_Recreation/PR_Boat_Access_Shore_Fishing_WTM_Ext/MapServer/2/query?where=OBJECTID%3D889&outFields=*&outSR=4326&f=json",
+      "coordinateSourceUrl": "https://wmcpf.org/great-pinery-heritage-waterway/l15-merrill-dam-portage/",
+      "verifiedOn": "2026-11-28",
+      "directions": "Use the downstream carry-in below Merrill Dam. The portage has a separate upstream take-out.",
+      "note": "The marker identifies the documented access area. Follow signs to the water and check local conditions."
+    },
+    "Riverside Park boat ramp in Merrill": {
+      "id": "acc-69d9027e17ff53e8990d",
+      "aliases": [],
+      "status": "access-verified",
+      "areaCenter": {
+        "lon": -89.675105,
+        "lat": 45.175744,
+        "feature": "Documented river access area"
+      },
+      "accessType": "Public boat ramp",
+      "sourceName": "Wisconsin DNR boat access inventory",
+      "sourceUrl": "https://dnrmaps.wi.gov/arcgis2/rest/services/PR_Recreation/PR_Boat_Access_Shore_Fishing_WTM_Ext/MapServer/2/query?where=OBJECTID%3D1516&outFields=*&outSR=4326&f=json",
+      "coordinateSourceUrl": "https://wmcpf.org/great-pinery-heritage-waterway/l16-riverside-park/",
+      "verifiedOn": "2026-11-28",
+      "directions": "Use the Riverside Park boat ramp in Merrill.",
+      "note": "The marker identifies the documented access area. Follow signs to the water and check local conditions."
+    },
+    "Playground Lane kayak access": {
+      "id": "acc-38b0987be74d5768be3a",
+      "aliases": [],
+      "status": "access-verified",
+      "areaCenter": {
+        "lon": -89.6284081387,
+        "lat": 45.1107082674,
+        "feature": "Documented river access area"
+      },
+      "accessType": "Canoe/kayak access area",
+      "sourceName": "Village of Maine comprehensive plan and Centennial Canoe Trail",
+      "sourceUrl": "https://www.ncwrpc.org/wp-content/uploads/V_Maine_Adopted-Plan.pdf",
+      "coordinateSourceUrl": "https://wvic.com/wisconsin-river-canoe-trail",
+      "verifiedOn": "2026-11-28",
+      "directions": "Use the kayak access at the river end of Playground Lane in the Village of Maine.",
+      "note": "The marker identifies the documented access area. Follow signs to the water and check local conditions."
+    },
+    "Pine Bluff Road county forest landing": {
+      "id": "acc-d41b5bb3067758c38d68",
+      "aliases": [],
+      "status": "access-verified",
+      "areaCenter": {
+        "lon": -89.637823,
+        "lat": 45.08966,
+        "feature": "Documented river access area"
+      },
+      "accessType": "Public canoe/kayak launch area",
+      "sourceName": "Marathon County Parks · Wisconsin River Forest Unit",
+      "sourceUrl": "https://www.marathoncounty.gov/Home/Components/FacilityDirectory/FacilityDirectory/146/",
+      "coordinateSourceUrl": "https://wmcpf.org/great-pinery-heritage-waterway/l17-wisconsin-county-forest/",
+      "verifiedOn": "2026-11-28",
+      "directions": "Follow Pine Bluff Road to the unimproved county forest landing.",
+      "note": "The marker identifies the documented access area. Follow signs to the water and check local conditions."
+    },
+    "Brokaw Mill boat landing": {
+      "id": "acc-ffe2c01a50a65866b5a1",
+      "aliases": [],
+      "status": "access-verified",
+      "areaCenter": {
+        "lon": -89.660277,
+        "lat": 45.033575,
+        "feature": "Documented river access area"
+      },
+      "accessType": "Public boat ramp",
+      "sourceName": "Great Pinery Heritage Waterway · Brokaw Mill",
+      "sourceUrl": "https://wmcpf.org/great-pinery-heritage-waterway/l18-brokaw-mill/",
+      "coordinateSourceUrl": "https://wmcpf.org/great-pinery-heritage-waterway/l18-brokaw-mill/",
+      "verifiedOn": "2026-11-28",
+      "directions": "Use the signed Brokaw Mill boat landing. The landing and the road sign have separate locations. Check posted road access when arranging your shuttle.",
+      "note": "The marker identifies the documented access area. Follow signs to the water and check local conditions."
+    },
+    "Eureka Boat Landing": {
+      "id": "acc-96cca5ab520d534e9c8a",
+      "aliases": [],
+      "status": "access-verified",
+      "areaCenter": {
+        "lon": -88.84487469278208,
+        "lat": 44.00420933322449,
+        "feature": "Wisconsin DNR boat access facility"
+      },
+      "accessType": "Public boat ramp",
+      "sourceName": "Wisconsin DNR boat access inventory",
+      "sourceUrl": "https://dnrmaps.wi.gov/arcgis2/rest/services/PR_Recreation/PR_Boat_Access_Shore_Fishing_WTM_Ext/MapServer/2/query?where=BOATLANDING_SEQ_NO%3D2408&outFields=*&returnGeometry=true&outSR=4326&f=pjson",
+      "coordinateSourceUrl": "https://dnrmaps.wi.gov/arcgis2/rest/services/PR_Recreation/PR_Boat_Access_Shore_Fishing_WTM_Ext/MapServer/2/query?where=BOATLANDING_SEQ_NO%3D2408&outFields=*&returnGeometry=true&outSR=4326&f=pjson",
+      "verifiedOn": "2026-11-28",
+      "directions": "Use the Eureka Boat Landing in the village, downstream of Eureka Lock and Dam.",
+      "note": "The agency marker identifies the launch area. The dotted main channel and the water-edge approach can be separated by shoreline vegetation or a breakwater."
+    },
+    "Stearns Park Boat Ramp": {
+      "id": "acc-d61171e3de14582dba08",
+      "aliases": [],
+      "status": "access-verified",
+      "areaCenter": {
+        "lon": -88.75002123752316,
+        "lat": 44.03947666460561,
+        "feature": "Wisconsin DNR boat access facility"
+      },
+      "accessType": "Public boat ramp",
+      "sourceName": "Wisconsin DNR boat access inventory",
+      "sourceUrl": "https://dnrmaps.wi.gov/arcgis2/rest/services/PR_Recreation/PR_Boat_Access_Shore_Fishing_WTM_Ext/MapServer/2/query?where=BOATLANDING_SEQ_NO%3D2358&outFields=*&returnGeometry=true&outSR=4326&f=pjson",
+      "coordinateSourceUrl": "https://dnrmaps.wi.gov/arcgis2/rest/services/PR_Recreation/PR_Boat_Access_Shore_Fishing_WTM_Ext/MapServer/2/query?where=BOATLANDING_SEQ_NO%3D2358&outFields=*&returnGeometry=true&outSR=4326&f=pjson",
+      "verifiedOn": "2026-11-28",
+      "directions": "Use the boat ramp at Stearns Park in Omro. The sheltered approach runs beside islands and a breakwater.",
+      "note": "The agency marker identifies the launch area. The dotted main channel and the water-edge approach can be separated by shoreline vegetation or a breakwater."
+    },
+    "Fox and Hounds Park Boat Ramp": {
+      "id": "acc-fdc93fa92aec5e5492da",
+      "aliases": [],
+      "status": "access-verified",
+      "areaCenter": {
+        "lon": -88.7387122778404,
+        "lat": 44.04079524359034,
+        "feature": "Wisconsin DNR boat access facility"
+      },
+      "accessType": "Public boat ramp",
+      "sourceName": "Wisconsin DNR boat access inventory",
+      "sourceUrl": "https://dnrmaps.wi.gov/arcgis2/rest/services/PR_Recreation/PR_Boat_Access_Shore_Fishing_WTM_Ext/MapServer/2/query?where=BOATLANDING_SEQ_NO%3D2410&outFields=*&returnGeometry=true&outSR=4326&f=pjson",
+      "coordinateSourceUrl": "https://dnrmaps.wi.gov/arcgis2/rest/services/PR_Recreation/PR_Boat_Access_Shore_Fishing_WTM_Ext/MapServer/2/query?where=BOATLANDING_SEQ_NO%3D2410&outFields=*&returnGeometry=true&outSR=4326&f=pjson",
+      "verifiedOn": "2026-11-28",
+      "directions": "Use the north-bank boat ramp at Fox and Hounds Park in Omro.",
+      "note": "The agency marker identifies the launch area. The dotted main channel and the water-edge approach can be separated by shoreline vegetation or a breakwater."
+    },
+    "Fred C. Miller Park Boat Ramp": {
+      "id": "acc-8bc3283af7875139910f",
+      "aliases": [],
+      "status": "access-verified",
+      "areaCenter": {
+        "lon": -88.73117136149554,
+        "lat": 44.04188075784881,
+        "feature": "Wisconsin DNR boat access facility"
+      },
+      "accessType": "Public boat ramp",
+      "sourceName": "Wisconsin DNR boat access inventory",
+      "sourceUrl": "https://dnrmaps.wi.gov/arcgis2/rest/services/PR_Recreation/PR_Boat_Access_Shore_Fishing_WTM_Ext/MapServer/2/query?where=BOATLANDING_SEQ_NO%3D3770&outFields=*&returnGeometry=true&outSR=4326&f=pjson",
+      "coordinateSourceUrl": "https://dnrmaps.wi.gov/arcgis2/rest/services/PR_Recreation/PR_Boat_Access_Shore_Fishing_WTM_Ext/MapServer/2/query?where=BOATLANDING_SEQ_NO%3D3770&outFields=*&returnGeometry=true&outSR=4326&f=pjson",
+      "verifiedOn": "2026-11-28",
+      "directions": "Use the boat basin at Fred C. Miller Park in Omro. Its opening is on the downstream end of the breakwater.",
+      "note": "The agency marker identifies the launch area. The dotted main channel and the water-edge approach can be separated by shoreline vegetation or a breakwater."
+    },
+    "Yost Road Access": {
+      "id": "acc-7dfc390315eb52598790",
+      "aliases": [],
+      "status": "access-verified",
+      "areaCenter": {
+        "lon": -88.71679893636434,
+        "lat": 44.06957549102244,
+        "feature": "Wisconsin DNR boat access facility"
+      },
+      "accessType": "Public boat ramp",
+      "sourceName": "Wisconsin DNR boat access inventory",
+      "sourceUrl": "https://dnrmaps.wi.gov/arcgis2/rest/services/PR_Recreation/PR_Boat_Access_Shore_Fishing_WTM_Ext/MapServer/2/query?where=BOATLANDING_SEQ_NO%3D2407&outFields=*&returnGeometry=true&outSR=4326&f=pjson",
+      "coordinateSourceUrl": "https://dnrmaps.wi.gov/arcgis2/rest/services/PR_Recreation/PR_Boat_Access_Shore_Fishing_WTM_Ext/MapServer/2/query?where=BOATLANDING_SEQ_NO%3D2407&outFields=*&returnGeometry=true&outSR=4326&f=pjson",
+      "verifiedOn": "2026-11-28",
+      "directions": "Use the town access at the river end of Yost Road. Vegetation and water level can change the final approach.",
+      "note": "The agency marker identifies the launch area. The dotted main channel and the water-edge approach can be separated by shoreline vegetation or a breakwater."
+    },
+    "R and H Road Walk-In": {
+      "id": "acc-c59fcccfd9f1523db39b",
+      "aliases": [],
+      "status": "access-verified",
+      "areaCenter": {
+        "lat": 45.380432592114175,
+        "lon": -89.45241132204885,
+        "feature": "DNR-listed carry-in area"
+      },
+      "accessType": "Public carry-in",
+      "operator": "Wisconsin Department of Natural Resources",
+      "sourceName": "Wisconsin DNR public boat access inventory",
+      "sourceUrl": "https://dnrmaps.wi.gov/arcgis2/rest/services/PR_Recreation/PR_Boat_Access_Shore_Fishing_WTM_Ext/MapServer/2/query?where=BOATLANDING_SEQ_NO%3D3498&outFields=%2A&outSR=4326&f=json",
+      "coordinateSourceUrl": "https://dnrmaps.wi.gov/arcgis2/rest/services/PR_Recreation/PR_Boat_Access_Shore_Fishing_WTM_Ext/MapServer/2/query?where=BOATLANDING_SEQ_NO%3D3498&outFields=%2A&outSR=4326&f=json",
+      "verifiedOn": "2026-11-28",
+      "directions": "The DNR point sits beside the bridge. Check the signed foot approach before unloading.",
+      "note": "Wisconsin DNR lists an unimproved carry-in here. The marker identifies the facility area. The exact water entry and parking arrangements are approximate."
+    },
+    "Russell Walk-In (DNR 3505)": {
+      "id": "acc-a6ffd44d5c3758608b34",
+      "aliases": [],
+      "status": "access-verified",
+      "areaCenter": {
+        "lat": 45.365357242653886,
+        "lon": -89.46322930514972,
+        "feature": "DNR-listed carry-in area"
+      },
+      "accessType": "Public carry-in",
+      "operator": "Wisconsin Department of Natural Resources",
+      "sourceName": "Wisconsin DNR public boat access inventory",
+      "sourceUrl": "https://dnrmaps.wi.gov/arcgis2/rest/services/PR_Recreation/PR_Boat_Access_Shore_Fishing_WTM_Ext/MapServer/2/query?where=BOATLANDING_SEQ_NO%3D3505&outFields=%2A&outSR=4326&f=json",
+      "coordinateSourceUrl": "https://dnrmaps.wi.gov/arcgis2/rest/services/PR_Recreation/PR_Boat_Access_Shore_Fishing_WTM_Ext/MapServer/2/query?where=BOATLANDING_SEQ_NO%3D3505&outFields=%2A&outSR=4326&f=json",
+      "verifiedOn": "2026-11-28",
+      "directions": "The DNR point sits on the wooded bank east of Lawless Lane. Confirm the marked public approach before carrying a boat.",
+      "note": "Wisconsin DNR lists an unimproved carry-in here. The marker identifies the facility area. The exact water entry and parking arrangements are approximate."
+    },
+    "Bridge Drive Carry-In": {
+      "id": "acc-489a2e0719a75d429fdf",
+      "aliases": [],
+      "status": "access-verified",
+      "areaCenter": {
+        "lat": 45.343550389523614,
+        "lon": -89.46449199728943,
+        "feature": "DNR-listed carry-in area"
+      },
+      "accessType": "Public carry-in",
+      "operator": "Wisconsin Department of Natural Resources",
+      "sourceName": "Wisconsin DNR public boat access inventory",
+      "sourceUrl": "https://dnrmaps.wi.gov/arcgis2/rest/services/PR_Recreation/PR_Boat_Access_Shore_Fishing_WTM_Ext/MapServer/2/query?where=BOATLANDING_SEQ_NO%3D3507&outFields=%2A&outSR=4326&f=json",
+      "coordinateSourceUrl": "https://dnrmaps.wi.gov/arcgis2/rest/services/PR_Recreation/PR_Boat_Access_Shore_Fishing_WTM_Ext/MapServer/2/query?where=BOATLANDING_SEQ_NO%3D3507&outFields=%2A&outSR=4326&f=json",
+      "verifiedOn": "2026-11-28",
+      "directions": "The DNR point sits beside the wooded crossing on Bridge Drive. Check the signed approach and stay clear of adjoining homes.",
+      "note": "Wisconsin DNR lists an unimproved carry-in here. The marker identifies the facility area. The exact water entry and parking arrangements are approximate."
+    },
+    "Russell Carry-In (DNR 3510)": {
+      "id": "acc-7299f9934fbe547093c2",
+      "aliases": [],
+      "status": "access-verified",
+      "areaCenter": {
+        "lat": 45.321358811930025,
+        "lon": -89.47570374922816,
+        "feature": "DNR-listed carry-in area"
+      },
+      "accessType": "Public carry-in",
+      "operator": "Wisconsin Department of Natural Resources",
+      "sourceName": "Wisconsin DNR public boat access inventory",
+      "sourceUrl": "https://dnrmaps.wi.gov/arcgis2/rest/services/PR_Recreation/PR_Boat_Access_Shore_Fishing_WTM_Ext/MapServer/2/query?where=BOATLANDING_SEQ_NO%3D3510&outFields=%2A&outSR=4326&f=json",
+      "coordinateSourceUrl": "https://dnrmaps.wi.gov/arcgis2/rest/services/PR_Recreation/PR_Boat_Access_Shore_Fishing_WTM_Ext/MapServer/2/query?where=BOATLANDING_SEQ_NO%3D3510&outFields=%2A&outSR=4326&f=json",
+      "verifiedOn": "2026-11-28",
+      "directions": "The DNR point sits near a field edge on the wooded riverbank. Follow posted access signs and check the carry distance during your shuttle.",
+      "note": "Wisconsin DNR lists an unimproved carry-in here. The marker identifies the facility area. The exact water entry and parking arrangements are approximate."
+    },
+    "Colonel Larson Park": {
+      "id": "acc-89b1d5d3cbac5fb18a1d",
+      "aliases": [],
+      "status": "access-verified",
+      "areaCenter": {
+        "lat": 44.3727114,
+        "lon": -91.3212547,
+        "feature": "County-listed canoe landing"
+      },
+      "accessType": "Public canoe landing",
+      "operator": "City of Whitehall",
+      "sourceName": "Trempealeau County · River Water Trail",
+      "sourceUrl": "https://www.arcgis.com/home/item.html?id=dbd5528a89a444d1998444654a1560ba",
+      "coordinateSourceUrl": "https://services9.arcgis.com/cqHJZMbXoaOT0XrP/arcgis/rest/services/Trempealeau_River_Water_Trail_Map_WFL1/FeatureServer/0/4",
+      "verifiedOn": "2026-11-28",
+      "directions": "Use the county-listed canoe landing at Colonel Larson Park in Whitehall. Check the carry from the park to the river during your shuttle.",
+      "note": "The county marks the landing area. The exact spot to enter or leave the water can shift with river level."
+    },
+    "Four Seasons Park": {
+      "id": "acc-9e4f74bbc79950999639",
+      "aliases": [],
+      "status": "access-verified",
+      "areaCenter": {
+        "lat": 44.3563752,
+        "lon": -91.4150462,
+        "feature": "County-listed canoe landing"
+      },
+      "accessType": "Public canoe landing",
+      "operator": "City of Independence",
+      "sourceName": "Trempealeau County · River Water Trail",
+      "sourceUrl": "https://www.arcgis.com/home/item.html?id=dbd5528a89a444d1998444654a1560ba",
+      "coordinateSourceUrl": "https://services9.arcgis.com/cqHJZMbXoaOT0XrP/arcgis/rest/services/Trempealeau_River_Water_Trail_Map_WFL1/FeatureServer/0/5",
+      "verifiedOn": "2026-11-28",
+      "directions": "Follow the county water-trail map to the canoe landing at Four Seasons Park in Independence. Confirm the river entry at the park.",
+      "note": "The county marks the landing area. The exact spot to enter or leave the water can shift with river level."
+    },
+    "Pietrek Park": {
+      "id": "acc-ebd7f050fb075e5996f0",
+      "aliases": [],
+      "status": "access-verified",
+      "areaCenter": {
+        "lat": 44.2941612,
+        "lon": -91.4554538,
+        "feature": "County-listed canoe landing"
+      },
+      "accessType": "Public canoe landing",
+      "operator": "Trempealeau County",
+      "sourceName": "Trempealeau County · River Water Trail",
+      "sourceUrl": "https://www.arcgis.com/home/item.html?id=dbd5528a89a444d1998444654a1560ba",
+      "coordinateSourceUrl": "https://services9.arcgis.com/cqHJZMbXoaOT0XrP/arcgis/rest/services/Trempealeau_River_Water_Trail_Map_WFL1/FeatureServer/0/2",
+      "verifiedOn": "2026-11-28",
+      "directions": "Enter Pietrek County Park from Highway 93 between Independence and Arcadia. Use the signed river access in the park.",
+      "note": "The county marks the landing area. The exact spot to enter or leave the water can shift with river level."
+    },
+    "Schultz Park": {
+      "id": "acc-745a71c54f755120bcd7",
+      "aliases": [],
+      "status": "access-verified",
+      "areaCenter": {
+        "lat": 44.2550412,
+        "lon": -91.5057154,
+        "feature": "County-listed canoe landing"
+      },
+      "accessType": "Public canoe landing",
+      "operator": "City of Arcadia",
+      "sourceName": "Trempealeau County · River Water Trail",
+      "sourceUrl": "https://www.arcgis.com/home/item.html?id=dbd5528a89a444d1998444654a1560ba",
+      "coordinateSourceUrl": "https://services9.arcgis.com/cqHJZMbXoaOT0XrP/arcgis/rest/services/Trempealeau_River_Water_Trail_Map_WFL1/FeatureServer/0/3",
+      "verifiedOn": "2026-11-28",
+      "directions": "In Arcadia, use Schultz Park by Willow Street. The city identifies the park on the west bank of the Trempealeau.",
+      "note": "The county marks the landing area. The exact spot to enter or leave the water can shift with river level."
+    },
+    "County A Landing": {
+      "id": "acc-147f2fe3fe79577590df",
+      "aliases": [],
+      "areaCenter": {
+        "lat": 42.8935486,
+        "lon": -89.2984561,
+        "feature": "Managed canoe landing area"
+      },
+      "status": "access-verified",
+      "accessType": "Public canoe and kayak landing",
+      "sourceName": "Madison Metropolitan Sewerage District",
+      "sourceUrl": "https://www.madsewer.org/news-resources/blog/area-paddlers-have-new-put-in-option-for-paddling-badfish-creek/",
+      "coordinateSourceUrl": "https://www.google.com/maps/d/u/0/viewer?mid=11cOAj9gXogyzwB8I0lB-LkXPXZY",
+      "verifiedOn": "2026-11-28",
+      "directions": "Use the town landing just west of Gallagher Lane. Enter the off-road lot on the north side of County A, west of the creek. The landing is upstream of the bridge.",
+      "note": "This marker identifies the landing area. Confirm the exact shore entry at the site.",
+      "operator": "Town of Rutland"
+    },
+    "Old Stone Road Landing": {
+      "id": "acc-c94b65061a525670ba03",
+      "aliases": [],
+      "areaCenter": {
+        "lat": 42.8799828,
+        "lon": -89.2760901,
+        "feature": "Managed canoe landing area"
+      },
+      "status": "access-verified",
+      "accessType": "Public canoe and kayak landing",
+      "sourceName": "Wisconsin DNR · Badfish Creek Wildlife Area",
+      "sourceUrl": "https://dnr.wisconsin.gov/topic/Lands/WildlifeAreas/badfish",
+      "coordinateSourceUrl": "https://dnrmaps.wi.gov/arcgis2/rest/services/PR_Recreation/PR_Boat_Access_Shore_Fishing_WTM_Ext/MapServer/2/4394",
+      "verifiedOn": "2026-11-28",
+      "directions": "Enter the gravel lot at the Badfish Creek Wildlife Area on Old Stone Road. The path descends to the creek downstream of the bridge.",
+      "note": "This marker identifies the landing area. Confirm the exact shore entry at the site.",
+      "operator": "Wisconsin Department of Natural Resources"
+    },
+    "Old Stage Road Landing": {
+      "id": "acc-488934e2c70354f5b723",
+      "aliases": [],
+      "areaCenter": {
+        "lat": 42.8532644,
+        "lon": -89.256539,
+        "feature": "Managed canoe landing area"
+      },
+      "status": "access-verified",
+      "accessType": "Public canoe and kayak landing",
+      "sourceName": "Wisconsin DNR · Badfish Creek Wildlife Area",
+      "sourceUrl": "https://dnr.wisconsin.gov/topic/Lands/WildlifeAreas/badfish",
+      "coordinateSourceUrl": "https://www.google.com/maps/d/u/0/viewer?mid=11cOAj9gXogyzwB8I0lB-LkXPXZY",
+      "verifiedOn": "2026-11-28",
+      "directions": "Use the wildlife-area lot on Old Stage Road and follow the path to the creek upstream of the bridge.",
+      "note": "This marker identifies the landing area. Confirm the exact shore entry at the site.",
+      "operator": "Wisconsin Department of Natural Resources"
+    },
+    "Highway 138 at Cooksville": {
+      "id": "acc-946fcc4c82405d9db6ad",
+      "aliases": [],
+      "areaCenter": {
+        "lat": 42.839579,
+        "lon": -89.2406929,
+        "feature": "Guide-listed road crossing"
+      },
+      "status": "access-verified",
+      "accessType": "Guide-listed bridge access",
+      "sourceName": "Dane County Parks · Badfish Creek paddling guide",
+      "sourceUrl": "https://www.danecountyparks.com/recreation/lake-access-boating/paddlesports",
+      "coordinateSourceUrl": "https://www.google.com/maps/d/u/0/viewer?mid=11cOAj9gXogyzwB8I0lB-LkXPXZY",
+      "verifiedOn": "2026-11-28",
+      "directions": "The paddling guide places the approach on the north side of the Highway 138 bridge at Cooksville. The west side is grassy and the east side is rocky. Check posted access and parking during your shuttle.",
+      "note": "Approximate road crossing. Stay within the public approach and follow posted signs. Confirm parking and current conditions on site."
+    },
+    "North Riley Road bridge": {
+      "id": "acc-e9cdf724b85a5d4bafce",
+      "aliases": [],
+      "areaCenter": {
+        "lat": 42.8314322,
+        "lon": -89.2107961,
+        "feature": "Guide-listed road crossing"
+      },
+      "status": "access-verified",
+      "accessType": "Guide-listed bridge access",
+      "sourceName": "Dane County Parks · Badfish Creek paddling guide",
+      "sourceUrl": "https://www.danecountyparks.com/recreation/lake-access-boating/paddlesports",
+      "coordinateSourceUrl": "https://www.google.com/maps/d/u/0/viewer?mid=11cOAj9gXogyzwB8I0lB-LkXPXZY",
+      "verifiedOn": "2026-11-28",
+      "directions": "The paddling guide identifies an approach downstream of the North Riley Road bridge on the left bank facing downstream. The opposite upstream bank is fenced and posted. Check parking and the approach before launching.",
+      "note": "Approximate road crossing. Stay within the public approach and follow posted signs. Confirm parking and current conditions on site."
+    },
+    "North Casey Road bridge": {
+      "id": "acc-3754da75cca65413927a",
+      "aliases": [],
+      "areaCenter": {
+        "lat": 42.8335007,
+        "lon": -89.1911462,
+        "feature": "Guide-listed road crossing"
+      },
+      "status": "access-verified",
+      "accessType": "Guide-listed bridge access",
+      "sourceName": "Dane County Parks · Badfish Creek paddling guide",
+      "sourceUrl": "https://www.danecountyparks.com/recreation/lake-access-boating/paddlesports",
+      "coordinateSourceUrl": "https://www.google.com/maps/d/u/0/viewer?mid=11cOAj9gXogyzwB8I0lB-LkXPXZY",
+      "verifiedOn": "2026-11-28",
+      "directions": "The paddling guide describes a small side channel on the left just upstream of North Casey Road, facing downstream. Check the exit on site and confirm legal parking before launching.",
+      "note": "Approximate road crossing. Stay within the public approach and follow posted signs. Confirm parking and current conditions on site."
+    },
+    "Murwin County Park": {
+      "id": "acc-c3ac102be03d59ad888d",
+      "aliases": [],
+      "areaCenter": {
+        "lat": 42.81095,
+        "lon": -89.12807,
+        "feature": "County park canoe landing area"
+      },
+      "status": "access-verified",
+      "accessType": "Public canoe and kayak landing",
+      "operator": "Rock County Parks",
+      "sourceName": "Rock County Parks · Murwin County Park",
+      "sourceUrl": "https://www.co.rock.wi.us/Home/Components/FacilityDirectory/FacilityDirectory/44/178",
+      "coordinateSourceUrl": "https://paddletoday.com/rivers/yahara-river-highway-59-murwin-park/",
+      "verifiedOn": "2026-11-28",
+      "directions": "Use the park on West Caledonia Road in Fulton. The mapped take-out area is on river left just upstream of the County H bridge. Check the shore approach during your shuttle.",
+      "note": "The county documents canoe access here. The marker locates the developed park area. Confirm the exact entry and follow posted park rules."
+    },
+    "County Highway J carry-in": {
+      "id": "acc-9de60a36a4db5b3bbd7a",
+      "aliases": [
+        "CTH J carry-in"
+      ],
+      "areaCenter": {
+        "lon": -87.4868503684997,
+        "lat": 44.689983702304,
+        "feature": "Highway right-of-way carry-in"
+      },
+      "status": "access-verified",
+      "accessType": "Guide-listed highway carry-in",
+      "sourceName": "Bay-Lake Regional Planning Commission",
+      "sourceUrl": "https://baylakerpc.org/services/environmental/water-trail-planning/",
+      "coordinateSourceUrl": "https://services6.arcgis.com/LERb7fGqsOTCtM9z/arcgis/rest/services/Ahnapee_River_Story_Map_Layers/FeatureServer/0/3",
+      "verifiedOn": "2026-11-28",
+      "directions": "Arrange a drop-off at the County Highway J crossing below Forestville Dam. The water trail plan lists a carry-in with no parking. Check the approach and traffic during your shuttle.",
+      "note": "Approximate access area. Check the shore approach and posted conditions on site."
+    },
+    "Blahnik Heritage Park": {
+      "id": "acc-cabd2852c705510f91b8",
+      "aliases": [
+        "Blahnik Park"
+      ],
+      "areaCenter": {
+        "lon": -87.4664721097987,
+        "lat": 44.6431182612796,
+        "feature": "County park river access"
+      },
+      "status": "access-verified",
+      "accessType": "Public paddle carry-in",
+      "sourceName": "Kewaunee County",
+      "sourceUrl": "https://www.kewauneeco.org/departments/promotions-recreation/county-parks/blahnik-park/",
+      "coordinateSourceUrl": "https://services6.arcgis.com/LERb7fGqsOTCtM9z/arcgis/rest/services/Ahnapee_River_Story_Map_Layers/FeatureServer/0/6",
+      "verifiedOn": "2026-11-28",
+      "directions": "From the Washington Road parking area, follow the park trail about a quarter mile to the river. Allow time to carry your boat and gear.",
+      "note": "Approximate access area. Check the shore approach and posted conditions on site.",
+      "operator": "Kewaunee County"
+    },
+    "Olson Park": {
+      "id": "acc-95b8f6e314515b66a75a",
+      "aliases": [
+        "Olson Park Boat Ramps"
+      ],
+      "areaCenter": {
+        "lon": -87.44450691476841,
+        "lat": 44.61784888592612,
+        "feature": "City park launch area"
+      },
+      "status": "access-verified",
+      "accessType": "Public boat and kayak launch",
+      "sourceName": "City of Algoma",
+      "sourceUrl": "https://cms8.revize.com/revize/cityofalgoma/CORP%20FInal%20Plan%202021-2026.pdf",
+      "coordinateSourceUrl": "https://dnrmaps.wi.gov/arcgis2/rest/services/PR_Recreation/PR_Boat_Access_Shore_Fishing_WTM_Ext/MapServer/2/1933",
+      "verifiedOn": "2026-11-28",
+      "directions": "Use the public boat or kayak launch at Olson Park in Algoma. Check the shore approach when you arrange your shuttle.",
+      "note": "Approximate access area. Check the shore approach and posted conditions on site.",
+      "operator": "City of Algoma"
+    },
+    "Algoma Marina": {
+      "id": "acc-6cd20df46a7357d292e4",
+      "aliases": [
+        "Algoma Municipal Marina"
+      ],
+      "areaCenter": {
+        "lon": -87.43321748897533,
+        "lat": 44.60802673488624,
+        "feature": "Municipal marina launch area"
+      },
+      "status": "access-verified",
+      "accessType": "Municipal boat launch",
+      "sourceName": "City of Algoma",
+      "sourceUrl": "https://cms8.revize.com/revize/cityofalgoma/CORP%20FInal%20Plan%202021-2026.pdf",
+      "coordinateSourceUrl": "https://services6.arcgis.com/LERb7fGqsOTCtM9z/arcgis/rest/services/Ahnapee_River_Story_Map_Layers/FeatureServer/0/13",
+      "verifiedOn": "2026-11-28",
+      "directions": "Use the municipal launch inside the marina basin. Approach around the marina wall and watch for boat traffic in the harbor.",
+      "note": "Approximate access area. Check the shore approach and posted conditions on site.",
+      "operator": "City of Algoma"
+    },
+    "Linwood Park": {
+      "id": "acc-77546260e5fd52b2b1f0",
+      "aliases": [
+        "Linwood Park at Five Mile Road"
+      ],
+      "areaCenter": {
+        "lon": -87.86988415501314,
+        "lat": 42.799478169325205,
+        "feature": "Informal park carry-in area"
+      },
+      "status": "access-verified",
+      "accessType": "Informal public canoe carry-in",
+      "operator": "Village of Caledonia",
+      "sourceName": "Village of Caledonia · park and open space plan",
+      "sourceUrl": "https://www.caledonia-wi.gov/api/blob/viewBlob?i=kQqh6NdQAZAUbPfF7i%2FcycDQ9VgYrrB4dv2DJM3fZY%252BjLrchoNDCGvYNI5KLxI3S",
+      "coordinateSourceUrl": "https://dnrmaps.wi.gov/arcgis_image/rest/services/DW_Imagery/EN_Image_Basemap_Latest_Leaf_Off/ImageServer/exportImage?bbox=-9782003.8602%2C5281192.514200001%2C-9781216.660200002%2C5281750.114200001&bboxSR=3857&imageSR=3857&size=960%2C680&format=jpg&f=image",
+      "verifiedOn": "2026-11-28",
+      "directions": "At Five Mile Road, scout the informal carry-in on the Linwood Park side, upstream of the bridge. Erosion has changed the bank. Check footing and posted access before unloading.",
+      "note": "Approximate village park frontage. Inspect the eroded bank to find a usable carry-in."
+    },
+    "River Bend Nature Center": {
+      "id": "acc-711c961bda4c5d019117",
+      "aliases": [],
+      "areaCenter": {
+        "lon": -87.8284144047895,
+        "lat": 42.7675101349602,
+        "feature": "Nature center launch area"
+      },
+      "status": "access-verified",
+      "accessType": "County park paddle launch",
+      "operator": "River Bend Nature Center",
+      "sourceName": "River Bend Nature Center",
+      "sourceUrl": "https://riverbendracine.org/wp-content/uploads/maps/River-Map.pdf",
+      "coordinateSourceUrl": "https://services1.arcgis.com/z1oAk3W6cWVD8swZ/arcgis/rest/services/County_Parks___Recreation_WFL1/FeatureServer/2/7",
+      "verifiedOn": "2026-11-28",
+      "directions": "Use the River Bend Nature Center entrance on North Green Bay Road and follow the trail to the river launch. Confirm access hours and any launch fee with the center.",
+      "note": "Approximate river access area. The county identifies this facility and the nature center maps the launch."
+    },
+    "Horlick Park": {
+      "id": "acc-427b0dce1b00572b9259",
+      "aliases": [
+        "Horlick Park Boat Ramp"
+      ],
+      "areaCenter": {
+        "lon": -87.8231651430851,
+        "lat": 42.753812918475,
+        "feature": "County hand-launch area"
+      },
+      "status": "access-verified",
+      "accessType": "Public canoe and kayak launch",
+      "operator": "Racine County",
+      "sourceName": "Racine County Parks",
+      "sourceUrl": "https://www.racinecounty.gov/departments/public-works-and-development-services/parks-department/root-river-parkway-horlick-property",
+      "coordinateSourceUrl": "https://services1.arcgis.com/z1oAk3W6cWVD8swZ/arcgis/rest/services/County_Parks___Recreation_WFL1/FeatureServer/2/5",
+      "verifiedOn": "2026-11-28",
+      "directions": "Use the county ramp on Rapids Court upstream of Horlick Dam. Check the take-out and any construction closures during your shuttle.",
+      "note": "Approximate county ramp area upstream of the dam. Follow posted closure notices."
+    },
+    "Thornapple Flowage Access": {
+      "id": "acc-f86922c7bf1b5ce780f5",
+      "aliases": [],
+      "status": "access-verified",
+      "operator": "Xcel Energy",
+      "accessType": "Public concrete boat ramp",
+      "areaCenter": {
+        "lat": 45.41139441313124,
+        "lon": -91.21604839872035,
+        "feature": "East-bank flowage ramp above Thornapple Dam"
+      },
+      "directions": "Use County Highway P to approach the signed Thornapple Flowage ramp on the east side of the dam. Check current signs and the operator’s notices.",
+      "sourceName": "Wisconsin DNR boat access inventory, landing 3589",
+      "sourceUrl": "https://dnrmaps.wi.gov/arcgis2/rest/services/PR_Recreation/PR_Boat_Access_Shore_Fishing_WTM_Ext/MapServer/2/query?geometryType=esriGeometryEnvelope&inSR=4326&outSR=4326&where=BOATLANDING_SEQ_NO%3D3589&outFields=%2A&f=json&spatialRel=esriSpatialRelIntersects&geometry=-91.225%2C45.404%2C-91.207%2C45.417",
+      "coordinateSourceUrl": "https://dnrmaps.wi.gov/arcgis2/rest/services/PR_Recreation/PR_Boat_Access_Shore_Fishing_WTM_Ext/MapServer/2/query?geometryType=esriGeometryEnvelope&inSR=4326&outSR=4326&where=BOATLANDING_SEQ_NO%3D3589&outFields=%2A&f=json&spatialRel=esriSpatialRelIntersects&geometry=-91.225%2C45.404%2C-91.207%2C45.417",
+      "verifiedOn": "2026-12-03",
+      "note": "Approximate ramp area on the impoundment side. The downstream Flambeau River Access has a separate agency ID."
+    },
+    "Big Falls Flowage": {
+      "id": "acc-a4f9e994b49f57e0a208",
+      "aliases": [],
+      "status": "access-verified",
+      "operator": "Xcel Energy",
+      "accessType": "Public concrete boat ramp",
+      "areaCenter": {
+        "lat": 45.556254585521756,
+        "lon": -90.95712825231531,
+        "feature": "South-shore flowage ramp above Big Falls Dam"
+      },
+      "directions": "Use Dam Road to the signed ramp on the south shore of the flowage. Check posted access and dam restrictions.",
+      "sourceName": "Wisconsin DNR boat access inventory, landing 1490",
+      "sourceUrl": "https://dnrmaps.wi.gov/arcgis2/rest/services/PR_Recreation/PR_Boat_Access_Shore_Fishing_WTM_Ext/MapServer/2/query?where=BOATLANDING_SEQ_NO%3D1490&outFields=*&outSR=4326&f=json",
+      "coordinateSourceUrl": "https://dnrmaps.wi.gov/arcgis2/rest/services/PR_Recreation/PR_Boat_Access_Shore_Fishing_WTM_Ext/MapServer/2/query?where=BOATLANDING_SEQ_NO%3D1490&outFields=*&outSR=4326&f=json",
+      "verifiedOn": "2026-12-03",
+      "note": "Approximate ramp area on the impoundment side. The downstream Flambeau River Portage Access has a separate agency ID."
+    },
+    "Josie Creek Park Boat Ramp": {
+      "id": "acc-80c3358eed3c5ac793f4",
+      "aliases": [],
+      "status": "access-verified",
+      "operator": "Rusk County Parks Department",
+      "accessType": "Public boat ramp",
+      "areaCenter": {
+        "lat": 45.52206231139423,
+        "lon": -90.96822104822282,
+        "feature": "Josie Creek Park ramp cove"
+      },
+      "directions": "Follow the signed Josie Creek County Park boat ramp approach near Tony. From the reservoir, the designated ramp is in the park cove.",
+      "sourceName": "Wisconsin DNR access record 1489 and Dairyland Power park map",
+      "sourceUrl": "https://dnrmaps.wi.gov/arcgis2/rest/services/PR_Recreation/PR_Boat_Access_Shore_Fishing_WTM_Ext/MapServer/2/query?geometryType=esriGeometryEnvelope&geometry=-91.107%2C45.462%2C-90.951%2C45.563&inSR=4326&outSR=4326&where=BOATLANDING_SEQ_NO%3D1489&outFields=%2A&f=json&spatialRel=esriSpatialRelIntersects",
+      "coordinateSourceUrl": "https://dnrmaps.wi.gov/arcgis2/rest/services/PR_Recreation/PR_Boat_Access_Shore_Fishing_WTM_Ext/MapServer/2/query?geometryType=esriGeometryEnvelope&geometry=-91.107%2C45.462%2C-90.951%2C45.563&inSR=4326&outSR=4326&where=BOATLANDING_SEQ_NO%3D1489&outFields=%2A&f=json&spatialRel=esriSpatialRelIntersects",
+      "verifiedOn": "2026-12-03",
+      "note": "The agency location is the approximate cove ramp area. The county leases the ramp property for public recreation."
+    },
+    "Point Park Hand Launch": {
+      "id": "acc-9f2fd8f5c2425ae7b198",
+      "aliases": [],
+      "status": "access-verified",
+      "operator": "Dairyland Power Cooperative",
+      "accessType": "Public hand launch",
+      "areaCenter": {
+        "lat": 45.50291322385384,
+        "lon": -91.02835188095113,
+        "feature": "Point Park Hand Launch vicinity"
+      },
+      "directions": "Follow Point Road to the signed hand launch on the south side of the peninsula near the tip.",
+      "sourceName": "Wisconsin DNR access record 1487 and Dairyland Power park map",
+      "sourceUrl": "https://dnrmaps.wi.gov/arcgis2/rest/services/PR_Recreation/PR_Boat_Access_Shore_Fishing_WTM_Ext/MapServer/2/query?geometryType=esriGeometryEnvelope&geometry=-91.107%2C45.462%2C-90.951%2C45.563&inSR=4326&outSR=4326&where=BOATLANDING_SEQ_NO%3D1487&outFields=%2A&f=json&spatialRel=esriSpatialRelIntersects",
+      "coordinateSourceUrl": "https://dnrmaps.wi.gov/arcgis2/rest/services/PR_Recreation/PR_Boat_Access_Shore_Fishing_WTM_Ext/MapServer/2/query?geometryType=esriGeometryEnvelope&geometry=-91.107%2C45.462%2C-90.951%2C45.563&inSR=4326&outSR=4326&where=BOATLANDING_SEQ_NO%3D1487&outFields=%2A&f=json&spatialRel=esriSpatialRelIntersects",
+      "verifiedOn": "2026-12-03",
+      "note": "Use the shoreline hand launch identified by the operator. The marker is an approximate launch area."
+    },
+    "Einar P. Johnson Memorial Park Boat Ramp": {
+      "id": "acc-d8e4d4a8062b579e8119",
+      "aliases": [],
+      "status": "access-verified",
+      "operator": "Dairyland Power Cooperative",
+      "accessType": "Public boat ramp",
+      "areaCenter": {
+        "lat": 45.498533948119416,
+        "lon": -91.04662770388371,
+        "feature": "Einar P. Johnson Memorial Park Boat Ramp vicinity"
+      },
+      "directions": "Follow Dairyland Dam Road to the signed Einar P. Johnson Memorial Park ramp on the reservoir side.",
+      "sourceName": "Wisconsin DNR access record 3582 and Dairyland Power park map",
+      "sourceUrl": "https://dnrmaps.wi.gov/arcgis2/rest/services/PR_Recreation/PR_Boat_Access_Shore_Fishing_WTM_Ext/MapServer/2/query?geometryType=esriGeometryEnvelope&geometry=-91.107%2C45.462%2C-90.951%2C45.563&inSR=4326&outSR=4326&where=BOATLANDING_SEQ_NO%3D3582&outFields=%2A&f=json&spatialRel=esriSpatialRelIntersects",
+      "coordinateSourceUrl": "https://dnrmaps.wi.gov/arcgis2/rest/services/PR_Recreation/PR_Boat_Access_Shore_Fishing_WTM_Ext/MapServer/2/query?geometryType=esriGeometryEnvelope&geometry=-91.107%2C45.462%2C-90.951%2C45.563&inSR=4326&outSR=4326&where=BOATLANDING_SEQ_NO%3D3582&outFields=%2A&f=json&spatialRel=esriSpatialRelIntersects",
+      "verifiedOn": "2026-12-03",
+      "note": "The reservoir ramp is separate from the lower carry-in at Dairyland Power Tailwater Park."
+    },
+    "Dairyland Power Tailwater Park Carry-in": {
+      "id": "acc-1e2357e40ceb505cac96",
+      "aliases": [
+        "Dairyland Power Canoe Portage"
+      ],
+      "status": "access-verified",
+      "operator": "Dairyland Power Cooperative",
+      "accessType": "Public carry-in",
+      "areaCenter": {
+        "lat": 45.49260664147243,
+        "lon": -91.0490925934018,
+        "feature": "Lower canoe carry-in vicinity"
+      },
+      "directions": "Use the signed lower portage carry-in at Dairyland Power Tailwater Park, downstream of the dam.",
+      "sourceName": "Wisconsin DNR access record 2823 and Dairyland Power park map",
+      "sourceUrl": "https://dairylandpower.com/dairyland-reservoir-recreational-opportunities-0",
+      "coordinateSourceUrl": "https://dnrmaps.wi.gov/arcgis2/rest/services/PR_Recreation/PR_Boat_Access_Shore_Fishing_WTM_Ext/MapServer/2/query?geometryType=esriGeometryEnvelope&geometry=-91.107%2C45.462%2C-90.951%2C45.563&inSR=4326&outSR=4326&where=BOATLANDING_SEQ_NO%3D2823&outFields=%2A&f=json&spatialRel=esriSpatialRelIntersects",
+      "verifiedOn": "2026-12-03",
+      "note": "The marker identifies the approximate access area below the dam. Follow all posted limits."
+    },
+    "Wagon Bridge Landing": {
+      "id": "acc-e442beeda19e5d178a45",
+      "aliases": [
+        "Highway G Access"
+      ],
+      "status": "access-verified",
+      "operator": "City of Ladysmith",
+      "accessType": "Public boat access area",
+      "areaCenter": {
+        "lon": -91.084443,
+        "lat": 45.4577,
+        "feature": "Wagon Bridge Landing vicinity"
+      },
+      "directions": "Use the signed public boat access at the Riverview Trail trailhead off County Highway G, downstream of Ladysmith Dam.",
+      "sourceName": "City of Ladysmith and Rusk County",
+      "sourceUrl": "https://www.cityofladysmithwi.com/index.asp?DE=75436C21-155F-4051-9B86-DED9ECFA850F&SEC=AFBAF80A-9540-43E4-85F7-77B3D18F4F48",
+      "coordinateSourceUrl": "https://ruskcountywi.com/flambeau-river-ladysmith-to-thornapple-dam/",
+      "verifiedOn": "2026-12-03",
+      "note": "The county coordinate identifies the approximate launch area on the downstream side of the bridge. Follow signs at the site."
+    },
+    "Pioneer Park Canoe Take-out": {
+      "id": "acc-ddb5592926a05f13ae0e",
+      "aliases": [],
+      "status": "access-verified",
+      "operator": "City of Ladysmith",
+      "accessType": "Public canoe take-out area",
+      "areaCenter": {
+        "lon": -91.10589615734047,
+        "lat": 45.45321153863831,
+        "feature": "Pioneer Park riverfront access vicinity"
+      },
+      "directions": "Use the city’s designated take-out at Pioneer Park at the end of West Fifth Street South. Check the exit before launching.",
+      "sourceName": "City of Ladysmith park listing and outdoor recreation plan",
+      "sourceUrl": "https://www.cityofladysmithwi.com/index.asp?DE=6D320761-D3B2-48C9-899B-7E4304A0C05F&SEC=AFBAF80A-9540-43E4-85F7-77B3D18F4F48",
+      "coordinateSourceUrl": "https://www.cityofladysmithwi.com/vertical/sites/%7B53212013-7E2D-4C41-8BBA-8D0959D94648%7D/uploads/Outdoor_Recreation_Plan_2018_Park_Approved_11.14.2017.pdf#page=25",
+      "verifiedOn": "2026-12-03",
+      "note": "Approximate lower park area. The city identifies a canoe and tube take-out here. Check the signed riverbank exit and current conditions."
+    },
+    "County Road P Canoe Landing": {
+      "id": "acc-e0c6ea7edd47dbd70fa8",
+      "aliases": [
+        "County Highway P Canoe Landing"
+      ],
+      "status": "access-verified",
+      "areaCenter": {
+        "lat": 46.40043042326223,
+        "lon": -91.76174821044266,
+        "feature": "County Road P Canoe Landing — agency carry-in facility"
+      },
+      "directions": "Use the signed County Road P public carry-in on the West Fork. Check the signed approach and current conditions on arrival.",
+      "sourceName": "Wisconsin DNR — public boat access inventory",
+      "sourceUrl": "https://dnrmaps.wi.gov/arcgis2/rest/services/PR_Recreation/PR_Boat_Access_Shore_Fishing_WTM_Ext/MapServer/2/query?where=BOATLANDING_SEQ_NO%3D3144&outFields=%2A&outSR=4326&f=geojson",
+      "coordinateSourceUrl": "https://dnrmaps.wi.gov/arcgis2/rest/services/PR_Recreation/PR_Boat_Access_Shore_Fishing_WTM_Ext/MapServer/2/query?where=BOATLANDING_SEQ_NO%3D3144&outFields=%2A&outSR=4326&f=geojson",
+      "verifiedOn": "2026-12-03",
+      "accessType": "Public boat access area",
+      "operator": "Brule River State Forest",
+      "note": "The Wisconsin DNR lists this carry-in as facility 3144. The approximate marker identifies the facility area."
+    },
+    "Copper Range Campground Canoe Launch": {
+      "id": "acc-bfc12e05d0cee3889d30",
+      "aliases": [
+        "Copper Range Campground Canoe Landing"
+      ],
+      "status": "access-verified",
+      "areaCenter": {
+        "lat": 46.610322566347605,
+        "lon": -91.58364240614712,
+        "feature": "Copper Range campground carry-in area upstream of Park Road Bridge"
+      },
+      "directions": "From County Highway H, follow Park Road west to Copper Range Campground. Use the signed campground footpath to the designated canoe landing upstream of Park Road Bridge.",
+      "sourceName": "Wisconsin DNR — Copper Range Campground and public access inventory",
+      "sourceUrl": "https://dnr.wisconsin.gov/topic/StateForests/bruleriver/recreation/camping",
+      "coordinateSourceUrl": "https://dnrmaps.wi.gov/arcgis2/rest/services/PR_Recreation/PR_Boat_Access_Shore_Fishing_WTM_Ext/MapServer/2/query?where=BOATLANDING_SEQ_NO%3D3141&outFields=%2A&outSR=4326&f=geojson",
+      "verifiedOn": "2026-12-03",
+      "accessType": "Public boat access area",
+      "operator": "Brule River State Forest",
+      "note": "The campground map identifies a separate canoe access at the bridge. This approximate marker represents the campground-side carry-in upstream of the bridge."
+    },
+    "Bois Brule River Mouth Access": {
+      "id": "acc-03112c3a7dfe90544d80",
+      "aliases": [
+        "Mouth of the Brule Landing"
+      ],
+      "status": "access-verified",
+      "areaCenter": {
+        "lon": -91.61018807600591,
+        "lat": 46.74744287291804,
+        "feature": "River-side launch area at the Mouth of the Brule"
+      },
+      "directions": "Follow Brule River Road to the signed launch area. From the river, use the designated take-out on the right near the beginning of the sandbar. Check the landing before putting in upstream.",
+      "sourceName": "Wisconsin DNR — Mouth of the Brule Picnic Area and public access inventory",
+      "sourceUrl": "https://dnr.wisconsin.gov/topic/StateForests/bruleriver/recreation/dayuse",
+      "coordinateSourceUrl": "https://dnrmaps.wi.gov/arcgis2/rest/services/PR_Recreation/PR_Boat_Access_Shore_Fishing_WTM_Ext/MapServer/2/query?where=BOATLANDING_SEQ_NO%3D1660&outFields=%2A&outSR=4326&f=geojson",
+      "verifiedOn": "2026-12-03",
+      "accessType": "Public boat access area",
+      "operator": "Brule River State Forest",
+      "note": "The marker approximates the river-side approach visible on 2022 and 2024 aerials. The DNR inventory locates the broader launch area on the lake side of the sandbar."
+    },
+    "County Highway S Canoe Landing": {
+      "id": "acc-fd7e7c49fee645c8637b",
+      "aliases": [
+        "Petersburg Canoe Landing",
+        "County Road S Canoe Landing"
+      ],
+      "status": "access-verified",
+      "areaCenter": {
+        "lon": -90.8410895636649,
+        "lat": 43.27411094423928,
+        "feature": "River-side turnout by the County Highway S crossing"
+      },
+      "accessType": "Public canoe and kayak access area",
+      "operator": "Public access listed by Crawford County",
+      "sourceName": "Crawford County visitor guide and Wisconsin DNR aerial imagery",
+      "sourceUrl": "https://crawfordcountywi.com/outdoor-destinations/rivers/",
+      "coordinateSourceUrl": "https://dnrmaps.wi.gov/arcgis_image/rest/services/DW_Imagery/EN_Image_Basemap_Latest_Leaf_Off/ImageServer/exportImage?bbox=-10113837%2C5353630%2C-10110597%2C5355944&bboxSR=3857&imageSR=3857&size=3240%2C2314&format=jpg&f=json",
+      "verifiedOn": "2026-12-04",
+      "directions": "At the County Highway S bridge near Petersburg, use the signed public canoe access. Check the landing and the path to the water while setting up your shuttle.",
+      "note": "Crawford County lists a public canoe landing here. The marker identifies the turnout beside the river in three aerial surveys. The exact shore entry is approximate."
+    },
+    "County Highway B Canoe Landing": {
+      "id": "acc-91926485c40ed0d7d463",
+      "aliases": [
+        "County Road B Canoe Landing"
+      ],
+      "status": "access-verified",
+      "areaCenter": {
+        "lon": -90.84144589539426,
+        "lat": 43.35252428062612,
+        "feature": "River-side turnout by the County Highway B crossing"
+      },
+      "accessType": "Public canoe and kayak access area",
+      "operator": "Public access listed by Crawford County",
+      "sourceName": "Crawford County visitor guide and Wisconsin DNR aerial imagery",
+      "sourceUrl": "https://crawfordcountywi.com/outdoor-destinations/rivers/",
+      "coordinateSourceUrl": "https://dnrmaps.wi.gov/arcgis_image/rest/services/DW_Imagery/EN_Image_Basemap_Latest_Leaf_Off/ImageServer/exportImage?bbox=-10112822%2C5365075%2C-10111082%2C5366318&bboxSR=3857&imageSR=3857&size=1740%2C1243&format=jpg&f=json",
+      "verifiedOn": "2026-12-04",
+      "directions": "At the County Highway B bridge north of Gays Mills, use the signed public canoe access. Check the landing and the path to the water while setting up your shuttle.",
+      "note": "Crawford County lists a public canoe landing here. The marker identifies the turnout beside the river in three aerial surveys. The exact shore entry is approximate."
+    },
+    "Banker Park Canoe Landing": {
+      "id": "acc-6b158c51cd62eaa79315",
+      "aliases": [
+        "Viola Banker Park Canoe Landing"
+      ],
+      "status": "access-verified",
+      "areaCenter": {
+        "lon": -90.67078395771723,
+        "lat": 43.504803690929606,
+        "feature": "Riverside approach from the Banker Park campground loop"
+      },
+      "accessType": "Public carry-in canoe access area",
+      "operator": "Village of Viola",
+      "sourceName": "Richland County parks inventory and Wisconsin aerial imagery",
+      "sourceUrl": "https://richlandfit.co.richland.wi.us/wp-content/uploads/2018/05/RCFitBooklet.pdf#page=32",
+      "coordinateSourceUrl": "https://dnrmaps.wi.gov/arcgis_image/rest/services/DW_Imagery/EN_Image_Basemap_Latest_Leaf_Off/ImageServer/exportImage?bbox=-10093667%2C5388842%2C-10092871%2C5389548&bboxSR=3857&imageSR=3857&size=796%2C706&format=jpg&f=json",
+      "verifiedOn": "2026-12-04",
+      "directions": "Enter Banker Park from West Commercial Street in Viola. Follow campground signs to the canoe access and check the bank before starting your shuttle.",
+      "note": "The marker shows the park-side access area. Locate the designated shoreline approach before paddling."
     }
   }
 }

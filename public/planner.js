@@ -106,7 +106,7 @@
   function estimate(river, section, flow, mult, stops) {
     if (
       !supportsLiveTiming(river) ||
-      section.accessReview || section.distanceReview || river.timing?.mode === "unavailable" ||
+      section.accessReview || section.distanceReview || section.outAndBack || river.timing?.mode === "unavailable" ||
       !Number.isFinite(river.refFlowCfs) || river.refFlowCfs <= 0 ||
       !Number.isFinite(river.refSpeedMph) || river.refSpeedMph <= 0 ||
       !Number.isFinite(flow) ||

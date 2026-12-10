@@ -1,0 +1,441 @@
+{
+  "version": 1,
+  "state": "WY",
+  "riverId": "green-river-fontenelle",
+  "sectionId": "stratton-meyer-to-fmc-park",
+  "status": "reviewed",
+  "scope": "river-course-overview",
+  "source": {
+    "name": "OpenStreetMap original river ways",
+    "url": "https://api.openstreetmap.org/api/0.6/map?bbox=-109.46,41.48,-109.416,41.515",
+    "checkedOn": "2026-11-19",
+    "streamId": "Green River — Fontenelle Dam to Green River city",
+    "evidenceFile": "research/stratton-fmc-osm-discovery-20261119/sources/green-native.xml",
+    "sha256": "c6cefb5097976fc92464496e00c817df364f5a104581ea15386766bf73dc1614"
+  },
+  "license": {
+    "name": "ODbL 1.0",
+    "url": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "attribution": "© OpenStreetMap contributors",
+    "attributionUrl": "https://www.openstreetmap.org/copyright"
+  },
+  "putIn": {
+    "name": "Stratton Meyer (Green)",
+    "lat": 41.504238,
+    "lon": -109.445501
+  },
+  "takeOut": {
+    "name": "FMC Park (Green)",
+    "lat": 41.489553,
+    "lon": -109.42798
+  },
+  "catalogMiles": 2.4,
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        -109.445125329048,
+        41.50407686739713
+      ],
+      [
+        -109.4451549,
+        41.5040382
+      ],
+      [
+        -109.4455583,
+        41.5031037
+      ],
+      [
+        -109.4453613,
+        41.5024925
+      ],
+      [
+        -109.4449204,
+        41.5014737
+      ],
+      [
+        -109.4443106,
+        41.5003424
+      ],
+      [
+        -109.4435319,
+        41.4989582
+      ],
+      [
+        -109.4432505,
+        41.4982556
+      ],
+      [
+        -109.4425187,
+        41.4968854
+      ],
+      [
+        -109.4415524,
+        41.4966465
+      ],
+      [
+        -109.4398168,
+        41.4965832
+      ],
+      [
+        -109.4394134,
+        41.4964497
+      ],
+      [
+        -109.4388787,
+        41.4957962
+      ],
+      [
+        -109.4388693,
+        41.4953957
+      ],
+      [
+        -109.438888,
+        41.4949741
+      ],
+      [
+        -109.439207,
+        41.4944189
+      ],
+      [
+        -109.4400983,
+        41.4936179
+      ],
+      [
+        -109.4412334,
+        41.4930065
+      ],
+      [
+        -109.4419652,
+        41.4924865
+      ],
+      [
+        -109.4424249,
+        41.4920086
+      ],
+      [
+        -109.4424343,
+        41.491587
+      ],
+      [
+        -109.4421528,
+        41.4911583
+      ],
+      [
+        -109.4414961,
+        41.4901042
+      ],
+      [
+        -109.4407831,
+        41.4887901
+      ],
+      [
+        -109.4403642,
+        41.4880082
+      ],
+      [
+        -109.4401585,
+        41.4876752
+      ],
+      [
+        -109.4401386,
+        41.4873373
+      ],
+      [
+        -109.4402647,
+        41.4871435
+      ],
+      [
+        -109.4402912,
+        41.4868006
+      ],
+      [
+        -109.4402978,
+        41.4864229
+      ],
+      [
+        -109.4402249,
+        41.4860154
+      ],
+      [
+        -109.4394951,
+        41.4855881
+      ],
+      [
+        -109.4381485,
+        41.4852849
+      ],
+      [
+        -109.43582,
+        41.484778
+      ],
+      [
+        -109.4338697,
+        41.4847184
+      ],
+      [
+        -109.432251,
+        41.484937
+      ],
+      [
+        -109.4306125,
+        41.4858663
+      ],
+      [
+        -109.4302078,
+        41.4866714
+      ],
+      [
+        -109.4298032,
+        41.4871336
+      ],
+      [
+        -109.4292459,
+        41.4875808
+      ],
+      [
+        -109.4285627,
+        41.4880678
+      ],
+      [
+        -109.4279391,
+        41.4888728
+      ],
+      [
+        -109.42759254299384,
+        41.48941370756841
+      ]
+    ]
+  },
+  "direction": {
+    "method": "osm-original-river-way-order",
+    "parts": [
+      {
+        "wayId": "1392197616",
+        "wayVersion": 2,
+        "fromNodeIndex": 0,
+        "toNodeIndex": 63
+      },
+      {
+        "wayId": "184876073",
+        "wayVersion": 5,
+        "fromNodeIndex": 0,
+        "toNodeIndex": 10
+      }
+    ],
+    "clip": {
+      "start": {
+        "segment": 27,
+        "fraction": 0.9499645482199062
+      },
+      "end": {
+        "segment": 68,
+        "fraction": 0.8707462466384784
+      }
+    }
+  },
+  "features": {
+    "display": true,
+    "landOverlay": false,
+    "distanceEstimate": false,
+    "remainingTime": false
+  },
+  "note": "Approximate Green River course from original OpenStreetMap river-way nodes, following the western branch beside the documented FMC Park access area. Channels, banks and bars may differ with conditions; this overview does not identify safe passage or usable depth. FMC is an approximate area marker. Exact shoreline, driving and carry connections are not mapped; use designated park access and posted rules. Existing planning distance and timing remain separate.",
+  "checks": {
+    "metrics": {
+      "routeMiles": 2.3572,
+      "endpointOffsetsMeters": [
+        36.1,
+        35.8
+      ],
+      "mileageDifferencePercent": 1.78,
+      "maxSegmentMeters": 202.0,
+      "vertices": 43
+    },
+    "issues": []
+  },
+  "osmReview": {
+    "parts": [
+      {
+        "part": {
+          "wayId": "1392197616",
+          "wayVersion": 2,
+          "fromNodeIndex": 0,
+          "toNodeIndex": 63
+        },
+        "reason": "Original source order and shared node retained. Full clipped course, both branches and both access contexts reviewed; western branch beside city-documented FMC ramp area selected without inventing an exact landing or depth claim.",
+        "imageryEvidence": [
+          {
+            "file": "research/stratton-fmc-osm-discovery-20261119/imagery/access-branch-course-1.jpg",
+            "sha256": "57b9631aa45e1d48a0424e5d71406f4843e1d9afdbe1fc6716d0da1cd1bacfbf"
+          },
+          {
+            "file": "research/stratton-fmc-osm-discovery-20261119/imagery/access-branch-course-2.jpg",
+            "sha256": "43b18f4cce81bff4d62c1769089da1c67c0662a1dff079e1d208e54460984842"
+          },
+          {
+            "file": "research/stratton-fmc-osm-discovery-20261119/imagery/access-branch-course-3.jpg",
+            "sha256": "c37e34c5f837b177bd92ccd2426e035ae5f3a4175453ae06c1ba1f63081b3049"
+          },
+          {
+            "file": "research/stratton-fmc-osm-discovery-20261119/imagery/access-branch-course-4.jpg",
+            "sha256": "ee909f4c1b315c19784acd529f104baa9ce7e90e9e6c22ce0cc4f1bd1d01d461"
+          },
+          {
+            "file": "research/stratton-fmc-osm-discovery-20261119/imagery/access-branch-course-5.jpg",
+            "sha256": "942c1f8a016aed1044d0a5439dfa071dfc6b3813a89915cb6a4ccd12210adabb"
+          },
+          {
+            "file": "research/stratton-fmc-osm-discovery-20261119/imagery/access-branch-putIn.jpg",
+            "sha256": "7e2bfc3270d36f2e5fd12477f3c09066430bea7161cd107c5ef24414c32a27c3"
+          },
+          {
+            "file": "research/stratton-fmc-osm-discovery-20261119/imagery/access-branch-takeOut.jpg",
+            "sha256": "75fb1cbdbf151ef59b80659c0ddacaa2d13124a93420b62a80761cf79615eb26"
+          },
+          {
+            "file": "research/stratton-fmc-osm-discovery-20261119/imagery/184876073-named-main.jpg",
+            "sha256": "7c1c4107232a2a23c113f3d6ab8c5c204cd04a43760c9e3a9e9a4b560b362991"
+          },
+          {
+            "file": "research/stratton-fmc-osm-discovery-20261119/imagery/184876073-alternative.jpg",
+            "sha256": "b38fe737ab2b604977d9d8f97adcde953fa8fbafe7b693210efeb0f264e32a92"
+          },
+          {
+            "file": "research/stratton-fmc-osm-discovery-20261119/imagery/osm-course-1.jpg",
+            "sha256": "57b9631aa45e1d48a0424e5d71406f4843e1d9afdbe1fc6716d0da1cd1bacfbf"
+          },
+          {
+            "file": "research/stratton-fmc-osm-discovery-20261119/imagery/osm-course-2.jpg",
+            "sha256": "43b18f4cce81bff4d62c1769089da1c67c0662a1dff079e1d208e54460984842"
+          },
+          {
+            "file": "research/stratton-fmc-osm-discovery-20261119/imagery/osm-course-3.jpg",
+            "sha256": "c37e34c5f837b177bd92ccd2426e035ae5f3a4175453ae06c1ba1f63081b3049"
+          },
+          {
+            "file": "research/stratton-fmc-osm-discovery-20261119/imagery/osm-course-4.jpg",
+            "sha256": "cbe30425ffa169dd1e6ea58f6627ce04afd03f8416b593a500733f7cf7a7d255"
+          },
+          {
+            "file": "research/stratton-fmc-osm-discovery-20261119/imagery/osm-course-5.jpg",
+            "sha256": "e466f01405e9f60bd2cc409268ffb6b5a2b6df3877034462419721ef15dd3b0d"
+          },
+          {
+            "file": "research/stratton-fmc-osm-discovery-20261119/imagery/osm-putIn.jpg",
+            "sha256": "7e2bfc3270d36f2e5fd12477f3c09066430bea7161cd107c5ef24414c32a27c3"
+          },
+          {
+            "file": "research/stratton-fmc-osm-discovery-20261119/imagery/osm-takeOut.jpg",
+            "sha256": "4b2318104a8c2c19592a306af85ac7b1ea6e0f47fd283ad57bd8ab924ec2d913"
+          }
+        ]
+      },
+      {
+        "part": {
+          "wayId": "184876073",
+          "wayVersion": 5,
+          "fromNodeIndex": 0,
+          "toNodeIndex": 10
+        },
+        "reason": "Original source order and shared node retained. Full clipped course, both branches and both access contexts reviewed; western branch beside city-documented FMC ramp area selected without inventing an exact landing or depth claim.",
+        "imageryEvidence": [
+          {
+            "file": "research/stratton-fmc-osm-discovery-20261119/imagery/access-branch-course-1.jpg",
+            "sha256": "57b9631aa45e1d48a0424e5d71406f4843e1d9afdbe1fc6716d0da1cd1bacfbf"
+          },
+          {
+            "file": "research/stratton-fmc-osm-discovery-20261119/imagery/access-branch-course-2.jpg",
+            "sha256": "43b18f4cce81bff4d62c1769089da1c67c0662a1dff079e1d208e54460984842"
+          },
+          {
+            "file": "research/stratton-fmc-osm-discovery-20261119/imagery/access-branch-course-3.jpg",
+            "sha256": "c37e34c5f837b177bd92ccd2426e035ae5f3a4175453ae06c1ba1f63081b3049"
+          },
+          {
+            "file": "research/stratton-fmc-osm-discovery-20261119/imagery/access-branch-course-4.jpg",
+            "sha256": "ee909f4c1b315c19784acd529f104baa9ce7e90e9e6c22ce0cc4f1bd1d01d461"
+          },
+          {
+            "file": "research/stratton-fmc-osm-discovery-20261119/imagery/access-branch-course-5.jpg",
+            "sha256": "942c1f8a016aed1044d0a5439dfa071dfc6b3813a89915cb6a4ccd12210adabb"
+          },
+          {
+            "file": "research/stratton-fmc-osm-discovery-20261119/imagery/access-branch-putIn.jpg",
+            "sha256": "7e2bfc3270d36f2e5fd12477f3c09066430bea7161cd107c5ef24414c32a27c3"
+          },
+          {
+            "file": "research/stratton-fmc-osm-discovery-20261119/imagery/access-branch-takeOut.jpg",
+            "sha256": "75fb1cbdbf151ef59b80659c0ddacaa2d13124a93420b62a80761cf79615eb26"
+          },
+          {
+            "file": "research/stratton-fmc-osm-discovery-20261119/imagery/184876073-named-main.jpg",
+            "sha256": "7c1c4107232a2a23c113f3d6ab8c5c204cd04a43760c9e3a9e9a4b560b362991"
+          },
+          {
+            "file": "research/stratton-fmc-osm-discovery-20261119/imagery/184876073-alternative.jpg",
+            "sha256": "b38fe737ab2b604977d9d8f97adcde953fa8fbafe7b693210efeb0f264e32a92"
+          },
+          {
+            "file": "research/stratton-fmc-osm-discovery-20261119/imagery/osm-course-1.jpg",
+            "sha256": "57b9631aa45e1d48a0424e5d71406f4843e1d9afdbe1fc6716d0da1cd1bacfbf"
+          },
+          {
+            "file": "research/stratton-fmc-osm-discovery-20261119/imagery/osm-course-2.jpg",
+            "sha256": "43b18f4cce81bff4d62c1769089da1c67c0662a1dff079e1d208e54460984842"
+          },
+          {
+            "file": "research/stratton-fmc-osm-discovery-20261119/imagery/osm-course-3.jpg",
+            "sha256": "c37e34c5f837b177bd92ccd2426e035ae5f3a4175453ae06c1ba1f63081b3049"
+          },
+          {
+            "file": "research/stratton-fmc-osm-discovery-20261119/imagery/osm-course-4.jpg",
+            "sha256": "cbe30425ffa169dd1e6ea58f6627ce04afd03f8416b593a500733f7cf7a7d255"
+          },
+          {
+            "file": "research/stratton-fmc-osm-discovery-20261119/imagery/osm-course-5.jpg",
+            "sha256": "e466f01405e9f60bd2cc409268ffb6b5a2b6df3877034462419721ef15dd3b0d"
+          },
+          {
+            "file": "research/stratton-fmc-osm-discovery-20261119/imagery/osm-putIn.jpg",
+            "sha256": "7e2bfc3270d36f2e5fd12477f3c09066430bea7161cd107c5ef24414c32a27c3"
+          },
+          {
+            "file": "research/stratton-fmc-osm-discovery-20261119/imagery/osm-takeOut.jpg",
+            "sha256": "4b2318104a8c2c19592a306af85ac7b1ea6e0f47fd283ad57bd8ab924ec2d913"
+          }
+        ]
+      }
+    ],
+    "fullCourse": {
+      "file": "research/stratton-fmc-osm-discovery-20261119/full-course-review.json",
+      "sha256": "5a3f4dc1d85ed23083f3b4e266763cc3b20c2f11d58b0e41870c995cb39a8536"
+    }
+  },
+  "review": {
+    "checkedOn": "2026-11-19",
+    "reviewer": "Float ETA full native river and agency map review",
+    "evidenceFile": "research/stratton-fmc-osm-discovery-20261119/decisions.json",
+    "fullCourse": {
+      "file": "research/stratton-fmc-osm-discovery-20261119/full-course-review.json",
+      "sha256": "5a3f4dc1d85ed23083f3b4e266763cc3b20c2f11d58b0e41870c995cb39a8536"
+    },
+    "note": "Source-only display overview; coordinates/statuses/planning/timing unchanged."
+  },
+  "overviewReview": {
+    "signature": "075b5c183e1f3339737fc27e2ddb9c14c2944acdaecd6ee93dbc5a35c9cb9824",
+    "acceptedIssues": {},
+    "routeReview": "Approximate Green River overview from original OpenStreetMap river-way nodes, using the western branch beside the documented FMC Park access area. Channels, banks and bars may vary with conditions. FMC remains an approximate access-area marker; exact shoreline, driving and carry connections are not mapped. Use designated park access and posted rules. Planning mileage and timing remain separate.",
+    "note": "Approximate Green River course from original OpenStreetMap river-way nodes, following the western branch beside the documented FMC Park access area. Channels, banks and bars may differ with conditions; this overview does not identify safe passage or usable depth. FMC is an approximate area marker. Exact shoreline, driving and carry connections are not mapped; use designated park access and posted rules. Existing planning distance and timing remain separate.",
+    "connections": {
+      "putIn": {
+        "status": "not-mapped",
+        "note": "Existing agency facility or approximate area marker retained. Exact shoreline, driving and carry connections are not mapped."
+      },
+      "takeOut": {
+        "status": "not-mapped",
+        "note": "Existing agency facility or approximate area marker retained. Exact shoreline, driving and carry connections are not mapped."
+      }
+    }
+  }
+}

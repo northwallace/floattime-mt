@@ -3,15 +3,21 @@
   "state": "MT",
   "riverId": "clark-fork-gorge",
   "sectionId": "cyr-tarkio",
-  "status": "candidate",
+  "status": "reviewed",
+  "scope": "river-course-overview",
   "source": {
-    "name": "Montana FWP hydrography (NHD100)",
-    "url": "https://fwp-gis.mt.gov/arcgis/rest/services/refrnc/hydrography/MapServer/20",
-    "checkedOn": "2026-10-27",
-    "streamId": "1162072481455",
-    "objectId": 83076,
-    "evidenceFile": "research/routes/MT/sources/fwp-1162072481455-73340957f5ad297e.json",
-    "sha256": "73340957f5ad297e78b7274171303191c56fe2522584095f5f32e304c5866cc6"
+    "name": "OpenStreetMap original river ways",
+    "url": "https://api.openstreetmap.org/api/0.6/map?bbox=-114.76,46.98,-114.56,47.05",
+    "checkedOn": "2026-11-20",
+    "streamId": "Clark Fork (Alberton Gorge)",
+    "evidenceFile": "research/alberton-gorge-native-20261120/sources/clark-fork.osm",
+    "sha256": "208114546d8eebb3742d120f928ee50894aaaab99f0b75af13723b30a138466d"
+  },
+  "license": {
+    "name": "ODbL 1.0",
+    "url": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "attribution": "© OpenStreetMap contributors",
+    "attributionUrl": "https://www.openstreetmap.org/copyright"
   },
   "putIn": {
     "name": "Cyr Bridge FAS",
@@ -28,348 +34,628 @@
     "type": "LineString",
     "coordinates": [
       [
-        -114.57768959433898,
-        47.00533438395007
+        -114.57843311291292,
+        47.00530317475819
       ],
       [
-        -114.57772145208824,
-        47.0057977742119
+        -114.5784556,
+        47.0057776
       ],
       [
-        -114.57750036951028,
-        47.00714432569829
+        -114.5779467,
+        47.0072359
       ],
       [
-        -114.57731727219414,
-        47.00786898583269
+        -114.5775632,
+        47.0085943
       ],
       [
-        -114.57724852143049,
-        47.0090479528702
+        -114.5775806,
+        47.0089621
       ],
       [
-        -114.57860659717198,
-        47.00996729901397
+        -114.5779889,
+        47.0094576
       ],
       [
-        -114.58370309910491,
-        47.01202359294325
+        -114.5786332,
+        47.0097879
       ],
       [
-        -114.58670918723568,
-        47.012942871942926
+        -114.5798094,
+        47.0102026
       ],
       [
-        -114.58828080509662,
-        47.013423659273975
+        -114.5804278,
+        47.0104172
       ],
       [
-        -114.59150049194075,
-        47.014064338701765
+        -114.5824681,
+        47.0113962
       ],
       [
-        -114.5955592582608,
-        47.01358375068668
+        -114.5845173,
+        47.0120553
       ],
       [
-        -114.60097633388433,
-        47.014480371570855
+        -114.5869742,
+        47.0127715
       ],
       [
-        -114.60446291379263,
-        47.015014444091996
+        -114.5888411,
+        47.0133567
       ],
       [
-        -114.605721884697,
-        47.015380506471615
+        -114.5902787,
+        47.0137664
       ],
       [
-        -114.60868217312135,
-        47.01615875391683
+        -114.5919202,
+        47.013811
       ],
       [
-        -114.61047507118961,
-        47.016509665987904
+        -114.5940231,
+        47.0137817
       ],
       [
-        -114.61278679574175,
-        47.01718128808671
+        -114.5959221,
+        47.0137956
       ],
       [
-        -114.61420587876913,
-        47.01741758521721
+        -114.5977675,
+        47.0140736
       ],
       [
-        -114.61521307076399,
-        47.01752073575061
+        -114.5994841,
+        47.0144101
       ],
       [
-        -114.61929480970083,
-        47.018546885389135
+        -114.6014153,
+        47.014454
       ],
       [
-        -114.62200324555381,
-        47.018764286554436
+        -114.6034108,
+        47.0146734
       ],
       [
-        -114.62573412769349,
-        47.01990112103538
+        -114.6049129,
+        47.0149221
       ],
       [
-        -114.62845023066741,
-        47.021041901553815
+        -114.6067475,
+        47.0152886
       ],
       [
-        -114.63353143788433,
-        47.02124397016645
+        -114.6082066,
+        47.0158446
       ],
       [
-        -114.63793361576448,
-        47.021682759037134
+        -114.609891,
+        47.0163705
       ],
       [
-        -114.64103900636172,
-        47.022010909365726
+        -114.6109603,
+        47.0166022
       ],
       [
-        -114.6447087096373,
-        47.02280428781746
+        -114.6119932,
+        47.0168372
       ],
       [
-        -114.64740963467621,
-        47.02232739893138
+        -114.6131079,
+        47.0171386
       ],
       [
-        -114.65180413196069,
-        47.02207196532324
+        -114.6135468,
+        47.0173461
       ],
       [
-        -114.65518402974244,
-        47.02135870735299
+        -114.6137815,
+        47.0173619
       ],
       [
-        -114.65920484583503,
-        47.018100815146674
+        -114.6147494,
+        47.0173969
       ],
       [
-        -114.65989140664712,
-        47.017688761377336
+        -114.6164983,
+        47.0175554
       ],
       [
-        -114.66069257721809,
-        47.017429272595486
+        -114.6177732,
+        47.0178255
       ],
       [
-        -114.66324084974411,
-        47.016689309453966
+        -114.6185141,
+        47.0181429
       ],
       [
-        -114.6652702355991,
-        47.01621635553513
+        -114.6185609,
+        47.018163
       ],
       [
-        -114.67038196487441,
-        47.01576612920956
+        -114.6189106,
+        47.0183061
       ],
       [
-        -114.67507408748725,
-        47.015697447532915
+        -114.6196006,
+        47.0185949
       ],
       [
-        -114.676752587799,
-        47.01476270243945
+        -114.6208345,
+        47.018608
       ],
       [
-        -114.68220008756455,
-        47.01357254817439
+        -114.6223472,
+        47.0187119
       ],
       [
-        -114.68282563300592,
-        47.01357267373562
+        -114.6239673,
+        47.0189445
       ],
       [
-        -114.6853815600765,
-        47.01303099730702
+        -114.625523,
+        47.0192678
       ],
       [
-        -114.68720507542454,
-        47.01239006905438
+        -114.6261136,
+        47.0195631
       ],
       [
-        -114.68957021200687,
-        47.01214594997137
+        -114.6264564,
+        47.0197345
       ],
       [
-        -114.69140895649392,
-        47.01189411088231
+        -114.6279155,
+        47.0205683
       ],
       [
-        -114.69327811344495,
-        47.011196083269404
+        -114.6286236,
+        47.0211388
       ],
       [
-        -114.69462084865633,
-        47.010265303319905
+        -114.6290527,
+        47.0212997
       ],
       [
-        -114.69591780302586,
-        47.00863237323483
+        -114.6299969,
+        47.0212997
       ],
       [
-        -114.69729114383895,
-        47.00724383599113
+        -114.6316491,
+        47.0212851
       ],
       [
-        -114.69865677171704,
-        47.005229724138914
+        -114.6331512,
+        47.0211388
       ],
       [
-        -114.69991572196017,
-        47.003757050126396
+        -114.6346103,
+        47.0212412
       ],
       [
-        -114.70360063640845,
-        47.00004535301108
+        -114.6369492,
+        47.0215338
       ],
       [
-        -114.70496639274562,
-        46.99972859291856
+        -114.6390735,
+        47.0216654
       ],
       [
-        -114.7053707657775,
-        46.99942738996511
+        -114.641425,
+        47.0219809
       ],
       [
-        -114.7073390679898,
-        46.99862235989008
+        -114.6429037,
+        47.0224422
       ],
       [
-        -114.70837673263574,
-        46.998057962852066
+        -114.6445666,
+        47.0227625
       ],
       [
-        -114.70930747710162,
-        46.997706867662174
+        -114.6467768,
+        47.0224992
       ],
       [
-        -114.71051296321228,
-        46.99739029405221
+        -114.6486651,
+        47.0221481
       ],
       [
-        -114.71274849356037,
-        46.99704706316886
+        -114.6502744,
+        47.0222652
       ],
       [
-        -114.7145489500534,
-        46.99691347289846
+        -114.6518944,
+        47.022252
       ],
       [
-        -114.71571625866282,
-        46.99677604320057
+        -114.6539544,
+        47.0219448
       ],
       [
-        -114.7171887079063,
-        46.996524406128515
+        -114.6558963,
+        47.0212997
       ],
       [
-        -114.71885972165845,
-        46.99652059152417
+        -114.6565937,
+        47.020716
       ],
       [
-        -114.72043135568906,
-        46.996886912386984
+        -114.6568986,
+        47.0202477
       ],
       [
-        -114.72196493888083,
-        46.99736734001077
+        -114.6576987,
+        47.0195589
       ],
       [
-        -114.72343747256593,
-        46.99798151973458
+        -114.6579406,
+        47.0193295
       ],
       [
-        -114.72477261611485,
-        46.99866449103139
+        -114.6586858,
+        47.0186227
       ],
       [
-        -114.72613833741771,
-        46.999259574001414
+        -114.6607672,
+        47.0175116
       ],
       [
-        -114.72687830397176,
-        46.999652528360414
+        -114.6624516,
+        47.0169857
       ],
       [
-        -114.72744292746718,
-        46.999915745113526
+        -114.6645545,
+        47.0164005
       ],
       [
-        -114.72864070782934,
-        47.001270043378945
+        -114.6660029,
+        47.016151
       ],
       [
-        -114.73036502761047,
-        47.00253265936597
+        -114.6676015,
+        47.0161225
       ],
       [
-        -114.73878038590331,
-        47.00753002812332
+        -114.6689534,
+        47.0159685
       ],
       [
-        -114.74038273243515,
-        47.009643464121076
+        -114.6711495,
+        47.0157184
       ],
       [
-        -114.74016898100824,
-        47.01002875219017
+        -114.6711967,
+        47.0157172
       ],
       [
-        -114.7388262763396,
-        47.010173889603465
+        -114.6719895,
+        47.0156975
       ],
       [
-        -114.73721636060317,
-        47.0106087102251
+        -114.6751438,
+        47.0157999
       ],
       [
-        -114.73691136369958,
-        47.01192860332436
+        -114.6759807,
+        47.0154049
       ],
       [
-        -114.7375673826903,
-        47.01280591896587
+        -114.6769999,
+        47.0149814
       ],
       [
-        -114.73818113346698,
-        47.01331984117342
+        -114.6791993,
+        47.0145856
+      ],
+      [
+        -114.680991,
+        47.0140743
+      ],
+      [
+        -114.6828149,
+        47.0136647
+      ],
+      [
+        -114.6848427,
+        47.0132982
+      ],
+      [
+        -114.6864306,
+        47.01283
+      ],
+      [
+        -114.6873211,
+        47.0123772
+      ],
+      [
+        -114.6888982,
+        47.012274
+      ],
+      [
+        -114.6905182,
+        47.0121577
+      ],
+      [
+        -114.6929751,
+        47.0117181
+      ],
+      [
+        -114.6942841,
+        47.0113084
+      ],
+      [
+        -114.6949385,
+        47.0101825
+      ],
+      [
+        -114.696112,
+        47.0088522
+      ],
+      [
+        -114.697356,
+        47.0078967
+      ],
+      [
+        -114.6993588,
+        47.0050174
+      ],
+      [
+        -114.7006282,
+        47.003437
+      ],
+      [
+        -114.7013222,
+        47.002573
+      ],
+      [
+        -114.703704,
+        47.0004511
+      ],
+      [
+        -114.7060536,
+        46.999164
+      ],
+      [
+        -114.7081672,
+        46.9981389
+      ],
+      [
+        -114.7110854,
+        46.9974071
+      ],
+      [
+        -114.7130509,
+        46.9973201
+      ],
+      [
+        -114.714727,
+        46.9969351
+      ],
+      [
+        -114.7151441,
+        46.9968393
+      ],
+      [
+        -114.7176515,
+        46.9966169
+      ],
+      [
+        -114.7192501,
+        46.9967054
+      ],
+      [
+        -114.7212456,
+        46.9972615
+      ],
+      [
+        -114.723445,
+        46.9979486
+      ],
+      [
+        -114.7256123,
+        46.9990023
+      ],
+      [
+        -114.7277366,
+        47.0001877
+      ],
+      [
+        -114.7292172,
+        47.0014169
+      ],
+      [
+        -114.7314488,
+        47.0029388
+      ],
+      [
+        -114.7346459,
+        47.0048118
+      ],
+      [
+        -114.7373282,
+        47.0065385
+      ],
+      [
+        -114.7396027,
+        47.0079724
+      ],
+      [
+        -114.7407399,
+        47.0089235
+      ],
+      [
+        -114.740933,
+        47.0096258
+      ],
+      [
+        -114.7406756,
+        47.0102842
+      ],
+      [
+        -114.7398494,
+        47.010285
+      ],
+      [
+        -114.7389589,
+        47.0102842
+      ],
+      [
+        -114.7382938,
+        47.0106793
+      ],
+      [
+        -114.7375427,
+        47.0111621
+      ],
+      [
+        -114.7373711,
+        47.0115571
+      ],
+      [
+        -114.737296,
+        47.0121138
+      ],
+      [
+        -114.7378217,
+        47.0127569
+      ],
+      [
+        -114.73836665002953,
+        47.013190344497524
       ]
     ]
   },
   "direction": {
-    "method": "agency-measures-increase-upstream",
-    "putInMeasure": 160.1224301003231,
-    "takeOutMeasure": 150.50278560813766
+    "method": "osm-original-river-way-order",
+    "parts": [
+      {
+        "wayId": "152172089",
+        "wayVersion": 9,
+        "fromNodeIndex": 0,
+        "toNodeIndex": 93
+      },
+      {
+        "wayId": "151975945",
+        "wayVersion": 8,
+        "fromNodeIndex": 0,
+        "toNodeIndex": 76
+      }
+    ],
+    "clip": {
+      "start": {
+        "segment": 1,
+        "fraction": 0.4770444865386062
+      },
+      "end": {
+        "segment": 122,
+        "fraction": 0.6046937744453023
+      }
+    }
   },
   "features": {
-    "display": false,
+    "display": true,
     "landOverlay": false,
     "distanceEstimate": false,
     "remainingTime": false
   },
-  "note": "Approximate agency centerline. Not a surveyed landing-to-landing or recommended navigable channel. Side channels and current conditions may differ.",
+  "note": "Approximate Alberton Gorge river-course overview: 9.6 miles shown; retain the listed ten-mile planning trip. Class III+ whitewater. Original source bends generalize bar edges and rapids; this is not a navigation track or a safe boat line. Both markers identify access-facility areas, not confirmed landings. Shore connections are not mapped.",
   "checks": {
     "metrics": {
-      "routeMiles": 9.6056,
+      "routeMiles": 9.646,
       "endpointOffsetsMeters": [
-        111.0,
-        80.0
+        54.5,
+        100.1
       ],
-      "mileageDifferencePercent": 3.94,
-      "maxSegmentMeters": 846.2,
-      "vertices": 79
+      "mileageDifferencePercent": 3.54,
+      "maxSegmentMeters": 354.4,
+      "vertices": 123
     },
     "issues": [
       "endpoint-offset-over-100m"
     ]
+  },
+  "osmReview": {
+    "fullCourse": {
+      "file": "research/alberton-gorge-native-20261120/full-visual-review.json",
+      "sha256": "47c00626d2d9fe16f6779be5e19d7a9cecd91aee2ca10ef5d200c291601c454a"
+    },
+    "parts": [
+      {
+        "part": {
+          "wayId": "152172089",
+          "wayVersion": 9,
+          "fromNodeIndex": 0,
+          "toNodeIndex": 93
+        },
+        "reason": "Original Clark Fork river-way node order is retained; the two ways share only identical join node1648118724. Full imagery review follows the visible river corridor. Rapids, bar margins and landing approaches are not navigational passage instructions.",
+        "imageryEvidence": [
+          {
+            "file": "research/alberton-gorge-native-20261120/imagery/cyr-tarkio-course-01.jpg",
+            "sha256": "a613ad5c99c113d71726bd3f5246369d586204b04c070da8d12ec12b6f962b17"
+          },
+          {
+            "file": "research/alberton-gorge-native-20261120/imagery/cyr-tarkio-course-09.jpg",
+            "sha256": "d732454246c6999b5b4c7216f0aa9d51fae78d65c25d3768802a185c43fdd01d"
+          },
+          {
+            "file": "research/alberton-gorge-native-20261120/imagery/cyr-tarkio-course-13.jpg",
+            "sha256": "931e20b710d9fe259740d9ec8a968c99c7f55cd8405828b005ec14016bad88b8"
+          }
+        ]
+      },
+      {
+        "part": {
+          "wayId": "151975945",
+          "wayVersion": 8,
+          "fromNodeIndex": 0,
+          "toNodeIndex": 76
+        },
+        "reason": "Original Clark Fork river-way node order is retained; the two ways share only identical join node1648118724. Full imagery review follows the visible river corridor. Rapids, bar margins and landing approaches are not navigational passage instructions.",
+        "imageryEvidence": [
+          {
+            "file": "research/alberton-gorge-native-20261120/imagery/cyr-tarkio-course-15.jpg",
+            "sha256": "205184308e54fd25a2b0686188609899d3c54deb02039f45ab7b32d768568044"
+          },
+          {
+            "file": "research/alberton-gorge-native-20261120/imagery/cyr-tarkio-course-19.jpg",
+            "sha256": "da95141a44090ebab72fbaddc973460dda0d605069d62c0457c49491eae111f9"
+          },
+          {
+            "file": "research/alberton-gorge-native-20261120/imagery/cyr-tarkio-takeOut.jpg",
+            "sha256": "3aa84884f5e979e432448ec50e543e40137a527fb592c290a1e6c17da39be242"
+          }
+        ]
+      }
+    ]
+  },
+  "review": {
+    "checkedOn": "2026-11-20",
+    "reviewer": "Float ETA full original-source course and FWP facility precision review",
+    "evidenceFile": "research/alberton-gorge-local-20261120/decisions.json",
+    "fullCourse": {
+      "file": "research/alberton-gorge-native-20261120/full-visual-review.json",
+      "sha256": "47c00626d2d9fe16f6779be5e19d7a9cecd91aee2ca10ef5d200c291601c454a"
+    },
+    "note": "All20 overlapping course views and both endpoints inspected; course19 and both endpoints reinspected at full resolution. Agency Cyr/Tarkio pages and two facility photos checked. Exact point/bank claims archived; coordinates and stable IDs unchanged. No measured-distance adoption, GPS timing or shore connection approval."
+  },
+  "overviewReview": {
+    "signature": "224faf08910017105fc078d7964686bd7e58c33a86d45dd836c256911f6bb415",
+    "acceptedIssues": {
+      "endpoint-offset-over-100m": "The retained Tarkio agency facility coordinate is100.1m from the original river-way trim. Imagery places it inland among facility vegetation/parking; it is now an approximate facility area. Leave this gap and the54.5m Cyr gap unconnected. Neither identifies a surveyed landing edge."
+    },
+    "routeReview": "Approximate Alberton Gorge river-course overview from Cyr Bridge to the Tarkio facility vicinity. Class III+ whitewater requires suitable experience, equipment and current local advice; this line does not select a safe boat line through rapids. Both markers locate public access facilities approximately. Exact landings, bank instructions and shore connections are not mapped. Retain the existing ten-mile planning distance.",
+    "note": "Approximate Alberton Gorge river-course overview: 9.6 miles shown; retain the listed ten-mile planning trip. Class III+ whitewater. Original source bends generalize bar edges and rapids; this is not a navigation track or a safe boat line. Both markers identify access-facility areas, not confirmed landings. Shore connections are not mapped.",
+    "connections": {
+      "putIn": {
+        "status": "not-mapped",
+        "note": "Approximate public access-facility area; no exact landing, bank, rapid passage, carry or shore connector mapped."
+      },
+      "takeOut": {
+        "status": "not-mapped",
+        "note": "Approximate public access-facility area; no exact landing, bank, rapid passage, carry or shore connector mapped."
+      }
+    }
   }
 }

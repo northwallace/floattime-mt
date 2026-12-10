@@ -1,0 +1,340 @@
+{
+  "version": 1,
+  "state": "WY",
+  "riverId": "north-platte-upper-wy",
+  "sectionId": "pick-bridge-to-sanger-upstream",
+  "status": "reviewed",
+  "scope": "river-course-overview",
+  "source": {
+    "name": "OpenStreetMap original river ways",
+    "url": "https://api.openstreetmap.org/api/0.6/map?bbox=-106.93,41.50,-106.83,41.565",
+    "checkedOn": "2026-11-19",
+    "streamId": "North Platte River — Six Mile Gap to Saratoga and Sinclair",
+    "evidenceFile": "research/wyoming-short-current-osm-20261119/sources/north-platte-short.osm",
+    "sha256": "9d8ac22653e99ce9f5157e5abdf773ec7c153674c02bfed9264b820228a7806f"
+  },
+  "license": {
+    "name": "ODbL 1.0",
+    "url": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "attribution": "© OpenStreetMap contributors",
+    "attributionUrl": "https://www.openstreetmap.org/copyright"
+  },
+  "putIn": {
+    "name": "Pick Bridge (North Platte)",
+    "lat": 41.538563,
+    "lon": -106.881199
+  },
+  "takeOut": {
+    "name": "Sanger - upstream (North Platte)",
+    "lat": 41.555854,
+    "lon": -106.917119
+  },
+  "catalogMiles": 2.8,
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        -106.88189720845588,
+        41.538551431900935
+      ],
+      [
+        -106.8819262,
+        41.5395318
+      ],
+      [
+        -106.882432,
+        41.541025
+      ],
+      [
+        -106.8831684,
+        41.5424615
+      ],
+      [
+        -106.8840761,
+        41.5436959
+      ],
+      [
+        -106.8856642,
+        41.5450703
+      ],
+      [
+        -106.8868723,
+        41.5456861
+      ],
+      [
+        -106.8884334,
+        41.5455583
+      ],
+      [
+        -106.889466,
+        41.5461121
+      ],
+      [
+        -106.8897181,
+        41.5467023
+      ],
+      [
+        -106.8891571,
+        41.5475056
+      ],
+      [
+        -106.8887749,
+        41.547749
+      ],
+      [
+        -106.8887505,
+        41.5483271
+      ],
+      [
+        -106.8891408,
+        41.5486679
+      ],
+      [
+        -106.8897913,
+        41.5488687
+      ],
+      [
+        -106.8905719,
+        41.5487956
+      ],
+      [
+        -106.8918321,
+        41.5477916
+      ],
+      [
+        -106.8939299,
+        41.5473413
+      ],
+      [
+        -106.8960334,
+        41.5464629
+      ],
+      [
+        -106.8977165,
+        41.5462986
+      ],
+      [
+        -106.898863,
+        41.546323
+      ],
+      [
+        -106.8993671,
+        41.5469193
+      ],
+      [
+        -106.8996761,
+        41.5475644
+      ],
+      [
+        -106.9005867,
+        41.547893
+      ],
+      [
+        -106.901804,
+        41.5478635
+      ],
+      [
+        -106.9039204,
+        41.5485197
+      ],
+      [
+        -106.9046766,
+        41.5487936
+      ],
+      [
+        -106.9055872,
+        41.5498402
+      ],
+      [
+        -106.9048555,
+        41.5502175
+      ],
+      [
+        -106.9039311,
+        41.5507481
+      ],
+      [
+        -106.9037415,
+        41.5512762
+      ],
+      [
+        -106.9045884,
+        41.5519407
+      ],
+      [
+        -106.9057682,
+        41.5521551
+      ],
+      [
+        -106.9068638,
+        41.5518178
+      ],
+      [
+        -106.9080509,
+        41.5511363
+      ],
+      [
+        -106.9102538,
+        41.5511942
+      ],
+      [
+        -106.9118155,
+        41.5514466
+      ],
+      [
+        -106.9129945,
+        41.5522681
+      ],
+      [
+        -106.9130596,
+        41.5530104
+      ],
+      [
+        -106.9126205,
+        41.55413
+      ],
+      [
+        -106.912962,
+        41.5550488
+      ],
+      [
+        -106.9137767,
+        41.5557529
+      ],
+      [
+        -106.9170172374935,
+        41.556236131104
+      ]
+    ]
+  },
+  "direction": {
+    "method": "osm-original-river-way-order",
+    "parts": [
+      {
+        "wayId": "243748031",
+        "wayVersion": 48,
+        "fromNodeIndex": 85,
+        "toNodeIndex": 127
+      }
+    ],
+    "clip": {
+      "start": {
+        "segment": 0,
+        "fraction": 0.2678903001521838
+      },
+      "end": {
+        "segment": 41,
+        "fraction": 0.9894166748578053
+      }
+    }
+  },
+  "features": {
+    "display": true,
+    "landOverlay": false,
+    "distanceEstimate": false,
+    "remainingTime": false
+  },
+  "note": "Approximate North Platte River overview from Pick Bridge to Sanger upstream, using original OpenStreetMap river nodes. Pick Bridge and Sanger markers locate approximate access areas, not exact landings. Banks, bars and side channels are generalized; shore connections are not mapped. The river line is 3.1 mi; planning mileage remains 2.8 mi. This overview does not establish a safe channel, public bank access or a navigation route.",
+  "checks": {
+    "metrics": {
+      "routeMiles": 3.0663,
+      "endpointOffsetsMeters": [
+        58.1,
+        43.3
+      ],
+      "mileageDifferencePercent": 9.51,
+      "maxSegmentMeters": 274.9,
+      "vertices": 43
+    },
+    "issues": [
+      "mileage-difference-over-5-percent"
+    ]
+  },
+  "osmReview": {
+    "fullCourse": {
+      "file": "research/wyoming-short-current-osm-20261119/pick-bridge-to-sanger-upstream-full-review.json",
+      "sha256": "e1c15818bf06c404ce264d6d83a928183106edf639e3e29b16ad280458e019db"
+    },
+    "parts": [
+      {
+        "part": {
+          "wayId": "243748031",
+          "wayVersion": 48,
+          "fromNodeIndex": 85,
+          "toNodeIndex": 127
+        },
+        "reason": "Original versioned river nodes reviewed over the entire clipped course. Generalized bars and banks; source nodes retained and no invented shore connectors. Geographic display only.",
+        "imageryEvidence": [
+          {
+            "file": "research/wyoming-short-current-osm-20261119/imagery/pick-bridge-to-sanger-upstream-course-1.jpg",
+            "sha256": "905d5a9b39797128404d7396da4ccbadd648bd925df1448b82ab6705f5e6be19"
+          },
+          {
+            "file": "research/wyoming-short-current-osm-20261119/imagery/pick-bridge-to-sanger-upstream-course-2.jpg",
+            "sha256": "5e50004fb7f9b82e4e4a09791622b03df818c77799119d201ae41953f85ad0c7"
+          },
+          {
+            "file": "research/wyoming-short-current-osm-20261119/imagery/pick-bridge-to-sanger-upstream-course-3.jpg",
+            "sha256": "7f5c685a3a3fa4b13db23f1e1f2ad40f6323b6975b5c4e5c3256b799d6519d32"
+          },
+          {
+            "file": "research/wyoming-short-current-osm-20261119/imagery/pick-bridge-to-sanger-upstream-course-4.jpg",
+            "sha256": "bee51942a54970c601bbde6ef3d053ad85b55a10d77bff087a7949290076fd55"
+          },
+          {
+            "file": "research/wyoming-short-current-osm-20261119/imagery/pick-bridge-to-sanger-upstream-course-5.jpg",
+            "sha256": "51c61a5e28a67e6d42bd167c3e31bfc5897a81bf3e1f195fd832b97fe974134e"
+          },
+          {
+            "file": "research/wyoming-short-current-osm-20261119/imagery/pick-bridge-to-sanger-upstream-course-6.jpg",
+            "sha256": "50ad439534d7638d86d090e4b88ff6a07586f948672e1ea5ab9ccc33d87b07eb"
+          },
+          {
+            "file": "research/wyoming-short-current-osm-20261119/imagery/pick-bridge-to-sanger-upstream-course-7.jpg",
+            "sha256": "94c7de107814265d77e710c01dc0bb90dc5c4c91be58c69004aee84a1b885dfb"
+          },
+          {
+            "file": "research/wyoming-short-current-osm-20261119/imagery/pick-bridge-to-sanger-upstream-course-8.jpg",
+            "sha256": "95026c68cec3cb6b991a8721ed6fb5304bca8a6c64378384287a67f106ba4d23"
+          },
+          {
+            "file": "research/wyoming-short-current-osm-20261119/imagery/pick-bridge-to-sanger-upstream-putIn.jpg",
+            "sha256": "3685cceffa01799f95b275e489ccfe8a02c4c29ba07c2f854c729ea614faf98d"
+          },
+          {
+            "file": "research/wyoming-short-current-osm-20261119/imagery/pick-bridge-to-sanger-upstream-takeOut.jpg",
+            "sha256": "6fe57a48ef9eee1c6a258ddc312b9f4d67c8cc10f8520bc06cbc95123afa0614"
+          }
+        ]
+      }
+    ]
+  },
+  "review": {
+    "checkedOn": "2026-11-19",
+    "reviewer": "Float ETA full clipped OSM course, imagery and managing-agency endpoint-context review",
+    "evidenceFile": "research/wyoming-short-current-osm-20261119/decisions.json",
+    "fullCourse": {
+      "file": "research/wyoming-short-current-osm-20261119/pick-bridge-to-sanger-upstream-full-review.json",
+      "sha256": "e1c15818bf06c404ce264d6d83a928183106edf639e3e29b16ad280458e019db"
+    },
+    "note": "Display only. All access precision, planning mileage and timing retained."
+  },
+  "overviewReview": {
+    "signature": "879c7c70c9f06def6e62ae072838cf27ad7bb70572d9b7027fe31a8967120efc",
+    "acceptedIssues": {
+      "mileage-difference-over-5-percent": "Reviewed original 3.0663 mi geographic overview remains separate from 2.8 mi planning. No source distance or timing adoption."
+    },
+    "routeReview": null,
+    "note": "Approximate North Platte River overview from Pick Bridge to Sanger upstream, using original OpenStreetMap river nodes. Pick Bridge and Sanger markers locate approximate access areas, not exact landings. Banks, bars and side channels are generalized; shore connections are not mapped. The river line is 3.1 mi; planning mileage remains 2.8 mi. This overview does not establish a safe channel, public bank access or a navigation route.",
+    "connections": {
+      "putIn": {
+        "status": "not-mapped",
+        "note": "Retained agency facility or approximate access-area marker. Exact shoreline and usable approach not mapped."
+      },
+      "takeOut": {
+        "status": "not-mapped",
+        "note": "Retained agency facility or approximate access-area marker. Exact shoreline and usable approach not mapped."
+      }
+    }
+  }
+}

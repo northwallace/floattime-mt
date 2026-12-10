@@ -1,0 +1,240 @@
+{
+  "version": 1,
+  "state": "WY",
+  "riverId": "north-platte-gray-reef-casper",
+  "sectionId": "first-street-to-riverside-park",
+  "status": "reviewed",
+  "scope": "river-course-overview",
+  "source": {
+    "name": "OpenStreetMap original river ways",
+    "url": "https://api.openstreetmap.org/api/0.6/map?bbox=-106.355,42.842,-106.31,42.867",
+    "checkedOn": "2026-11-18",
+    "streamId": "North Platte River — Gray Reef to Casper and Glenrock",
+    "evidenceFile": "research/north-platte-casper-osm-courses-20261118/sources/osm.xml",
+    "sha256": "d4f6c0b235f344e08655ab7ba9a5e7b08d7c8104c3c6e783cc50c76402c5c196"
+  },
+  "license": {
+    "name": "ODbL 1.0",
+    "url": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "attribution": "© OpenStreetMap contributors",
+    "attributionUrl": "https://www.openstreetmap.org/copyright"
+  },
+  "putIn": {
+    "name": "First Street (North Platte)",
+    "lat": 42.85282485170826,
+    "lon": -106.33112159862392
+  },
+  "takeOut": {
+    "name": "Riverside Park (North Platte)",
+    "lat": 42.863402,
+    "lon": -106.315207
+  },
+  "catalogMiles": 1.5,
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        -106.33156679172124,
+        42.853036045219
+      ],
+      [
+        -106.3306966,
+        42.8540219
+      ],
+      [
+        -106.3299241,
+        42.8555634
+      ],
+      [
+        -106.3290658,
+        42.8564915
+      ],
+      [
+        -106.3274994,
+        42.8576712
+      ],
+      [
+        -106.3272419,
+        42.8584026
+      ],
+      [
+        -106.32736,
+        42.8595508
+      ],
+      [
+        -106.3279286,
+        42.8607226
+      ],
+      [
+        -106.3283792,
+        42.8622483
+      ],
+      [
+        -106.3283363,
+        42.8638211
+      ],
+      [
+        -106.3279822,
+        42.8644581
+      ],
+      [
+        -106.3271454,
+        42.8650557
+      ],
+      [
+        -106.3262763,
+        42.8651501
+      ],
+      [
+        -106.3251713,
+        42.8650479
+      ],
+      [
+        -106.3237873,
+        42.8650479
+      ],
+      [
+        -106.3230255,
+        42.8652838
+      ],
+      [
+        -106.3216737,
+        42.8653782
+      ],
+      [
+        -106.3206008,
+        42.8651186
+      ],
+      [
+        -106.3196459,
+        42.8647648
+      ],
+      [
+        -106.3187018,
+        42.8642851
+      ],
+      [
+        -106.3175645,
+        42.8639863
+      ],
+      [
+        -106.3165775,
+        42.8639391
+      ],
+      [
+        -106.3156226,
+        42.8638211
+      ],
+      [
+        -106.31507042358372,
+        42.86366981166827
+      ]
+    ]
+  },
+  "direction": {
+    "method": "osm-original-river-way-order",
+    "parts": [
+      {
+        "wayId": "407208029",
+        "wayVersion": 7,
+        "fromNodeIndex": 0,
+        "toNodeIndex": 185
+      }
+    ],
+    "clip": {
+      "start": {
+        "segment": 23,
+        "fraction": 0.07838199401814867
+      },
+      "end": {
+        "segment": 45,
+        "fraction": 0.5198911743453243
+      }
+    }
+  },
+  "features": {
+    "display": true,
+    "landOverlay": false,
+    "distanceEstimate": false,
+    "remainingTime": false
+  },
+  "note": "Approximate North Platte River course from original OpenStreetMap nodes. Bars, banks and channels may differ. Access markers identify facility areas; exact shoreline connections are not drawn. Planning distance and timing are unchanged.",
+  "checks": {
+    "metrics": {
+      "routeMiles": 1.5681,
+      "endpointOffsetsMeters": [
+        43.2,
+        31.8
+      ],
+      "mileageDifferencePercent": 4.54,
+      "maxSegmentMeters": 183.1,
+      "vertices": 24
+    },
+    "issues": []
+  },
+  "osmReview": {
+    "fullCourse": {
+      "file": "research/north-platte-casper-osm-courses-20261118/first-street-to-riverside-park-candidate/full-course-review.json",
+      "sha256": "1d16d88c69a9a243ea003fa7faf75a1da76bd4abb6578bfe776946d71d69ce28"
+    },
+    "parts": [
+      {
+        "part": {
+          "wayId": "407208029",
+          "wayVersion": 7,
+          "fromNodeIndex": 0,
+          "toNodeIndex": 185
+        },
+        "reason": "Original North Platte main-channel node order retained; all overlapping panels and endpoint contexts reviewed. No fabricated shoreline connection or side-channel substitution.",
+        "imageryEvidence": [
+          {
+            "file": "research/north-platte-casper-osm-courses-20261118/imagery/first-street-to-riverside-park-course-1.jpg",
+            "sha256": "81d547180d4a462d7c1dd68d5447d2fa1398792c831027ab6e3b45df89ce89db"
+          },
+          {
+            "file": "research/north-platte-casper-osm-courses-20261118/imagery/first-street-to-riverside-park-course-2.jpg",
+            "sha256": "b4b1c22280aa25e7bca2335fc1288478c29a8f967e2f205d1a85e73bea3a93e3"
+          },
+          {
+            "file": "research/north-platte-casper-osm-courses-20261118/imagery/first-street-to-riverside-park-course-3.jpg",
+            "sha256": "d224fa569305e5b3a8c354c0daf8d771ae410266aafe6b1f4dc48f8491713c50"
+          },
+          {
+            "file": "research/north-platte-casper-osm-courses-20261118/imagery/first-street-to-riverside-park-course-4.jpg",
+            "sha256": "26db154363aa627790ad9a5bdc4d5c2d54918503ad1e7702929dd7c6d85325fa"
+          },
+          {
+            "file": "research/north-platte-casper-osm-courses-20261118/imagery/first-street-to-riverside-park-putIn.jpg",
+            "sha256": "29b68047814b05c1213664ac7834690d54d220ef86de9193686732582027d60d"
+          },
+          {
+            "file": "research/north-platte-casper-osm-courses-20261118/imagery/first-street-to-riverside-park-takeOut.jpg",
+            "sha256": "10d9c8bd44983f262374501651e08a9e82abfb1f6893e27ea46c212b0086d9c6"
+          }
+        ]
+      }
+    ]
+  },
+  "review": {
+    "checkedOn": "2026-11-18",
+    "reviewer": "Float ETA full imagery and WGFD facility-source review",
+    "evidenceFile": "research/north-platte-casper-osm-courses-20261118/decisions.json",
+    "note": "All course and endpoint panels inspected. Approximate overview only; no field verification or timing approval."
+  },
+  "overviewReview": {
+    "signature": "326ec5daff70768498be121e49d2cb39dbd71a4f12aa475447e3d2005bf43146",
+    "acceptedIssues": {},
+    "routeReview": null,
+    "note": "Approximate North Platte River course from original OpenStreetMap nodes. Bars, banks and channels may differ. Access markers identify facility areas; exact shoreline connections are not drawn. Planning distance and timing are unchanged.",
+    "connections": {
+      "putIn": {
+        "status": "not-mapped",
+        "note": "Existing facility area retained; exact shoreline, walking and driving connections are not mapped."
+      },
+      "takeOut": {
+        "status": "not-mapped",
+        "note": "Existing facility area retained; exact shoreline, walking and driving connections are not mapped."
+      }
+    }
+  }
+}

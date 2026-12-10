@@ -1,0 +1,340 @@
+{
+  "id": "cossatot-river",
+  "state": "AR",
+  "name": "Cossatot River",
+  "timezone": "America/Chicago",
+  "lat": 34.3398375,
+  "lon": -94.2508688,
+  "blurb": "The Cossatot cuts through the Ouachita Mountains between Brushy Creek and Highway 278. The upper reach has rocky turns. Below Sandbar, six drops form Cossatot Falls. Rain can change the difficulty quickly.",
+  "gauge": "07340300",
+  "gaugeName": "Cossatot River near Vandervoort, AR",
+  "gaugeRelationship": "same-river-reference",
+  "refFlowCfs": null,
+  "refSpeedMph": null,
+  "gaugeContext": {
+    "status": "context-only",
+    "sourceName": "USGS · Cossatot River near Vandervoort",
+    "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-07340300/",
+    "checkedOn": "2026-11-28",
+    "note": "The Highway 246 gauge supplies flow context. The park’s whitewater guide uses stage in feet and discusses tributaries that enter downstream."
+  },
+  "timing": {
+    "mode": "unavailable",
+    "note": "A float-time calibration for this whitewater reach is unavailable."
+  },
+  "overviewHazardAreas": [
+    {
+      "name": "Ed Banks low-water bridge",
+      "lon": -94.25112035714658,
+      "lat": 34.340030360526875,
+      "radiusMeters": 100,
+      "sourceUrl": "https://www.arkansas.com/sites/default/files/2025-12/cossatotriver_2014pibweb.pdf"
+    },
+    {
+      "name": "Sandbar low-water bridge",
+      "lon": -94.23598674917527,
+      "lat": 34.32230799337996,
+      "radiusMeters": 100,
+      "sourceUrl": "https://www.arkansas.com/sites/default/files/2025-12/cossatotriver_2014pibweb.pdf"
+    },
+    {
+      "name": "Cossatot Falls",
+      "lon": -94.2269,
+      "lat": 34.3209,
+      "radiusMeters": 520,
+      "sourceUrl": "https://www.arkansas.com/sites/default/files/2025-12/cossatotriver_2014pibweb.pdf"
+    },
+    {
+      "name": "Devil’s Hollow Falls",
+      "lon": -94.20314,
+      "lat": 34.29812,
+      "radiusMeters": 250,
+      "sourceUrl": "https://www.arkansas.com/sites/default/files/2025-12/cossatotriver_2014pibweb.pdf"
+    },
+    {
+      "name": "Highway 278 concrete slab",
+      "lon": -94.1761,
+      "lat": 34.2959,
+      "radiusMeters": 65,
+      "sourceUrl": "https://www.arkansas.com/sites/default/files/2025-12/cossatotriver_2014pibweb.pdf"
+    }
+  ],
+  "sections": [
+    {
+      "id": "brushy-to-ed-banks",
+      "putIn": "Brushy Creek Access (Highway 246)",
+      "takeOut": "Ed Banks Bridge Access",
+      "putInAccessId": "acc-3264d09af5e4540ca3cc",
+      "takeOutAccessId": "acc-bebbed08f8615c48ac4f",
+      "miles": 3.2,
+      "difficulty": "Class II–III (varies with stage)",
+      "notes": "Use the Brushy Creek day-use area on the west side of the Highway 246 crossing. Check the bank approach on foot. Follow the park map to Ed Banks Bridge on Road 52000. Inspect the access area and the low-water crossing before launching.",
+      "notices": [
+        {
+          "title": "Low-water bridges and whitewater",
+          "text": "The park warns that the hydraulics at low-water bridges can pull boats or people into the openings. Check the park’s current conditions and scout structures from land.",
+          "sourceName": "Arkansas State Parks · Cossatot floater guide",
+          "sourceUrl": "https://www.arkansas.com/sites/default/files/2025-12/5e77db3f54c44ca91f583ef536aeab44_cossatotriverfloaterinformationbrochure.pdf",
+          "checkedOn": "2026-11-28"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "streamId": "Cossatot River",
+        "sourceName": "Float ETA · reviewed Cossatot River course",
+        "sourceUrl": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox",
+        "checkedOn": "2026-11-28",
+        "note": "Distance follows the mapped channel between access areas.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "brushy-to-highway278",
+          "parentSha256": "1f9d8a6afde8dd0051394d3be5a7ec0e7ddb7271c6b24a7030b39bc0219bdae8",
+          "interval": {
+            "start": {
+              "segment": 0,
+              "fraction": 0.9395357319246678
+            },
+            "end": {
+              "segment": 204,
+              "fraction": 0.5056139956350164
+            }
+          },
+          "measuredMiles": 3.186000375049478,
+          "reviewNote": "Section mileage follows the reviewed river bends and excludes shore approaches."
+        },
+        "putIn": {
+          "name": "Brushy Creek Access (Highway 246)",
+          "lat": 34.3791875,
+          "lon": -94.2364199,
+          "sourceLocation": "Brushy Creek Access (Highway 246)"
+        },
+        "takeOut": {
+          "name": "Ed Banks Bridge Access",
+          "lat": 34.3398375,
+          "lon": -94.2508688,
+          "sourceLocation": "Ed Banks Bridge Access"
+        }
+      }
+    },
+    {
+      "id": "brushy-to-sandbar",
+      "putIn": "Brushy Creek Access (Highway 246)",
+      "takeOut": "Sandbar Bridge Access",
+      "putInAccessId": "acc-3264d09af5e4540ca3cc",
+      "takeOutAccessId": "acc-119125ab315d51bdba6a",
+      "miles": 4.9,
+      "difficulty": "Whitewater; varies with stage",
+      "notes": "Use the Brushy Creek day-use area on the west side of the Highway 246 crossing. Check the bank approach on foot. Follow Road 52600 to the signed Sandbar access. Check the shore approach and the low-water bridge on foot.",
+      "notices": [
+        {
+          "title": "Low-water bridges and whitewater",
+          "text": "The park warns that the hydraulics at low-water bridges can pull boats or people into the openings. Check the park’s current conditions and scout structures from land.",
+          "sourceName": "Arkansas State Parks · Cossatot floater guide",
+          "sourceUrl": "https://www.arkansas.com/sites/default/files/2025-12/5e77db3f54c44ca91f583ef536aeab44_cossatotriverfloaterinformationbrochure.pdf",
+          "checkedOn": "2026-11-28"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "streamId": "Cossatot River",
+        "sourceName": "Float ETA · reviewed Cossatot River course",
+        "sourceUrl": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox",
+        "checkedOn": "2026-11-28",
+        "note": "Distance follows the mapped channel between access areas.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "brushy-to-highway278",
+          "parentSha256": "1f9d8a6afde8dd0051394d3be5a7ec0e7ddb7271c6b24a7030b39bc0219bdae8",
+          "interval": {
+            "start": {
+              "segment": 0,
+              "fraction": 0.9395357319246678
+            },
+            "end": {
+              "segment": 331,
+              "fraction": 0.5914675418705153
+            }
+          },
+          "measuredMiles": 4.9345048526123305,
+          "reviewNote": "Section mileage follows the reviewed river bends and excludes shore approaches."
+        },
+        "putIn": {
+          "name": "Brushy Creek Access (Highway 246)",
+          "lat": 34.3791875,
+          "lon": -94.2364199,
+          "sourceLocation": "Brushy Creek Access (Highway 246)"
+        },
+        "takeOut": {
+          "name": "Sandbar Bridge Access",
+          "lat": 34.3222486,
+          "lon": -94.2356364,
+          "sourceLocation": "Sandbar Bridge Access"
+        }
+      }
+    },
+    {
+      "id": "brushy-to-highway278",
+      "putIn": "Brushy Creek Access (Highway 246)",
+      "takeOut": "Highway 278 River Access",
+      "putInAccessId": "acc-3264d09af5e4540ca3cc",
+      "takeOutAccessId": "acc-910b960cf1285dbdbbb8",
+      "miles": 9.5,
+      "difficulty": "Class III–V at the falls (varies with stage)",
+      "notes": "Use the Brushy Creek day-use area on the west side of the Highway 246 crossing. Check the bank approach on foot. Use the state park visitor center on Highway 278. The Waterleaf Trail connects to river access. Check the take-out on foot before the trip, including the concrete slab downstream of the highway bridge. Includes Cossatot Falls and Devil’s Hollow Falls. The park describes six drops at Cossatot Falls.",
+      "notices": [
+        {
+          "title": "Low-water bridges and whitewater",
+          "text": "The park warns that the hydraulics at low-water bridges can pull boats or people into the openings. Check the park’s current conditions and scout structures from land.",
+          "sourceName": "Arkansas State Parks · Cossatot floater guide",
+          "sourceUrl": "https://www.arkansas.com/sites/default/files/2025-12/5e77db3f54c44ca91f583ef536aeab44_cossatotriverfloaterinformationbrochure.pdf",
+          "checkedOn": "2026-11-28"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "published-trip-length",
+        "miles": 9.5,
+        "streamId": "Cossatot River",
+        "sourceName": "Arkansas State Parks · river guide",
+        "sourceUrl": "https://www.arkansas.com/sites/default/files/2025-12/cossatotriver_2014pibweb.pdf",
+        "checkedOn": "2026-11-28",
+        "note": "The state park lists the trip length to the Highway 278 access.",
+        "putIn": {
+          "name": "Brushy Creek Access (Highway 246)",
+          "sourceLocation": "Hwy 246"
+        },
+        "takeOut": {
+          "name": "Highway 278 River Access",
+          "sourceLocation": "take out at U.S. 278"
+        }
+      }
+    },
+    {
+      "id": "ed-banks-to-sandbar",
+      "putIn": "Ed Banks Bridge Access",
+      "takeOut": "Sandbar Bridge Access",
+      "putInAccessId": "acc-bebbed08f8615c48ac4f",
+      "takeOutAccessId": "acc-119125ab315d51bdba6a",
+      "miles": 1.7,
+      "difficulty": "Whitewater; varies with stage",
+      "notes": "Follow the park map to Ed Banks Bridge on Road 52000. Inspect the access area and the low-water crossing before launching. Follow Road 52600 to the signed Sandbar access. Check the shore approach and the low-water bridge on foot.",
+      "notices": [
+        {
+          "title": "Low-water bridges and whitewater",
+          "text": "The park warns that the hydraulics at low-water bridges can pull boats or people into the openings. Check the park’s current conditions and scout structures from land.",
+          "sourceName": "Arkansas State Parks · Cossatot floater guide",
+          "sourceUrl": "https://www.arkansas.com/sites/default/files/2025-12/5e77db3f54c44ca91f583ef536aeab44_cossatotriverfloaterinformationbrochure.pdf",
+          "checkedOn": "2026-11-28"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "streamId": "Cossatot River",
+        "sourceName": "Float ETA · reviewed Cossatot River course",
+        "sourceUrl": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox",
+        "checkedOn": "2026-11-28",
+        "note": "Distance follows the mapped channel between access areas.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "parentSectionId": "brushy-to-highway278",
+          "parentSha256": "1f9d8a6afde8dd0051394d3be5a7ec0e7ddb7271c6b24a7030b39bc0219bdae8",
+          "interval": {
+            "start": {
+              "segment": 204,
+              "fraction": 0.5056139956350164
+            },
+            "end": {
+              "segment": 331,
+              "fraction": 0.5914675418705153
+            }
+          },
+          "measuredMiles": 1.7485044775628502,
+          "reviewNote": "Section mileage follows the reviewed river bends and excludes shore approaches."
+        },
+        "putIn": {
+          "name": "Ed Banks Bridge Access",
+          "lat": 34.3398375,
+          "lon": -94.2508688,
+          "sourceLocation": "Ed Banks Bridge Access"
+        },
+        "takeOut": {
+          "name": "Sandbar Bridge Access",
+          "lat": 34.3222486,
+          "lon": -94.2356364,
+          "sourceLocation": "Sandbar Bridge Access"
+        }
+      }
+    },
+    {
+      "id": "ed-banks-to-highway278",
+      "putIn": "Ed Banks Bridge Access",
+      "takeOut": "Highway 278 River Access",
+      "putInAccessId": "acc-bebbed08f8615c48ac4f",
+      "takeOutAccessId": "acc-910b960cf1285dbdbbb8",
+      "miles": 6,
+      "difficulty": "Class III–V at the falls (varies with stage)",
+      "notes": "Follow the park map to Ed Banks Bridge on Road 52000. Inspect the access area and the low-water crossing before launching. Use the state park visitor center on Highway 278. The Waterleaf Trail connects to river access. Check the take-out on foot before the trip, including the concrete slab downstream of the highway bridge. Includes Cossatot Falls and Devil’s Hollow Falls. The park describes six drops at Cossatot Falls.",
+      "notices": [
+        {
+          "title": "Low-water bridges and whitewater",
+          "text": "The park warns that the hydraulics at low-water bridges can pull boats or people into the openings. Check the park’s current conditions and scout structures from land.",
+          "sourceName": "Arkansas State Parks · Cossatot floater guide",
+          "sourceUrl": "https://www.arkansas.com/sites/default/files/2025-12/5e77db3f54c44ca91f583ef536aeab44_cossatotriverfloaterinformationbrochure.pdf",
+          "checkedOn": "2026-11-28"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "published-trip-length",
+        "miles": 6,
+        "streamId": "Cossatot River",
+        "sourceName": "Arkansas State Parks · river guide",
+        "sourceUrl": "https://www.arkansas.com/sites/default/files/2025-12/cossatotriver_2014pibweb.pdf",
+        "checkedOn": "2026-11-28",
+        "note": "The state park lists the trip length to the Highway 278 access.",
+        "putIn": {
+          "name": "Ed Banks Bridge Access",
+          "sourceLocation": "Ed Banks low water bridge"
+        },
+        "takeOut": {
+          "name": "Highway 278 River Access",
+          "sourceLocation": "take out at U.S. 278"
+        }
+      }
+    },
+    {
+      "id": "sandbar-to-highway278",
+      "putIn": "Sandbar Bridge Access",
+      "takeOut": "Highway 278 River Access",
+      "putInAccessId": "acc-119125ab315d51bdba6a",
+      "takeOutAccessId": "acc-910b960cf1285dbdbbb8",
+      "miles": 4.5,
+      "difficulty": "Class III–V at the falls (varies with stage)",
+      "notes": "Follow Road 52600 to the signed Sandbar access. Check the shore approach and the low-water bridge on foot. Use the state park visitor center on Highway 278. The Waterleaf Trail connects to river access. Check the take-out on foot before the trip, including the concrete slab downstream of the highway bridge. Includes Cossatot Falls and Devil’s Hollow Falls. The park describes six drops at Cossatot Falls.",
+      "notices": [
+        {
+          "title": "Low-water bridges and whitewater",
+          "text": "The park warns that the hydraulics at low-water bridges can pull boats or people into the openings. Check the park’s current conditions and scout structures from land.",
+          "sourceName": "Arkansas State Parks · Cossatot floater guide",
+          "sourceUrl": "https://www.arkansas.com/sites/default/files/2025-12/5e77db3f54c44ca91f583ef536aeab44_cossatotriverfloaterinformationbrochure.pdf",
+          "checkedOn": "2026-11-28"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "published-trip-length",
+        "miles": 4.5,
+        "streamId": "Cossatot River",
+        "sourceName": "Arkansas State Parks · river guide",
+        "sourceUrl": "https://www.arkansas.com/sites/default/files/2025-12/cossatotriver_2014pibweb.pdf",
+        "checkedOn": "2026-11-28",
+        "note": "The state park lists the trip length to the Highway 278 access.",
+        "putIn": {
+          "name": "Sandbar Bridge Access",
+          "sourceLocation": "Sandbar low water bridge"
+        },
+        "takeOut": {
+          "name": "Highway 278 River Access",
+          "sourceLocation": "take out at U.S. 278"
+        }
+      }
+    }
+  ]
+}

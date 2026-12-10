@@ -1,0 +1,154 @@
+{
+  "id": "green-river-mammoth-cave",
+  "state": "KY",
+  "name": "Green River — Mammoth Cave",
+  "lat": 37.18008770032383,
+  "lon": -86.11208844075189,
+  "timezone": "America/Chicago",
+  "gauge": "03309000",
+  "gaugeName": "Green River at Mammoth Cave, KY",
+  "gaugeRelationship": "representative",
+  "refFlowCfs": null,
+  "refSpeedMph": null,
+  "timing": {
+    "mode": "unavailable",
+    "note": "A reviewed speed/flow calibration has not been established. Access and guide information remain available."
+  },
+  "gaugeContext": {
+    "status": "context-only",
+    "note": "The park closure threshold uses gauge height in feet. Discharge alone cannot determine access.",
+    "sourceName": "National Park Service",
+    "sourceUrl": "https://www.nps.gov/maca/planyourvisit/river-safety-and-regulations.htm",
+    "checkedOn": "2026-11-25"
+  },
+  "blurb": "Paddle the Green River through Mammoth Cave National Park between Dennison Ferry, the Echo River paddle launch and Houchin Ferry. The park publishes travel times for the two shorter trips.",
+  "sections": [
+    {
+      "id": "dennison-to-green-river-ferry",
+      "putIn": "Dennison Ferry Canoe Launch",
+      "putInAccessId": "acc-e5683565168a52aba791",
+      "takeOut": "Green River Ferry Canoe and Kayak Launch",
+      "takeOutAccessId": "acc-87d7e377b8a25fe888db",
+      "miles": 7.6,
+      "difficulty": "Not rated",
+      "notes": "Use the signed canoe and kayak launches on the south bank.",
+      "distanceEvidence": {
+        "method": "published-trip-length",
+        "streamId": "Green River",
+        "miles": 7.6,
+        "putIn": {
+          "name": "Dennison Ferry Canoe Launch",
+          "sourceLocation": "Start of the named park itinerary"
+        },
+        "takeOut": {
+          "name": "Green River Ferry Canoe and Kayak Launch",
+          "sourceLocation": "End of the named park itinerary"
+        },
+        "sourceName": "Mammoth Cave National Park paddling guide",
+        "sourceUrl": "https://www.nps.gov/maca/planyourvisit/canoeing-kayaking-and-boating.htm",
+        "checkedOn": "2026-11-25",
+        "note": "Park trip distance between the two named access areas."
+      },
+      "guideTimes": [
+        {
+          "min": 2.5,
+          "max": 4,
+          "unit": "hours",
+          "conditions": "Park paddling estimate. Conditions and stops affect travel time.",
+          "sourceName": "Mammoth Cave National Park",
+          "sourceUrl": "https://www.nps.gov/maca/planyourvisit/canoeing-kayaking-and-boating.htm",
+          "checkedOn": "2026-11-25"
+        }
+      ],
+      "notices": [
+        {
+          "title": "Check the park river gauge",
+          "text": "The park closes river use at 20 feet or higher on its gauges. Wear a life jacket and check park conditions before departure. The park prohibits float tubes and pool rafts.",
+          "sourceName": "Mammoth Cave National Park",
+          "sourceUrl": "https://www.nps.gov/maca/planyourvisit/river-safety-and-regulations.htm",
+          "checkedOn": "2026-11-25"
+        },
+        {
+          "title": "Use the Echo River paddle launch",
+          "text": "Carry in or take out at the canoe and kayak ramp just upstream from the ferry on the south bank. Keep the vehicle ferry ramp clear.",
+          "sourceName": "Mammoth Cave National Park",
+          "sourceUrl": "https://www.nps.gov/maca/planyourvisit/river-safety-and-regulations.htm",
+          "checkedOn": "2026-11-25"
+        }
+      ]
+    },
+    {
+      "id": "green-river-ferry-to-houchin",
+      "putIn": "Green River Ferry Canoe and Kayak Launch",
+      "putInAccessId": "acc-87d7e377b8a25fe888db",
+      "takeOut": "Houchin Ferry Canoe Launch",
+      "takeOutAccessId": "acc-8f037c64f27851178b5d",
+      "miles": 12.4,
+      "difficulty": "Not rated",
+      "notes": "Use the signed canoe and kayak launches on the south bank.",
+      "distanceEvidence": {
+        "method": "published-trip-length",
+        "streamId": "Green River",
+        "miles": 12.4,
+        "putIn": {
+          "name": "Green River Ferry Canoe and Kayak Launch",
+          "sourceLocation": "Start of the named park itinerary"
+        },
+        "takeOut": {
+          "name": "Houchin Ferry Canoe Launch",
+          "sourceLocation": "End of the named park itinerary"
+        },
+        "sourceName": "Mammoth Cave National Park paddling guide",
+        "sourceUrl": "https://www.nps.gov/maca/planyourvisit/canoeing-kayaking-and-boating.htm",
+        "checkedOn": "2026-11-25",
+        "note": "Park trip distance between the two named access areas."
+      },
+      "guideTimes": [
+        {
+          "min": 4,
+          "max": 6,
+          "unit": "hours",
+          "conditions": "Park paddling estimate. Conditions and stops affect travel time.",
+          "sourceName": "Mammoth Cave National Park",
+          "sourceUrl": "https://www.nps.gov/maca/planyourvisit/canoeing-kayaking-and-boating.htm",
+          "checkedOn": "2026-11-25"
+        }
+      ],
+      "notices": [
+        {
+          "title": "Check the park river gauge",
+          "text": "The park closes river use at 20 feet or higher on its gauges. Wear a life jacket and check park conditions before departure. The park prohibits float tubes and pool rafts.",
+          "sourceName": "Mammoth Cave National Park",
+          "sourceUrl": "https://www.nps.gov/maca/planyourvisit/river-safety-and-regulations.htm",
+          "checkedOn": "2026-11-25"
+        },
+        {
+          "title": "Use the Echo River paddle launch",
+          "text": "Carry in or take out at the canoe and kayak ramp just upstream from the ferry on the south bank. Keep the vehicle ferry ramp clear.",
+          "sourceName": "Mammoth Cave National Park",
+          "sourceUrl": "https://www.nps.gov/maca/planyourvisit/river-safety-and-regulations.htm",
+          "checkedOn": "2026-11-25"
+        }
+      ]
+    },
+    {
+      "id": "dennison-to-houchin",
+      "putIn": "Dennison Ferry Canoe Launch",
+      "putInAccessId": "acc-e5683565168a52aba791",
+      "takeOut": "Houchin Ferry Canoe Launch",
+      "takeOutAccessId": "acc-8f037c64f27851178b5d",
+      "miles": 20,
+      "difficulty": "Not rated",
+      "notes": "This trip combines the two park itineraries at Green River Ferry. Allow time for both legs and arrange the Houchin Ferry shuttle before launching. The 20-mile planning distance adds the park’s 7.6-mile and 12.4-mile trips.",
+      "notices": [
+        {
+          "title": "Check the park river gauge",
+          "text": "The park closes river use at 20 feet or higher on its gauges. Wear a life jacket and check park conditions before departure. The park prohibits float tubes and pool rafts.",
+          "sourceName": "Mammoth Cave National Park",
+          "sourceUrl": "https://www.nps.gov/maca/planyourvisit/river-safety-and-regulations.htm",
+          "checkedOn": "2026-11-25"
+        }
+      ]
+    }
+  ]
+}

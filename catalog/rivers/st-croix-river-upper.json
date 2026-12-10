@@ -188,7 +188,7 @@
       "putIn": "Norway Point Landing (St. Croix NSR)",
       "takeOut": "Fox Landing (St. Croix NSR)",
       "miles": 4.7,
-      "difficulty": "Not rated (no agency rating found)",
+      "difficulty": "Class I–II (NPS corridor guidance)",
       "notes": "Markers identify agency-listed access; the map states whether a landing or an approximate facility area has been reviewed. Mileage follows the agency river-mile information cited in the research. Difficulty has not been independently rated for every section. Check current conditions, hazards and access with the managing agency before paddling.",
       "putInAccessId": "acc-ae010195334652239339",
       "takeOutAccessId": "acc-0212886c6a40590ea061",
@@ -199,6 +199,13 @@
           "sourceName": "NPS St. Croix NSR — river map 7",
           "sourceUrl": "https://www.nps.gov/sacn/planyourvisit/upload/Section-7_St-Croix_Highway-70-to-Highway-8_2024_508.pdf",
           "checkedOn": "2026-10-30"
+        },
+        {
+          "title": "Rapids before Fox Landing",
+          "text": "NPS describes Class I and II rapids downstream of Nelsons Landing. Stay on the main St. Croix channel to reach Fox Landing; the Kettle River Slough route misses it. The dotted line shows general river context, not a line through rapids. Scout current conditions and landings.",
+          "sourceName": "National Park Service — St. Croix River corridor guidance and Map 6",
+          "sourceUrl": "https://www.nps.gov/sacn/planyourvisit/nelsonssoderbeck.htm",
+          "checkedOn": "2026-11-21"
         }
       ]
     },
@@ -262,51 +269,63 @@
     {
       "id": "raspberry-landing-to-rush-city-ferry-landing",
       "putIn": "Raspberry Landing",
-      "takeOut": "Rush City Ferry Landing",
-      "miles": 7.5,
+      "takeOut": "County Road O Landing (WI)",
+      "miles": 7.9,
       "difficulty": "Not rated (no agency rating found)",
-      "notes": "Markers identify agency-listed access; the map states whether a landing or an approximate facility area has been reviewed. Mileage is preliminary, measured along USGS river geometry; it is not a surveyed paddling route. Difficulty has not been independently rated for every section. Check current conditions, hazards and access with the managing agency before paddling.",
+      "notes": "The park guide describes rapids near Stevens Creek and irregular currents at Old Railroad Bridge Landing. Take out on river left at County Road O on the Wisconsin bank.",
       "putInAccessId": "acc-4188a91ea8eb50d58877",
       "takeOutAccessId": "acc-b588cb71dfd056dfbc1c",
       "notices": [
         {
+          "title": "Wisconsin landings",
+          "text": "County Road O Landing and Sunrise Ferry Landing are on the Wisconsin bank, river left facing downstream. Minnesota has a separate landing across from each one.",
+          "sourceName": "National Park Service · St. Croix River Map 7",
+          "sourceUrl": "https://www.nps.gov/sacn/planyourvisit/upload/Section-7_St-Croix_Highway-70-to-Highway-8_2024_508.pdf",
+          "checkedOn": "2026-11-28"
+        },
+        {
           "title": "Portage information",
           "text": "St. Croix Falls / Taylors Falls hydroelectric dam: NPS river map: \"There is a 3.1 mile portage around the dam … through Taylors Falls, Minnesota.\" The upper and lower St. Croix reaches are separate catalog rivers; no section crosses the dam.",
           "sourceName": "NPS St. Croix NSR — river map 7",
           "sourceUrl": "https://www.nps.gov/sacn/planyourvisit/upload/Section-7_St-Croix_Highway-70-to-Highway-8_2024_508.pdf",
           "checkedOn": "2026-10-30"
         }
-      ]
+      ],
+      "distanceEvidence": {
+        "method": "published-trip-length",
+        "sourceName": "National Park Service · St. Croix paddling guide, distance chart on page 2",
+        "sourceUrl": "https://www.nps.gov/sacn/planyourvisit/upload/lower-st-croix-pg-final.pdf",
+        "checkedOn": "2026-11-28",
+        "streamId": "Saint Croix River",
+        "miles": 7.9,
+        "note": "Agency trip length between the named landings on the St. Croix.",
+        "putIn": {
+          "name": "Raspberry Landing",
+          "sourceLocation": "Raspberry Landing"
+        },
+        "takeOut": {
+          "name": "County Road O Landing (WI)",
+          "sourceLocation": "County Road O Landing"
+        }
+      }
     },
     {
       "id": "rush-city-ferry-landing-to-sunrise-landing",
-      "putIn": "Rush City Ferry Landing",
-      "takeOut": "Sunrise Landing",
-      "miles": 8.7,
+      "putIn": "County Road O Landing (WI)",
+      "takeOut": "Sunrise Ferry Landing (WI)",
+      "miles": 8.6,
       "difficulty": "Not rated (no agency rating found)",
-      "notes": "Markers identify agency-listed access; the map states whether a landing or an approximate facility area has been reviewed. Mileage is preliminary, measured along USGS river geometry; it is not a surveyed paddling route. Difficulty has not been independently rated for every section. Check current conditions, hazards and access with the managing agency before paddling.",
+      "notes": "Use the two Wisconsin ramps. Look for Sunrise Ferry on river left as the river turns east. The park map marks rapids along this section. Channels around islands and sandbars vary with water level.",
       "putInAccessId": "acc-b588cb71dfd056dfbc1c",
       "takeOutAccessId": "acc-838810cc1e81552f91d6",
       "notices": [
         {
-          "title": "Portage information",
-          "text": "St. Croix Falls / Taylors Falls hydroelectric dam: NPS river map: \"There is a 3.1 mile portage around the dam … through Taylors Falls, Minnesota.\" The upper and lower St. Croix reaches are separate catalog rivers; no section crosses the dam.",
-          "sourceName": "NPS St. Croix NSR — river map 7",
+          "title": "Wisconsin landings",
+          "text": "County Road O Landing and Sunrise Ferry Landing are on the Wisconsin bank, river left facing downstream. Minnesota has a separate landing across from each one.",
+          "sourceName": "National Park Service · St. Croix River Map 7",
           "sourceUrl": "https://www.nps.gov/sacn/planyourvisit/upload/Section-7_St-Croix_Highway-70-to-Highway-8_2024_508.pdf",
-          "checkedOn": "2026-10-30"
-        }
-      ]
-    },
-    {
-      "id": "sunrise-landing-to-saint-croix-river-access-town-of-eureka",
-      "putIn": "Sunrise Landing",
-      "takeOut": "Saint Croix River Access — Town of Eureka",
-      "miles": 8.0,
-      "difficulty": "Not rated (no agency rating found)",
-      "notes": "Markers identify agency-listed access; the map states whether a landing or an approximate facility area has been reviewed. Mileage is preliminary, measured along USGS river geometry; it is not a surveyed paddling route. Difficulty has not been independently rated for every section. Check current conditions, hazards and access with the managing agency before paddling.",
-      "putInAccessId": "acc-838810cc1e81552f91d6",
-      "takeOutAccessId": "acc-1a5de2eb42a659bc96fe",
-      "notices": [
+          "checkedOn": "2026-11-28"
+        },
         {
           "title": "Portage information",
           "text": "St. Croix Falls / Taylors Falls hydroelectric dam: NPS river map: \"There is a 3.1 mile portage around the dam … through Taylors Falls, Minnesota.\" The upper and lower St. Croix reaches are separate catalog rivers; no section crosses the dam.",
@@ -314,7 +333,67 @@
           "sourceUrl": "https://www.nps.gov/sacn/planyourvisit/upload/Section-7_St-Croix_Highway-70-to-Highway-8_2024_508.pdf",
           "checkedOn": "2026-10-30"
         }
-      ]
+      ],
+      "distanceEvidence": {
+        "method": "published-trip-length",
+        "sourceName": "National Park Service · St. Croix paddling guide, distance chart on page 2",
+        "sourceUrl": "https://www.nps.gov/sacn/planyourvisit/upload/lower-st-croix-pg-final.pdf",
+        "checkedOn": "2026-11-28",
+        "streamId": "Saint Croix River",
+        "miles": 8.6,
+        "note": "Agency trip length between the named landings on the St. Croix.",
+        "putIn": {
+          "name": "County Road O Landing (WI)",
+          "sourceLocation": "County Road O Landing"
+        },
+        "takeOut": {
+          "name": "Sunrise Ferry Landing (WI)",
+          "sourceLocation": "Sunrise Ferry Landing (WI)"
+        }
+      }
+    },
+    {
+      "id": "sunrise-landing-to-saint-croix-river-access-town-of-eureka",
+      "putIn": "Sunrise Ferry Landing (WI)",
+      "takeOut": "Saint Croix River Access — Town of Eureka",
+      "miles": 8.0,
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "Start at Sunrise Ferry on the Wisconsin bank. At the historic Nevers Dam site, the river narrows and the park guide warns of turbulence. The take-out marker shows the Wisconsin facility area. Locate the signed landing on arrival.",
+      "putInAccessId": "acc-838810cc1e81552f91d6",
+      "takeOutAccessId": "acc-1a5de2eb42a659bc96fe",
+      "notices": [
+        {
+          "title": "Wisconsin landings",
+          "text": "County Road O Landing and Sunrise Ferry Landing are on the Wisconsin bank, river left facing downstream. Minnesota has a separate landing across from each one.",
+          "sourceName": "National Park Service · St. Croix River Map 7",
+          "sourceUrl": "https://www.nps.gov/sacn/planyourvisit/upload/Section-7_St-Croix_Highway-70-to-Highway-8_2024_508.pdf",
+          "checkedOn": "2026-11-28"
+        },
+        {
+          "title": "Portage information",
+          "text": "St. Croix Falls / Taylors Falls hydroelectric dam: NPS river map: \"There is a 3.1 mile portage around the dam … through Taylors Falls, Minnesota.\" The upper and lower St. Croix reaches are separate catalog rivers; no section crosses the dam.",
+          "sourceName": "NPS St. Croix NSR — river map 7",
+          "sourceUrl": "https://www.nps.gov/sacn/planyourvisit/upload/Section-7_St-Croix_Highway-70-to-Highway-8_2024_508.pdf",
+          "checkedOn": "2026-10-30"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "published-trip-length",
+        "sourceName": "National Park Service · St. Croix paddling guide, distance chart on page 2",
+        "sourceUrl": "https://www.nps.gov/sacn/planyourvisit/upload/lower-st-croix-pg-final.pdf",
+        "checkedOn": "2026-11-28",
+        "streamId": "Saint Croix River",
+        "miles": 8.0,
+        "note": "Agency trip length between the named landings on the St. Croix.",
+        "putIn": {
+          "name": "Sunrise Ferry Landing (WI)",
+          "sourceLocation": "Sunrise Ferry Landing (WI)"
+        },
+        "takeOut": {
+          "name": "Saint Croix River Access — Town of Eureka",
+          "sourceLocation": "Nevers Dam Landing"
+        }
+      }
     },
     {
       "id": "saint-croix-river-access-town-of-eureka-to-spangler-s-landing",
@@ -353,6 +432,114 @@
           "checkedOn": "2026-10-30"
         }
       ]
+    },
+    {
+      "id": "raspberry-to-sunrise-ferry",
+      "putIn": "Raspberry Landing",
+      "putInAccessId": "acc-4188a91ea8eb50d58877",
+      "takeOut": "Sunrise Ferry Landing (WI)",
+      "takeOutAccessId": "acc-838810cc1e81552f91d6",
+      "miles": 16.5,
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "Float past Stevens Creek and County Road O. Take out at Sunrise Ferry, on river left in Wisconsin.",
+      "notices": [
+        {
+          "title": "Wisconsin landings",
+          "text": "County Road O Landing and Sunrise Ferry Landing are on the Wisconsin bank, river left facing downstream. Minnesota has a separate landing across from each one.",
+          "sourceName": "National Park Service · St. Croix River Map 7",
+          "sourceUrl": "https://www.nps.gov/sacn/planyourvisit/upload/Section-7_St-Croix_Highway-70-to-Highway-8_2024_508.pdf",
+          "checkedOn": "2026-11-28"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "published-trip-length",
+        "sourceName": "National Park Service · St. Croix paddling guide, distance chart on page 2",
+        "sourceUrl": "https://www.nps.gov/sacn/planyourvisit/upload/lower-st-croix-pg-final.pdf",
+        "checkedOn": "2026-11-28",
+        "streamId": "Saint Croix River",
+        "miles": 16.5,
+        "note": "Agency trip length between the named landings on the St. Croix.",
+        "putIn": {
+          "name": "Raspberry Landing",
+          "sourceLocation": "Raspberry Landing"
+        },
+        "takeOut": {
+          "name": "Sunrise Ferry Landing (WI)",
+          "sourceLocation": "Sunrise Ferry Landing (WI)"
+        }
+      }
+    },
+    {
+      "id": "county-road-o-to-nevers-dam",
+      "putIn": "County Road O Landing (WI)",
+      "putInAccessId": "acc-b588cb71dfd056dfbc1c",
+      "takeOut": "Saint Croix River Access — Town of Eureka",
+      "takeOutAccessId": "acc-1a5de2eb42a659bc96fe",
+      "miles": 16.6,
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "Launch at County Road O in Wisconsin and pass Sunrise Ferry. The park guide warns of turbulent water at the old Nevers Dam site. The Wisconsin take-out marker shows the facility area.",
+      "notices": [
+        {
+          "title": "Wisconsin landings",
+          "text": "County Road O Landing and Sunrise Ferry Landing are on the Wisconsin bank, river left facing downstream. Minnesota has a separate landing across from each one.",
+          "sourceName": "National Park Service · St. Croix River Map 7",
+          "sourceUrl": "https://www.nps.gov/sacn/planyourvisit/upload/Section-7_St-Croix_Highway-70-to-Highway-8_2024_508.pdf",
+          "checkedOn": "2026-11-28"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "published-trip-length",
+        "sourceName": "National Park Service · St. Croix paddling guide, distance chart on page 2",
+        "sourceUrl": "https://www.nps.gov/sacn/planyourvisit/upload/lower-st-croix-pg-final.pdf",
+        "checkedOn": "2026-11-28",
+        "streamId": "Saint Croix River",
+        "miles": 16.6,
+        "note": "Agency trip length between the named landings on the St. Croix.",
+        "putIn": {
+          "name": "County Road O Landing (WI)",
+          "sourceLocation": "County Road O Landing"
+        },
+        "takeOut": {
+          "name": "Saint Croix River Access — Town of Eureka",
+          "sourceLocation": "Nevers Dam Landing"
+        }
+      }
+    },
+    {
+      "id": "raspberry-to-nevers-dam",
+      "putIn": "Raspberry Landing",
+      "putInAccessId": "acc-4188a91ea8eb50d58877",
+      "takeOut": "Saint Croix River Access — Town of Eureka",
+      "takeOutAccessId": "acc-1a5de2eb42a659bc96fe",
+      "miles": 24.5,
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "Float past Stevens Creek, County Road O and Sunrise Ferry to the historic Nevers Dam site. Expect variable shallows and rapids. Confirm the signed Wisconsin take-out during your shuttle.",
+      "notices": [
+        {
+          "title": "Wisconsin landings",
+          "text": "County Road O Landing and Sunrise Ferry Landing are on the Wisconsin bank, river left facing downstream. Minnesota has a separate landing across from each one.",
+          "sourceName": "National Park Service · St. Croix River Map 7",
+          "sourceUrl": "https://www.nps.gov/sacn/planyourvisit/upload/Section-7_St-Croix_Highway-70-to-Highway-8_2024_508.pdf",
+          "checkedOn": "2026-11-28"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "published-trip-length",
+        "sourceName": "National Park Service · St. Croix paddling guide, distance chart on page 2",
+        "sourceUrl": "https://www.nps.gov/sacn/planyourvisit/upload/lower-st-croix-pg-final.pdf",
+        "checkedOn": "2026-11-28",
+        "streamId": "Saint Croix River",
+        "miles": 24.5,
+        "note": "Agency trip length between the named landings on the St. Croix.",
+        "putIn": {
+          "name": "Raspberry Landing",
+          "sourceLocation": "Raspberry Landing"
+        },
+        "takeOut": {
+          "name": "Saint Croix River Access — Town of Eureka",
+          "sourceLocation": "Nevers Dam Landing"
+        }
+      }
     }
   ],
   "gaugeRelationship": "representative"

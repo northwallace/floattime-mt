@@ -108,6 +108,61 @@
       "notes": "Markers identify agency-listed access; the map states whether a landing or an approximate facility area has been reviewed. Mileage is preliminary, measured along USGS river geometry; it is not a surveyed paddling route. Difficulty has not been independently rated for every section. Check current conditions, hazards and access with the managing agency before paddling.",
       "putInAccessId": "acc-c98a2aac8a495e9e9eca",
       "takeOutAccessId": "acc-73f3783c4f675dcd828c"
+    },
+    {
+      "id": "apple-river-park-to-riverdale-flowage",
+      "putIn": "Apple River Canoe Landing — Town of Star Prairie #2470",
+      "takeOut": "Riverdale Flowage",
+      "putInAccessId": "acc-ac1dcda789fc5e9da534",
+      "takeOutAccessId": "acc-73f3783c4f675dcd828c",
+      "miles": 8.5,
+      "difficulty": "Not rated",
+      "notes": "Start at the county park carry-in near County Road H. Continue past the intermediate canoe landing to the Riverdale Flowage access. Arrange a shuttle and check conditions at the take-out before launching.",
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "sourceName": "Float ETA · reviewed Apple River courses",
+        "sourceUrl": "https://www.sccwi.gov/339/Apple-River-Park",
+        "checkedOn": "2026-11-28",
+        "streamId": "Apple River",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "components": [
+            {
+              "sectionId": "apple-river-canoe-landing-town-of-star-prairie-2470-to-apple-river-canoe-landing-town-of-star-prairie-2469",
+              "sha256": "cbb5ba8e7d3c80c6a7cc0def3b1ccd3243cf762c9221be1120d4c977ec02b03d"
+            },
+            {
+              "sectionId": "apple-river-canoe-landing-town-of-star-prairie-2469-to-riverdale-flowage",
+              "sha256": "026b926952af786dc269f6c50362446b154bceaf7fafcc832a08e219ef2e6f14"
+            }
+          ],
+          "measuredMiles": 8.499662455457237,
+          "reviewNote": "The two independently reviewed downstream lines meet at the intermediate water station opposite the carry-in."
+        },
+        "note": "Mileage follows the joined river courses through the intermediate carry-in area.",
+        "putIn": {
+          "name": "Apple River Canoe Landing — Town of Star Prairie #2470",
+          "lat": 45.19172398519577,
+          "lon": -92.55596748808128,
+          "sourceLocation": "Apple River Canoe Landing — Town of Star Prairie #2470"
+        },
+        "takeOut": {
+          "name": "Riverdale Flowage",
+          "lat": 45.14093303865562,
+          "lon": -92.6361440389165,
+          "sourceLocation": "Riverdale Flowage"
+        }
+      }
+    },
+    {
+      "id": "north-park-canoe-launch-to-birch-street",
+      "putIn": "North Park Canoe Launch",
+      "takeOut": "Birch Street Boat Ramp",
+      "putInAccessId": "acc-0257d18e93d55a0493ea",
+      "takeOutAccessId": "acc-19dd6ad63aef5001a32d",
+      "miles": 0.6,
+      "difficulty": "Not rated",
+      "notes": "Launch at the North Park carry-in. Paddle around the wooded point and south across the flowage to the ramp at the end of Birch Street. The mapped course measures about 0.6 mile. Wind and your crossing line affect the trip. Take out before Amery Dam."
     }
   ],
   "gaugeRelationship": "representative"

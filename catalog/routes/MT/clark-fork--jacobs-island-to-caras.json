@@ -1,0 +1,171 @@
+{
+  "version": 1,
+  "state": "MT",
+  "riverId": "clark-fork",
+  "sectionId": "jacobs-island-to-caras",
+  "status": "reviewed",
+  "scope": "river-course-overview",
+  "source": {
+    "kind": "reviewed-section-interval",
+    "name": "Float ETA reviewed downtown Clark Fork course",
+    "url": "https://api.openstreetmap.org/api/0.6/way/150549179/full",
+    "checkedOn": "2026-11-28",
+    "streamId": "Clark Fork River (Missoula)",
+    "evidenceFile": "research/clark-fork-silver-park-20261125/november-28/local-maps/jacobs-island-to-caras/parent.json",
+    "sha256": "2f6c78e684eb47c9051402b092183c74a495695c299c69ef1dec6f5dd0866230"
+  },
+  "direction": {
+    "method": "reviewed-section-interval",
+    "clip": {
+      "start": {
+        "segment": 0,
+        "fraction": 0.0
+      },
+      "end": {
+        "segment": 9,
+        "fraction": 0.8772940715626834
+      }
+    }
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        -113.98364346101873,
+        46.867231675994404
+      ],
+      [
+        -113.9841197,
+        46.8672689
+      ],
+      [
+        -113.9852943,
+        46.8671647
+      ],
+      [
+        -113.9854589,
+        46.8671528
+      ],
+      [
+        -113.9860324,
+        46.8670526
+      ],
+      [
+        -113.9890979,
+        46.8668875
+      ],
+      [
+        -113.9922522,
+        46.8669021
+      ],
+      [
+        -113.9944011,
+        46.8670095
+      ],
+      [
+        -113.9956311,
+        46.8673913
+      ],
+      [
+        -113.9960817,
+        46.8676476
+      ],
+      [
+        -113.99746589458611,
+        46.868435059158635
+      ]
+    ]
+  },
+  "catalogMiles": 0.7,
+  "features": {
+    "display": true,
+    "landOverlay": true,
+    "distanceEstimate": false,
+    "remainingTime": false
+  },
+  "license": {
+    "name": "ODbL 1.0",
+    "url": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "attribution": "© OpenStreetMap contributors",
+    "attributionUrl": "https://www.openstreetmap.org/copyright"
+  },
+  "putIn": {
+    "name": "Jacobs Island walk-in",
+    "lon": -113.98368049064405,
+    "lat": 46.86701022645369
+  },
+  "takeOut": {
+    "name": "Caras Park",
+    "lon": -113.9969,
+    "lat": 46.8689
+  },
+  "review": {
+    "checkedOn": "2026-11-28",
+    "reviewer": "Float ETA local aerial review",
+    "fullCourse": {
+      "file": "research/clark-fork-silver-park-20261125/november-28/local-maps/jacobs-island-to-caras/full-course-review.json",
+      "sha256": "9ccd7f99b46828c276157a64b45fa1a3887a26cc01e82f8842200476010aa110"
+    },
+    "note": "Compared the main channel, park ownership and access areas with two imagery dates."
+  },
+  "landEvidence": {
+    "kind": "riverfront-areas",
+    "file": "research/clark-fork-silver-park-20261125/november-28/local-maps/jacobs-island-to-caras/riverfront.geojson",
+    "sha256": "89a58a20694d953871d3772c8d4f32cf0a9747bbb423188331fa0ca17fdb4858",
+    "sourceName": "City of Missoula GIS · city-owned parkland",
+    "url": "https://services.arcgis.com/HfwHS0BxZBQ1E5DY/arcgis/rest/services/Parkland_mso/FeatureServer/0",
+    "checkedOn": "2026-11-28",
+    "routeSha256": "cdbd82c645ead7846f0e315c73d734abf0d3fcd90c3e37c6a42d822df1c16392",
+    "corridorMeters": 100,
+    "inputs": [
+      {
+        "file": "research/clark-fork-silver-park-20261125/parkland-0.geojson",
+        "sha256": "abf290c66f916a2423f8093c609ed0b87815a8eaf8b0b21f44818839bb4e31d1"
+      },
+      {
+        "file": "research/clark-fork-silver-park-20261125/city-gis-inputs.json",
+        "sha256": "329528f61a58faf5975b24b544d4adccd0ec682a4dc3e0c4e7271503184b240b"
+      },
+      {
+        "file": "research/clark-fork-silver-park-20261125/november-28/bank-review/ribbon-candidates.json",
+        "sha256": "566d9aafefb3ac5911a6664940d12bae5df19957cb1d4fbc403d7b4a1fb0f20e"
+      },
+      {
+        "file": "research/clark-fork-silver-park-20261125/november-28/bank-review/candidates.json",
+        "sha256": "c85f49f07e970b0f7e4c5940bd14744f437f225344b70013f0edea471819aa37"
+      }
+    ],
+    "reviewFile": "research/clark-fork-silver-park-20261125/november-28/local-maps/jacobs-island-to-caras/bank-review.json",
+    "reviewSha256": "8b39db314a0d3cbe6f7068a000daa0df3cf2eaa4fec00335ca9173f967d9bbbc"
+  },
+  "note": "The dotted line follows the Clark Fork through downtown. Pins show approximate access areas. Scout Brennan’s Wave and use designated river access. Shading shows city-owned banks. © OpenStreetMap contributors.",
+  "checks": {
+    "metrics": {
+      "routeMiles": 0.687,
+      "endpointOffsetsMeters": [
+        24.8,
+        67.3
+      ],
+      "mileageDifferencePercent": 1.86,
+      "maxSegmentMeters": 239.8,
+      "vertices": 11
+    },
+    "issues": []
+  },
+  "overviewReview": {
+    "signature": "dfd225655391374852f4846d4ebc37a0cddedd98778198658647dd23ac17b14e",
+    "acceptedIssues": {},
+    "note": "The dotted line follows the Clark Fork through downtown. Pins show approximate access areas. Scout Brennan’s Wave and use designated river access. Shading shows city-owned banks. © OpenStreetMap contributors.",
+    "routeReview": null,
+    "connections": {
+      "putIn": {
+        "status": "not-mapped",
+        "note": "Use the designated park access. The marker identifies the approximate facility area."
+      },
+      "takeOut": {
+        "status": "not-mapped",
+        "note": "Use the designated park access. The marker identifies the approximate facility area."
+      }
+    }
+  }
+}

@@ -1,6 +1,6 @@
 {
   "id": "saline-river",
-  "name": "Saline River — Peeler Bend Boat Ramp to Jenkins Ferry Boat Ramp",
+  "name": "Saline River — Moore Ford to Jenkins Ferry",
   "gauge": "07363000",
   "gaugeName": "Saline River at Benton, AR (USGS 07363000)",
   "lat": 34.58523,
@@ -15,6 +15,47 @@
     "note": "A reviewed speed/flow calibration has not been established. Access and guide information remain available."
   },
   "sections": [
+    {
+      "id": "moore-ford-to-tony-kelly-ford",
+      "putIn": "Moore Ford Access",
+      "putInAccessId": "acc-5bc2fe6717475434b069",
+      "takeOut": "Tony Kelly Ford Access",
+      "takeOutAccessId": "acc-f2d7e7b643265dbe99b1",
+      "miles": 1.8,
+      "difficulty": "Not rated",
+      "notes": "Start on the Alum Fork at Moore Ford. Gravel bars change with river level. Arrange pickup ahead of time at Tony Kelly Ford, where parking is limited."
+    },
+    {
+      "id": "tony-kelly-ford-to-peeler-bend",
+      "putIn": "Tony Kelly Ford Access",
+      "putInAccessId": "acc-f2d7e7b643265dbe99b1",
+      "takeOut": "Peeler Bend Boat Ramp",
+      "takeOutAccessId": "acc-6a93671089a05dd5a6a4",
+      "miles": 4.4,
+      "difficulty": "Not rated",
+      "notes": "This Alum Fork section ends at the Peeler Bend ramp. Leave vehicles in designated parking and use signed access at the fords."
+    },
+    {
+      "id": "moore-ford-to-peeler-bend",
+      "putIn": "Moore Ford Access",
+      "putInAccessId": "acc-5bc2fe6717475434b069",
+      "takeOut": "Peeler Bend Boat Ramp",
+      "takeOutAccessId": "acc-6a93671089a05dd5a6a4",
+      "miles": 6.2,
+      "difficulty": "Not rated",
+      "notes": "Pass Tony Kelly Ford on the way to Peeler Bend. The distance combines the two legs on the AGFC water trail map. Most surrounding land is private.",
+      "guideTimes": [
+        {
+          "min": 3,
+          "max": 4,
+          "unit": "hours",
+          "conditions": "AGFC lists this historical guide time specifically for very high water at the Benton gauge, 5.6–6 feet, for experienced paddlers. It does not give a normal-flow trip time for this combined stretch.",
+          "sourceName": "Arkansas Game and Fish Commission — Saline River Water Trail",
+          "sourceUrl": "https://www.agfc.com/things-to-do/water-trails/saline-river-water-trail/",
+          "checkedOn": "2026-11-24"
+        }
+      ]
+    },
     {
       "id": "peeler-bend-boat-ramp-to-lyle-park-boat-ramp",
       "putIn": "Peeler Bend Boat Ramp",
@@ -100,11 +141,65 @@
       "id": "highway-270-boat-ramp-to-jenkins-ferry-boat-ramp",
       "putIn": "Highway 270 Boat Ramp",
       "takeOut": "Jenkins Ferry Boat Ramp",
-      "miles": 16.5,
+      "miles": 17.1,
       "difficulty": "Not rated (no agency rating found)",
-      "notes": "Put-in Highway 270 Boat Ramp: exact agency access pin. Take-out Jenkins Ferry Boat Ramp: exact agency access pin. Arkansas law: no glass containers in canoes, kayaks or tubes; keep food and drink in sealed containers, carry a closable trash bag affixed to the boat and use floating drink holders; children 12 and under wear life jackets. Banks and gravel bars beside private land may be private — use public accesses. Mileage: preliminary, measured along USGS river geometry (no agency mileage found).",
+      "notes": "Put-in Highway 270 Boat Ramp: exact agency access pin. Take-out Jenkins Ferry Boat Ramp: exact agency access pin. Arkansas law: no glass containers in canoes, kayaks or tubes; keep food and drink in sealed containers, carry a closable trash bag affixed to the boat and use floating drink holders; children 12 and under wear life jackets. Banks and gravel bars beside private land may be private — use public accesses. The 17.1-mile planning distance follows the main channel visible in the 2021, 2023, and 2025 aerials.",
       "putInAccessId": "acc-86835e08f92152d58b5c",
       "takeOutAccessId": "acc-671c2b066e915f80804f"
+    },
+    {
+      "id": "fitzhugh-boat-ramp-to-jenkins-ferry-boat-ramp",
+      "putIn": "Fitzhugh Boat Ramp",
+      "takeOut": "Jenkins Ferry Boat Ramp",
+      "miles": 22.3,
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "The dotted line follows the Saline River and joins two reviewed stretches at Highway 270. Expect water levels and shoreline conditions to vary. Highway 270 Boat Ramp is an earlier take-out option. Confirm the signed accesses and current conditions before launching. Shading marks a documented public bank. Follow current state park rules before landing.",
+      "putInAccessId": "acc-aefecc3227445660baec",
+      "takeOutAccessId": "acc-671c2b066e915f80804f",
+      "notices": [
+        {
+          "title": "Highway 270 access and Jenkins Ferry State Park",
+          "text": "Highway 270 Boat Ramp is an earlier take-out option. Confirm the signed accesses and current conditions before launching.",
+          "sourceName": "Arkansas State Parks",
+          "sourceUrl": "https://www.arkansas.com/state-parks/explore/parks/jenkins-ferry-battleground-state-park",
+          "checkedOn": "2026-12-03"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "sourceName": "Float ETA · reviewed Saline River courses",
+        "sourceUrl": "https://www.arkansas.com/state-parks/explore/parks/jenkins-ferry-battleground-state-park",
+        "checkedOn": "2026-12-03",
+        "streamId": "Saline River",
+        "note": "Planning distance along imagery-reviewed courses between verified boat ramps.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "measuredMiles": 22.263949480464486,
+          "reviewNote": "The component floats meet at the same mapped water points.",
+          "components": [
+            {
+              "sectionId": "fitzhugh-boat-ramp-to-highway-270-boat-ramp",
+              "sha256": "55b3058682cacece0321a6c024d6868f9cd45d80ebdf833e6d34ddb5d4dde03e"
+            },
+            {
+              "sectionId": "highway-270-boat-ramp-to-jenkins-ferry-boat-ramp",
+              "sha256": "9b25c9df3b346bdbc54ca8770a18d37852cf06f0610db518887fe9c04faf1227"
+            }
+          ]
+        },
+        "putIn": {
+          "name": "Fitzhugh Boat Ramp",
+          "lat": 34.366362,
+          "lon": -92.614219,
+          "sourceLocation": "Fitzhugh Boat Ramp"
+        },
+        "takeOut": {
+          "name": "Jenkins Ferry Boat Ramp",
+          "lat": 34.210939,
+          "lon": -92.548638,
+          "sourceLocation": "Jenkins Ferry Boat Ramp"
+        }
+      }
     }
   ],
   "gaugeContext": {

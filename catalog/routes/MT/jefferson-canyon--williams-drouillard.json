@@ -1092,11 +1092,11 @@
   },
   "features": {
     "display": true,
-    "landOverlay": true,
+    "landOverlay": false,
     "distanceEstimate": false,
     "remainingTime": false
   },
-  "note": "Approximate agency centerline. Not a surveyed landing-to-landing or recommended navigable channel. Side channels and current conditions may differ.",
+  "note": "Approximate Jefferson River-course overview. Access markers identify public facility areas, not confirmed shore landings. No exact landing, bank, carry or shore connector is mapped; check current conditions and the usable ramp.",
   "checks": {
     "metrics": {
       "routeMiles": 10.962,
@@ -1138,5 +1138,22 @@
         "sha256": "e5a36d39eac2333faf2d88a861dfaedc440e5c8ee9dec606641ec09e4771461c"
       }
     ]
+  },
+  "scope": "river-course-overview",
+  "overviewReview": {
+    "signature": "84c4dd3635273bed31ff2d2407349e5bba893906e98b9b66d622d2621429f94a",
+    "acceptedIssues": {},
+    "routeReview": null,
+    "note": "Approximate Jefferson River-course overview. Access markers identify public facility areas, not confirmed shore landings. No exact landing, bank, carry or shore connector is mapped; check current conditions and the usable ramp.",
+    "connections": {
+      "putIn": {
+        "status": "not-mapped",
+        "note": "Public access-facility marker; exact shore landing and carry connection are not mapped."
+      },
+      "takeOut": {
+        "status": "not-mapped",
+        "note": "Public access-facility marker; exact shore landing and carry connection are not mapped."
+      }
+    }
   }
 }

@@ -1,0 +1,191 @@
+{
+  "version": 1,
+  "state": "PA",
+  "riverId": "upper-delaware-darbytown-lackawaxen-pa",
+  "sectionId": "lackawaxen-to-highland",
+  "status": "reviewed",
+  "scope": "river-course-overview",
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        -74.98555900663973,
+        41.4858742048827
+      ],
+      [
+        -74.98561613498381,
+        41.48534903920389
+      ],
+      [
+        -74.98494114483714,
+        41.48328076417399
+      ],
+      [
+        -74.98349421488325,
+        41.481067234451416
+      ],
+      [
+        -74.98286714132037,
+        41.48059556955007
+      ],
+      [
+        -74.98050320449204,
+        41.47965182875561
+      ],
+      [
+        -74.97809094735278,
+        41.47939736396016
+      ],
+      [
+        -74.97587161039208,
+        41.47903423688748
+      ],
+      [
+        -74.97360420597012,
+        41.47856196315611
+      ],
+      [
+        -74.9715781346452,
+        41.478017235138914
+      ],
+      [
+        -74.9689729947866,
+        41.477581240500335
+      ],
+      [
+        -74.96651280961763,
+        41.47707264290664
+      ],
+      [
+        -74.96443840549536,
+        41.476709166803566
+      ],
+      [
+        -74.96361834411923,
+        41.476636373733086
+      ],
+      [
+        -74.95913152573705,
+        41.47648982844299
+      ],
+      [
+        -74.95720172772558,
+        41.47656176490236
+      ],
+      [
+        -74.95556112216559,
+        41.47696022988422
+      ],
+      [
+        -74.95206213563497,
+        41.47862784472731
+      ],
+      [
+        -74.9494555920962,
+        41.480078173405246
+      ],
+      [
+        -74.9471386041552,
+        41.48138336662925
+      ],
+      [
+        -74.94612392132765,
+        41.48305196522177
+      ],
+      [
+        -74.94457952873016,
+        41.48352283818904
+      ],
+      [
+        -74.94255300061089,
+        41.48359443009325
+      ],
+      [
+        -74.93980291958957,
+        41.48337543229678
+      ],
+      [
+        -74.93926023692703,
+        41.48334492954293
+      ]
+    ]
+  },
+  "direction": {
+    "method": "usgs-flow-directed-network",
+    "featureIds": [
+      "26173380",
+      "26173384",
+      "26173390",
+      "26173400",
+      "26173402"
+    ],
+    "putInOffsetMeters": 80.09884712121853,
+    "takeOutOffsetMeters": 75.9479814499018,
+    "putInSourceStationMeters": 139.5306466409023,
+    "takeOutSourceStationMeters": 788.4954045542343
+  },
+  "source": {
+    "name": "USGS National Hydrography Dataset, high-resolution flowlines",
+    "url": "https://hydro.nationalmap.gov/arcgis/rest/services/nhd/MapServer/6",
+    "checkedOn": "2026-11-24",
+    "streamId": "Delaware River",
+    "evidenceFile": "research/upper-delaware-ny-intake-20261124/sources/delaware-native.json",
+    "sha256": "ef925f2b2021e8447bae350fb4aae87d095e1145145f470617cc71bf4dd57765"
+  },
+  "features": {
+    "display": true,
+    "distanceEstimate": false,
+    "remainingTime": false,
+    "landOverlay": false
+  },
+  "catalogMiles": 3.0,
+  "note": "Dotted line follows the Delaware main channel. Approximate pins identify the access areas. Follow signed ramps at the shore.",
+  "review": {
+    "fullCourse": {
+      "file": "research/upper-delaware-pa-border-20261124/course-review/lackawaxen-to-highland/full-course.json",
+      "sha256": "bb81035b5fec681eda7400a6c05605a8561d6b076a53ccd195dfed3e46b3b499"
+    },
+    "checkedOn": "2026-11-24",
+    "reviewer": "Float ETA Upper Delaware imagery review",
+    "note": "Checked both Pennsylvania ramp areas and matched the complete downstream line to reviewed aerial coverage."
+  },
+  "putIn": {
+    "name": "Lackawaxen Access",
+    "lat": 41.48593302163595,
+    "lon": -74.98651530054926
+  },
+  "takeOut": {
+    "name": "Highland Access",
+    "lat": 41.484027126031556,
+    "lon": -74.93919242424626
+  },
+  "checks": {
+    "metrics": {
+      "routeMiles": 2.8826,
+      "endpointOffsetsMeters": [
+        79.9,
+        76.1
+      ],
+      "mileageDifferencePercent": 3.91,
+      "maxSegmentMeters": 374.2,
+      "vertices": 25
+    },
+    "issues": []
+  },
+  "overviewReview": {
+    "signature": "46e6f2378821716cc8fc79aa7d85cb1e4153238d4cb3de696f93e4ff99ce3bee",
+    "acceptedIssues": {},
+    "routeReview": null,
+    "note": "Dotted line follows the Delaware main channel. Approximate pins identify the access areas. Follow signed ramps at the shore.",
+    "connections": {
+      "putIn": {
+        "status": "not-mapped",
+        "note": "Use the signed shore approach."
+      },
+      "takeOut": {
+        "status": "not-mapped",
+        "note": "Use the signed shore approach."
+      }
+    }
+  }
+}

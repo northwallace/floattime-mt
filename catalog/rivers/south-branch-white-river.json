@@ -1,0 +1,47 @@
+{
+  "id": "south-branch-white-river",
+  "name": "South Branch White River — Sengs to Sischo",
+  "gauge": "04122182",
+  "gaugeName": "SOUTH BRANCH WHITE RIVER NEAR WHITE CLOUD, MI (USGS 04122182)",
+  "lat": 43.55656,
+  "lon": -86.07509,
+  "refFlowCfs": null,
+  "refSpeedMph": null,
+  "blurb": "South Branch White River in Michigan between Michigan DNR-listed and USDA Forest Service public accesses.",
+  "state": "MI",
+  "timezone": "America/Detroit",
+  "timing": {
+    "mode": "unavailable",
+    "note": "A reviewed speed and flow calibration is still needed for a live float estimate."
+  },
+  "sections": [
+    {
+      "id": "sengs-to-podunk",
+      "putIn": "Sengs",
+      "takeOut": "Podunk",
+      "miles": 6.1,
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "Put-in Sengs: exact agency access pin. Take-out Podunk: approximate area only. Michigan: every canoe and kayak must carry a USCG-approved PFD for each person, and children under 6 must wear one on an open deck while underway. Banks are often private — launch and take out only at public accesses. Mileage: preliminary, measured along USGS river geometry (no agency mileage found).",
+      "putInAccessId": "acc-d4bd627e82c85cb5ba3f",
+      "takeOutAccessId": "acc-3ce0e7f82c8c54048aac"
+    },
+    {
+      "id": "podunk-to-sischo",
+      "putIn": "Podunk",
+      "takeOut": "Sischo",
+      "miles": 6.3,
+      "difficulty": "Not rated (no agency rating found)",
+      "notes": "Put-in Podunk: approximate area only. Take-out Sischo: approximate area only. Michigan: every canoe and kayak must carry a USCG-approved PFD for each person, and children under 6 must wear one on an open deck while underway. Banks are often private — launch and take out only at public accesses. Mileage: preliminary, measured along USGS river geometry (no agency mileage found).",
+      "putInAccessId": "acc-3ce0e7f82c8c54048aac",
+      "takeOutAccessId": "acc-bfde075d340f58c8919d"
+    }
+  ],
+  "gaugeRelationship": "same-river-reference",
+  "gaugeContext": {
+    "status": "context-only",
+    "note": "same-river USGS station upstream of the accessed reach (SOUTH BRANCH WHITE RIVER NEAR WHITE CLOUD, MI); no current discharge — live estimates hidden",
+    "sourceName": "USGS Water Data and state research gauge review",
+    "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-04122182/",
+    "checkedOn": "2026-12-03"
+  }
+}

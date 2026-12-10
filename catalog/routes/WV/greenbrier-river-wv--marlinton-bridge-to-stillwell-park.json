@@ -1,0 +1,230 @@
+{
+  "version": 1,
+  "state": "WV",
+  "riverId": "greenbrier-river-wv",
+  "sectionId": "marlinton-bridge-to-stillwell-park",
+  "scope": "river-course-overview",
+  "status": "reviewed",
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        -80.09610064061181,
+        38.22439430754156
+      ],
+      [
+        -80.09631792007667,
+        38.224176199043015
+      ],
+      [
+        -80.09666798143671,
+        38.22395808989051
+      ],
+      [
+        -80.09700597171539,
+        38.223683081766154
+      ],
+      [
+        -80.09733189091267,
+        38.22337014022214
+      ],
+      [
+        -80.09777852092375,
+        38.223076163606066
+      ],
+      [
+        -80.0980561557955,
+        38.22278218580197
+      ],
+      [
+        -80.09817686660932,
+        38.222469240382615
+      ],
+      [
+        -80.0982492930976,
+        38.22219422663005
+      ],
+      [
+        -80.09828638195066,
+        38.22203840507998
+      ],
+      [
+        -80.09856818140914,
+        38.22160480417666
+      ],
+      [
+        -80.09905491400946,
+        38.22108933727451
+      ],
+      [
+        -80.09949114256476,
+        38.22079779286815
+      ],
+      [
+        -80.09991977990556,
+        38.2204049152137
+      ],
+      [
+        -80.1003484172464,
+        38.21992784663832
+      ],
+      [
+        -80.10045557658157,
+        38.219478838062784
+      ],
+      [
+        -80.10049129635996,
+        38.218861446747034
+      ],
+      [
+        -80.1003484172464,
+        38.21824405019255
+      ],
+      [
+        -80.10027697768959,
+        38.217570520703795
+      ],
+      [
+        -80.1003484172464,
+        38.216896984980536
+      ],
+      [
+        -80.1005627359168,
+        38.21599892765153
+      ],
+      [
+        -80.1008127743656,
+        38.21501666475725
+      ],
+      [
+        -80.10102709303601,
+        38.21406245382108
+      ],
+      [
+        -80.10140571513845,
+        38.21289120327573
+      ],
+      [
+        -80.10155251521489,
+        38.21189700977927
+      ],
+      [
+        -80.10169931529131,
+        38.21090280270146
+      ],
+      [
+        -80.10165438191807,
+        38.21067980189768
+      ],
+      [
+        -80.10183247863775,
+        38.20986380886618
+      ]
+    ]
+  },
+  "catalogMiles": 1.1,
+  "note": "The dotted line follows the reviewed Greenbrier River channel from Marlinton Bridge to Stillwell Park. USDA NAIP, distributed by Microsoft Planetary Computer.",
+  "source": {
+    "kind": "imagery-traced-river-course-v1",
+    "name": "Float ETA · Greenbrier River USDA NAIP aerial imagery",
+    "url": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox",
+    "streamId": "Greenbrier River",
+    "checkedOn": "2026-12-04",
+    "evidenceFile": "research/greenbrier-marlinton-wv-intake-20261204/course-review/marlinton-bridge-to-stillwell-park/source.json",
+    "sha256": "88c410fa8cca4580e7cca2c879f381fb6646cdf8a39e30bd0c2e2849e1fabd04"
+  },
+  "direction": {
+    "method": "reviewed-imagery-pixel-order",
+    "providerId": "usda-naip-stac-v1",
+    "fragmentIds": [
+      "fragment-1"
+    ],
+    "orientation": "interpreted-downstream"
+  },
+  "features": {
+    "display": true,
+    "landOverlay": true,
+    "distanceEstimate": false,
+    "remainingTime": false
+  },
+  "review": {
+    "fullCourse": {
+      "file": "research/greenbrier-marlinton-wv-intake-20261204/local-maps/marlinton-bridge-to-stillwell-park-course-review.json",
+      "sha256": "4258c0def5338b33f26e87f3cc4d60044e34042cd1e4bb9c04fa5de98120503a"
+    },
+    "checkedOn": "2026-12-04",
+    "reviewer": "Float ETA imagery and access review",
+    "note": "The dotted line follows the reviewed Greenbrier River channel from Marlinton Bridge to Stillwell Park. USDA NAIP, distributed by Microsoft Planetary Computer."
+  },
+  "imageryTraceReview": {
+    "fullCourse": {
+      "file": "research/greenbrier-marlinton-wv-intake-20261204/local-maps/marlinton-bridge-to-stillwell-park-course-review.json",
+      "sha256": "4258c0def5338b33f26e87f3cc4d60044e34042cd1e4bb9c04fa5de98120503a"
+    }
+  },
+  "landEvidence": {
+    "file": "research/greenbrier-marlinton-wv-intake-20261204/course-review/marlinton-bridge-to-stillwell-park/dry-public-bank.geojson",
+    "sha256": "435a03dc103fe9a5303048868cbb70834b39503158956937490e266323599e2e",
+    "kind": "riverfront-areas",
+    "sourceName": "West Virginia parcel map and Pocahontas County Parks and Recreation",
+    "url": "https://services.wvgis.wvu.edu/arcgis/rest/services/Planning_Cadastre/WV_Parcels/MapServer/0",
+    "checkedOn": "2026-12-04",
+    "corridorMeters": 95,
+    "routeSha256": "07cc34591ee837dfe760abbddacd846c09e201d171db33e41fee77d2f6fb01fa",
+    "inputs": [
+      {
+        "file": "research/greenbrier-marlinton-wv-intake-20261204/stillwell-dry-bank-candidate.geojson",
+        "sha256": "0a4e0dee35980bf2a44c0cf893e2c5aeeb31d2a6b9f7bc4baf17c159360b24d0"
+      },
+      {
+        "file": "research/greenbrier-marlinton-wv-intake-20261204/stillwell-owner-candidates.geojson",
+        "sha256": "c5b468c71c460c63264d735702c2c09b1fd202bbfb6a8fa2cb04450e2c098137"
+      },
+      {
+        "file": "research/greenbrier-marlinton-wv-intake-20261204/ownership-queries.json",
+        "sha256": "2009faecfed66a388518525d4caa21c324ee04f4df5d9cad315c1ef655cb0c2c"
+      }
+    ],
+    "reviewFile": "research/greenbrier-marlinton-wv-intake-20261204/course-review/marlinton-bridge-to-stillwell-park/bank-review.json",
+    "reviewSha256": "53089d78ddf9069b4eebff359265940576d679ecc8d3f494d30a20016fd41e7e"
+  },
+  "putIn": {
+    "name": "Marlinton Bridge",
+    "lat": 38.22472,
+    "lon": -80.096467
+  },
+  "takeOut": {
+    "name": "Stillwell Park",
+    "lat": 38.209728,
+    "lon": -80.100833
+  },
+  "checks": {
+    "metrics": {
+      "routeMiles": 1.0977,
+      "endpointOffsetsMeters": [
+        48.3,
+        88.6
+      ],
+      "mileageDifferencePercent": 0.21,
+      "maxSegmentMeters": 134.4,
+      "vertices": 28
+    },
+    "issues": []
+  },
+  "overviewReview": {
+    "signature": "1ab9b3c4ae043d5eafedccc4e10f28eecbd679231a8acec8e6f706676cbcb288",
+    "routeReview": "The dotted line follows the reviewed Greenbrier River channel from Marlinton Bridge to Stillwell Park.",
+    "note": "The dotted line follows the reviewed Greenbrier River channel from Marlinton Bridge to Stillwell Park. USDA NAIP, distributed by Microsoft Planetary Computer.",
+    "acceptedIssues": {},
+    "connections": {
+      "putIn": {
+        "status": "not-mapped",
+        "note": "The dotted route uses a river water point. Follow the designated path from the approximate facility."
+      },
+      "takeOut": {
+        "status": "not-mapped",
+        "note": "The dotted route uses a river water point. Follow the designated path from the approximate facility."
+      }
+    }
+  }
+}

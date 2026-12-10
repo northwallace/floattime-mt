@@ -23,40 +23,40 @@
       "id": "sappington-williams",
       "putIn": "Sappington Bridge",
       "takeOut": "Williams Bridge FAS",
-      "miles": 4.5,
+      "miles": 3.3,
       "difficulty": "Class I",
-      "notes": "Popular short canyon float. The planning estimate excludes time spent scouting or portaging the diversion.",
+      "notes": "Use the Sappington and Williams Bridge fishing access sites for the shuttle. The planning distance covers the river between the bridges. Add time for scouting and any carry.",
       "putInAccessId": "acc-d55c9b0240f852a5b30a",
       "takeOutAccessId": "acc-0aaf7a2b9b38534d80fe",
       "distanceEvidence": {
         "method": "published-guide-miles",
-        "sourceName": "Jefferson River Canoe Trail — Campsites and Special Places",
-        "sourceUrl": "https://jeffersonriver.org/Canoe_Trail_Campsites.htm",
-        "checkedOn": "2026-11-02",
-        "streamId": "Jefferson River Canoe Trail published river miles",
+        "sourceName": "Jefferson River Channel Migration Mapping · reach JR05",
+        "sourceUrl": "https://ftpgeoinfo.msl.mt.gov/Documents/Projects/Channel_Migration_Zones/Jefferson%20CMZ%20Final%20123117.pdf",
+        "checkedOn": "2026-11-29",
+        "streamId": "Jefferson River channel migration study",
         "measureDirection": "decreases-downstream",
         "putIn": {
           "name": "Sappington Bridge",
-          "riverMile": 24,
-          "sourceLocation": "Named FAS river-mile entry in Campsites and Special Places"
+          "riverMile": 22.2,
+          "sourceLocation": "Reach JR05 in the channel migration study, PDF page 45"
         },
         "takeOut": {
           "name": "Williams Bridge FAS",
-          "riverMile": 19.5,
-          "sourceLocation": "Named FAS river-mile entry in Campsites and Special Places"
+          "riverMile": 18.9,
+          "sourceLocation": "Reach JR05 in the channel migration study, PDF page 45"
         },
-        "note": "Approximate planning distance between named access areas. Channels and actual landing positions vary. Add time for scouting, carrying and any portage."
+        "note": "The state-hosted study measures 3.3 miles between the road bridges. The aerial course between boat access areas measures about 3.2 miles. Allow extra time at the diversion."
       },
       "notices": [
         {
-          "title": "Diversion on this stretch",
-          "text": "The trail guide identifies a substantial diversion near the cliffs between Sappington and Williams. Scout before approaching and be prepared to portage. A continuous safe passage is not established by the access pins.",
+          "title": "Old Hale Ditch diversion",
+          "text": "A rock weir crosses the river near the limestone cliffs. The mapped course breaks around it. Inspect the site before launching and confirm any carry with the land manager.",
           "sourceName": "Jefferson River Canoe Trail",
-          "sourceUrl": "https://jeffersonriver.org/Canoe_Trail_Campsites.htm",
-          "checkedOn": "2026-11-02"
+          "sourceUrl": "https://www.jeffersonriver.org/Canoe_Trail_Campsites.htm",
+          "checkedOn": "2026-11-29"
         }
       ],
-      "routeReview": "A diversion lies within the stretch. Access maps remain useful, but a continuous dotted line is withheld until the barrier and portage can be shown explicitly."
+      "routeReview": "The dotted line stops upstream of the Old Hale Ditch diversion and resumes below it. Scout the diversion before your float. Allow extra time for a carry. The exact portage and permission to cross adjacent land are unverified."
     },
     {
       "id": "williams-drouillard",
@@ -74,11 +74,45 @@
       "takeOut": "Missouri Headwaters State Park",
       "miles": 8,
       "difficulty": "Class I",
-      "notes": "Ends where the Jefferson, Madison, and Gallatin become the Missouri.",
+      "notes": "Float past the Madison and Gallatin confluences to the northern Missouri Headwaters State Park boat launch.",
       "putInAccessId": "acc-13cb7f7f37a15000bc08",
-      "takeOutAccessId": "acc-b69cb041093d503392bc"
+      "takeOutAccessId": "acc-b69cb041093d503392bc",
+      "routeReview": "The dotted line follows the Jefferson and Missouri main channels to the northern park boat launch. It breaks near a mapped side-channel diversion below Drouillard. Both access pins are approximate.",
+      "distanceEvidence": {
+        "method": "published-trip-length",
+        "miles": 8,
+        "sourceName": "Montana FWP Fishing Access Site Field Guide",
+        "sourceUrl": "https://fwp.mt.gov/binaries/content/assets/fwp/fish/misc/fas-guide---2017---fullversion.pdf",
+        "checkedOn": "2026-11-29",
+        "streamId": "Jefferson River to Missouri River",
+        "note": "FWP lists the park as eight miles downstream. The mapped main channel to the northern park ramp measures about 8.7 miles. Channels and access locations affect trip length.",
+        "putIn": {
+          "name": "Drouillard FAS",
+          "sourceLocation": "Fishing Access Site Field Guide, PDF page 52, Drouillard entry"
+        },
+        "takeOut": {
+          "name": "Missouri Headwaters State Park",
+          "sourceLocation": "Fishing Access Site Field Guide, PDF page 52, Drouillard entry"
+        }
+      }
     }
   ],
   "state": "MT",
-  "timezone": "America/Denver"
+  "timezone": "America/Denver",
+  "overviewHazardAreas": [
+    {
+      "name": "Old Hale Ditch diversion",
+      "lat": 45.79574409616486,
+      "lon": -111.7289778342901,
+      "radiusMeters": 180,
+      "sourceUrl": "https://msl.mt.gov/geoinfo/Data/montana_channel_migration_zones/projects/jefferson_river"
+    },
+    {
+      "name": "Mapped side-channel diversion below Drouillard",
+      "lat": 45.90796065040087,
+      "lon": -111.57780129942445,
+      "radiusMeters": 95,
+      "sourceUrl": "https://msl.mt.gov/geoinfo/Data/montana_channel_migration_zones/projects/jefferson_river"
+    }
+  ]
 }

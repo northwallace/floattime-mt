@@ -1,0 +1,67 @@
+{
+  "id": "little-miami-greene-county",
+  "state": "OH",
+  "name": "Little Miami River — Greene County",
+  "timezone": "America/New_York",
+  "lat": 39.6899409779493,
+  "lon": -84.02898781951016,
+  "gauge": "03240000",
+  "gaugeName": "Little Miami River near Oldtown, OH (upstream)",
+  "gaugeRelationship": "same-river-reference",
+  "refFlowCfs": null,
+  "refSpeedMph": null,
+  "timing": {
+    "mode": "unavailable",
+    "note": "Oldtown measures discharge upstream of these floats. A section-specific speed estimate is unavailable."
+  },
+  "blurb": "Paddle the Little Miami between Eagle Pass near US 35 and Constitution Park in Spring Valley. Narrows Reserve and Mill Bridge divide the corridor into three shorter floats.",
+  "sections": [
+    {
+      "id": "eagle-pass-to-narrows-reserve",
+      "putIn": "Eagle Pass Canoe Launch",
+      "takeOut": "Narrows Reserve Canoe Launch",
+      "putInAccessId": "acc-6e4ea8c1284e5a67afd9",
+      "takeOutAccessId": "acc-a63d4f4a4958506b9eb0",
+      "miles": 2.4,
+      "difficulty": "Not rated",
+      "notes": "Planning distance comes from Ohio DNR’s Little Miami Scenic River paddling guide. Access markers identify approximate launch areas."
+    },
+    {
+      "id": "narrows-reserve-to-mill-bridge",
+      "putIn": "Narrows Reserve Canoe Launch",
+      "takeOut": "Mill Bridge Launch",
+      "putInAccessId": "acc-a63d4f4a4958506b9eb0",
+      "takeOutAccessId": "acc-2ff020fe7c265e8d9bff",
+      "miles": 3.7,
+      "difficulty": "Not rated",
+      "notes": "Planning distance comes from Ohio DNR’s Little Miami Scenic River paddling guide. Access markers identify approximate launch areas."
+    },
+    {
+      "id": "mill-bridge-to-constitution-park",
+      "putIn": "Mill Bridge Launch",
+      "takeOut": "Constitution Park Canoe Launch",
+      "putInAccessId": "acc-2ff020fe7c265e8d9bff",
+      "takeOutAccessId": "acc-017eb2601a67524a99fe",
+      "miles": 5.4,
+      "difficulty": "Not rated",
+      "notes": "Planning distance comes from Ohio DNR’s Little Miami Scenic River paddling guide. Access markers identify approximate launch areas."
+    },
+    {
+      "id": "eagle-pass-to-constitution-park",
+      "putIn": "Eagle Pass Canoe Launch",
+      "takeOut": "Constitution Park Canoe Launch",
+      "putInAccessId": "acc-6e4ea8c1284e5a67afd9",
+      "takeOutAccessId": "acc-017eb2601a67524a99fe",
+      "miles": 11.5,
+      "difficulty": "Not rated",
+      "notes": "The full float passes Narrows Reserve and Mill Bridge. The 11.5-mile planning distance adds the intervening distances in Ohio DNR’s Little Miami paddling guide."
+    }
+  ],
+  "gaugeContext": {
+    "status": "context-only",
+    "note": "Oldtown measures flow farther upstream. The Spring Valley gauge reports water level. Neither provides a calibrated float time for these sections.",
+    "sourceName": "USGS Water Data, Little Miami River near Oldtown",
+    "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-03240000/",
+    "checkedOn": "2026-11-24"
+  }
+}

@@ -1,0 +1,336 @@
+{
+  "version": 1,
+  "state": "WY",
+  "riverId": "green-river-upper-wy",
+  "sectionId": "delaney-canyon-to-names-hill",
+  "status": "reviewed",
+  "scope": "river-course-overview",
+  "source": {
+    "name": "OpenStreetMap original river ways",
+    "url": "https://api.openstreetmap.org/api/0.6/map?bbox=-110.203,42.163,-110.153,42.303",
+    "checkedOn": "2026-11-19",
+    "streamId": "Green River (Upper) — Green River Lakes to Names Hill",
+    "evidenceFile": "research/wyoming-short-native-20261119/sources/green-native.xml",
+    "sha256": "514791d6043d87ca0ddaf15273814785f2796406ce32fbde4038a74d440ab539"
+  },
+  "license": {
+    "name": "ODbL 1.0",
+    "url": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "attribution": "© OpenStreetMap contributors",
+    "attributionUrl": "https://www.openstreetmap.org/copyright"
+  },
+  "putIn": {
+    "name": "Delaney Canyon (Green)",
+    "lat": 42.188991,
+    "lon": -110.163819
+  },
+  "takeOut": {
+    "name": "Names Hill (Green)",
+    "lat": 42.171225,
+    "lon": -110.18753
+  },
+  "catalogMiles": 2.2,
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        -110.16460374734967,
+        42.189151683089705
+      ],
+      [
+        -110.164662,
+        42.1889955
+      ],
+      [
+        -110.164798,
+        42.1884324
+      ],
+      [
+        -110.16543,
+        42.1873418
+      ],
+      [
+        -110.166134,
+        42.1866897
+      ],
+      [
+        -110.166638,
+        42.1864704
+      ],
+      [
+        -110.1674459,
+        42.186346
+      ],
+      [
+        -110.1683819,
+        42.1864526
+      ],
+      [
+        -110.1690779,
+        42.1864171
+      ],
+      [
+        -110.1695259,
+        42.1861741
+      ],
+      [
+        -110.1721018,
+        42.1849826
+      ],
+      [
+        -110.1734777,
+        42.1844373
+      ],
+      [
+        -110.1741097,
+        42.184046
+      ],
+      [
+        -110.1742537,
+        42.1834414
+      ],
+      [
+        -110.1740777,
+        42.1829613
+      ],
+      [
+        -110.1736777,
+        42.1814259
+      ],
+      [
+        -110.1741737,
+        42.1808865
+      ],
+      [
+        -110.1752217,
+        42.1803292
+      ],
+      [
+        -110.1764456,
+        42.1799083
+      ],
+      [
+        -110.1771496,
+        42.1797898
+      ],
+      [
+        -110.1799175,
+        42.179523
+      ],
+      [
+        -110.1810535,
+        42.1795052
+      ],
+      [
+        -110.1820934,
+        42.179357
+      ],
+      [
+        -110.1835094,
+        42.1786871
+      ],
+      [
+        -110.1836854,
+        42.177952
+      ],
+      [
+        -110.1835494,
+        42.177377
+      ],
+      [
+        -110.1833014,
+        42.1769027
+      ],
+      [
+        -110.1830374,
+        42.1764107
+      ],
+      [
+        -110.1827494,
+        42.1758949
+      ],
+      [
+        -110.1825654,
+        42.1753969
+      ],
+      [
+        -110.1825894,
+        42.1750234
+      ],
+      [
+        -110.1829894,
+        42.1744068
+      ],
+      [
+        -110.1836134,
+        42.173725
+      ],
+      [
+        -110.1841334,
+        42.1730729
+      ],
+      [
+        -110.1846053,
+        42.1726638
+      ],
+      [
+        -110.1853813,
+        42.1724029
+      ],
+      [
+        -110.1859813,
+        42.1719345
+      ],
+      [
+        -110.1866373,
+        42.1710393
+      ]
+    ]
+  },
+  "direction": {
+    "method": "osm-original-river-way-order",
+    "parts": [
+      {
+        "wayId": "474944991",
+        "wayVersion": 12,
+        "fromNodeIndex": 0,
+        "toNodeIndex": 860
+      }
+    ],
+    "clip": {
+      "start": {
+        "segment": 770,
+        "fraction": 0.7857570785871961
+      },
+      "end": {
+        "segment": 806,
+        "fraction": 1.0
+      }
+    }
+  },
+  "features": {
+    "display": true,
+    "landOverlay": false,
+    "distanceEstimate": false,
+    "remainingTime": false
+  },
+  "note": "Approximate Green River overview using the western channel near Names Hill, from original OpenStreetMap river-way nodes. Channels, bars and water extent vary; the line crosses exposed bars on some imagery and may differ from the channel you float. This is not a safe-navigation or usable-depth track. Existing access marker precision is retained; exact shoreline, driving and carry connections are not mapped. Planning mileage and float-time guidance remain separate.",
+  "checks": {
+    "metrics": {
+      "routeMiles": 2.0122,
+      "endpointOffsetsMeters": [
+        67.1,
+        76.4
+      ],
+      "mileageDifferencePercent": 8.54,
+      "maxSegmentMeters": 250.2,
+      "vertices": 38
+    },
+    "issues": [
+      "mileage-difference-over-5-percent"
+    ]
+  },
+  "osmReview": {
+    "parts": [
+      {
+        "part": {
+          "wayId": "474944991",
+          "wayVersion": 12,
+          "fromNodeIndex": 0,
+          "toNodeIndex": 860
+        },
+        "reason": "Original native river-way order and clipped nodes retained. Full clipped course and endpoint contexts visually reviewed; no synthetic join, exact landing, safe channel or depth claim.",
+        "imageryEvidence": [
+          {
+            "file": "research/wyoming-short-native-20261119/imagery/delaney-course-1.jpg",
+            "sha256": "ae65e5689060490e29624e512ce48b82cf338a250a9283ec170f194199576d73"
+          },
+          {
+            "file": "research/wyoming-short-native-20261119/imagery/delaney-course-2.jpg",
+            "sha256": "fa557d31ffe56e06ac0624a6ca01a9e23f5d2518dc3cbcef7823fed5507d802a"
+          },
+          {
+            "file": "research/wyoming-short-native-20261119/imagery/delaney-course-3.jpg",
+            "sha256": "a5a0b0fd88b647df3fdff5abc6dee275f948aaecc9d655a17263cc0d74ddeadc"
+          },
+          {
+            "file": "research/wyoming-short-native-20261119/imagery/delaney-course-4.jpg",
+            "sha256": "ddb62d891108abd2553c19b99e720b1bdc39c6cb81af4a3bf4b24654d4118998"
+          },
+          {
+            "file": "research/wyoming-short-native-20261119/imagery/delaney-course-5.jpg",
+            "sha256": "7b3781f7095f15c9dc5c2eddb2a72d4f7e668ddd3c5e6a78257dd32a82cd76c2"
+          },
+          {
+            "file": "research/wyoming-short-native-20261119/imagery/delaney-putIn.jpg",
+            "sha256": "c60e230f5a7e5aa7f8bf476099db690089838a100eb8b867b18c95df90355df2"
+          },
+          {
+            "file": "research/wyoming-short-native-20261119/imagery/delaney-takeOut.jpg",
+            "sha256": "4b8eff71247231bb0e2f1e7311b501d5ae39ecb65fa39145b3eeb71e0f79f2c3"
+          },
+          {
+            "file": "research/wyoming-short-native-20261119/imagery/naip-delaney-course-1.jpg",
+            "sha256": "1fa437767654f2738bbbaa6ef4ddd7a6219ea0f0509c3d55e5665ef182b16648"
+          },
+          {
+            "file": "research/wyoming-short-native-20261119/imagery/naip-delaney-course-2.jpg",
+            "sha256": "6ab4fbf7a233828bce40e1211055b906df9609761ae01937944723b599333482"
+          },
+          {
+            "file": "research/wyoming-short-native-20261119/imagery/naip-delaney-course-3.jpg",
+            "sha256": "967e267d718d9f2a1683f137061a9521f71c4b592d03a4d9b28446f2ca0b30fd"
+          },
+          {
+            "file": "research/wyoming-short-native-20261119/imagery/naip-delaney-course-4.jpg",
+            "sha256": "89b176e032ec4f0f26fa4def643a43334740c6be75003df268c2e8c63c838a85"
+          },
+          {
+            "file": "research/wyoming-short-native-20261119/imagery/naip-delaney-course-5.jpg",
+            "sha256": "c117915767bc73a152b06f897c59b2a00b0583859735b8f2fadf5dd3e1ff7e09"
+          },
+          {
+            "file": "research/wyoming-short-native-20261119/imagery/naip-delaney-putIn.jpg",
+            "sha256": "1b54b22b3729904cb0b950440894c30caf37844c953a394ec6a7f3d2c46728ed"
+          },
+          {
+            "file": "research/wyoming-short-native-20261119/imagery/naip-delaney-takeOut.jpg",
+            "sha256": "49dc01b0f73bb94f7b8bd1190491e58bebc9b73ba50b67f5039bd7f522587793"
+          }
+        ]
+      }
+    ],
+    "fullCourse": {
+      "file": "research/wyoming-short-native-20261119/delaney-full-course-review.json",
+      "sha256": "a935cfcba7ef20c02b23818d571ceeda45c6bc39a6e9c8035298dc1552cb8215"
+    }
+  },
+  "review": {
+    "checkedOn": "2026-11-19",
+    "reviewer": "Float ETA full native river and agency context review",
+    "evidenceFile": "research/wyoming-short-native-20261119/decisions.json",
+    "fullCourse": {
+      "file": "research/wyoming-short-native-20261119/delaney-full-course-review.json",
+      "sha256": "a935cfcba7ef20c02b23818d571ceeda45c6bc39a6e9c8035298dc1552cb8215"
+    },
+    "note": "Source-only display overview; all existing access/planning/timing data retained."
+  },
+  "overviewReview": {
+    "signature": "d73d9222e665767b5fc588d137a7ba8ca635208ebf2f5e0bbd1e7f923206b9ea",
+    "acceptedIssues": {
+      "mileage-difference-over-5-percent": "Original2.0122mi western-channel overview differs8.54percent from unchanged2.2mi planning. All five course panels and both endpoints reviewed against Esri and independentNAIP imagery. Bars/water extent vary; no depth or safe-channel claim. Source mileage displayed separately; no planning distance or timing adoption."
+    },
+    "routeReview": null,
+    "note": "Approximate Green River overview using the western channel near Names Hill, from original OpenStreetMap river-way nodes. Channels, bars and water extent vary; the line crosses exposed bars on some imagery and may differ from the channel you float. This is not a safe-navigation or usable-depth track. Existing access marker precision is retained; exact shoreline, driving and carry connections are not mapped. Planning mileage and float-time guidance remain separate.",
+    "connections": {
+      "putIn": {
+        "status": "not-mapped",
+        "note": "Existing agency access marker retained. Exact shoreline, walking, driving and carry connections are not mapped."
+      },
+      "takeOut": {
+        "status": "not-mapped",
+        "note": "Existing agency access marker retained. Exact shoreline, walking, driving and carry connections are not mapped."
+      }
+    }
+  }
+}

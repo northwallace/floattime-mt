@@ -77,3 +77,7 @@ test('published open-ended guide times preserve the minimum without enabling an 
  assert.equal(P.guideTime(pine.sections[1].guideTimes[0]),'6 hours or more');
  for(const s of pine.sections)assert.equal(P.estimate(pine,s,1000,1,0),null);
 });
+test("one-way flow timing is unavailable for out-and-back trips", () => {
+  assert.ok(P.estimate(river, { miles: 4 }, 1100, 1, 0));
+  assert.equal(P.estimate(river, { miles: 4, outAndBack: {name: "Bridge"} }, 1100, 1, 0), null);
+});

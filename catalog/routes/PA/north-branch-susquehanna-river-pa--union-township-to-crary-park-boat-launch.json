@@ -1,0 +1,305 @@
+{
+  "version": 1,
+  "state": "PA",
+  "riverId": "north-branch-susquehanna-river-pa",
+  "sectionId": "union-township-to-crary-park-boat-launch",
+  "status": "reviewed",
+  "scope": "river-course-overview",
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        -76.10563111210028,
+        41.177884481379735
+      ],
+      [
+        -76.10687575805015,
+        41.17750509178864
+      ],
+      [
+        -76.108120404,
+        41.1771257
+      ],
+      [
+        -76.10933373600001,
+        41.17689116650642
+      ],
+      [
+        -76.11054706799999,
+        41.1766566321731
+      ],
+      [
+        -76.1117604,
+        41.17642209699998
+      ],
+      [
+        -76.11318254000001,
+        41.17577734989234
+      ],
+      [
+        -76.11460468,
+        41.1751325964385
+      ],
+      [
+        -76.11602682,
+        41.174487836638484
+      ],
+      [
+        -76.11744896,
+        41.173843070492325
+      ],
+      [
+        -76.1188711,
+        41.17319829800002
+      ],
+      [
+        -76.12029210500002,
+        41.17303909400001
+      ],
+      [
+        -76.12168031061266,
+        41.17256701039614
+      ],
+      [
+        -76.12306851622533,
+        41.17209492339038
+      ],
+      [
+        -76.12418557438288,
+        41.17177676335346
+      ],
+      [
+        -76.12512148797434,
+        41.17139042408851
+      ],
+      [
+        -76.1260574015658,
+        41.171004082545274
+      ],
+      [
+        -76.1268423613522,
+        41.17052683396414
+      ],
+      [
+        -76.12741598581151,
+        41.17002685553133
+      ],
+      [
+        -76.12795941950975,
+        41.16952687328301
+      ],
+      [
+        -76.12928261400651,
+        41.16875305566115
+      ],
+      [
+        -76.13060580850325,
+        41.16797922890012
+      ],
+      [
+        -76.13192900300001,
+        41.167205393000025
+      ],
+      [
+        -76.1329838636,
+        41.166400313583274
+      ],
+      [
+        -76.1340387242,
+        41.16559522427485
+      ],
+      [
+        -76.1350935848,
+        41.16479012507482
+      ],
+      [
+        -76.1361484454,
+        41.163985015983194
+      ],
+      [
+        -76.137203306,
+        41.16317989700001
+      ],
+      [
+        -76.13741135210392,
+        41.16314617957608
+      ],
+      [
+        -76.13830284641593,
+        41.1625421407447
+      ],
+      [
+        -76.13919434072791,
+        41.161938096345786
+      ],
+      [
+        -76.1398540465188,
+        41.16148170355194
+      ],
+      [
+        -76.14051375230967,
+        41.161025307579855
+      ],
+      [
+        -76.14165486502904,
+        41.16021989516997
+      ],
+      [
+        -76.14268899843097,
+        41.15946816799086
+      ],
+      [
+        -76.14311691570073,
+        41.15885067135799
+      ],
+      [
+        -76.14347351342553,
+        41.157991535930265
+      ],
+      [
+        -76.14393709046776,
+        41.15721293472177
+      ],
+      [
+        -76.144171506,
+        41.156225695999986
+      ],
+      [
+        -76.144545205,
+        41.155517592999985
+      ],
+      [
+        -76.14486237133332,
+        41.154204186315184
+      ],
+      [
+        -76.14517953766668,
+        41.152890753315155
+      ],
+      [
+        -76.14549670400001,
+        41.15157729400003
+      ],
+      [
+        -76.146000102,
+        41.15101749400002
+      ],
+      [
+        -76.14622883963534,
+        41.14991713759386
+      ]
+    ]
+  },
+  "catalogMiles": 3.1,
+  "putIn": {
+    "name": "PFBC Union Township Access",
+    "lat": 41.178963,
+    "lon": -76.106207
+  },
+  "takeOut": {
+    "name": "Crary Park Municipal Boat Launch",
+    "lat": 41.15008864160461,
+    "lon": -76.14767298031053
+  },
+  "source": {
+    "kind": "imagery-traced-river-course-v1",
+    "name": "Float ETA · North Branch Susquehanna 2022 NAIP imagery",
+    "url": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox",
+    "streamId": "North Branch Susquehanna River",
+    "checkedOn": "2026-12-03",
+    "evidenceFile": "research/north-branch-susquehanna-pa-20261203/hanover-to-shickshinny/union-township-to-crary-park-boat-launch/dated/source.json",
+    "sha256": "510ad4a6705d0d221978a14c9112b8ddd49e3e32e80d1ab827ca0149387be814"
+  },
+  "direction": {
+    "method": "reviewed-imagery-pixel-order",
+    "providerId": "usda-naip-stac-v1",
+    "fragmentIds": [
+      "fragment-1",
+      "fragment-2",
+      "fragment-3",
+      "fragment-4"
+    ],
+    "orientation": "interpreted-downstream"
+  },
+  "features": {
+    "display": true,
+    "landOverlay": true,
+    "distanceEstimate": false,
+    "remainingTime": false
+  },
+  "note": "The dotted line follows the river visible in 2022 aerial imagery. Use the designated launches. Shading shows selected public land. Check the site rules before landing. USDA NAIP, distributed by Microsoft Planetary Computer.",
+  "landEvidence": {
+    "kind": "riverfront-areas",
+    "sourceName": "Pennsylvania Fish and Boat Commission and North Branch Water Trail · selected public launch grounds",
+    "url": "https://mapservices.pasda.psu.edu/server/rest/services/pasda/PAFishBoat/MapServer/0",
+    "corridorMeters": 200,
+    "checkedOn": "2026-12-03",
+    "routeSha256": "e236cabe4f2a3956315ba2ac3765928a291c31ecd22a5ea22ff7416b8911fdd8",
+    "inputs": [
+      {
+        "file": "research/north-branch-susquehanna-pa-20261203/hanover-to-shickshinny/pfbc-access-202611.json",
+        "sha256": "7d2a9d73b76b57bdd8e2a1ad0799240000f614a6a146f8467a3ab60c3648d4f2"
+      },
+      {
+        "file": "research/north-branch-susquehanna-pa-20261203/hanover-to-shickshinny/pfbc-access-source.json",
+        "sha256": "c1eb65d891e4f2eebdd92a7b12ebf3a90807b3b4276c436fd913d836da0c8b3a"
+      },
+      {
+        "file": "research/north-branch-susquehanna-pa-20261203/hanover-to-shickshinny/local-catalog/manager-and-mileage.json",
+        "sha256": "4d3157a0b02169e55d39ff44a7c4d0034ee135f8348d805acf8640e7027aef4d"
+      }
+    ],
+    "file": "research/north-branch-susquehanna-pa-20261203/hanover-to-shickshinny/union-township-to-crary-park-boat-launch/riverfront.geojson",
+    "sha256": "e129eb8553901e337f889505dd70fd8a3873173f39280e41cb0cc844b990371a",
+    "reviewFile": "research/north-branch-susquehanna-pa-20261203/hanover-to-shickshinny/union-township-to-crary-park-boat-launch/bank-review.json",
+    "reviewSha256": "e725b3fa6fef2b22f125a047f4bea459b3d259136214ee0f655e667e6553aee0"
+  },
+  "review": {
+    "fullCourse": {
+      "file": "research/north-branch-susquehanna-pa-20261203/hanover-to-shickshinny/union-township-to-crary-park-boat-launch/course-review.json",
+      "sha256": "ae9ffc15e1d2a2227d51dd91ae8a14b10f68280f9dbf0faaaa740ca549afe241"
+    },
+    "checkedOn": "2026-12-03",
+    "reviewer": "Float ETA · North Branch imagery and access review",
+    "note": "The dotted line follows the river visible in 2022 aerial imagery. Use the designated launches. Shading shows selected public land. Check the site rules before landing. USDA NAIP, distributed by Microsoft Planetary Computer."
+  },
+  "imageryTraceReview": {
+    "fullCourse": {
+      "file": "research/north-branch-susquehanna-pa-20261203/hanover-to-shickshinny/union-township-to-crary-park-boat-launch/course-review.json",
+      "sha256": "ae9ffc15e1d2a2227d51dd91ae8a14b10f68280f9dbf0faaaa740ca549afe241"
+    }
+  },
+  "checks": {
+    "metrics": {
+      "routeMiles": 3.0448,
+      "endpointOffsetsMeters": [
+        129.2,
+        122.4
+      ],
+      "mileageDifferencePercent": 1.78,
+      "maxSegmentMeters": 148.4,
+      "vertices": 45
+    },
+    "issues": [
+      "endpoint-offset-over-100m"
+    ]
+  },
+  "overviewReview": {
+    "signature": "dc4179f93456a518e5bafa88916a2249635ccd1cce321a3e797017dff02f3587",
+    "routeReview": null,
+    "acceptedIssues": {
+      "endpoint-offset-over-100m": "The route shows the reviewed main channel. Approximate riverbank access areas are on a wide channel or beside a gravel bar, and no exact connection is drawn."
+    },
+    "note": "The dotted line follows the river visible in 2022 aerial imagery. Use the designated launches. Shading shows selected public land. Check the site rules before landing. USDA NAIP, distributed by Microsoft Planetary Computer.",
+    "connections": {
+      "putIn": {
+        "status": "not-mapped",
+        "note": "Use the signed approach to the named boating facility."
+      },
+      "takeOut": {
+        "status": "not-mapped",
+        "note": "Use the signed approach to the named boating facility."
+      }
+    }
+  }
+}

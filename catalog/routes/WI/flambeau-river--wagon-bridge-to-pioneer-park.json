@@ -1,0 +1,197 @@
+{
+  "version": 1,
+  "state": "WI",
+  "riverId": "flambeau-river",
+  "sectionId": "wagon-bridge-to-pioneer-park",
+  "status": "reviewed",
+  "scope": "river-course-overview",
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        -91.08488362320712,
+        45.45749616531169
+      ],
+      [
+        -91.08514772790066,
+        45.457436574942875
+      ],
+      [
+        -91.0853552387313,
+        45.45735712101983
+      ],
+      [
+        -91.087201305,
+        45.456332697999976
+      ],
+      [
+        -91.08712040599998,
+        45.456127099999996
+      ],
+      [
+        -91.08842980099999,
+        45.45529639699999
+      ],
+      [
+        -91.088862404,
+        45.454636499
+      ],
+      [
+        -91.08997030549997,
+        45.45393360088044
+      ],
+      [
+        -91.09107820699998,
+        45.453230694000005
+      ],
+      [
+        -91.09264966075797,
+        45.45288497026762
+      ],
+      [
+        -91.09421448744133,
+        45.452546420415835
+      ],
+      [
+        -91.0956769422856,
+        45.45248486567897
+      ],
+      [
+        -91.0971540216783,
+        45.45246434741842
+      ],
+      [
+        -91.0983532346506,
+        45.45247460654962
+      ],
+      [
+        -91.09902596387896,
+        45.45249512480643
+      ],
+      [
+        -91.09990343678552,
+        45.45248486567897
+      ],
+      [
+        -91.10063466420766,
+        45.45244382915039
+      ],
+      [
+        -91.10173150534085,
+        45.452505383932035
+      ],
+      [
+        -91.10331205121322,
+        45.45270830134274
+      ],
+      [
+        -91.10512782560662,
+        45.452818448278926
+      ],
+      [
+        -91.10593855196495,
+        45.45286762776421
+      ]
+    ]
+  },
+  "catalogMiles": 1.2,
+  "putIn": {
+    "name": "Wagon Bridge Landing",
+    "lon": -91.084443,
+    "lat": 45.4577
+  },
+  "takeOut": {
+    "name": "Pioneer Park Canoe Take-out",
+    "lon": -91.10589615734047,
+    "lat": 45.45321153863831
+  },
+  "landEvidence": {
+    "kind": "riverfront-areas",
+    "sourceName": "Wisconsin statewide parcel map · selected city riverbank",
+    "url": "https://services3.arcgis.com/n6uYoouQZW75n5WI/arcgis/rest/services/Wisconsin_Statewide_Parcels_DB/FeatureServer/0/query?where=%28UPPER%28OWNERNME1%29+LIKE+%27%25CITY+OF+LADYSMITH%25%27+OR+UPPER%28OWNERNME1%29+LIKE+%27%25RUSK+COUNTY%25%27+OR+UPPER%28OWNERNME1%29+LIKE+%27%25COUNTY+OF+RUSK%25%27+OR+UPPER%28OWNERNME1%29+LIKE+%27%25TOWN+OF+DEWEY%25%27+OR+UPPER%28OWNERNME1%29+LIKE+%27%25STATE+OF+WISCONSIN%25%27+OR+UPPER%28OWNERNME1%29+LIKE+%27%25WISCONSIN+DNR%25%27%29&geometry=-91.16323773204773%2C45.42477840420784%2C-91.0826381478766%2C45.459071205450414&geometryType=esriGeometryEnvelope&inSR=4326&outSR=4326&outFields=OBJECTID%2COWNERNME1%2COWNERNME2%2CPARCELID&f=geojson&spatialRel=esriSpatialRelIntersects",
+    "corridorMeters": 200,
+    "checkedOn": "2026-12-03",
+    "routeSha256": "f13e4c30e94f8c7e7b310df8a1884fde9ac60a5ea5bc6cea18c622f600a97490",
+    "inputs": [
+      {
+        "file": "research/flambeau-wagon-bridge-port-arthur-20261203/draft-review/riverfront-review.json",
+        "sha256": "0e950cf36f1756434aa8e49bd8ea6a83869132d14c2517c742d39efdd19df714"
+      },
+      {
+        "file": "research/flambeau-wagon-bridge-port-arthur-20261203/candidate-public-parcels.geojson",
+        "sha256": "4c17d2277641f544a55bbe8e5d426adba9058659822f26b3ea42a8ba3e9963ae"
+      }
+    ],
+    "file": "research/flambeau-wagon-bridge-port-arthur-20261203/pioneer-park-review/riverfront.geojson",
+    "sha256": "24638258bba956e167b1f5d5af8821cd22f07c356dd51e1d089765c21bda4cd5",
+    "reviewFile": "research/flambeau-wagon-bridge-port-arthur-20261203/pioneer-park-review/riverfront-review.json",
+    "reviewSha256": "0fd3f61d37f1c386093220c1153113905f1433c3f2b08c36dca5020b3ccae737"
+  },
+  "source": {
+    "kind": "reviewed-section-interval",
+    "name": "Float ETA · reviewed Wagon Bridge river course",
+    "streamId": "Flambeau River",
+    "url": "https://www.cityofladysmithwi.com/index.asp?DE=6D320761-D3B2-48C9-899B-7E4304A0C05F&SEC=AFBAF80A-9540-43E4-85F7-77B3D18F4F48",
+    "checkedOn": "2026-12-03",
+    "evidenceFile": "research/flambeau-wagon-bridge-port-arthur-20261203/pioneer-park-review/parent-source.json",
+    "sha256": "5fcd96126d2eb2800ceb22e36ad901ee8e80ef6c964d8f2c327b71a8ab2d4134"
+  },
+  "direction": {
+    "method": "reviewed-section-interval",
+    "clip": {
+      "start": {
+        "segment": 0,
+        "fraction": 0.0
+      },
+      "end": {
+        "segment": 19,
+        "fraction": 0.446490688103095
+      }
+    }
+  },
+  "features": {
+    "display": true,
+    "landOverlay": true,
+    "distanceEstimate": false,
+    "remainingTime": false
+  },
+  "note": "Dotted line follows the 2024 aerial main channel from Wagon Bridge to the approximate Pioneer Park take-out area. Check the designated exit and scout rocks and bridge openings. USDA NAIP, distributed by Microsoft Planetary Computer.",
+  "review": {
+    "fullCourse": {
+      "file": "research/flambeau-wagon-bridge-port-arthur-20261203/pioneer-park-review/course-review.json",
+      "sha256": "81b4da6f28a5815e3dd9b35fe5d2d4b3164446782611f511d77d44f5a929d8c3"
+    },
+    "checkedOn": "2026-12-03",
+    "reviewer": "Float ETA source and imagery review",
+    "note": "Dotted line follows the 2024 aerial main channel from Wagon Bridge to the approximate Pioneer Park take-out area. Check the designated exit and scout rocks and bridge openings. USDA NAIP, distributed by Microsoft Planetary Computer."
+  },
+  "checks": {
+    "metrics": {
+      "routeMiles": 1.1639,
+      "endpointOffsetsMeters": [
+        41.2,
+        38.4
+      ],
+      "mileageDifferencePercent": 3.01,
+      "maxSegmentMeters": 183.6,
+      "vertices": 21
+    },
+    "issues": []
+  },
+  "overviewReview": {
+    "signature": "e7b3593ba8b757e13b7d5b9272ff80716e46c67c7928557a2858e66fb0f75f77",
+    "routeReview": null,
+    "note": "Dotted line follows the 2024 aerial main channel from Wagon Bridge to the approximate Pioneer Park take-out area. Check the designated exit and scout rocks and bridge openings. USDA NAIP, distributed by Microsoft Planetary Computer.",
+    "acceptedIssues": {},
+    "connections": {
+      "putIn": {
+        "status": "not-mapped",
+        "note": "Use the designated access and scout current conditions."
+      },
+      "takeOut": {
+        "status": "not-mapped",
+        "note": "Use the designated access and scout current conditions."
+      }
+    }
+  }
+}

@@ -52,12 +52,60 @@
       "id": "wildcat-shoals-boat-ramp-to-cotter-boat-ramp",
       "putIn": "Wildcat Shoals Boat Ramp",
       "takeOut": "Cotter Boat Ramp",
-      "miles": 6.1,
+      "miles": 6.2,
       "difficulty": "Not rated (no agency rating found)",
-      "notes": "Put-in Wildcat Shoals Boat Ramp: approximate agency-documented access area; identify the concrete ramp during your shuttle. Take-out Cotter Boat Ramp: approximate agency-documented access area; identify the concrete ramp during your shuttle. Cold tailwater below Bull Shoals Dam. AGFC Bull Shoals tailwater map: call 870-431-5311 (Corps of Engineers) for current generation conditions below Bull Shoals Dam. Arkansas law: no glass containers in canoes, kayaks or tubes; keep food and drink in sealed containers, carry a closable trash bag affixed to the boat and use floating drink holders; children 12 and under wear life jackets. Banks and gravel bars beside private land may be private — use public accesses. Mileage: preliminary, measured along USGS river geometry (no agency mileage found).",
+      "notes": "Use the signed Wildcat Shoals and Cotter public boat ramps. Both markers show approximate facility areas. At Cotter, the ramp facility is downstream of the historic bridge. Check Bull Shoals releases before launching.",
       "putInAccessId": "acc-10f2d1b0b3295a6c95bf",
       "takeOutAccessId": "acc-90ee39bd3fe35a64a0ac",
-      "routeReview": "Source course crosses a vegetated island above the Cotter bridges; the alternate source branch also follows a wooded island margin. A corrected river course is needed before showing a dotted line."
+      "notices": [
+        {
+          "title": "Bull Shoals tailwater releases",
+          "text": "Dam releases can change flow through the stretch. Check the U.S. Army Corps of Engineers water information and posted conditions before launching.",
+          "sourceName": "U.S. Army Corps of Engineers · Little Rock District",
+          "sourceUrl": "https://www.swl.usace.army.mil/Missions/Water-Management/Real-Time-Data-Reservoir/",
+          "checkedOn": "2026-12-04"
+        },
+        {
+          "title": "Cotter bridges",
+          "text": "The river approaches the railroad crossing and historic Cotter Bridge before the take-out. Confirm the take-out and watch for river conditions around bridge piers.",
+          "sourceName": "Library of Congress · Historic American Engineering Record",
+          "sourceUrl": "https://www.loc.gov/item/ar0073/",
+          "checkedOn": "2026-12-04"
+        },
+        {
+          "title": "Public boat access",
+          "text": "Use the designated ramps and follow posted rules. The shaded Cotter city-owned grounds do not establish permission to land elsewhere.",
+          "sourceName": "Arkansas Game and Fish Commission · Bull Shoals tailwater map",
+          "sourceUrl": "https://www.agfc.com/wp-content/uploads/2023/05/bull_shoals_lake_tailwater.pdf",
+          "checkedOn": "2026-12-04"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "sourceName": "Float ETA · reviewed Arkansas GIS Office aerial trace",
+        "sourceUrl": "https://gis.arkansas.gov/arcgis/rest/services/ImageServices/IMAGERY_9IN_2023/ImageServer",
+        "checkedOn": "2026-12-04",
+        "streamId": "White River",
+        "note": "Approximate planning distance between the two marked facility areas. The line follows the open channel west of the Cotter island.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "measuredMiles": 6.204506115438149,
+          "sectionRouteSha256": "e6e4adbbdb884d733ef984950244f6e3a7005840c28880694b40877262b4b271",
+          "reviewNote": "Replaces the preliminary hydrography distance while keeping both neighboring water points."
+        },
+        "putIn": {
+          "name": "Wildcat Shoals Boat Ramp",
+          "lat": 36.308078,
+          "lon": -92.574475,
+          "sourceLocation": "Wildcat Shoals Boat Ramp"
+        },
+        "takeOut": {
+          "name": "Cotter Boat Ramp",
+          "lat": 36.26636,
+          "lon": -92.544092,
+          "sourceLocation": "Cotter Boat Ramp"
+        }
+      }
     },
     {
       "id": "cotter-boat-ramp-to-rim-shoals-boat-ramp",
@@ -87,10 +135,58 @@
       "takeOut": "Cartney Boat Ramp",
       "miles": 8.1,
       "difficulty": "Not rated (no agency rating found)",
-      "notes": "Put-in Ranchette Boat Ramp #2: exact agency access pin. Take-out Cartney Boat Ramp: approximate agency-documented access area; identify the concrete ramp during your shuttle. Cold tailwater below Bull Shoals Dam. AGFC Bull Shoals tailwater map: call 870-431-5311 (Corps of Engineers) for current generation conditions below Bull Shoals Dam. Arkansas law: no glass containers in canoes, kayaks or tubes; keep food and drink in sealed containers, carry a closable trash bag affixed to the boat and use floating drink holders; children 12 and under wear life jackets. Banks and gravel bars beside private land may be private — use public accesses. Mileage: preliminary, measured along USGS river geometry (no agency mileage found).",
+      "notes": "Use the signed Ranchette Boat Ramp #2 and identify the Cartney take-out during your shuttle. The Cartney marker shows the approximate facility area. Check Bull Shoals releases before launching.",
       "putInAccessId": "acc-96cbd9098d365d2ea4c3",
       "takeOutAccessId": "acc-17838827732e5495a488",
-      "routeReview": "Source course clips a vegetated island near the downstream fork. The alternate branch follows a wooded side channel. A corrected river course is needed before showing a dotted line."
+      "notices": [
+        {
+          "title": "Bull Shoals tailwater releases",
+          "text": "Dam releases can change flow through the stretch. Check the U.S. Army Corps of Engineers water information and posted conditions before launching.",
+          "sourceName": "U.S. Army Corps of Engineers · Little Rock District",
+          "sourceUrl": "https://www.swl.usace.army.mil/Missions/Water-Management/Real-Time-Data-Reservoir/",
+          "checkedOn": "2026-12-04"
+        },
+        {
+          "title": "Buffalo River confluence",
+          "text": "This overview follows the White River past the Buffalo River mouth. It shows the park-owned shoreline separately from the boat ramp markers.",
+          "sourceName": "National Park Service · Buffalo National River",
+          "sourceUrl": "https://home.nps.gov/buff/planyourvisit/lower-district-paddling.htm",
+          "checkedOn": "2026-12-04"
+        },
+        {
+          "title": "Use designated public access",
+          "text": "The Cartney marker identifies the facility area. Locate the ramp during your shuttle and follow posted rules.",
+          "sourceName": "Arkansas Game and Fish Commission · Bull Shoals tailwater map",
+          "sourceUrl": "https://www.agfc.com/wp-content/uploads/2023/05/bull_shoals_lake_tailwater.pdf",
+          "checkedOn": "2026-12-04"
+        }
+      ],
+      "distanceEvidence": {
+        "method": "reviewed-course-length",
+        "sourceName": "Float ETA · reviewed Arkansas GIS Office aerial trace",
+        "sourceUrl": "https://gis.arkansas.gov/arcgis/rest/services/ImageServices/IMAGERY_9IN_2023/ImageServer",
+        "checkedOn": "2026-12-04",
+        "streamId": "White River",
+        "note": "Approximate planning distance between Ranchette and the approximate Cartney access area. The course remains in the visible White River channel.",
+        "measurement": {
+          "algorithm": "haversine-6371008.8m",
+          "measuredMiles": 8.140122260328514,
+          "sectionRouteSha256": "be72e838f7e869cc404732595d0b7494968fe9c6df5ad1b873709f31f75cd760",
+          "reviewNote": "Replaces the preliminary hydrography distance while keeping both neighboring water points."
+        },
+        "putIn": {
+          "name": "Ranchette Boat Ramp #2",
+          "lat": 36.203809,
+          "lon": -92.478077,
+          "sourceLocation": "Ranchette Boat Ramp #2"
+        },
+        "takeOut": {
+          "name": "Cartney Boat Ramp",
+          "lat": 36.192025,
+          "lon": -92.380734,
+          "sourceLocation": "Cartney Boat Ramp"
+        }
+      }
     },
     {
       "id": "cartney-boat-ramp-to-shipp-s-ferry-boat-ramp",

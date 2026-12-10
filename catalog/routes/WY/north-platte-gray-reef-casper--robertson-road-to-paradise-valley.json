@@ -1,0 +1,297 @@
+{
+  "version": 1,
+  "state": "WY",
+  "riverId": "north-platte-gray-reef-casper",
+  "sectionId": "robertson-road-to-paradise-valley",
+  "status": "reviewed",
+  "scope": "river-course-overview",
+  "source": {
+    "name": "OpenStreetMap original river ways",
+    "url": "https://api.openstreetmap.org/api/0.6/map?bbox=-106.54,42.765,-106.39,42.835",
+    "checkedOn": "2026-11-18",
+    "streamId": "North Platte River — Gray Reef to Casper and Glenrock",
+    "evidenceFile": "research/north-platte-bessemer-paradise-osm-courses-20261118/sources/osm.xml",
+    "sha256": "a3f1fc07a320026ad5fa5f2ed6ec4cb7c83dfdd80b177d3286da17666002dbfc"
+  },
+  "license": {
+    "name": "ODbL 1.0",
+    "url": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "attribution": "© OpenStreetMap contributors",
+    "attributionUrl": "https://www.openstreetmap.org/copyright"
+  },
+  "putIn": {
+    "name": "Robertson Road (North Platte)",
+    "lat": 42.811434,
+    "lon": -106.415229
+  },
+  "takeOut": {
+    "name": "Paradise Valley (North Platte)",
+    "lat": 42.828464,
+    "lon": -106.397301
+  },
+  "catalogMiles": 2.4,
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        -106.41491437256381,
+        42.811130464454074
+      ],
+      [
+        -106.4140748,
+        42.8115988
+      ],
+      [
+        -106.4131736,
+        42.8128077
+      ],
+      [
+        -106.4128303,
+        42.8148855
+      ],
+      [
+        -106.4123153,
+        42.8171835
+      ],
+      [
+        -106.4126329,
+        42.819557
+      ],
+      [
+        -106.41368,
+        42.8224781
+      ],
+      [
+        -106.4143667,
+        42.8243478
+      ],
+      [
+        -106.4150286,
+        42.8258052
+      ],
+      [
+        -106.4150125,
+        42.826788
+      ],
+      [
+        -106.414778,
+        42.8272782
+      ],
+      [
+        -106.4139203,
+        42.8281878
+      ],
+      [
+        -106.4138547,
+        42.8282258
+      ],
+      [
+        -106.4132648,
+        42.8285698
+      ],
+      [
+        -106.412472,
+        42.8287787
+      ],
+      [
+        -106.4106244,
+        42.8281248
+      ],
+      [
+        -106.4080667,
+        42.8282318
+      ],
+      [
+        -106.4064702,
+        42.8289557
+      ],
+      [
+        -106.4054403,
+        42.8307686
+      ],
+      [
+        -106.4044618,
+        42.8322415
+      ],
+      [
+        -106.4035177,
+        42.8326569
+      ],
+      [
+        -106.4018869,
+        42.832531
+      ],
+      [
+        -106.4006252,
+        42.8320589
+      ],
+      [
+        -106.399166,
+        42.8309385
+      ],
+      [
+        -106.3980245,
+        42.8294656
+      ],
+      [
+        -106.39697049697978,
+        42.828712936899706
+      ]
+    ]
+  },
+  "direction": {
+    "method": "osm-original-river-way-order",
+    "parts": [
+      {
+        "wayId": "284352907",
+        "wayVersion": 5,
+        "fromNodeIndex": 0,
+        "toNodeIndex": 52
+      },
+      {
+        "wayId": "284352912",
+        "wayVersion": 9,
+        "fromNodeIndex": 0,
+        "toNodeIndex": 145
+      }
+    ],
+    "clip": {
+      "start": {
+        "segment": 125,
+        "fraction": 0.6874846216960377
+      },
+      "end": {
+        "segment": 149,
+        "fraction": 0.4039409114431827
+      }
+    }
+  },
+  "features": {
+    "display": true,
+    "landOverlay": false,
+    "distanceEstimate": false,
+    "remainingTime": false
+  },
+  "note": "Approximate North Platte River course from original OpenStreetMap nodes. Bars, banks and channels may differ. Access markers identify facility areas; exact shoreline connections are not drawn. Planning distance and timing are unchanged.",
+  "checks": {
+    "metrics": {
+      "routeMiles": 2.42,
+      "endpointOffsetsMeters": [
+        42.4,
+        38.6
+      ],
+      "mileageDifferencePercent": 0.83,
+      "maxSegmentMeters": 335.9,
+      "vertices": 26
+    },
+    "issues": []
+  },
+  "osmReview": {
+    "fullCourse": {
+      "file": "research/north-platte-bessemer-paradise-osm-courses-20261118/robertson-road-to-paradise-valley-candidate/full-course-review.json",
+      "sha256": "28e0ce56a0ea368eba59d839042031de5cb9c4171295474da573e4e0744354e4"
+    },
+    "parts": [
+      {
+        "part": {
+          "wayId": "284352907",
+          "wayVersion": 5,
+          "fromNodeIndex": 0,
+          "toNodeIndex": 52
+        },
+        "reason": "Original North Platte main-channel node order retained; all overlapping panels and endpoint contexts reviewed. No fabricated shoreline connection or side-channel substitution.",
+        "imageryEvidence": [
+          {
+            "file": "research/north-platte-bessemer-paradise-osm-courses-20261118/imagery/robertson-road-to-paradise-valley-course-1.jpg",
+            "sha256": "6310286050471ebf1a614a55ad14101bfecb37198d0999250a33d114b247ff2c"
+          },
+          {
+            "file": "research/north-platte-bessemer-paradise-osm-courses-20261118/imagery/robertson-road-to-paradise-valley-course-2.jpg",
+            "sha256": "0136724c9b5a2ef4967930786f6f81dc54cca03e55523e23946291078cb82ba5"
+          },
+          {
+            "file": "research/north-platte-bessemer-paradise-osm-courses-20261118/imagery/robertson-road-to-paradise-valley-course-3.jpg",
+            "sha256": "0eaf3b900ff6232dfcafac7d126f62be90ccf9aa208abb47e38a5826b5e6e851"
+          },
+          {
+            "file": "research/north-platte-bessemer-paradise-osm-courses-20261118/imagery/robertson-road-to-paradise-valley-course-4.jpg",
+            "sha256": "4194b690d9f3f6d1190670ae0f259975a6fc53872f7206b6e7aba81fa29b7ec0"
+          },
+          {
+            "file": "research/north-platte-bessemer-paradise-osm-courses-20261118/imagery/robertson-road-to-paradise-valley-course-5.jpg",
+            "sha256": "f67f1e746854144627a470a326d80f84b1db3ed3883d7006e936125e7a255a95"
+          },
+          {
+            "file": "research/north-platte-bessemer-paradise-osm-courses-20261118/imagery/robertson-road-to-paradise-valley-putIn.jpg",
+            "sha256": "85c8825f63467b32ddaf154fd365f37ab08afb61b5b588b8364253e13d2d5379"
+          },
+          {
+            "file": "research/north-platte-bessemer-paradise-osm-courses-20261118/imagery/robertson-road-to-paradise-valley-takeOut.jpg",
+            "sha256": "f3ce5d4a2bdb2c59dae8bd75c440796be3d802debed1f56bac0f57846f95f7e3"
+          }
+        ]
+      },
+      {
+        "part": {
+          "wayId": "284352912",
+          "wayVersion": 9,
+          "fromNodeIndex": 0,
+          "toNodeIndex": 145
+        },
+        "reason": "Original North Platte main-channel node order retained; all overlapping panels and endpoint contexts reviewed. No fabricated shoreline connection or side-channel substitution.",
+        "imageryEvidence": [
+          {
+            "file": "research/north-platte-bessemer-paradise-osm-courses-20261118/imagery/robertson-road-to-paradise-valley-course-1.jpg",
+            "sha256": "6310286050471ebf1a614a55ad14101bfecb37198d0999250a33d114b247ff2c"
+          },
+          {
+            "file": "research/north-platte-bessemer-paradise-osm-courses-20261118/imagery/robertson-road-to-paradise-valley-course-2.jpg",
+            "sha256": "0136724c9b5a2ef4967930786f6f81dc54cca03e55523e23946291078cb82ba5"
+          },
+          {
+            "file": "research/north-platte-bessemer-paradise-osm-courses-20261118/imagery/robertson-road-to-paradise-valley-course-3.jpg",
+            "sha256": "0eaf3b900ff6232dfcafac7d126f62be90ccf9aa208abb47e38a5826b5e6e851"
+          },
+          {
+            "file": "research/north-platte-bessemer-paradise-osm-courses-20261118/imagery/robertson-road-to-paradise-valley-course-4.jpg",
+            "sha256": "4194b690d9f3f6d1190670ae0f259975a6fc53872f7206b6e7aba81fa29b7ec0"
+          },
+          {
+            "file": "research/north-platte-bessemer-paradise-osm-courses-20261118/imagery/robertson-road-to-paradise-valley-course-5.jpg",
+            "sha256": "f67f1e746854144627a470a326d80f84b1db3ed3883d7006e936125e7a255a95"
+          },
+          {
+            "file": "research/north-platte-bessemer-paradise-osm-courses-20261118/imagery/robertson-road-to-paradise-valley-putIn.jpg",
+            "sha256": "85c8825f63467b32ddaf154fd365f37ab08afb61b5b588b8364253e13d2d5379"
+          },
+          {
+            "file": "research/north-platte-bessemer-paradise-osm-courses-20261118/imagery/robertson-road-to-paradise-valley-takeOut.jpg",
+            "sha256": "f3ce5d4a2bdb2c59dae8bd75c440796be3d802debed1f56bac0f57846f95f7e3"
+          }
+        ]
+      }
+    ]
+  },
+  "review": {
+    "checkedOn": "2026-11-18",
+    "reviewer": "Float ETA full imagery and WGFD facility-source review",
+    "evidenceFile": "research/north-platte-bessemer-paradise-osm-courses-20261118/decisions.json",
+    "note": "All course and endpoint panels inspected. Approximate overview only; no field verification or timing approval."
+  },
+  "overviewReview": {
+    "signature": "90f220ad739b89157236c534c90f5fc0aa1a6a67f0dec594855ae43f84d3661e",
+    "acceptedIssues": {},
+    "routeReview": null,
+    "note": "Approximate North Platte River course from original OpenStreetMap nodes. Bars, banks and channels may differ. Access markers identify facility areas; exact shoreline connections are not drawn. Planning distance and timing are unchanged.",
+    "connections": {
+      "putIn": {
+        "status": "not-mapped",
+        "note": "Existing facility area retained; exact shoreline, walking and driving connections are not mapped."
+      },
+      "takeOut": {
+        "status": "not-mapped",
+        "note": "Existing facility area retained; exact shoreline, walking and driving connections are not mapped."
+      }
+    }
+  }
+}
