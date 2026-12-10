@@ -99,7 +99,8 @@ def catalog_slots(text):
     import re
     data = catalog()
     links = [f'<a href="/{esc(s["slug"])}">{esc(s["name"])}</a>' for s in data['states']]
-    planner_links = [f'<a href="/?state={esc(s["id"])}#calculator" data-planner-state="{esc(s["id"])}">{esc(s["name"])}</a>' for s in data['states']]
+    alphabetical_states = sorted(data['states'], key=lambda state: state['name'].casefold())
+    planner_links = [f'<a href="/?state={esc(s["id"])}#calculator" data-planner-state="{esc(s["id"])}">{esc(s["name"])}</a>' for s in alphabetical_states]
     slots = {
         'state-navigation': '\n'.join(planner_links),
         'state-footer': ' · '.join(links),

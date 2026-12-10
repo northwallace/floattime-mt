@@ -79,7 +79,10 @@ class ServerTests(unittest.TestCase):
         status, _, body = self.request_raw('GET','/')
         self.assertEqual(status,200)
         text = body.decode()
-        for state in server.seo.catalog()['states']:
+        states = server.seo.catalog()['states']
+        expected = [state['id'] for state in sorted(states, key=lambda state: state['name'].casefold())]
+        self.assertEqual(re.findall(r'data-planner-state="([A-Z]{2})"', text), expected * 2)
+        for state in states:
             self.assertIn(f'href="/{state["slug"]}"', text)
             self.assertGreaterEqual(text.count(f'href="/?state={state["id"]}#calculator"'), 2)
         rivers = server.seo.catalog()['rivers']

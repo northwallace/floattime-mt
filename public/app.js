@@ -1028,7 +1028,8 @@ async function init() {
     $("locationPromptText").textContent="The river catalog could not load. Reload the page to try again.";
     return;
   }
-  const stateLinks = STATES.map(s=>`<a href="/?state=${encodeURIComponent(s.id)}#calculator" data-planner-state="${esc(s.id)}">${esc(s.name)}</a>`);
+  const alphabeticalStates = [...STATES].sort((a,b) => a.name.localeCompare(b.name, "en"));
+  const stateLinks = alphabeticalStates.map(s=>`<a href="/?state=${encodeURIComponent(s.id)}#calculator" data-planner-state="${esc(s.id)}">${esc(s.name)}</a>`);
   document.querySelector(".coming-soon-pill").innerHTML=stateLinks.join(' <span aria-hidden="true">·</span> ');
   document.querySelector(".nav-drop-menu").innerHTML='<a href="/directory.html">All rivers</a>'+stateLinks.join("");
   $("year").textContent = new Date().getFullYear();
