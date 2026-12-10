@@ -293,6 +293,7 @@ test('changing state during initial river load discards stale details and linked
  const pending=h.run('init()');await waiting;
  const stateSelect=h.elements.get('stateSelect');
  assert.equal(stateSelect.disabled,false);
+ assert.deepEqual(stateSelect.children.map(option=>option.value),['','ID','MT']);
  stateSelect.value='ID';stateSelect.handlers.change();
  releaseDetail();await pending;
  assert.equal(h.run('state.river'),null);

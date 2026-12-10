@@ -1040,7 +1040,7 @@ async function init() {
     const option = new Option(text, ""); option.disabled = true; option.selected = true; select.add(option);
   }
   placeholder(stateSel, "Choose a state");
-  for (const st of STATES) stateSel.add(new Option(st.name, st.id));
+  for (const st of alphabeticalStates) stateSel.add(new Option(st.name, st.id));
   for (const c of CRAFT) craftSel.add(new Option(c.label, c.id));
   state.craft = CRAFT[0];
   if (typeof FloatSearch !== 'undefined') FloatSearch.mountPlanner({rivers:RIVERS,states:STATES},()=>state.craft.id);
